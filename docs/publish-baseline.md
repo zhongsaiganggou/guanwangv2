@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-11-29 | 2026-11-29 | 周日存量优化 `steel-building-equipment-foundations-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、常见误区清单、决策表扩列）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://48b4e56b.zhongsai-website-v2.pages.dev` | 2026-11-29 | 上轮 `89da2deb`；起手 pull 另带入 `5e6e58f`（GA4 生产隔离 + Turnstile 尺寸）与 `f2f0162`（Changi T2 案例增强）两个他人提交，均未新增路由页 |
-| 最近 commit | 待本轮推送后回填 | 2026-11-29 | 存量轮：equipment-foundations 两篇 md + weekly-log + weekly-20261129 汇总存档，无新增图片/路由 |
+| 最近 commit | `1835069`（content: improve equipment-foundations EN/ZH）+ `c59e613`（baseline） | 2026-11-29 | 存量轮：equipment-foundations 两篇 md + weekly-log + weekly-20261129 汇总存档，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
