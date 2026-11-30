@@ -17,3 +17,4 @@
 | 2026-11-27 | 新建 | 学校钢结构：教室单元、厅堂跨度与按校历分期交付 | https://zhongsai-steelstructure.com/zh/blog/school-building-steel-structure-guide/ |
 | 2026-11-28 | 存量优化 | 钢结构无损检测（NDT）：UT/MT 区分、涂装后检测时机、3 条内链与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-ndt-testing/ |
 | 2026-11-29 | 存量优化 | 钢结构厂房内设备与机械基础：责任边界、4 个 GEO 问答、5 条内链、常见误区清单 | https://zhongsai-steelstructure.com/zh/blog/steel-building-equipment-foundations-guide/ |
+| 2026-11-30 | 存量优化 | 钢结构吊车梁：梁型对比扩列、4 个 GEO 问答、5 条内链、常见误区清单与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/crane-runway-beam-guide/ |
