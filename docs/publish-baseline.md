@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 379 | 2026-11-29 | 周日存量优化轮 `steel-building-equipment-foundations-guide`，三项与基线持平（不新增 URL，generate-routes 378） |
-| sitemap `<loc>` | 372 | 2026-11-29 | 存量优化轮持平，dangling 0 |
-| paired en/zh | 323 | 2026-11-29 | 存量优化轮持平（实测 323） |
+| build 页数 | 379 | 2026-11-30 | 存量优化轮 `crane-runway-beam-guide`，三项与基线持平（不新增 URL，generate-routes 378） |
+| sitemap `<loc>` | 372 | 2026-11-30 | 存量优化轮持平，dangling 0 |
+| paired en/zh | 323 | 2026-11-30 | 存量优化轮持平（实测 323） |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-11-29 | 2026-11-29 | 周日存量优化 `steel-building-equipment-foundations-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、常见误区清单、决策表扩列）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://48b4e56b.zhongsai-website-v2.pages.dev` | 2026-11-29 | 上轮 `89da2deb`；起手 pull 另带入 `5e6e58f`（GA4 生产隔离 + Turnstile 尺寸）与 `f2f0162`（Changi T2 案例增强）两个他人提交，均未新增路由页 |
-| 最近 commit | `1835069`（content: improve equipment-foundations EN/ZH）+ `c59e613`（baseline） | 2026-11-29 | 存量轮：equipment-foundations 两篇 md + weekly-log + weekly-20261129 汇总存档，无新增图片/路由 |
+| 最近活动 | 2026-11-30 | 2026-11-30 | 存量优化 `crane-runway-beam-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、梁型表扩列、常见误区清单）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://d8efe526.zhongsai-website-v2.pages.dev` | 2026-11-30 | 上轮 `48b4e56b`；本轮起手 pull 无新增他人路由提交 |
+| 最近 commit | `4f04f66`（content: improve crane-runway-beam EN/ZH）+ baseline 回填 | 2026-11-30 | 存量轮：crane-runway-beam 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -33,3 +33,4 @@
 - 2026-11-27：起手 pull 带进 5 个他人提交（`5e5a381` 悬浮层改版与 301、`f0f8977` 恢复 4 入口、`4a31272` WhatsApp/Email 轮流分配、`10bc03d` 移动端隐藏悬浮层，另含认证图片高清替换与 `docs/link-building` 新增文档）。均未新增路由页，build 页数基线仍按 377→379 相对校验；本轮 dist 已包含这些已提交改动。
 - 2026-11-28：存量优化轮，未新增 URL；起手 pull 带入 `1f2899e`（外链登记 11-27 目录复核）与 `724ed48`（制造证据表述修正、纠正工厂类表述）两个他人提交，均未新增路由页；build 379 / loc 372 / paired 323 与基线持平。NDT 页 dist 中 rt.jpg 为早期版本遗留未引用图片，本轮未删除（资产冻结）。
 - 2026-11-29：周日存量优化轮，未新增 URL；起手 pull 带入 `5e6e58f`（GA4 仅生产环境加载 + Turnstile 尺寸修正 + 12 条回归测试）与 `f2f0162`（Changi T2 双语案例增强，仅改组件与 projects-data），均未新增路由页；build 379 / loc 372 / paired 323 与基线持平。equipment-foundations 页 `pit.jpg` 为早期版本遗留未引用图片，本轮未删除（资产冻结）。GSC 导出已 27 天未更新，索引判定待新导出。
+- 2026-11-30：存量优化轮，未新增 URL；新文候选（substation/sugar mill/jetty/shipyard 等缺口池）无 GSC 信号、评分 24–27 低于 32 新建门槛，按质量门转存量优化。目标 `crane-runway-beam-guide`：GSC 页面 74 曝光 pos 29.9（runway beam 28 曝光 pos 45.9 等），原页 751 词、0 GEO、1 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 28 天未更新。
