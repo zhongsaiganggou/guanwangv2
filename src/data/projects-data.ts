@@ -323,11 +323,11 @@ export const projects: ProjectData[] = [
       en: 'A large-scale petrochemical cracking furnace steel structure project, including cracking furnace main frame, equipment platforms and support systems with multi-level equipment platform steel structure.'
     },
     params: [
-      { label: { zh: '跨度', en: 'Span' }, value: { zh: '17.3米', en: '17.3 m' } },
-      { label: { zh: '长度', en: 'Length' }, value: { zh: '40.7米', en: '40.7 m' } },
-      { label: { zh: '高度', en: 'Height' }, value: { zh: '77.7米', en: '77.7 m' } },
-      { label: { zh: '设备平台', en: 'Equipment Platforms' }, value: { zh: '22层', en: '22 levels' } },
-      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约6000吨', en: 'Approx. 6,000 tonnes' } },
+      { label: { zh: '跨度', en: 'Span' }, value: { zh: '17.3米', en: '17.3 m' }, evidence: 'cr' },
+      { label: { zh: '长度', en: 'Length' }, value: { zh: '40.7米', en: '40.7 m' }, evidence: 'cr' },
+      { label: { zh: '高度', en: 'Height' }, value: { zh: '77.7米', en: '77.7 m' }, evidence: 'cr' },
+      { label: { zh: '设备平台', en: 'Equipment Platforms' }, value: { zh: '22层', en: '22 levels' }, evidence: 'cr' },
+      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约6000吨', en: 'Approx. 6,000 tonnes' }, evidence: 'cr' },
     ],
     capabilities: [
       { zh: '重型钢结构加工', en: 'Heavy Structural Steel Fabrication' },
@@ -341,7 +341,31 @@ export const projects: ProjectData[] = [
     relatedLinks: [
       { href: 'products/custom-engineering/', label: { zh: '定制加工', en: 'Custom Engineering' } },
       { href: 'components/fabricated-steel-beams-columns/', label: { zh: '钢梁钢柱', en: 'Beams & Columns' } },
-    ]
+    ],
+    engineeringHighlights: [
+      {
+        title: { zh: '高层重型框架分段制造', en: 'Tall heavy frame segmenting' },
+        challenge: { zh: '框架高77.7米、共22层设备平台，构件重、层数多，制造分段与层位配套要求高。', en: 'The frame stands 77.7 m high with 22 equipment-platform levels; heavy members and many levels require careful fabrication segmenting and level-by-level matching.' },
+        approach: { zh: '按吊装与运输要求分段，主框架柱梁与设备平台分层编号配套。', en: 'Segments were split for lifting and transport; main frame columns, beams and platforms were numbered level by level for matching.' },
+        outcome: { zh: '框架构件按分段与层位配套出厂（现场安装由总包及当地施工单位完成）。', en: 'Frame members were delivered matched by segment and level; on-site erection was completed by the main contractor and local installation teams.' },
+      },
+      {
+        title: { zh: '多层设备平台连接节点', en: 'Multi-level platform connection nodes' },
+        challenge: { zh: '22层设备平台与支撑系统连接节点复杂，梁柱与支撑交汇位置需准确定位。', en: 'Connections between 22 equipment-platform levels and the support system are complex, requiring accurate positioning of beam-column and brace intersections.' },
+        approach: { zh: '节点深化放样，梁柱与支撑连接按图加工并复核尺寸。', en: 'Nodes were set out in detailing; beam-column and brace connections were fabricated to drawings with dimensional rechecking.' },
+        outcome: { zh: '连接节点按图加工，配套关系清晰。', en: 'Connection nodes were fabricated to drawings with clear matching relationships.' },
+      },
+      {
+        title: { zh: '制造供货范围界定', en: 'Documented fabrication scope' },
+        challenge: { zh: '石化装置框架对制造质量与可追溯性要求高，需明确中赛在项目中的参与边界。', en: 'Petrochemical unit frames require high fabrication quality and traceability, and ZhongSai\u2019s participation boundary must be clearly defined.' },
+        approach: { zh: '中赛承担裂解炉主框架、设备平台及支撑系统钢结构框架与平台的制造与供货；不含现场土建与安装施工。', en: 'ZhongSai undertook fabrication and supply of the cracking furnace main frame, equipment platforms and support steel frames and platforms; on-site civil works and erection were excluded from our scope.' },
+        outcome: { zh: '实际供货与技术服务范围以双方确认的合同和技术文件为准。', en: 'Actual supply and technical service scope are subject to the mutually confirmed contract and technical documentation.' },
+      },
+    ],
+    relatedProjectSlugs: [
+      'cnpc-liquid-furnace',
+      'cnooc-pr6-pipe-rack',
+    ],
   },
   {
     slug: 'cnpc-liquid-furnace',
@@ -504,10 +528,10 @@ export const projects: ProjectData[] = [
       en: 'Singapore LTA J102 MRT Station project with total steel tonnage of approximately 1,900 tonnes. Utilizing external flange connections with complex nodes, totaling 15,000 flanges. 3D total station used for precise node dimension control. RTO stationed at factory for entire fabrication process, ITA supervises quality throughout.'
     },
     params: [
-      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约1900吨', en: 'Approx. 1,900 tonnes' } },
-      { label: { zh: '项目类型', en: 'Project Type' }, value: { zh: '地铁站', en: 'MRT Station' } },
-      { label: { zh: '节点数量', en: 'Flange Count' }, value: { zh: '15000个法兰', en: '15,000 Flanges' } },
-      { label: { zh: '工作范围', en: 'Scope of Work' }, value: { zh: '钢结构设计深化制作供应', en: 'Steel Structure Detailing, Fabrication & Supply' } },
+      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约1900吨', en: 'Approx. 1,900 tonnes' }, evidence: 'cr' },
+      { label: { zh: '项目类型', en: 'Project Type' }, value: { zh: '地铁站', en: 'MRT Station' }, evidence: 'cr' },
+      { label: { zh: '节点数量', en: 'Flange Count' }, value: { zh: '15000个法兰', en: '15,000 Flanges' }, evidence: 'cr' },
+      { label: { zh: '工作范围', en: 'Scope of Work' }, value: { zh: '钢结构设计深化制作供应', en: 'Steel Structure Detailing, Fabrication & Supply' }, evidence: 'cr' },
     ],
     capabilities: [
       { zh: '复杂连接节点加工', en: 'Complex Connection Fabrication' },
@@ -521,7 +545,33 @@ export const projects: ProjectData[] = [
     relatedLinks: [
       { href: 'manufacturing-quality/', label: { zh: '制造能力', en: 'Manufacturing' } },
       { href: 'components/steel-trusses/', label: { zh: '钢桁架', en: 'Steel Trusses' } },
-    ]
+    ],
+    engineeringHighlights: [
+      {
+        title: { zh: '大批量外法兰节点加工', en: 'Batch external flange connection fabrication' },
+        challenge: { zh: '约15000个法兰节点，节点形式复杂，批量加工的一致性与孔位精度要求高。', en: 'Around 15,000 flange connections with complex node forms, requiring high batch consistency and bolt-hole accuracy.' },
+        approach: { zh: '通过三维深化放样确定外法兰定位与孔位，按项目图纸加工，并用三维全站仪抽检节点尺寸。', en: '3D detailing set out the external flange positions and bolt holes; connections were fabricated to project drawings and node dimensions checked with a 3D total station.' },
+        outcome: { zh: '法兰节点按项目要求受控加工，孔位与配套编号清晰。', en: 'Flange connections were fabricated under controlled requirements, with clear hole alignment and component numbering.' },
+      },
+      {
+        title: { zh: '高精度节点尺寸控制', en: 'High-precision node dimension control' },
+        challenge: { zh: '地铁站结构节点尺寸精度要求高，分段组对累积偏差需要控制。', en: 'MRT station structures require tight node dimensional accuracy, and cumulative fit-up deviation across segments must be controlled.' },
+        approach: { zh: '工厂内分段组对，全站仪实测复核，构件按段编号配套后出厂。', en: 'Segments were trial-fitted in the factory, measured and rechecked with a total station, then numbered and matched before delivery.' },
+        outcome: { zh: '分段构件尺寸受控，配套关系清晰可追溯。', en: 'Segment dimensions were controlled and the matching of components remained traceable.' },
+      },
+      {
+        title: { zh: '驻厂监造与监督配合', en: 'RTO / ITA inspection cooperation' },
+        challenge: { zh: '项目由 RTO 驻厂监造、ITA 全过程监督质量，制造过程需可追溯并配合报验。', en: 'The project was supervised by an RTO stationed at the factory and ITA throughout, requiring a traceable fabrication process and inspection cooperation.' },
+        approach: { zh: '按 LTA 项目要求组织工序报验与制造资料配合，接受驻厂与监督检查。', en: 'Work-stage inspection reports and fabrication records were organized to meet LTA project requirements, supporting stationed and supervisory inspection.' },
+        outcome: { zh: '制造过程配合驻厂监造与全过程监督检查。', en: 'The fabrication process supported stationed supervision and full-process quality inspection.' },
+      },
+    ],
+    relatedProjectSlugs: [
+      'singapore-j107-mrt-station',
+      'singapore-airport-t2-connect',
+      'singapore-sats-bup-centre',
+      'singapore-mcc-innocentre',
+    ],
   },
   {
     slug: 'singapore-j107-mrt-station',
@@ -534,14 +584,14 @@ export const projects: ProjectData[] = [
       { src: '/images/projects/overseas/singapore-j102-station.jpg', type: 'rendering', label: { zh: '项目效果图', en: 'Project Rendering' } },
     ],
     overview: {
-      zh: '新加坡LTA J107地铁站项目，总用钢量约1300吨，LTA验厂通过，项目严格按照LTA要求执行，RTO驻厂检查，ITA全程监督制造，项目顺利交付中。',
-      en: 'Singapore LTA J107 MRT Station project with total steel tonnage of approximately 1,300 tonnes. Passed LTA factory inspection. Project strictly executed in accordance with LTA requirements. RTO stationed on-site for inspections, ITA supervising entire manufacturing process. Project successfully delivered.'
+      zh: '新加坡LTA J107地铁站项目，总用钢量约1300吨，LTA验厂通过，项目严格按照LTA要求执行，RTO驻厂检查，ITA全程监督制造。',
+      en: 'Singapore LTA J107 MRT Station project with total steel tonnage of approximately 1,300 tonnes. Passed LTA factory inspection. The project was executed in accordance with LTA requirements, with RTO stationed on-site for inspections and ITA supervising the manufacturing process.'
     },
     params: [
-      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约1300吨', en: 'Approx. 1,300 tonnes' } },
-      { label: { zh: '项目类型', en: 'Project Type' }, value: { zh: '地铁站', en: 'MRT Station' } },
-      { label: { zh: '工作范围', en: 'Scope of Work' }, value: { zh: '钢结构设计深化制作供应', en: 'Steel Structure Detailing, Fabrication & Supply' } },
-      { label: { zh: '质量标准', en: 'Quality Standard' }, value: { zh: 'LTA严格标准', en: 'LTA Strict Standards' } },
+      { label: { zh: '用钢量', en: 'Steel Tonnage' }, value: { zh: '约1300吨', en: 'Approx. 1,300 tonnes' }, evidence: 'cr' },
+      { label: { zh: '项目类型', en: 'Project Type' }, value: { zh: '地铁站', en: 'MRT Station' }, evidence: 'cr' },
+      { label: { zh: '工作范围', en: 'Scope of Work' }, value: { zh: '钢结构设计深化制作供应', en: 'Steel Structure Detailing, Fabrication & Supply' }, evidence: 'cr' },
+      { label: { zh: '质量标准', en: 'Quality Standard' }, value: { zh: 'LTA严格标准', en: 'LTA Strict Standards' }, evidence: 'cr' },
     ],
     capabilities: [
       { zh: '复杂钢构件加工', en: 'Complex Component Fabrication' },
@@ -555,7 +605,33 @@ export const projects: ProjectData[] = [
     relatedLinks: [
       { href: 'manufacturing-quality/', label: { zh: '制造能力', en: 'Manufacturing' } },
       { href: 'components/fabricated-steel-beams-columns/', label: { zh: '钢梁钢柱', en: 'Beams & Columns' } },
-    ]
+    ],
+    engineeringHighlights: [
+      {
+        title: { zh: 'LTA 标准下的工厂验收', en: 'Factory inspection under LTA standards' },
+        challenge: { zh: '项目按 LTA 要求执行，制造流程与质量记录需通过 LTA 验厂核查。', en: 'The project was executed to LTA requirements, so the fabrication process and quality records had to pass LTA factory inspection.' },
+        approach: { zh: '按 LTA 要求组织制造流程与质量记录，配合验厂检查与资料核查。', en: 'Fabrication workflow and quality records were organized to LTA requirements, supporting factory inspection and document review.' },
+        outcome: { zh: '通过 LTA 工厂验收（公司记录）。', en: 'Passed LTA factory inspection (company record).' },
+      },
+      {
+        title: { zh: '驻厂检查与全过程监督配合', en: 'RTO / ITA supervision cooperation' },
+        challenge: { zh: 'RTO 驻厂检查、ITA 全程监督制造，工序报验需及时配合。', en: 'RTO stationed on-site for inspections and ITA supervised manufacturing throughout, requiring timely work-stage inspection cooperation.' },
+        approach: { zh: '工序报验配合，构件按图加工并编号配套。', en: 'Work-stage inspection reports were provided; components were fabricated to drawings and numbered for matching.' },
+        outcome: { zh: '制造过程配合驻厂检查与全过程监督。', en: 'Fabrication supported stationed inspection and full-process supervision.' },
+      },
+      {
+        title: { zh: '复杂构件按图加工', en: 'Complex components fabricated to drawings' },
+        challenge: { zh: '地铁站钢构件形式多样，需按项目图纸与配套关系加工。', en: 'MRT station steel members vary in form and must be fabricated to project drawings and matching relationships.' },
+        approach: { zh: '深化配合，分段组对并进行尺寸复核。', en: 'Detailing coordination, segment trial fitting and dimensional rechecking were carried out.' },
+        outcome: { zh: '构件按图纸要求加工并配套。', en: 'Components were fabricated and matched according to the drawings.' },
+      },
+    ],
+    relatedProjectSlugs: [
+      'singapore-j102-mrt-station',
+      'singapore-airport-t2-connect',
+      'singapore-sats-bup-centre',
+      'singapore-mcc-innocentre',
+    ],
   },
   {
     slug: 'macau-londoner',

@@ -33,6 +33,14 @@ const relatedProjects = (project.relatedProjectSlugs || [])
 
 // 项目型 JSON-LD：仅含定性、可证事实（名称、分类、地点、用途、语言），不写入未证实吨位数字
 const canonicalUrl = `https://zhongsai-steelstructure.com/${lang}/projects/${project.slug}/`;
+// T2 为已验收样板，保留其原描述；其余项目按自身类别与地点生成中性描述，避免沿用机场场景文案
+const schemaDescription = project.slug === 'singapore-airport-t2-connect'
+  ? (lang === 'zh'
+      ? '为新加坡机场扩建工程制造并供应的钢结构连接构件。'
+      : 'Steel connection components fabricated and supplied for an airport expansion project in Singapore.')
+  : (lang === 'zh'
+      ? `${t(project.category)}钢结构项目，位于${t(project.location)}。中赛提供钢结构设计深化、制造与供应。`
+      : `${t(project.category)} steel structure project in ${t(project.location)}. ZhongSai provided structural steel detailing, fabrication and supply.`);
 const projectSchema = {
   '@context': 'https://schema.org',
   '@type': 'CreativeWork',
@@ -43,9 +51,7 @@ const projectSchema = {
     address: { '@type': 'PostalAddress', addressCountry: project.location.en },
   },
   inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
-  description: lang === 'zh'
-    ? '为新加坡机场扩建工程制造并供应的钢结构连接构件。'
-    : 'Steel connection components fabricated and supplied for an airport expansion project in Singapore.',
+  description: schemaDescription,
   publisher: { '@id': 'https://zhongsai-steelstructure.com/#organization' },
   mainEntityOfPage: canonicalUrl,
 };
