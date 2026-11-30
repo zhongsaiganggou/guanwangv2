@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-11-30 | 2026-11-30 | 存量优化 `crane-runway-beam-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、梁型表扩列、常见误区清单）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://d8efe526.zhongsai-website-v2.pages.dev` | 2026-11-30 | 上轮 `48b4e56b`；本轮起手 pull 无新增他人路由提交 |
-| 最近 commit | `4f04f66`（content: improve crane-runway-beam EN/ZH）+ baseline 回填 | 2026-11-30 | 存量轮：crane-runway-beam 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `4f04f66`（content: improve crane-runway-beam EN/ZH）+ `a6c8561`（baseline） | 2026-11-30 | 存量轮：crane-runway-beam 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
