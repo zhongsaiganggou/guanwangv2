@@ -38,6 +38,7 @@
 | IndiaMART | ❌ 429 限流 + 本地验证门槛（2026-11-23） | 印度站，本地主体/验证要求高 |
 | Made-in-China / Global Sources | ❌ 付费平台（2026-11-23） | 前者有验证墙；两者均为付费 B2B/展会模式，不产出免费目录外链 |
 | ghana-yellowpages.com / southafricayellowpages.co.za | ❌ SSL 握手失败（2026-11-23） | 站点不可达 |
+| Link Centre（linkcentre.com，1996 年起老牌人工目录） | ✅ 已上线（2026-12-01 回查） | 免费队列审核通过，公开 profile https://www.linkcentre.com/profile/zhongsai/ ；分类 Steel Structure Manufacturing；两条官网链接均无 rel（dofollow 直链）；无 CAPTCHA、无回链要求；描述为真实口径 |
 
 ## 二、按市场国的目标（优先级从高到低）
 
