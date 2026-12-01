@@ -10,14 +10,14 @@ excerpt: "Steel stairs connect different levels of a building, mezzanine or plat
 coverImage: "/images/blog/steel-structure-stairs-landings-guide/cover.jpg"
 coverImageAlt: "Steel staircase with grating treads and handrails connecting mezzanine levels (illustrative concept image)"
 publishedAt: "2026-10-09"
-updatedAt: "2026-10-09"
+updatedAt: "2026-12-01"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-stairs-landings-guide"
----Steel stairs connect the levels of a building, mezzanine or platform. Stair type, tread material, width, rise and run, headroom and handrail height depend on the building use, the people and equipment using them, and the local safety code — there is no single standard stair that fits every project. A stair is fabricated from stringers, treads, landings and handrails, welded or bolted together, and supplied as part of the steel scope. Buyers should confirm the stair layout, dimensions and finish on the approved drawings before fabrication, because changing a stair after cutting means re-fabricating it.
+---A steel stair carries people and occasional equipment loads between floors, [mezzanines](/en/blog/mezzanine-in-existing-steel-building-guide/) or platforms through its stringers, landings and supporting connections. There is no fixed global stair size: width, rise and run, headroom, handrail height and the live load depend on the building use, traffic, equipment carried and the local safety code. The project's registered engineer or design team confirms the stair design against the approved drawings; the steel supplier coordinates detailing, fabricates stringers, treads, landings and handrails, marks and packs the items, and provides installation technical guidance. Local crews handle physical erection, site connections and authority submissions. Because a stair is cut and welded to confirmed dimensions, its layout and finish must be locked on the drawings before fabrication.
 
-This guide explains the main stair types, tread options, the design requirements to confirm, and the buyer checklist.
+This guide compares the common stair types and tread options, lists the design inputs to confirm, and gives a buyer checklist with common mistakes to avoid.
 
 
 ## Part 1: Why stair design matters
@@ -52,7 +52,7 @@ The right type depends on the height to climb, available floor space, traffic, a
 | **Steel grating treads** | Open-bar grating, slip-resistant | Industrial stairs and platforms | Drains, lets light through; check bar spacing |
 | **Chequer plate treads** | Patterned steel plate | General access | Solid surface, easy to clean |
 | **Flat bar / round bar treads** | Individual bars welded to stringers | Open stairways | Light, industrial look |
-| **Landings** | Horizontal platforms between flights or at level change | Rest points, access to platforms | Framed with beams and grating or plate deck |
+| **Landings** | Horizontal [platforms](/en/blog/steel-platforms-mezzanines-equipment-support-guide/) between flights or at level change | Rest points, access to platforms | Framed with beams and grating or a [composite floor](/en/blog/steel-deck-composite-floor-guide/) deck |
 
 Tread choice depends on the environment: grating suits oily or wet conditions, chequer plate suits clean interior access, and the finish (galvanized or painted) depends on the corrosion environment.
 
@@ -71,6 +71,16 @@ Tread choice depends on the environment: grating suits oily or wet conditions, c
 
 These are all confirmed on the approved drawings; the values depend on the project, not on a fixed catalogue.
 
+## Quick answers for buyers
+
+**Who designs the steel stair?** The stair layout, rise and run, width and framing are designed or checked by the project's registered engineer or design team against the applicable local code. The steel supplier coordinates the detailing, confirms member sizes on the approved drawings, and handles fabrication, quality control, marking, packing and export coordination, together with installation technical guidance.
+
+**What is the difference between a stair and a mezzanine or platform?** A stair is a vertical circulation item connecting two levels; a mezzanine or platform is an intermediate floor with its own framing, deck and supports. Stairs land on platforms or floors, and the two should be sized and detailed together so loads, clear heights and connections match.
+
+**Are steel stairs load-bearing structural members?** Yes. Stringers, landings and their supporting beams carry the stair live load and transfer it to the main frame or foundations. The framing is sized for the specified load — people only, or people plus equipment — and the members and connections are confirmed on the approved drawings.
+
+**What does a steel supplier need before quoting stairs?** Floor-to-floor heights, available floor space and opening sizes, expected traffic and any equipment carried, the chosen tread and finish, and the applicable local code requirements. Drawings or sketches showing the stair location and direction let the supplier confirm the layout, member sizes and supply scope.
+
 ## Part 5: Buyer checklist for steel stairs
 
 1. Confirm stair type, location and direction on the drawings.
@@ -78,17 +88,26 @@ These are all confirmed on the approved drawings; the values depend on the proje
 3. Confirm tread type and finish (grating, chequer plate, galvanized or painted).
 4. Confirm stair width, rise and run, headroom and handrail requirements with the local code.
 5. Confirm the supply scope: stringers, treads, landings, handrails, and whether fixings are included.
-6. Confirm installation responsibility and any welding required on site.
+6. Confirm [installation](/en/blog/steel-structure-installation-guide/) responsibility and any welding required on site.
 7. Verify stairs against the drawings before and during erection.
 
 ![Crane lifting a prefabricated steel stair section with workers guiding it (illustrative concept image)](/images/blog/steel-structure-stairs-landings-guide/installation.jpg)
+
+## Common mistakes when ordering steel stairs
+
+- [ ] Ordering a stair type without checking the local code for rise, run, width and headroom.
+- [ ] Leaving the tread type and finish open until fabrication, which can cause slip-resistance or corrosion problems later.
+- [ ] Not confirming how the landing connects to the main frame or deck, so loads and clear heights do not match.
+- [ ] Forgetting handrails, guardrails or fixings in the supply scope and finding them missing on site.
+- [ ] Changing the stair layout or height after the sections are cut, which requires re-fabrication.
 
 ## Part 6: Responsibility boundary — supplier vs local team
 
 | Stage | ZhongSai (steel supplier) | Local team |
 |---|---|---|
 | Design | Confirms stair layout and details on the approved drawings | Approves stair design; provides floor heights and code requirements |
-| Supply | Fabricates stringers, treads, landings and handrails per spec | Procures fixings or local access items not in scope |
+| Approvals | Coordinates drawings and details for supplier-side review | Obtains permits and registered-engineer approval; submits to authorities |
+| Supply | Fabricates stringers, treads, landings and handrails per spec | Procures [anchor bolts](/en/blog/steel-structure-anchor-bolt-installation-guide/) or local access items not in scope |
 | Installation | Provides installation technical guidance | Physical installation by local labour; site connections |
 | Inspection | Provides documentation of supplied stair items | Verifies stairs against drawings; checks safety details |
 | Corrections | Supplies replacements per spec if items are defective | Reports fit or safety issues promptly with photos |
@@ -103,7 +122,7 @@ Steel stairs are fabricated from stringers (the inclined side members), treads (
 
 It depends on the height, floor space, traffic and local code. Straight stairs suit direct level changes, dogleg stairs suit compact spaces, spiral stairs suit space-limited access, and ladders suit infrequent vertical access.
 
-### What tread is best for steel stairs?
+### Which tread suits steel stairs?
 
 Grating treads suit industrial, oily or wet environments because they drain and resist slip; chequer plate suits clean interior access. The choice also depends on the finish and corrosion environment.
 
