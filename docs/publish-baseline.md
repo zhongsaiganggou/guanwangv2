@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-01 | 2026-12-01 | 存量优化 `steel-structure-stairs-landings-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、常见误区清单、责任表补报批行）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://623299b4.zhongsai-website-v2.pages.dev` | 2026-12-01 | 上轮 `d8efe526`；起手 pull 带入 `b586e95`（ProjectDetailLayout 与 projects-data 增强），未新增路由页 |
-| 最近 commit | `327ef74`（content: improve stairs-landings EN/ZH）+ baseline 回填 | 2026-12-01 | 存量轮：stairs-landings 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `327ef74`（content: improve stairs-landings EN/ZH）+ `e6688c3`（baseline） | 2026-12-01 | 存量轮：stairs-landings 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
