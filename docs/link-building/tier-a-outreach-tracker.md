@@ -9,7 +9,7 @@
 
 | 媒体 | 投稿入口 | 主题范围 | 字数/链接规则 | 提交方式 | 链接政策 | 状态 | 风险/备注 |
 |---|---|---|---|---|---|---|---|
-| HomeSquareCraft | https://www.homesquarecraft.com/write-to-us/ | Construction、Structural/Civil Engineering、Building Construction、Construction Materials、Architecture、Roofing | 最低 1500 词（推荐 2500）；**每篇仅 1 个上下文链接**；英文、原创首发、不得 spin | 页面联系表单或邮件 homesquarecraft@gmail.com（.doc + 封面图单独附） | 未注明 rel，发布后回读；约 24h 审核 | 📝 已备 pitch（见 `drafts/pitch-homesquarecraft-en.md`） | 内容/SEO 聚合型博客，权重中等；**对方条款要求发布后文章版权归其所有**，投稿前需本人确认接受；禁 spammy 链接，编辑可改稿/删链 |
+| HomeSquareCraft | https://www.homesquarecraft.com/write-to-us/ | Construction、Structural/Civil Engineering、Building Construction、Construction Materials、Architecture、Roofing | 最低 1500 词（推荐 2500）；**每篇仅 1 个上下文链接**；英文、原创首发、不得 spin | 页面联系表单或邮件 homesquarecraft@gmail.com（.doc + 封面图单独附） | 未注明 rel，发布后回读；约 24h 审核 | 📨 Pitch 已发送（2026-12-02 11:14 投递成功，等待编辑回复；本人已确认接受版权条款；见 `drafts/pitch-homesquarecraft-en.md`） | 内容/SEO 聚合型博客，权重中等；**对方条款要求发布后文章版权归其所有**，投稿前需本人确认接受；禁 spammy 链接，编辑可改稿/删链 |
 | SEO Sandwitch | https://seosandwitch.com/write-for-us-architecture-guest-post/ | Architecture / Architect SEO | 最低 1200 词；作者简介可带链接；邮件投稿（收件邮箱页面未完整显示） | 邮件 | 待确认 | 🔍 待核实 | SEO 代理商站点，需确认是否收费、链接 rel 与完整投稿邮箱，未确认前不投 |
 
 ## 二、付费 Guest Post 中介（零成本模式默认不采用，仅登记防误投）
