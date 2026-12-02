@@ -19,3 +19,4 @@
 | 2026-11-29 | 存量优化 | 钢结构厂房内设备与机械基础：责任边界、4 个 GEO 问答、5 条内链、常见误区清单 | https://zhongsai-steelstructure.com/zh/blog/steel-building-equipment-foundations-guide/ |
 | 2026-11-30 | 存量优化 | 钢结构吊车梁：梁型对比扩列、4 个 GEO 问答、5 条内链、常见误区清单与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/crane-runway-beam-guide/ |
 | 2026-12-01 | 存量优化 | 钢结构楼梯与平台入口：4 个 GEO 问答、5 条内链、常见误区清单、报批责任行与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-stairs-landings-guide/ |
+| 2026-12-02 | 存量优化 | 钢结构截面规格（IPE/HEA/HEB/UB 等）：4 个 GEO 问答、5 条内链、常见误区清单、报批责任行与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-steel-sections-guide/ |

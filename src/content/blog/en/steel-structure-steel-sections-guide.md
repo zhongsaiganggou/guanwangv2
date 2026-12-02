@@ -10,12 +10,12 @@ excerpt: "Structural steel comes in standardized section series: IPE and HEA/HEB
 coverImage: "/images/blog/steel-structure-steel-sections-guide/cover.jpg"
 coverImageAlt: "Stockyard of steel sections: H-beams, channels and angles stacked (illustrative concept image)"
 publishedAt: "2026-10-11"
-updatedAt: "2026-10-11"
+updatedAt: "2026-12-02"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-steel-sections-guide"
----Structural steel comes in standardized section series: IPE and HEA/HEB (European), UB and UC (British), H-shapes (Japanese/Chinese), plus angles, channels and hollow sections. Each series has a fixed table of dimensions and properties, and the right size for a member depends on the loads, spans and design. Specifying the correct series and size in your RFQ avoids quoting errors and delivery delays. ZhongSai fabricates structures from approved drawings; the section sizes are confirmed by your design team with our engineering coordination.
+---Structural steel sections fall into standardized series — IPE and HEA/HEB (European), UB and UC (British), H-shapes (Japanese/Chinese), plus angles, channels and hollow sections. Each series has a fixed table of dimensions and properties, and no single section size suits every span or load. The series and size for each member are selected from structural calculations by the project design team or a registered engineer, based on loads, spans, local code, building use and crane requirements. As an export steel-structure supplier, ZhongSai coordinates section selection with your team, details and fabricates from the approved drawings, supplies material certificates, and handles marking, packing and export coordination. Permits, registered-engineer approval, foundations and on-site erection remain with the local team unless the contract states otherwise.
 
 This guide explains the main section series, how to read a section table, and how to specify steel in a purchase request.
 
@@ -41,7 +41,7 @@ Steel sections are produced to standardized series, not arbitrary shapes. When y
 | **Channels (U / C)** | All regions | Purlins, girts, edge details | Open section; specified as depth × flange × thickness |
 | **Hollow sections (SHS / RHS / CHS)** | All regions | Columns, trusses, bracing | Square, rectangular or circular; closed section |
 
-The series is chosen by the design team; the size follows from the loads, spans and local code.
+The series is chosen by the design team; the size follows from the loads, spans and local code. For a system-level comparison of portal frames and box members, see [Box Beam vs Portal Frame: Sections, Systems and When Box Steel Is Used](/en/blog/box-beam-vs-portal-frame-steel-buildings/).
 
 ![Comparison of steel section ends: I-shape, H-shape, angle, channel and hollow section (illustrative concept image)](/images/blog/steel-structure-steel-sections-guide/sections.jpg)
 
@@ -69,7 +69,7 @@ When specifying steel, give the series name and size exactly, for example: "IPE 
 | Truss chords | IPE, RHS | Bending and axial combined |
 | Mezzanine beams | UB, IPE, HEB | Floor loads and span |
 
-The final size always depends on the loads, spans and the approved design — there is no universal size for any span.
+The final size always depends on the loads, spans and the approved design — there is no universal size for any span. Bay spacing and column layout also drive member sizes; see [Column Grid and Bay Spacing in Steel Buildings](/en/blog/steel-structure-column-grid-bay-spacing-guide/). For the light roof members, see [Purlin Types, Sizes and Uses](/en/blog/steel-purlin-types-sizes-uses-guide/).
 
 ![QC inspector measuring H-beam flange thickness with a caliper (illustrative concept image)](/images/blog/steel-structure-steel-sections-guide/inspection.jpg)
 
@@ -79,20 +79,41 @@ The final size always depends on the loads, spans and the approved design — th
 
 1. Give the design basis: loads, spans, snow/wind/earthquake zone (if relevant).
 2. State the section series and sizes for the main members, from the approved drawings.
-3. State the steel grade (for example S235, S275, S355 or equivalent).
+3. State the steel grade (for example S235, S275, S355 or equivalent); see [Steel Grades Explained: Q235, Q345 and Equivalents](/en/blog/steel-grades-explained-q235-q345/).
 4. State the standard if required (EN, BS, JIS, GB) and any equivalents.
 5. Confirm surface treatment and painting requirements.
 6. Confirm quantities and lengths per size.
 7. Ask the supplier to confirm availability and delivery for each size.
+
+How members are joined also affects section detailing and connection design; see [Bolted Connections vs Site Welding](/en/blog/bolted-connections-vs-site-welding/).
 
 ## Part 6: Responsibility boundary — supplier vs local team
 
 | Stage | ZhongSai (steel supplier) | Local team |
 |---|---|---|
 | Design | Coordinates section selection with the design team | Confirms sizes with the registered engineer |
+| Approvals | Provides drawings and section details for supplier-side review | Obtains permits, registered-engineer approval and authority submissions |
 | Supply | Procures and fabricates per the approved drawings | Verifies delivered sections against the spec |
 | Quality | Provides material certificates with the shipment | Inspects on receipt (dimensions, grade) |
 | Delivery | Marks and packs sections per the packing list | Arranges local transport and storage |
+
+## Common mistakes when specifying sections
+
+- [ ] Giving a section name without the standard series (for example "H-beam 300"), which can map to different dimensions in different regions.
+- [ ] Choosing a section size from a rule of thumb instead of the design calculations and local code.
+- [ ] Omitting the steel grade or standard in the RFQ, so the supplier cannot confirm compliance.
+- [ ] Treating different series as interchangeable, such as UB and HEB, without design confirmation.
+- [ ] Forgetting to state quantities and lengths per size, which delays quoting and packing.
+
+## Quick answers
+
+**Who selects the steel section size for a building?** The section series and size are chosen from structural calculations by the project design team or a registered engineer, based on loads, spans, local code, building use and crane or corrosion conditions. The steel supplier does not replace this design step; ZhongSai coordinates with the design team and fabricates from the approved drawings.
+
+**What is the difference between an IPE section and an HEB section?** IPE is a lighter parallel-flange I-shape used mainly for beams and rafters. HEB is a wider, thicker-flange H-shape used mainly for columns and heavily loaded beams. The selection depends on the member type, loads and the approved design.
+
+**Which sections are commonly used for columns and beams?** Columns typically use HEA/HEB, UC or wide-flange H-sections to carry axial load; beams and rafters typically use IPE, UB or HEB based on bending demand. Purlins and girts use channels, Z/C sections or light IPE. The final size depends on loads and spans.
+
+**What information does a supplier need to quote steel sections?** The approved drawings, member lists with series and sizes, steel grade, standard (EN, BS, JIS or GB), surface treatment, quantities and lengths per size, plus the design basis such as spans, loads and any crane requirement.
 
 ## FAQ
 
