@@ -13,9 +13,9 @@
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-02 | 2026-12-02 | 存量优化 `steel-structure-steel-sections-guide`（重写 Direct Answer、补 4 个 GEO 块、5 条内链、常见误区清单、责任表补报批行）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://8a308e20.zhongsai-website-v2.pages.dev` | 2026-12-02 | 上轮 `623299b4`；起手 pull 带入 `af1ea93`（link-building 文档更新），未新增路由页 |
-| 最近 commit | `0fa5b4c`（content: improve steel-sections-guide EN/ZH）+ `4a9cfd9`（baseline） | 2026-12-02 | 存量轮：sections-guide 两篇 md + weekly-log，无新增图片/路由 |
+| 最近活动 | 2026-12-03 | 2026-12-03 | 存量优化 `steel-structure-partition-walls`（重写 Direct Answer、补 4 个 GEO 块、4 条内链、责任表补报批行、禁用词 cheaper 修正、EN title 压至 58 字符）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://73fc2441.zhongsai-website-v2.pages.dev` | 2026-12-03 | 上轮 `8a308e20`；起手 pull 带入 `8cc7e20`（link-building 文档更新），未新增路由页 |
+| 最近 commit | `5b61f6d`（content: improve partition-walls EN/ZH）+ baseline 回填 | 2026-12-03 | 存量轮：partition-walls 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -36,3 +36,4 @@
 - 2026-11-30：存量优化轮，未新增 URL；新文候选（substation/sugar mill/jetty/shipyard 等缺口池）无 GSC 信号、评分 24–27 低于 32 新建门槛，按质量门转存量优化。目标 `crane-runway-beam-guide`：GSC 页面 74 曝光 pos 29.9（runway beam 28 曝光 pos 45.9 等），原页 751 词、0 GEO、1 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 28 天未更新。
 - 2026-12-01：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-stairs-landings-guide`：GSC EN 60 曝光 pos 8.4 + ZH 34 曝光 pos 8.5（Tier A 区间、0 点击），原页 1098 词、0 GEO、1 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 29 天未更新。
 - 2026-12-02：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-steel-sections-guide`：GSC EN 78 曝光 pos 5.6 + ZH 18 曝光 pos 4.3（合计 96 曝光、Tier A 区间、0 点击），原页 1033 词、0 GEO、0 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 30 天未更新。
+- 2026-12-03：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-partition-walls`：GSC EN 84 曝光 pos 12.9 + ZH 5 曝光 pos 16.0（合计 89 曝光、0 点击），原页 843 词/1260 字、0 GEO、0 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 31 天未更新。
