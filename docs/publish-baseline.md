@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-04 | 2026-12-04 | 存量优化 `steel-structure-wind-load-design-guide`（重写 Direct Answer、补输入决策表与责任边界表、采购清单、4 个 GEO 块、5 条内链、第 5 条 FAQ、补 translationKey 修复配对、删除无依据 15 米固定高度）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://8102b254.zhongsai-website-v2.pages.dev` | 2026-12-04 | 上轮 `73fc2441`；起手 HEAD `5b6d07f`，无他人新提交 |
-| 最近 commit | `38e924d`（content: improve wind-load EN/ZH）+ baseline 回填 | 2026-12-04 | 存量轮：wind-load 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `38e924d`（content: improve wind-load EN/ZH）+ `727bc53`（baseline） | 2026-12-04 | 存量轮：wind-load 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
