@@ -39,6 +39,7 @@
 | Made-in-China / Global Sources | ❌ 付费平台（2026-11-23） | 前者有验证墙；两者均为付费 B2B/展会模式，不产出免费目录外链 |
 | ghana-yellowpages.com / southafricayellowpages.co.za | ❌ SSL 握手失败（2026-11-23） | 站点不可达 |
 | Link Centre（linkcentre.com，1996 年起老牌人工目录） | ✅ 已上线（2026-12-01 回查） | 免费队列审核通过，公开 profile https://www.linkcentre.com/profile/zhongsai/ ；分类 Steel Structure Manufacturing；两条官网链接均无 rel（dofollow 直链）；无 CAPTCHA、无回链要求；描述为真实口径 |
+| LaunchFree（launchfree.co） | ❌ 域名不可解析（2026-12-04 实测） | launchfree.co 在 Google 8.8.8.8 与 Cloudflare 1.1.1.1 均 NXDOMAIN、www 也不解析，浏览器 ERR_CONNECTION_CLOSED、命令行 TLS 失败；平台疑似下线/停止运营，原 The Runway 待审条目不会再上线，不再访问 |
 
 ## 二、按市场国的目标（优先级从高到低）
 
