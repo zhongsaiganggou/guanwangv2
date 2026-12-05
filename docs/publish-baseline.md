@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-05 | 2026-12-05 | 存量优化 `steel-structure-fabrication-tolerances-guide`（补 4 个 GEO 块、5 条博客内链 + 制造质量能力页链接、NDT/材质证明/锚栓相关内联引用；既有 3 表 8 FAQ 保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://c7367a4e.zhongsai-website-v2.pages.dev` | 2026-12-05 | 上轮 `8102b254`；起手 HEAD `2b56239`（含他人两条外链登记提交） |
-| 最近 commit | `774ad83`（content: improve fabrication-tolerances EN/ZH）+ baseline 回填 | 2026-12-05 | 存量轮：tolerances 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `774ad83`（content: improve fabrication-tolerances EN/ZH）+ `3622f48`（baseline） | 2026-12-05 | 存量轮：tolerances 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
