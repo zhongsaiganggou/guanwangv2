@@ -22,3 +22,4 @@
 | 2026-12-02 | 存量优化 | 钢结构截面规格（IPE/HEA/HEB/UB 等）：4 个 GEO 问答、5 条内链、常见误区清单、报批责任行与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-steel-sections-guide/ |
 | 2026-12-03 | 存量优化 | 钢结构隔墙：4 个 GEO 问答、4 条内链、报批责任行、Direct Answer 重写与禁用词修正 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-partition-walls/ |
 | 2026-12-04 | 存量优化 | 钢结构风荷载：输入决策表、责任边界表、采购清单、4 个 GEO 问答、5 条内链与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-wind-load-design-guide/ |
+| 2026-12-05 | 存量优化 | 钢结构加工公差与制造精度：4 个 GEO 问答、5 条内链、检验记录与责任边界补充 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-fabrication-tolerances-guide/ |

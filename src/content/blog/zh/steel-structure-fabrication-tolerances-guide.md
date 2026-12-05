@@ -10,7 +10,7 @@ excerpt: "加工公差是成品钢构件与批准图纸之间允许的偏差，�
 coverImage: "/images/blog/steel-structure-fabrication-tolerances-guide/cover.jpg"
 coverImageAlt: "质检员在制造车间用卷尺测量钢构件（概念示意图）"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-05"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -48,6 +48,8 @@ translationKey: "steel-structure-fabrication-tolerances-guide"
 
 具体允许数值由适用标准和构件重要性规定；上表展示的是控制项目，不是固定的全球限值。
 
+**钢结构加工公差取决于哪些因素？** 公差取决于主导标准（如 GB 50205、AISC《标准实施规范》或 EN 1090-2）、执行等级或构件重要性、连接形式，以及构件是主受力构件还是次要支撑构件。没有批准图纸、设计荷载和项目技术规格，无法为某个构件确定允许偏差。
+
 ![质检员用游标卡尺测量螺栓孔间距与边距（概念示意图）](/images/blog/steel-structure-fabrication-tolerances-guide/measurement-check.jpg)
 
 ## 三、公差标准对比
@@ -61,11 +63,13 @@ translationKey: "steel-structure-fabrication-tolerances-guide"
 
 适用标准由项目所在地和注册工程师选择。出口项目常引用目的地标准而制造遵循 GB 实践；这种情况下合同必须写明以哪套公差为准、冲突如何解决。
 
+**出口钢结构的公差以哪个标准为准？** 主导标准由注册工程师和合同确定，不由厂家决定。北美项目可遵循 AISC《标准实施规范》，欧洲项目遵循 EN 1090-2，国内项目常遵循 GB 50205。当出口项目在中国制造、遵循 GB 实践时，图纸与合同应写明以哪套标准的公差为准，以及冲突如何解决。
+
 ## 四、制造过程中精度如何控制
 
-精度在每道工序中控制，而不是只靠终检：
+精度在每道工序中控制，而不是只靠终检；从详图到发货的完整环节可参见[制造工艺流程](/zh/blog/steel-structure-fabrication-process-guide/)。
 
-1. **详图与放样**——准确的加工图和样板在切割前确定目标尺寸。
+1. **详图与放样**——准确的[加工图与制造文件](/zh/blog/steel-structure-fabrication-drawings-documents-required/)和样板在切割前确定目标尺寸。
 2. **切割**——受控的锯切、剪切或火焰/等离子切割保证长度与垂直度在公差内。
 3. **制孔**——用样板钻孔或数控定位，保证孔组对齐、边距正确。
 4. **胎架/夹具组装**——构件在固定夹具中组装，角度与位置可重复且准确。
@@ -79,19 +83,21 @@ translationKey: "steel-structure-fabrication-tolerances-guide"
 
 7. **终检测量**——表面处理前对照图纸测量构件并记录。
 
-中赛制造基地将这些工序作为制造与质量控制的一部分进行管控，检验记录可供采购方核查。
+中赛制造基地将这些工序作为制造与质量控制的一部分进行管控，检验记录可供采购方核查；更多细节见[制造与质量页面](/zh/manufacturing-quality/)。
 
 ## 五、公差如何影响现场安装
 
 公差最终要靠结构在现场能否拼装上判断：
 
-- **孔位对齐**——配套构件的螺栓孔必须落在连接间隙内；小偏移由标准孔吸收，较大偏移需扩孔或纠正。
+- **孔位对齐**——配套构件的螺栓孔必须落在连接间隙内；小偏移由标准孔吸收，较大偏移需扩孔或纠正。锚栓与孔位的检查方式相同，详见[锚栓安装指南](/zh/blog/steel-structure-anchor-bolt-installation-guide/)。
 - **长度误差累积**——多个开间的偏差可能使最终轴线偏移；受控公差将其限制在端部调节范围内。
 - **柱垂直度与标高**——安装公差规定柱允许倾斜量、梁允许标高偏差。
 - **连接调节量**——连接设计带有有限调节范围；公差必须在该范围内。
 - **强行拼装**——用力把构件拉到位会引入残余应力，不应以此掩盖制造偏差。
 
 构件装不上时，应追溯到具体偏差并纠正，而不是强行连接。
+
+**制造公差和安装公差有什么区别？** 制造公差控制车间内的单个构件——长度、直度、垂直度和孔位；安装公差控制现场已拼装结构——柱垂直度、梁标高和轴线对齐。两者需要协调：构件必须在制造公差内到货，拼装后的框架才能满足安装公差。
 
 ![工人用锥形冲钉检查螺栓孔群对齐（概念示意图）](/images/blog/steel-structure-fabrication-tolerances-guide/hole-alignment.jpg)
 
@@ -100,12 +106,14 @@ translationKey: "steel-structure-fabrication-tolerances-guide"
 验收按约定标准进行，并有记录支撑：
 
 - **测量工具**——经校准的卷尺、直尺、角尺、水平仪，必要时用测量仪器。
-- **检验节点**——切割后、组装后、焊接/矫正后，以及构件终检。
-- **记录**——实测偏差、返修情况和构件标记，可追溯到加工图。
+- **检验节点**——切割后、组装后、焊接/矫正后，以及构件终检；技术规格要求时，焊缝还需做[无损检测](/zh/blog/steel-structure-ndt-testing/)。
+- **记录**——实测偏差、返修情况和构件标记，可追溯到加工图，并随附到货材料的[材质证明书](/zh/blog/steel-structure-mill-test-certificate-guide/)。
 - **预拼装（如规定）**——关键或复杂结构可在发货前预拼装，验证整体几何。
 - **表面处理时机**——构件在涂装前检验，避免成品表面掩盖偏差。
 
 采购方或独立检验机构通常核查记录，并可见证关键检验点；范围在合同中约定。
+
+**发货前由谁检查加工公差？** 厂家质检团队在涂装和装柜前对照批准图纸测量每个构件并记录偏差。采购方、业主或独立检验机构可核查这些记录并见证约定的检验点；结构计算、许可与规范报批仍由当地注册工程师负责。
 
 ![质检员对成品钢构件做出厂终检并记录结果（概念示意图）](/images/blog/steel-structure-fabrication-tolerances-guide/final-inspection.jpg)
 

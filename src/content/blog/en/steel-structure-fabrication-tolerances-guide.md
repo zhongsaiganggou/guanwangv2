@@ -10,7 +10,7 @@ excerpt: "A practical guide to steel structure fabrication tolerances: what tole
 coverImage: "/images/blog/steel-structure-fabrication-tolerances-guide/cover.jpg"
 coverImageAlt: "QC inspector measuring a steel member with a tape measure in a fabrication shop (illustrative concept image)"
 publishedAt: "2026-10-06"
-updatedAt: "2026-10-06"
+updatedAt: "2026-12-05"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -48,6 +48,8 @@ The tolerance standard and its execution class should be agreed before fabricati
 
 The exact permissible values are defined by the applicable standard and by the member's importance; the table above shows what is controlled, not fixed global limits.
 
+**What do steel fabrication tolerances depend on?** Tolerances depend on the governing standard (such as GB 50205, AISC Code of Standard Practice or EN 1090-2), the execution class or member importance, the connection type, and whether the member carries primary load or secondary bracing. The permissible deviation for one member cannot be set without the approved drawings, design loads and the project specification.
+
 ![QC inspector measuring bolt hole spacing and edge distance with a vernier caliper (illustrative concept image)](/images/blog/steel-structure-fabrication-tolerances-guide/measurement-check.jpg)
 
 ## Part 3: Tolerance standards compared
@@ -61,11 +63,13 @@ The exact permissible values are defined by the applicable standard and by the m
 
 The applicable standard is chosen by the project location and the engineer of record. Export projects often reference the destination standard while fabrication follows GB practice; in that case the contract must state which tolerances govern and how conflicts are resolved.
 
+**Which standard governs tolerances for an exported steel structure?** The governing standard is set by the engineer of record and the contract, not by the fabricator. A project destined for North America may follow the AISC Code of Standard Practice, one for Europe EN 1090-2, and one built for the Chinese market GB 50205. When fabrication follows GB practice for an overseas project, the drawings and contract should state which standard's tolerances govern and how any conflict is resolved.
+
 ## Part 4: How tolerances are controlled during fabrication
 
-Accuracy is controlled at each process, not only at final inspection:
+Accuracy is controlled at each process, not only at final inspection; the [fabrication process from detailing to shipment](/en/blog/steel-structure-fabrication-process-guide/) shows where each measurement fits.
 
-1. **Detailing and setting out** — accurate shop drawings and templates define the target dimensions before any cut.
+1. **Detailing and setting out** — accurate [shop drawings and fabrication documents](/en/blog/steel-structure-fabrication-drawings-documents-required/) and templates define the target dimensions before any cut.
 2. **Cutting** — controlled sawing, shearing or flame/plasma cutting keeps length and squareness within tolerance.
 3. **Hole making** — drilling from templates or CNC positions keeps hole groups aligned and edge distance correct.
 4. **Assembly on jigs/fixtures** — members are assembled in fixed fixtures so angles and positions repeat accurately.
@@ -79,19 +83,21 @@ Accuracy is controlled at each process, not only at final inspection:
 
 7. **Final measurement** — members are measured against the drawings and recorded before surface treatment.
 
-ZhongSai's manufacturing bases control these stages as part of fabrication and quality control, with inspection records available for the buyer's verification.
+ZhongSai's manufacturing bases control these stages as part of fabrication and quality control, with inspection records available for the buyer's verification; more detail is on the [manufacturing and quality page](/en/manufacturing-quality/).
 
 ## Part 5: How tolerances affect site erection
 
 Tolerances are ultimately judged by whether the structure fits on site:
 
-- **Hole alignment** — bolt holes in mating members must fall within the connection's clearance; small offsets are taken up by standard holes, larger offsets require reaming or correction.
+- **Hole alignment** — bolt holes in mating members must fall within the connection's clearance; small offsets are taken up by standard holes, larger offsets require reaming or correction. Anchor bolt and hole positions are checked the same way, as covered in the [anchor bolt installation guide](/en/blog/steel-structure-anchor-bolt-installation-guide/).
 - **Accumulated length error** — deviations in many bays can shift the final grid line; controlled tolerances keep this within the adjustment at the ends.
 - **Column plumbness and level** — erection tolerances define how far columns may lean and beams may vary in level.
 - **Connection adjustment** — connections are designed with a limited adjustment range; tolerances must stay inside it.
 - **Forced fitting** — pulling members into place with force can introduce residual stress and should not be used to hide fabrication error.
 
 When a member does not fit, the cause should be traced to the specific deviation and corrected, rather than forcing the connection.
+
+**What is the difference between fabrication and erection tolerances?** Fabrication tolerances control individual members in the shop — length, straightness, squareness and hole position. Erection tolerances control the assembled structure on site — column plumbness, beam level and grid alignment. The two are coordinated: members must arrive within fabrication tolerance so the erected frame can meet erection tolerance.
 
 ![Worker checking alignment of bolt hole groups with a tapered drift pin (illustrative concept image)](/images/blog/steel-structure-fabrication-tolerances-guide/hole-alignment.jpg)
 
@@ -100,12 +106,14 @@ When a member does not fit, the cause should be traced to the specific deviation
 Acceptance follows the agreed standard and is supported by records:
 
 - **Measuring tools** — calibrated tapes, rulers, squares, levels and, where needed, survey instruments.
-- **Inspection points** — after cutting, assembly, welding/straightening, and at final member inspection.
-- **Records** — measured deviations, corrections and the member marks, traceable to the shop drawings.
+- **Inspection points** — after cutting, assembly, welding/straightening, and at final member inspection; welds may additionally require [nondestructive testing](/en/blog/steel-structure-ndt-testing/) where the specification calls for it.
+- **Records** — measured deviations, corrections and the member marks, traceable to the shop drawings, together with the [mill test certificate](/en/blog/steel-structure-mill-test-certificate-guide/) for the delivered material.
 - **Trial assembly (if specified)** — critical or complex structures may be pre-assembled to verify overall geometry before shipment.
 - **Surface treatment timing** — members are inspected before coating, so a finished surface does not hide a deviation.
 
 The buyer or an independent inspector typically verifies the records and may witness key inspection points; the scope is agreed in the contract.
+
+**Who checks fabrication tolerances before shipment?** The fabricator's QC team measures each member against the approved drawings and records deviations before coating and loading. The buyer, owner or an independent inspector may verify those records and witness agreed inspection points; structural calculations, permits and code approval remain the responsibility of the local engineer of record.
 
 ![QC inspector doing final inspection of finished steel members and recording results (illustrative concept image)](/images/blog/steel-structure-fabrication-tolerances-guide/final-inspection.jpg)
 
