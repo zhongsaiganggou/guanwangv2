@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 379 | 2026-12-04 | 存量优化轮 `steel-structure-wind-load-design-guide`，页数与 loc 与基线持平（不新增 URL，generate-routes 378） |
-| sitemap `<loc>` | 372 | 2026-12-04 | 存量优化轮持平，dangling 0 |
-| paired en/zh | 325 | 2026-12-04 | 原风荷载页缺 translationKey 导致 EN/ZH 未配对，本轮补齐后 paired 323→325（+2，非新增 URL）；dangling 0 |
+| build 页数 | 379 | 2026-12-05 | 存量优化轮 `steel-structure-fabrication-tolerances-guide`，页数与 loc 与基线持平（不新增 URL，generate-routes 378） |
+| sitemap `<loc>` | 372 | 2026-12-05 | 存量优化轮持平，dangling 0 |
+| paired en/zh | 325 | 2026-12-05 | 与基线持平；上轮风荷载页补 translationKey 后 paired 325；dangling 0 |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-04 | 2026-12-04 | 存量优化 `steel-structure-wind-load-design-guide`（重写 Direct Answer、补输入决策表与责任边界表、采购清单、4 个 GEO 块、5 条内链、第 5 条 FAQ、补 translationKey 修复配对、删除无依据 15 米固定高度）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://8102b254.zhongsai-website-v2.pages.dev` | 2026-12-04 | 上轮 `73fc2441`；起手 HEAD `5b6d07f`，无他人新提交 |
-| 最近 commit | `38e924d`（content: improve wind-load EN/ZH）+ `727bc53`（baseline） | 2026-12-04 | 存量轮：wind-load 两篇 md + weekly-log，无新增图片/路由 |
+| 最近活动 | 2026-12-05 | 2026-12-05 | 存量优化 `steel-structure-fabrication-tolerances-guide`（补 4 个 GEO 块、5 条博客内链 + 制造质量能力页链接、NDT/材质证明/锚栓相关内联引用；既有 3 表 8 FAQ 保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://c7367a4e.zhongsai-website-v2.pages.dev` | 2026-12-05 | 上轮 `8102b254`；起手 HEAD `2b56239`（含他人两条外链登记提交） |
+| 最近 commit | `774ad83`（content: improve fabrication-tolerances EN/ZH）+ baseline 回填 | 2026-12-05 | 存量轮：tolerances 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -38,3 +38,4 @@
 - 2026-12-02：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-steel-sections-guide`：GSC EN 78 曝光 pos 5.6 + ZH 18 曝光 pos 4.3（合计 96 曝光、Tier A 区间、0 点击），原页 1033 词、0 GEO、0 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 30 天未更新。
 - 2026-12-03：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-partition-walls`：GSC EN 84 曝光 pos 12.9 + ZH 5 曝光 pos 16.0（合计 89 曝光、0 点击），原页 843 词/1260 字、0 GEO、0 内链。build 379 / loc 372 / paired 323 与基线持平。GSC 导出仍止于 2026-11-02，已 31 天未更新。
 - 2026-12-04：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-wind-load-design-guide`：GSC EN 126 曝光 pos 8.6（6 点击）+ ZH 62 曝光 pos 9.1，合计 188 曝光；原页 EN 769 词、0 GEO、0 内链、无输入表。本轮补 Direct Answer、输入决策表、责任边界表、采购清单、4 GEO 块、5 条内链、第 5 条 FAQ，并补 translationKey 修复 EN/ZH 配对（paired 323→325，非新增 URL）；删除原 ZH FAQ 中无依据的“高度不超过 15 米”固定值。build 379 / loc 372 持平，paired 325。GSC 导出仍止于 2026-11-02，已 32 天未更新。
+- 2026-12-05：存量优化轮，未新增 URL；缺口池新文候选（substation/sugar mill/jetty/shipyard/flour-rice mill/sports hall/hospital/brewery/boiler house 等）仍无 GSC 信号、评分 24–27 低于 32 新建门槛，继续转存量优化。目标 `steel-structure-fabrication-tolerances-guide`：GSC EN 76 曝光 pos 7.5（3 点击）+ ZH 10 曝光 pos 7.2，合计 86 曝光；原页 3 表 8 FAQ 已齐，但 0 GEO 块、0 博客内链。本轮补 4 个 GEO 块、5 条博客内链（加工流程、加工图文件、锚栓安装、NDT、材质证明）+ 制造质量能力页链接；未新增图片、未改路由/元数据结构。build 379 / loc 372 / paired 325 持平。GSC 导出仍止于 2026-11-02，已 33 天未更新。
