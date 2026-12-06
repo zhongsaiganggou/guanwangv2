@@ -1,0 +1,50 @@
+URL: https://whatlaunched.today/
+HTTP: 200
+FINAL: https://whatlaunched.today/
+TITLE: What Launched Today - Discover Latest Startups
+ERROR: 
+ANCHORS: []
+
+Wink
+
+AI video and image enhancer
+
+Search (⌘+K)
+Browse
+Today
+All Launches
+Trending
+Pricing
+Sign In
+🎉
+Introducing SEO GEO AGENT
+Your Startup Is Live. Now Get It Discovered
+Launch your startup
+Trusted by 11,481 makers
+352 daily visitors
+
+“one of my trialing users came from whatlaunched”
+— Dozie
+
+Get trending news → reachmode.co
+
+Last week winners
+
+Time until next launch
+
+21
+HOURS
+:
+16
+MINS
+:
+59
+SECS
+CyberYozh Data
+1
+
+Open-source crawler & scraper with native MCP integration.
+
+Visit website
+
+CyberYozh Data is open-source crawler & scraper with native mcp integration. CyberYozh Data – Open-Source Web Scraping, Crawling &amp; Data Collection PlatformAbout CyberYozh DataCyberYozh Data is a platform focused on web scraping, website crawling, and automated data collection. We provide developers, businesses, researchers, and AI teams with practical tools and infrastructure to collect, extract, process, and structure publicly accessible web data.Our ecosystem combines open-source software, proxy infrastructure, APIs, and integrations designed to simplify web data collection and support scalable automation workflows. Whether users need to extract information from dynamic websites, crawl multiple pages, monitor online prices, conduct market research, or prepare structured datasets for AI applications, CyberYozh Data offers tools to help make these processes more efficient.Our goal is to make web data collection more accessible, flexible, and reliable by bringing together the software and infrastructure needed for modern data extraction workflows.Our Main ProductsYozh ScraperYozh Scraper is an open-source web scraping and crawling toolkit built on Playwright. It helps developers automate data extraction from dynamic websites using browser-based automation.The tool is designed to handle modern websites that rely on JavaScript and dynamic content. It supports structured content extraction and provides capabilities for building automated data collection workflows.Key capabilities 

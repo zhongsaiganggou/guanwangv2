@@ -361,8 +361,8 @@
 
 ### 补发进度（2026-11-23 第二轮）
 
-- **Scribd**：✅ 已上传并公开。
-  - 文档：https://www.scribd.com/document/1099816751/How-to-Write-a-Technical-Specification-for-Steel-Building-Procurement （3 页 PDF，Nov 23, 2026）
+- **Scribd**：✅ 已上传并公开（**2026-12-06 回读已 410 删除，见文末回检段**）。
+  - 文档：https://www.scribd.com/document/1099816751/How-to-Write-a-Technical-Specification-for-Steel-Building-Procurement （3 页 PDF，Nov 23, 2026；**2026-12-06 回读为 HTTP 410，平台提示 This document has been removed from Scribd.，已不存活，见文末回检段**）
   - 标题：How to Write a Technical Specification for Steel Building Procurement；版权 © All Rights Reserved；公开（未勾私有）；描述含设计依据/荷载/材料/涂层/公差/检验/验收与供应商职责清单，40+ 国家出口口径。
   - 流程要点：上传前触发「Check your email」身份核验，验证邮件发到 zhongsaiganggou@gmail.com，3 小时有效；在 Gmail 内点 CTA 链接完成核验后弹窗消失。
   - 产物：`drafts/scribd-spec.html`（排版源）、`drafts/scribd-steel-procurement-specification.pdf`（上传件，Chrome headless 导出）。
@@ -374,3 +374,17 @@
   - **平台限制**：简书该账号每篇仅允许 2 个外链，超出弹「对不起，您的文章中包含链接多于 2 个。确认」；故 WhatsApp 直达链接未放入本篇（保留指南页 + 官网两条）。
   - 残留小项：品牌段与首条 FAQ 之间有一个空段（p75 `<br>`）；独立的「【FAQ】」小标题未成功插入（空段内原生键入不落库）。发布前可在编辑器手工删掉空段、补标题。
   - 发布按钮属对外动作，待本人在编辑器复核后点「发布文章」；简书外链预期走 links.jianshu.com/go 跳转包装。
+
+### 2026-12-06 周日观测回检（平台会话 / 存活 / 引荐）
+
+- **Scribd**：2026-12-06 浏览器回读 #1 文档页为 **HTTP 410**，页面明确提示 “This document has been removed from Scribd.”。这不是登录/网络问题，文档已被平台删除；在账号后台确认原因前不自动重传同一文档、不刷申诉。Scribd 渠道转入暂停表。
+- **HackMD**：匿名笔记 `https://hackmd.io/pslYqYxhSNas2g0pZ_70pZ_7gXA` 浏览器最终落到 `/zh/...` 并显示 **404 Not Found**；该匿名笔记已失效，不再计为存活外链。
+- **LinkedIn**：#33 帖文浏览器实测 **200**，仍公开可见，标题 `Bolted Connections vs Site Welding | ZhongSai | 阎喜政`；`curl` 的 451 是 `linkedin.cn` 地区跳转，不是帖子删除。落地页短链 `https://lnkd.in/ghyfVMVf` 200，正文含 `/en/blog/bolted-connections-vs-site-welding/`；外链仍为 `lnkd.in` 包装 + nofollow。
+- **Mssg.me**：#29 公开页 200、官网链接 dofollow，但页面 `meta robots=noindex,nofollow`，从 dofollow 资产降为纯曝光页。
+- **FBacklink**：#24 浏览器实测 200，官网链接无 rel（dofollow），页面 `index,follow`；此前 `curl` 403 是 Cloudflare 挑战页，不是条目失效。站群风险结论不变，仅保留现有 1 条。
+- **Telegraph**：#25 浏览器 200，官网链接无 rel（dofollow），页面 `index,follow`，存活。
+- **目录批次 #10–#30**：16 个条目页面仍可访问，4 个失效（#1 Scribd 410、#17 ToolsNoCode 404、#19 BuildShipper 500、#26 HackMD 404）；可索引 dofollow 资产 6 个（Viberank、AZN8、DevElif、FBacklink、Telegraph、Link Centre），其余多为 nofollow 曝光或 canonical 合并。
+- **GA4**：2026-11-22 至 2026-12-05 本批外链来源引荐为 **0**；窗口内唯一相关平台引荐为旧知乎条目 #2 的 `link.zhihu.com` 1 次会话（落地页 `/zh/blog/malaysia-indonesia-steel-building-parameters-checklist`，engaged=0）。14 天样本较短，不据此把全部 nofollow 目录判死，但不再为无引荐目录追加批量铺量。
+- **Google 收录**：本机 Google `site:` 查询被 `google.com/sorry` 人机校验拦截，GSC URL Inspection 对第三方 URL 返回 403（不拥有该站点）；本轮只记录 `robots`/`canonical` 可索引性，不编造收录结论。
+- **待审核**：Hotfrog 仍 404（第 4 次）；UAE Yellow Pages 仅分类页、无我方条目；WhatLaunched 仍 Pending（2027-04-25）；NextGenTools 仍只有提交页；go4WorldBusiness 仍人机验证卡点。简书/CSDN 草稿未发布；HomeSquareCraft pitch 待回复。
+- **本轮动作**：周日观测轮不发新链接；只更新 `docs/link-building/**` 台账与 `observations/2026-12-06/` 证据，不改官网代码、不部署、不推送 Cloudflare。

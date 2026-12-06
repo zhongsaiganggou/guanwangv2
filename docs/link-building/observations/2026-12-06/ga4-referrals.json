@@ -1,0 +1,4609 @@
+{
+  "property_id": "553028259",
+  "ranges": {
+    "last14d": {
+      "start": "2026-11-22",
+      "end": "2026-12-05",
+      "rows": [
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en",
+          "sessions": 56,
+          "engagedSessions": 20
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-design-codes-comparison",
+          "sessions": 22,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 18,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 18,
+          "engagedSessions": 6
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 14,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/resources",
+          "sessions": 14,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 13,
+          "engagedSessions": 5
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh",
+          "sessions": 11,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-warehouse",
+          "sessions": 10,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 10,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/manufacturing-quality",
+          "sessions": 9,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "(not set)",
+          "sessions": 9,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "cpc",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 9,
+          "engagedSessions": 5
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 8,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-storage-silo-guide",
+          "sessions": 8,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-doors-openings-guide",
+          "sessions": 8,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "(not set)",
+          "sessions": 8,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.wl.co",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 8,
+          "engagedSessions": 6
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-container-loading-guide",
+          "sessions": 7,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/contact",
+          "sessions": 7,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-warehouse",
+          "sessions": 7,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/cidb-coa-imported-steel-structures",
+          "sessions": 6,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-workshop",
+          "sessions": 6,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 6,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 6,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "(not set)",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/resources",
+          "sessions": 5,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-installation-guide",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en",
+          "sessions": 5,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-import-payment-terms-milestones",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-building-equipment-foundations-guide",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/special-custom-steel-structures",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-ndt-testing",
+          "sessions": 4,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 4,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 4,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/about",
+          "sessions": 4,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/about",
+          "sessions": 4,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-installation-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-packing-list-container-loading-plan-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-rfq-quotation-checklist",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-welding-quality-control-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-warehouse-cost-complete-guide",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/export-delivery",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/products",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-airport-t2-connect",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/cidb-coa-imported-steel-structures",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/export-delivery",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/solutions",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/about",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-stairs-landings-guide",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-deck-composite-floor-guide",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "m.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/products",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/steel-workshop",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/about",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/bolted-connections-vs-site-welding",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-steel-structures-packed-loaded-export",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/overhead-crane-workshop-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-floor-vibration-human-comfort",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-bolt-installation-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-hs-code-classification",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-ndt-testing",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-steel-sections-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/engineering-design",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/solutions",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/about",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/mezzanine-in-existing-steel-building-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/petrol-station-steel-canopy-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-platforms-mezzanines-equipment-support-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-steel-sections-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/warehouse-loading-dock-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/contact",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/manufacturing-quality",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-structure-quote",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "(not set)",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-lightning-protection",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/cidb-coa-imported-steel-structures",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/data-center-steel-structure-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-foundation-design-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-partition-walls",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/singapore",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-warehouse-cost-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/components/steel-trusses",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/privacy",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/common-mistakes-importing-steel-structures-china",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/crane-rail-installation-grouting-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/crane-runway-beam-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/ev-charging-station-steel-canopy-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-to-import-steel-structure-from-china-to-africa",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/ibs-score-steel-building-malaysia",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/mezzanine-in-existing-steel-building-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/mining-equipment-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/multi-storey-steel-frame-buildings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/school-building-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/snow-load-steel-building-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-extension-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-insulation-condensation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-procurement-specification-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-column-base-anchor-bolt-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-grades-explained-q235-q345",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-material-substitution-equivalent-approval",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-platforms-mezzanines-equipment-support-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-storage-silo-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-detailing-shop-drawings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-erection-mistakes-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-export-documents-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-drawings-documents-required",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-process-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-factory-audit-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fire-protection-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-food-processing-plant-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-foundation-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-project-timeline-drawing-to-delivery",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-surface-treatment-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-thermal-expansion-joints",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-vs-concrete-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components/roof-wall-cladding-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components/steel-trusses",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/installation-guidance",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/thailand",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnooc-pr6-pipe-rack",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnpc-cracking-furnace",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnpc-liquid-furnace",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/guangzhou-high-end-equipment-base",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/macau-londoner",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/shantou-luxshare-electronics-center",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-j102-mrt-station",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-j107-mrt-station",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-mcc-innocentre",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/zhanjiang-logistics-port",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/special-custom-steel-structures",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-mining-factory",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/terms",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/transportation-infrastructure-steel",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/common-mistakes-importing-steel-structures-china",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/heavy-industrial-steel-building-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/how-to-read-steel-structure-drawings",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/ibs-score-steel-building-malaysia",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/mining-equipment-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/palm-oil-mill-steel-structure-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/portal-frame-vs-truss-steel-building",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/poultry-house-steel-structure-design",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/relocatable-steel-building-dismantle-reerect-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-grades-explained-q235-q345",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-mistakes-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-fabrication-process-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-factory-audit-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-food-processing-plant-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-packing-list-container-loading-plan-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-port-demurrage-detention",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-seismic-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-stairs-landings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-surface-treatment-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/commercial-public-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components/roof-wall-cladding-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/products",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/cnooc-pr6-pipe-rack",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/guangzhou-high-end-equipment-base",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/macau-londoner",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/singapore-airport-t2-connect",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-workshop",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/transportation-infrastructure-steel",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "/zh/about",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/portal-frame-vs-truss-steel-building",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-building-insulation-condensation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/crane-rail-installation-grouting-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/how-to-read-steel-structure-drawings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-erection-crane-selection",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-site-acceptance-punch-list-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/projects/zhanjiang-logistics-port",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-doors-openings-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-receiving-unloading-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "gemini.google.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "gemini.google.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/zh/blog/steel-structure-roof-drainage-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/about",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/bolted-connections-vs-site-welding",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-extension-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-column-base-anchor-bolt-design-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-storage-silo-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-column-grid-bay-spacing-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-erection-crane-selection",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-ndt-testing",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-steel-sections-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-warranty-defect-liability",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-wind-load-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/water-treatment-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/components/steel-trusses",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/export-delivery",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/cnpc-cracking-furnace",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/services/structural-steel-detailing",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/gangjiegou-changfang-zaojia-zhinan",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/petrol-station-steel-canopy-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-fabrication-process-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-steel-sections-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/components",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/special-custom-steel-structures",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/steel-warehouse",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/transportation-infrastructure-steel",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/export-delivery",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/products",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "link.zhihu.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/malaysia-indonesia-steel-building-parameters-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "m.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-stairs-landings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "m.sogou.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "q6y68vu0j8.feishu.cn",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/contact",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "sg.search.yahoo.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "teams.public.onecdn.static.microsoft",
+          "sessionMedium": "referral",
+          "landingPage": "/en/about",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "teams.public.onecdn.static.microsoft",
+          "sessionMedium": "referral",
+          "landingPage": "/en/contact",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "zhongsai-phase23-designs.pages.dev",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        }
+      ]
+    },
+    "last30d": {
+      "start": "2026-11-07",
+      "end": "2026-12-05",
+      "rows": [
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en",
+          "sessions": 140,
+          "engagedSessions": 42
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh",
+          "sessions": 48,
+          "engagedSessions": 10
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/resources",
+          "sessions": 37,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 33,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-design-codes-comparison",
+          "sessions": 31,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 25,
+          "engagedSessions": 7
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 25,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 23,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 22,
+          "engagedSessions": 12
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 22,
+          "engagedSessions": 9
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-container-loading-guide",
+          "sessions": 20,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-storage-silo-guide",
+          "sessions": 20,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/contact",
+          "sessions": 19,
+          "engagedSessions": 10
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects",
+          "sessions": 19,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-structure-quote",
+          "sessions": 19,
+          "engagedSessions": 5
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects",
+          "sessions": 18,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 17,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/about",
+          "sessions": 16,
+          "engagedSessions": 5
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/engineering-design",
+          "sessions": 16,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-warehouse",
+          "sessions": 16,
+          "engagedSessions": 6
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-warehouse",
+          "sessions": 16,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components/steel-trusses",
+          "sessions": 15,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-doors-openings-guide",
+          "sessions": 15,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "cpc",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 15,
+          "engagedSessions": 9
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "(not set)",
+          "sessions": 15,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/shantou-luxshare-electronics-center",
+          "sessions": 14,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-workshop",
+          "sessions": 14,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-installation-guide",
+          "sessions": 14,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 14,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/malaysia",
+          "sessions": 13,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/add-crane-existing-steel-building-retrofit-guide",
+          "sessions": 12,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/manufacturing-quality",
+          "sessions": 11,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "(not set)",
+          "sessions": 11,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/products",
+          "sessions": 11,
+          "engagedSessions": 6
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/cidb-coa-imported-steel-structures",
+          "sessions": 10,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 10,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "m.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 10,
+          "engagedSessions": 9
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "(not set)",
+          "sessions": 9,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/resources",
+          "sessions": 9,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-building-equipment-foundations-guide",
+          "sessions": 9,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.wl.co",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 9,
+          "engagedSessions": 7
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 8,
+          "engagedSessions": 8
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/",
+          "sessions": 7,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 7,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/about",
+          "sessions": 7,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 7,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/transportation-infrastructure-steel",
+          "sessions": 7,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/about",
+          "sessions": 7,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-workshop",
+          "sessions": 6,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-ndt-testing",
+          "sessions": 6,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-foundation-design-guide",
+          "sessions": 6,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/about",
+          "sessions": 6,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-warehouse-cost-complete-guide",
+          "sessions": 5,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/cidb-coa-imported-steel-structures",
+          "sessions": 5,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-ndt-testing",
+          "sessions": 5,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/commercial-public-steel-buildings",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/engineering-design",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/export-delivery",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/special-custom-steel-structures",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "",
+          "sessions": 5,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en",
+          "sessions": 5,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 5,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/cidb-coa-imported-steel-structures",
+          "sessions": 5,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 5,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 5,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-partition-walls",
+          "sessions": 5,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 5,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/about",
+          "sessions": 5,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-import-payment-terms-milestones",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-ndt-testing",
+          "sessions": 4,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/export-delivery",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/products",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 4,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/solutions",
+          "sessions": 4,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/transportation-infrastructure-steel",
+          "sessions": 4,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-installation-process-guide",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "(not set)",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/export-delivery/shipments",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "eventsmanager.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/about",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en",
+          "sessions": 4,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-ndt-testing",
+          "sessions": 4,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 4,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh",
+          "sessions": 4,
+          "engagedSessions": 4
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 4,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 4,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-installation-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-packing-list-container-loading-plan-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-rfq-quotation-checklist",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-welding-quality-control-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-airport-t2-connect",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/special-custom-steel-structures",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/heavy-industrial-steel-building-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/ibs-score-steel-building-malaysia",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/malaysia-indonesia-steel-building-parameters-checklist",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-hs-code-classification",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components/steel-trusses",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/manufacturing-quality",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/solutions",
+          "sessions": 3,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/tx-quote",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-container-loading-guide",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-stairs-landings-guide",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 3,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/markets/tanzania",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/singapore-airport-t2-connect",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 3,
+          "engagedSessions": 3
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-deck-composite-floor-guide",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/components",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/steel-workshop",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/resources",
+          "sessions": 3,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/bolted-connections-vs-site-welding",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-steel-structures-packed-loaded-export",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-to-import-steel-structure-from-china-complete-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/overhead-crane-workshop-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-floor-vibration-human-comfort",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-bolt-installation-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-foundation-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-hs-code-classification",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-steel-sections-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/macau-londoner",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-j102-mrt-station",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-j107-mrt-station",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-mcc-innocentre",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/steel-mining-factory",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/terms",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/gangjiegou-changfang-zaojia-zhinan",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/mezzanine-in-existing-steel-building-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/multi-storey-car-park-steel-structure-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/petrol-station-steel-canopy-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/portal-frame-vs-truss-steel-building",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-assembly-marking-match-marks",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-platforms-mezzanines-equipment-support-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-fabrication-process-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-steel-sections-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-surface-treatment-coating-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/warehouse-loading-dock-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components/steel-purlins",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/contact",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/markets/uae",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/how-to-read-steel-structure-drawings",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-lightning-protection",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "(not set)",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/about",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/data-center-steel-structure-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/purlin-selection-c-vs-z",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-erection-crane-selection",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-erection-marks-guide",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-steel-sections-guide",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-wind-load-design-guide",
+          "sessions": 2,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/components/steel-trusses",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/singapore",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-mill-test-certificate-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-warehouse-cost-guide",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/transportation-infrastructure-steel",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/components/steel-trusses",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/privacy",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/contact",
+          "sessions": 2,
+          "engagedSessions": 2
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 2,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(data not available)",
+          "sessionMedium": "(data not available)",
+          "landingPage": "/en/steel-structure-quote",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/common-mistakes-importing-steel-structures-china",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/conveyor-gallery-steel-structure-design",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/crane-rail-installation-grouting-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/crane-runway-beam-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/ev-charging-station-steel-canopy-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-to-choose-steel-structure-supplier",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/how-to-import-steel-structure-from-china-to-africa",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/ibs-score-steel-building-malaysia",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/mezzanine-in-existing-steel-building-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/mining-equipment-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/multi-storey-steel-frame-buildings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/portal-frame-vs-truss-steel-building",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/school-building-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/shipping-cost-steel-structure-from-china",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/snow-load-steel-building-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-extension-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-insulation-condensation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-lightning-protection",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-building-procurement-specification-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-column-base-anchor-bolt-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-grades-explained-q235-q345",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-material-substitution-equivalent-approval",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-pipe-rack-structure",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-platforms-mezzanines-equipment-support-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-storage-silo-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-column-grid-bay-spacing-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-detailing-shop-drawings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-doors-openings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-eave-height-clear-height-planning",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-erection-mistakes-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-export-documents-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-drawings-documents-required",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fabrication-process-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-factory-audit-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fire-protection-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-fire-protection-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-food-processing-plant-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-installation-mistakes",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-project-timeline-drawing-to-delivery",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-roof-drainage-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-surface-treatment-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-theoretical-vs-actual-weight-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-thermal-expansion-joints",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/blog/steel-structure-vs-concrete-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/commercial-public-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components/roof-wall-cladding-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/components/steel-purlins",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/installation-guidance",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/saudi-arabia",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/singapore",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/thailand",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/markets/uae",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnooc-pr6-pipe-rack",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnpc-cracking-furnace",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/cnpc-liquid-furnace",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/guangzhou-high-end-equipment-base",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/luohu-mixc-skybridge",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/singapore-sats-bup-centre",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/xiegang-aviation-manufacturing",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/en/projects/zhanjiang-logistics-port",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/imprint",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/automated-warehouse-steel-building-asrs-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/common-mistakes-importing-steel-structures-china",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/how-to-read-steel-structure-drawings",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/mining-equipment-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/multi-storey-steel-frame-buildings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/palm-oil-mill-steel-structure-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/poultry-house-steel-structure-design",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/relocatable-steel-building-dismantle-reerect-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-building-bracing-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-building-roof-waterproofing-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-deck-composite-floor-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-grades-explained-q235-q345",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-erection-mistakes-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-factory-audit-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-food-processing-plant-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-import-payment-terms-milestones",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-packing-list-container-loading-plan-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-port-demurrage-detention",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-receiving-unloading-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-roof-drainage-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-seismic-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-stairs-landings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-structure-wind-load-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/blog/steel-warehouse-cost-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components/fabricated-steel-beams-columns",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/components/roof-wall-cladding-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/products",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/cnooc-pr6-pipe-rack",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/guangzhou-high-end-equipment-base",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/luohu-mixc-skybridge",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/macau-londoner",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/singapore-airport-t2-connect",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/projects/singapore-j102-mrt-station",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(direct)",
+          "sessionMedium": "(none)",
+          "landingPage": "/zh/steel-mining-factory",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "/zh/about",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "(not set)",
+          "sessionMedium": "(not set)",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/portal-frame-vs-truss-steel-building",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-building-insulation-condensation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-corrosion-protection-coating-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "aocr.org",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/crane-rail-installation-grouting-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-anchor-bolt-installation-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-eave-height-clear-height-planning",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-erection-crane-selection",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-receiving-unloading-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-site-acceptance-punch-list-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/singapore-j107-mrt-station",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/zh",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-building-bracing-systems",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-purlin-types-sizes-uses-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "bing",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/components/steel-purlins",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/markets/uae",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/projects/zhanjiang-logistics-port",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/zh/about",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/zh/blog/overhead-crane-workshop-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "chatgpt.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/zh/projects/macau-londoner",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "cn.bing.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "cn.bing.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/about",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "eventsmanager.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "eventsmanager.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "eventsmanager.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/engineering-design",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-doors-openings-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-crane-selection",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-receiving-unloading-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "gemini.google.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "gemini.google.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/en/blog/purlin-selection-c-vs-z",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "gemini.google.com",
+          "sessionMedium": "ai-assistant",
+          "landingPage": "/zh/blog/steel-structure-roof-drainage-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/biomass-power-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/bolted-connections-vs-site-welding",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/crane-rail-installation-grouting-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/ev-charging-station-steel-canopy-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/how-to-import-steel-structure-from-china-complete-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-assembly-marking-match-marks",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-bracing-systems",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-extension-expansion-joints",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-extension-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-building-roof-waterproofing-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-column-base-anchor-bolt-design-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-pipe-rack-structure",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-storage-silo-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-column-grid-bay-spacing-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-design-codes-comparison",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-ventilation-daylighting-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-vs-concrete-comparison",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/steel-structure-warranty-defect-liability",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/blog/water-treatment-plant-steel-structure-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/components/roof-wall-cladding-systems",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/export-delivery",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/cnpc-cracking-furnace",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/projects/singapore-mcc-innocentre",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/services/structural-steel-detailing",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/steel-mining-factory",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/en/transportation-infrastructure-steel",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/cidb-contractor-registration-steel-building-malaysia",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/gangjiegou-changfang-zaojia-zhinan",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/multi-storey-steel-frame-buildings-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/petrol-station-steel-canopy-design-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-fabrication-process-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-stairs-landings-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/blog/steel-structure-steel-sections-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/commercial-public-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/components/steel-trusses",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/special-custom-steel-structures",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "google",
+          "sessionMedium": "organic",
+          "landingPage": "/zh/steel-warehouse",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-fabrication-tolerances-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "(not set)",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/agricultural-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/export-delivery",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/products",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "l.instagram.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "link.zhihu.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/malaysia-indonesia-steel-building-parameters-checklist",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "lm.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-erection-marks-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "m.facebook.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-stairs-landings-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "m.sogou.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "m.sogou.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/blog/steel-structure-roof-access-safety-guide",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "q6y68vu0j8.feishu.cn",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/contact",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/how-steel-structures-packed-loaded-export",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-hs-code-classification",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/engineering-design",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/products/custom-engineering",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/agricultural-steel-buildings",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "search.google.com",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/projects",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "sg.search.yahoo.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/blog/steel-structure-temporary-bracing-guide",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "sg.search.yahoo.com",
+          "sessionMedium": "referral",
+          "landingPage": "/en/markets/thailand",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "teams.public.onecdn.static.microsoft",
+          "sessionMedium": "referral",
+          "landingPage": "/en/about",
+          "sessions": 1,
+          "engagedSessions": 0
+        },
+        {
+          "sessionSource": "teams.public.onecdn.static.microsoft",
+          "sessionMedium": "referral",
+          "landingPage": "/en/contact",
+          "sessions": 1,
+          "engagedSessions": 1
+        },
+        {
+          "sessionSource": "zhongsai-phase23-designs.pages.dev",
+          "sessionMedium": "referral",
+          "landingPage": "/zh/resources",
+          "sessions": 1,
+          "engagedSessions": 1
+        }
+      ]
+    }
+  }
+}

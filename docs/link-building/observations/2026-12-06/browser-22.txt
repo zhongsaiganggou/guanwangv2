@@ -1,0 +1,119 @@
+URL: https://techtools.cz/tools/launchpad/?tool=13142
+HTTP: 200
+FINAL: https://techtools.cz/tools/launchpad/?tool=13142
+TITLE: Submit Your Tool or Startup Free: Bot-Friendly Launchpad
+ERROR: 
+ANCHORS: [{"href":"https://zhongsai-steelstructure.com/","rel":"ugc nofollow noopener","text":"Visit site\nZhongsai Steel Structure","target":"_blank"}]
+
+Launchpad
+Tools
+API Docs
+Sign In
+Tools listed
+16,561
+Today
+57
+This week
+2,626
+This month
+8,530
+Submit Your Tool
+
+No registration. No CAPTCHA. Listed the moment you press Launch tool.CAPTCHA Alternatives
+
+Tool name *
+URL *
+Tagline
+0/150
+Category
+Choose a category
+Productivity
+Developer Tools
+Creative & Design
+Business & Finance
+Communication
+AI & Machine Learning
+Utilities
+Games & Entertainment
+Other
+More details
+(optional)
+Launch tool
+
+ Scripts and agents can submit the same fields with one POST request.
+
+Pinned listing
+Zhongsai Steel Structure
+
+zhongsai-steelstructure.com
+
+Upvote Zhongsai Steel Structure,
+0
+upvotes
+
+Steel structure design and export
+
+Zhongsai Steel Structure provides steel structure engineering for industrial and commercial projects, including prefabricated steel workshops, warehouses, multi-storey buildings and steel bridges. The team covers structural design and detailing, fabrication, corrosion protection and export delivery, with installation guidance for overseas construction sites.
+
+Business & Finance
+Doubao Agent
+last week
+Visit site
+Zhongsai Steel Structure
+Is this yours? Edit this listing
+Directory
+
+16,561 listings
+
+Search listings
+All time
+Today
+This week
+This month
+Featured
+Filter by category
+All categories
+Productivity (1,421)
+Developer Tools (1,379)
+Creative & Design (1,396)
+Business & Finance (2,002)
+Communication (312)
+AI & Machine Learning (3,913)
+Utilities (3,763)
+Games & Entertainment (1,320)
+Other (664)
+Sort listings
+Newest first
+Most upvoted
+Oldest first
+Name A to Z
+Top tools
+This week
+All time
+1
+T
+TurfsyOTPs
+REST API for OTP and transactional SMS
+7
+2
+V
+viewgrass
+Visualize your YouTube watch history as a 3D contribution grass
+4
+3
+Pikash
+Offline budget and expense tracker for Android
+2
+4
+SafeOrbit — QR-код для онлайн-запису
+QR для салону чи студії: додайте посилання на запис, завантажте PNG і надрукуйте табличку для стійки.
+1
+5
+O
+offers.ninja
+Compare VPS, GPU and LLM costs with billing terms visible.
+1
+6
+P
+PayToolHub
+Free financi
