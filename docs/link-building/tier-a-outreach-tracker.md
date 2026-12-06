@@ -4,6 +4,8 @@
 > 规则与铁律见 `BACKLINK_PUBLISHING_SOP.md`；中文商会背景见 `zh-overseas-targets.md`。
 > 核实日期：2026-12-02。链接是否 dofollow 一律以发布后公开 DOM 回读为准，**不在此预设**。
 > 状态：🔍 待核实 ｜ 📝 已备 pitch/草稿 ｜ 📨 已触达待回复 ｜ ✅ 已发布 ｜ ❌ 走不通/放弃 ｜ 💰 付费（零成本模式默认不采用）
+>
+> **V2 更新（2026-12-06）**：本表 Tier A 仅作历史分层；V2 优先顺序见 `reports/2026-12-06-link-building-v2.md`。新增协会/媒体候选先评分再联系；不向付费客座中介、站群或低质目录投放。
 
 ## 一、免费直接投稿（Guest Post，可邮件/表单）
 
@@ -47,3 +49,15 @@
 2. 候选必须经实际打开核实（投稿入口、是否收费、链接数、提交方式）；死链及时标 ❌ 并注明日期。
 3. 任何 pitch/投稿在本人确认前只落 `drafts/`，不自动发送、不自动提交表单。
 4. 发布后回读条目 URL、链接形态与 rel，同步登记到 `backlink-register.md`。
+
+## 六、V2 TOP5 外联队列（2026-12-06）
+
+> 状态均为“待本人确认”；未确认前不发邮件、不注册、不付款。
+
+| 渠道 | 类型 | 入口 | 费用 | 下一步 | 状态 |
+|---|---|---|---|---|---|
+| BMAAK | 肯尼亚建材协会 | https://bmaak.or.ke/membership/ | Corporate Ksh 20,000/年 | 确认加入 → 填表 + 付款凭证 | 🔍 待确认 |
+| TheConstructor | 全球工程知识平台 | https://www.theconstructor.org/write-for-us/ | 免费 | 确认选题 → 作者简介 + Google Doc 稿件 | 🔍 待确认 |
+| SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | S$100 + S$1,000/年 | 确认 proposer/seconder → 提交申请 | 🔍 待确认 |
+| MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | RM5,000 含前 2 年 | 确认境外供应商资格 → 申请表 + Statutory Declaration | 🔍 待确认 |
+| MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价 | 邮件询价 + 理事会审批 | 🔍 待确认 |

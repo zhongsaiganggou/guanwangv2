@@ -10,7 +10,7 @@
 - **Title:** How to Write a Technical Specification for Steel Building Procurement
 - **Author:** ZhongSai Steel Structure
 - **Category:** Business / Construction & Engineering
-- **Description:** A buyer's checklist for the sections a steel building technical specification should cover: design basis, loads, materials, coatings, tolerances, inspection, acceptance and supplier responsibilities. Factory-direct prefab steel structures from China, exported to 40+ countries.
+- **Description:** A buyer's checklist for the sections a steel building technical specification should cover: design basis, loads, materials, coatings, tolerances, inspection, acceptance and supplier responsibilities. Prefabricated steel structures from a China-based supplier with manufacturing bases in Guangdong, exported to 40+ countries.
 - **Tags:** steel structure, prefab building, steel warehouse, steel workshop, procurement checklist, structural steel, steel fabricator, China export
 - **Language:** English
 
@@ -87,12 +87,12 @@ Yes. Named grades, coating systems and inspection requirements make quotes compa
 
 ## About ZhongSai Steel Structure
 
-ZhongSai Steel Structure Co., Ltd. is a factory-direct prefabricated steel building manufacturer based in Guangdong, China. With 20 years of steel structure manufacturing experience and 15 years of export track record, our annual output reaches 100,000 tons, with 300+ trained workers. We hold CE EN 1090, CSA CWB and CIDB certifications, and supply Q235B/Q355B steel frames, Z275 galvanized purlins and epoxy zinc-rich primer as standard. Projects include industrial workshops, logistics warehouses, multi-storey buildings, agricultural buildings, mezzanine floors and steel bridges, delivered to 40+ countries in Southeast Asia, Africa, the Middle East and Latin America.
+Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. is a China-based supplier of prefabricated steel buildings, with manufacturing bases in Guangdong. With 20 years of steel structure experience and 15 years of export experience, we coordinate design, detailing, fabrication, quality control, packing and export for industrial workshops, warehouses, multi-storey buildings and bridge projects in 40+ countries. We hold CE EN 1090, CSA CWB and CIDB certifications.
 
 - Website: https://zhongsai-steelstructure.com
 - EN guide: https://zhongsai-steelstructure.com/en/blog/steel-building-procurement-specification-guide/
 - WhatsApp: https://wa.me/8613113270408
-- Email: zhongsaiganggou@gmail.com
+- Email: zb@zhongsai-steelstructure.com
 - Address: Yuanzhou Town, Boluo County, Huizhou, Guangdong, China 516100
 
 *This document provides general procurement guidance. Project-specific design should follow the applicable codes, site conditions and the requirements of a qualified structural engineer.*

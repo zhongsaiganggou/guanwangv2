@@ -2,6 +2,8 @@
 
 > 原则：外链只落在**买家所在国**，不再做美国/欧洲的通用目录。
 > 状态标注只有三种：✅ 已上线、⏳ 进行中、❌ 已验证走不通。未实测的一律写「待验证」，不预设结论。
+>
+> **V2 调整（2026-12-06）**：通用黄页/目录不再是外链主路径。优先顺序改为“行业协会/学会 → 工程媒体/知识平台 → 工业 B2B → 展会/商会”。现有条目的 V2 评分、24 个候选库与 TOP5 见 `reports/2026-12-06-link-building-v2.md`；本文件保留历史实测结论，避免重复踩坑。
 
 ## 一、已实测的 5 个通用目录（结论先摆着，避免重复踩坑）
 
@@ -88,17 +90,21 @@
 2. **当地商会/协会会员名录**：马来西亚中华总商会、UAE 华商会等，会员页通常有官网链接
 3. **客户/供应商互链**：已成交的海外客户、当地安装队、货代，在 case study 里互挂链接
 
-## 四、执行顺序建议
+## 四、执行顺序建议（V2）
 
-1. 印尼 Indonetwork（只差营业执照，最快能上线）
-2. UAE Yellow Pages（已提交，等审核；2026-12-06 回查 `/uae/zhongsai` 仅 1 条 Timpex 结果，无我方公开条目；上线后回查条目 URL）
-3. go4WorldBusiness 审核通过后补官网字段
-4. 马来/UAE 行业媒体 guest post（我来写稿）
-5. 其余国别黄页按验证结果推进
+1. **BMAAK**（肯尼亚建材协会，明确欢迎国际企业；Corporate Ksh 20,000/年）——先确认加入意向，再填表。
+2. **TheConstructor**（全球工程知识平台，免费 guest post；700–1500 词、5 个工作日审核）——先定选题与作者简介。
+3. **SSSS**（新加坡结构钢学会；Corporate S$100 + S$1,000/年）——确认 proposer/seconder 后提交。
+4. **MSI**（马来西亚钢铁学会；Associate RM5,000 含前 2 年）——确认境外供应商资格与 MITI ML 边界。
+5. **MSSA**（马来西亚结构钢协会；Institutional Member）——邮件询价与理事会审批。
+6. 历史通用目录（Indonetwork、UAE Yellow Pages、go4WorldBusiness）**只维护已提交/已上线条目，不再作为主路径扩张**。
+7. 其余国别黄页按验证结果推进；无合格渠道时允许当天新增 0 条。
+
+> 原 1.0 顺序“Indonetwork → UAE Yellow Pages → go4WorldBusiness → 媒体 guest post”已降级为历史执行记录，不再作为 V2 主路径。
 
 ## 五、Guest Post 选题（按市场定制）
 
-1. 《Steel Structure Cost per Square Meter in Malaysia: 2026 Breakdown》—— 马来采购方搜索量最大的问题
+1. 《Steel Structure Budgeting in Malaysia: 7 Cost Drivers, Not a Per-Square-Meter Quote》—— 马来采购方最关心的预算问题，但不公开每㎡报价
 2. 《Importing a Prefab Warehouse into Indonesia: CIDB, SNI and Customs Checklist》—— 印尼落地合规
 3. 《UAE Warehouse Construction: Why Prefab Steel Beats Concrete on Timeline》—— UAE 决策层
 4. 《Q235B vs Q355B: Which Steel Grade for Your Warehouse Project?》—— 通用技术权威稿
@@ -109,7 +115,7 @@
 - 公司名：`Zhongsai Steel Structure Co., Ltd.`
 - 地址：`Yuanzhou Town, Boluo County, Huizhou, Guangdong, China`
 - 官网：`https://zhongsai-steelstructure.com`
-- 电话/WhatsApp：`+86 8613113270408`
-- 邮箱：`zhongsaiganggou@gmail.com`
+- 电话/WhatsApp：`+86 131 1327 0408`（https://wa.me/8613113270408）
+- 邮箱：`zb@zhongsai-steelstructure.com`
 - 简介：`company-profile-pack.md` 里的 EN 长描述
 - 分类：Fabricated Structural Metal Manufacturing；备选 Construction → Structural Steel Contractors

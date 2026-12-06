@@ -4,6 +4,8 @@
 > 状态口径：✅ 已上线公开 ｜ 📝 草稿未发布 ｜ ⏳ 待审核 ｜ ⛔ 卡点暂停
 > 授权口径：**自动** = 已授权可点发布；**人工** = 发布按钮属本人检查点，只存草稿。
 > 链接性质：直链 / 跳转包装；rel 以发布当天 DOM 回读为准（`nofollow` / `nofollow noreferrer` / 待观察）。
+>
+> **V2 说明（2026-12-06）**：本表 Tier 仅为历史标签，不再作为外链优先级。自 V2 起按 100 分质量评分与资格状态处置；现有 20 条评分、暂停清单、24 个候选库与 TOP5 见 `reports/2026-12-06-link-building-v2.md`。新增外链数量不是成功标准；没有合格渠道时允许当天新增 0 条。
 
 ## 一、已发布 / 草稿 / 待审核条目
 
@@ -126,3 +128,54 @@
 **待审核状态**：#6 Hotfrog 仍 404（第 4 次回查）；#7 UAE Yellow Pages 仅返回 `/uae/zhongsai` 分类页、1 条 Timpex 结果，无我方条目；#13 WhatLaunched 仍 Pending（Launch date 2027-04-25）；#23 NextGenTools 仍只有提交页、无公开条目；#8 go4WorldBusiness 仍为人机验证卡点。简书 #4、CSDN #5、库存 #31/#34 未发布；HomeSquareCraft #32 pitch 已投递、待回复。
 
 **本轮动作**：周日观测轮，不发新链接；只更新 `docs/link-building/**` 台账与证据，不改官网代码、不部署、不推送 Cloudflare、不新增外链。
+
+## 六、2026-12-06 V2 质量评分与处置
+
+> 评分权重：行业相关性 25 / 目标客户 25 / 网站真实性及可信度 20 / 内容及品牌展示价值 10 / 长期存活可能性 10 / 搜索可发现性 5 / 链接属性 5。  
+> 分档：80–100 优先建设；65–79 可以试验；50–64 仅有明确商业曝光价值时保留；低于 50 不主动建设；垃圾/站群/虚假/违规直接淘汰。
+
+| # | 渠道 | 评分子项 | 总分 | V2 处置 |
+|---|---|---|---:|---|
+| 1 | Scribd | 0/0/0/0/0/0/0 | 0 | 暂停；等待人工确认删除原因 |
+| 10 | MeWebLink | 2/4/8/4/3/3/1 | 25 | 停止新增 |
+| 11 | Zearches | 2/4/8/4/3/3/1 | 25 | 停止新增 |
+| 12 | ChipJourney | 0/2/6/3/3/3/1 | 18 | 停止新增 |
+| 14 | Viberank | 0/2/6/4/3/3/3 | 21 | 停止新增；dofollow 不作行业价值 |
+| 15 | AZN8 | 2/4/8/4/3/3/3 | 27 | 停止新增 |
+| 16 | DevElif | 2/4/8/4/3/3/3 | 27 | 停止新增 |
+| 17 | ToolsNoCode | 0/0/0/0/0/0/0 | 0 | 404；停止新增 |
+| 19 | BuildShipper | 0/0/0/0/0/0/0 | 0 | 500；下一轮复核，持续异常归档 |
+| 20 | CurlShip | 2/4/8/4/3/3/1 | 25 | 停止新增 |
+| 21 | PromoteIndex | 0/2/6/3/2/3/1 | 17 | 停止新增 |
+| 22 | TechTools.cz | 0/2/6/3/3/0/1 | 15 | 停止新增；无独立 SEO 资产 |
+| 24 | FBacklink | 0/0/0/0/0/0/0 | 0 | 直接淘汰（PBN/站群）；停止新增与同站群扩展 |
+| 25 | Telegraph | 5/8/10/6/8/3/3 | 43 | 仅保留现有条目，不再新增 |
+| 26 | HackMD | 0/0/0/0/0/0/0 | 0 | 404；暂停 |
+| 27 | Make.rs | 0/2/6/4/3/3/1 | 19 | 停止新增 |
+| 28 | Link Centre | 8/12/14/6/8/3/5 | 56 | 保留现有条目，不再追加投入 |
+| 29 | Mssg.me | 2/4/8/4/3/0/0 | 21 | 仅记录品牌展示价值 |
+| 30 | ShowMySites | 2/4/8/4/3/3/1 | 25 | 停止新增 |
+| 33 | LinkedIn 个人号 | 12/18/20/8/10/5/2 | 75 | 保留并重点维护真实行业内容 |
+
+### 6.1 汇总
+
+- 80–100 分：0 条。
+- 65–79 分：1 条（LinkedIn #33，75 分）。
+- 50–64 分：1 条（Link Centre #28，56 分）。
+- 50 分以下：18 条。
+- 页面仍可访问：16 条；已失效：4 条（#1、#17、#19、#26）。
+- 可索引 dofollow：6 条（#14、#15、#16、#24、#25、#28）；但其中 3 条为软件/工具目录、1 条 PBN、1 条匿名平台、1 条老牌通用目录，不能视为行业资产。
+
+### 6.2 暂停/降级清单
+
+- 立即停止新增：Scribd、ToolsNoCode、HackMD、BuildShipper、FBacklink、Viberank、AZN8、DevElif、ChipJourney、TechTools、Make.rs、Mssg.me、ShowMySites、PromoteIndex、CurlShip、MeWebLink、Zearches。
+- 仅保留现有条目：Telegraph、Link Centre。
+- 重点维护：LinkedIn 个人号（真实行业内容）。
+- 人工决策：Scribd（确认删除原因）、FBacklink（研究正常移除方式，不提交 Disavow）、BuildShipper（下一轮复核）、HomeSquareCraft #32（等待回复）。
+
+### 6.3 关联文件
+
+- V2 执行报告（现有 20 条评分、24 个候选库、TOP5、GA4/GSC）：`docs/link-building/reports/2026-12-06-link-building-v2.md`
+- V2 SOP：`docs/link-building/BACKLINK_PUBLISHING_SOP.md`
+- 候选目录台账：`docs/link-building/directory-targets.md`
+- 对外资料口径：`docs/link-building/company-profile-pack.md`

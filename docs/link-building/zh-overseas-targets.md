@@ -136,8 +136,8 @@
 - 品牌名（英文）：Zhongsai Steel Structure Co., Ltd.
 - 地址：Yuanzhou Town, Boluo County, Huizhou, Guangdong, China
 - 官网：https://zhongsai-steelstructure.com （中文条目挂 /zh/ 路径）
-- 电话 / WhatsApp：+86 8613113270408（https://wa.me/8613113270408）
-- 邮箱：zhongsaiganggou@gmail.com
+- 电话 / WhatsApp：+86 131 1327 0408（https://wa.me/8613113270408）
+- 邮箱：zb@zhongsai-steelstructure.com
 - 中文简介：见 `company-profile-pack.md` 的 ZH 版
 - 分类：钢结构制造 / 预制钢结构厂房、仓库、多层建筑、桥梁
 
