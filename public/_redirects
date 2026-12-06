@@ -59,7 +59,7 @@
 # H. GSC 404 fixes
 /en/products/materials/fasteners/ /en/components/ 301
 /zh/blog/steel-structure-supplier-saudi-arabia-guide/ /zh/resources/ 301
-/en/products.html /en/ 301
+/en/products.html /en/products/ 301
 # I. Chinese blog 404s
 # ZH cost cluster (cangku price, per-sqm cost, workshop cost, vs-concrete) is
 # handled authoritatively by the EXACT map in functions/_middleware.js.

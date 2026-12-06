@@ -26,6 +26,7 @@ export interface ProjectData {
   location: { zh: string; en: string };
   image: string;
   heroImageType: 'rendering' | 'site' | 'component' | 'installation';
+  heroLabel?: { zh: string; en: string };
   galleryImages: GalleryImage[];
   overview: { zh: string; en: string };
   params: {
@@ -518,10 +519,10 @@ export const projects: ProjectData[] = [
     category: { zh: '海外项目', en: 'Overseas Projects' },
     name: { zh: '新加坡LTA J102地铁站', en: 'Singapore LTA J102 MRT Station' },
     location: { zh: '新加坡', en: 'Singapore' },
-    image: '/images/projects/overseas/singapore-cr101-depot.jpg',
-    heroImageType: 'site',
+    image: '/images/projects/overseas/clean/j102-station.jpg',
+    heroImageType: 'rendering',
     galleryImages: [
-      { src: '/images/projects/overseas/singapore-cr101-depot.jpg', type: 'site', label: { zh: '项目现场', en: 'Project Site' } },
+      { src: '/images/projects/overseas/clean/j102-station.jpg', type: 'rendering', label: { zh: '项目效果图', en: 'Project Rendering' } },
     ],
     overview: {
       zh: '新加坡LTA J102地铁站项目，总用钢量约1900吨，采用外法兰节点，节点复杂，共有15000个法兰。采用三维全站仪控制节点尺寸，全程RTO驻厂监造，ITA全过程监督质量。',
@@ -578,10 +579,11 @@ export const projects: ProjectData[] = [
     category: { zh: '海外项目', en: 'Overseas Projects' },
     name: { zh: '新加坡LTA J107地铁站', en: 'Singapore LTA J107 MRT Station' },
     location: { zh: '新加坡', en: 'Singapore' },
-    image: '/images/projects/overseas/singapore-j102-station.jpg',
-    heroImageType: 'rendering',
+    image: '/images/projects/overseas/clean/j107-station.jpg',
+    heroImageType: 'site',
+    heroLabel: { zh: 'LTA 验厂检查', en: 'LTA Factory Inspection' },
     galleryImages: [
-      { src: '/images/projects/overseas/singapore-j102-station.jpg', type: 'rendering', label: { zh: '项目效果图', en: 'Project Rendering' } },
+      { src: '/images/projects/overseas/clean/j107-station.jpg', type: 'site', label: { zh: 'LTA 验厂检查', en: 'LTA Factory Inspection' } },
     ],
     overview: {
       zh: '新加坡LTA J107地铁站项目，总用钢量约1300吨，LTA验厂通过，项目严格按照LTA要求执行，RTO驻厂检查，ITA全程监督制造。',
@@ -706,10 +708,11 @@ export const projects: ProjectData[] = [
     category: { zh: '海外项目', en: 'Overseas Projects' },
     name: { zh: '新加坡樟宜机场SATS货运中心', en: 'Singapore Changi Airport SATS BUP Centre' },
     location: { zh: '新加坡', en: 'Singapore' },
-    image: '/images/projects/overseas/singapore-mcc-innocentre.jpg',
+    image: '/images/projects/overseas/clean/sats-bup-centre.jpg',
     heroImageType: 'site',
+    heroLabel: { zh: '项目施工现场', en: 'Construction Site' },
     galleryImages: [
-      { src: '/images/projects/overseas/singapore-mcc-innocentre.jpg', type: 'site', label: { zh: '项目现场', en: 'Project Site' } },
+      { src: '/images/projects/overseas/clean/sats-bup-centre.jpg', type: 'site', label: { zh: '项目施工现场', en: 'Construction Site' } },
     ],
     overview: {
       zh: '新加坡樟宜机场SATS新货运中心项目，采用工厂整体制作，分段装箱的方法，确保尺寸精准。项目已完工交付。',
@@ -740,10 +743,10 @@ export const projects: ProjectData[] = [
     category: { zh: '海外项目', en: 'Overseas Projects' },
     name: { zh: '新加坡MCC Innocentre', en: 'Singapore MCC Innocentre' },
     location: { zh: '新加坡', en: 'Singapore' },
-    image: '/images/projects/overseas/singapore-j107-station.jpg',
-    heroImageType: 'rendering',
+    image: '/images/projects/overseas/clean/mcc-innocentre.jpg',
+    heroImageType: 'site',
     galleryImages: [
-      { src: '/images/projects/overseas/singapore-j107-station.jpg', type: 'rendering', label: { zh: '项目效果图', en: 'Project Rendering' } },
+      { src: '/images/projects/overseas/clean/mcc-innocentre.jpg', type: 'site', label: { zh: '项目实景', en: 'Project Site' } },
     ],
     overview: {
       zh: '新加坡MCC Innocentre项目，总用钢量约650吨，多层工业建筑钢结构，已完工交付。',
@@ -776,10 +779,11 @@ export const projects: ProjectData[] = [
     category: { zh: '海外项目', en: 'Overseas Projects' },
     name: { zh: '新加坡樟宜机场T2连接', en: 'Singapore Changi Airport T2 Connect' },
     location: { zh: '新加坡', en: 'Singapore' },
-    image: '/images/projects/overseas/singapore-airport-t2-connect.jpg',
+    image: '/images/projects/overseas/clean/t2-kingpost.jpg',
     heroImageType: 'component',
+    heroLabel: { zh: 'T2C-Kingpost 构件制造', en: 'T2C Kingpost Fabrication' },
     galleryImages: [
-      { src: '/images/projects/overseas/singapore-airport-t2-connect.jpg', type: 'component', label: { zh: 'T2C-Kingpost构件制造与材料明细', en: 'T2C Kingpost Fabrication & Material Schedule' } },
+      { src: '/images/projects/overseas/clean/t2-kingpost.jpg', type: 'component', label: { zh: 'T2C-Kingpost 构件制造', en: 'T2C Kingpost Fabrication' } },
     ],
     overview: {
       zh: '新加坡樟宜机场T2连接(T2C)项目，T2C-Kingpost共209支，该批次材料总重约4600吨，采用CHS950*50mm、UB914*419*446.4等材料，共用11万颗D25*100的栓钉。项目属于机场扩建工程，结构复杂，精度要求高。',

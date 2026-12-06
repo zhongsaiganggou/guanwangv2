@@ -1,0 +1,250 @@
+/* =========================================================================
+   PHASE 23 — ZHONGSAI DESIGN SYSTEM (preview tokens)
+   Source of truth for the three homepage concepts. Scoped to .zs-ds so it
+   cannot leak into the existing production stylesheets.
+   Values are chosen to be implementable in the current Astro + plain CSS
+   architecture: no framework, no web-font download, no build dependency.
+   ========================================================================= */
+
+.zs-ds {
+  /* ---- 01 Brand colours ------------------------------------------------ */
+  --zs-ink: #0b1a28;          /* primary text / dark surfaces            */
+  --zs-ink-2: #16283a;        /* raised dark surface                     */
+  --zs-steel: #1f4a70;        /* structural steel blue                   */
+  --zs-blue: #12508f;         /* functional blue, links, primary action  */
+  --zs-blue-dark: #0c3a68;
+  --zs-brass: #c08b3e;        /* signal accent, used sparingly           */
+  --zs-green: #12734e;        /* positive / procurement path             */
+  --zs-paper: #f6f3ec;        /* warm paper background                   */
+  --zs-white: #ffffff;
+  --zs-gray-050: #f7f8fa;
+  --zs-gray-100: #eef1f4;
+  --zs-gray-300: #d5dbe1;
+  --zs-gray-500: #6b7683;
+  --zs-gray-700: #3d4854;
+  --zs-line: #e3e7ec;
+  --zs-line-dark: rgba(255, 255, 255, 0.14);
+
+  /* ---- 02 Typography -------------------------------------------------- */
+  --zs-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --zs-serif: Georgia, "Times New Roman", "Songti SC", serif;
+
+  --zs-fs-display: clamp(2.4rem, 5.2vw, 4.75rem);
+  --zs-fs-h1: clamp(2rem, 3.4vw, 3.25rem);
+  --zs-fs-h2: clamp(1.5rem, 2.2vw, 2.25rem);
+  --zs-fs-h3: clamp(1.05rem, 1.3vw, 1.25rem);
+  --zs-fs-body: 1rem;
+  --zs-fs-small: 0.8125rem;
+  --zs-fs-micro: 0.6875rem;
+
+  --zs-lh-display: 0.96;
+  --zs-lh-heading: 1.12;
+  --zs-lh-body: 1.65;
+
+  --zs-track-tight: -0.022em;
+  --zs-track-label: 0.14em;
+
+  /* ---- 03 Spacing ----------------------------------------------------- */
+  --zs-space-1: 4px;
+  --zs-space-2: 8px;
+  --zs-space-3: 12px;
+  --zs-space-4: 16px;
+  --zs-space-5: 24px;
+  --zs-space-6: 32px;
+  --zs-space-7: 48px;
+  --zs-space-8: 64px;
+  --zs-space-9: 96px;
+  --zs-space-10: 128px;
+
+  --zs-container: 1280px;
+  --zs-container-wide: 1440px;
+  --zs-gutter: 40px;
+  --zs-gutter-mobile: 20px;
+
+  /* ---- 05 States ------------------------------------------------------ */
+  --zs-focus: 0 0 0 2px #ffffff, 0 0 0 4px #12508f;
+  --zs-focus-dark: 0 0 0 2px #0b1a28, 0 0 0 4px #c08b3e;
+
+  /* ---- 08 Motion ------------------------------------------------------ */
+  --zs-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --zs-dur-fast: 140ms;
+  --zs-dur-base: 240ms;
+  --zs-dur-slow: 480ms;
+}
+
+/* -------------------------------------------------------------------------
+   Reset — intentionally minimal so each concept can diverge
+   ---------------------------------------------------------------------- */
+.zs-ds,
+.zs-ds * {
+  box-sizing: border-box;
+}
+
+.zs-ds {
+  margin: 0;
+  font-family: var(--zs-sans);
+  font-size: var(--zs-fs-body);
+  line-height: var(--zs-lh-body);
+  color: var(--zs-ink);
+  background: var(--zs-white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.zs-ds h1,
+.zs-ds h2,
+.zs-ds h3,
+.zs-ds h4,
+.zs-ds p,
+.zs-ds figure,
+.zs-ds ul,
+.zs-ds ol {
+  margin: 0;
+  padding: 0;
+}
+
+.zs-ds ul,
+.zs-ds ol {
+  list-style: none;
+}
+
+.zs-ds img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.zs-ds a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* -------------------------------------------------------------------------
+   Layout primitives shared by the three concepts
+   ---------------------------------------------------------------------- */
+.zs-ds .zs-wrap {
+  width: 100%;
+  max-width: var(--zs-container);
+  margin: 0 auto;
+  padding: 0 var(--zs-gutter);
+}
+
+.zs-ds .zs-wrap-wide {
+  max-width: var(--zs-container-wide);
+}
+
+.zs-ds .zs-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--zs-fs-micro);
+  font-weight: 600;
+  letter-spacing: var(--zs-track-label);
+  text-transform: uppercase;
+  color: var(--zs-gray-500);
+}
+
+.zs-ds .zs-eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--zs-brass);
+}
+
+.zs-ds .zs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background var(--zs-dur-fast) var(--zs-ease),
+    color var(--zs-dur-fast) var(--zs-ease),
+    border-color var(--zs-dur-fast) var(--zs-ease);
+}
+
+.zs-ds .zs-btn:focus-visible,
+.zs-ds a:focus-visible,
+.zs-ds button:focus-visible,
+.zs-ds input:focus-visible,
+.zs-ds select:focus-visible,
+.zs-ds textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--zs-focus);
+}
+
+/* -------------------------------------------------------------------------
+   06 Responsive rules — one source for all three concepts
+   1920 / 1440 / 1024 / 768 / 390 / 360
+   ---------------------------------------------------------------------- */
+@media (max-width: 1440px) {
+  .zs-ds {
+    --zs-container-wide: 1280px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .zs-ds {
+    --zs-gutter: 32px;
+    --zs-space-9: 72px;
+    --zs-space-10: 88px;
+  }
+}
+
+@media (max-width: 768px) {
+  .zs-ds {
+    --zs-gutter: var(--zs-gutter-mobile);
+    --zs-space-8: 48px;
+    --zs-space-9: 56px;
+    --zs-space-10: 64px;
+    --zs-fs-display: clamp(1.9rem, 8vw, 2.6rem);
+    --zs-fs-h1: clamp(1.7rem, 6.6vw, 2.2rem);
+    --zs-fs-h2: clamp(1.35rem, 5vw, 1.7rem);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   07 Accessibility
+   - Minimum interactive target 44px on touch
+   - Reduced motion preference honoured globally
+   ---------------------------------------------------------------------- */
+@media (hover: none) and (pointer: coarse) {
+  .zs-ds .zs-btn {
+    min-height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zs-ds *,
+  .zs-ds *::before,
+  .zs-ds *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Skip link — keyboard users land here first */
+.zs-ds .zs-skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 12px 16px;
+  background: var(--zs-ink);
+  color: #fff;
+  font-weight: 600;
+}
+
+.zs-ds .zs-skip:focus {
+  left: 12px;
+  top: 12px;
+}

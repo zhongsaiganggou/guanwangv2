@@ -4,10 +4,10 @@ import SEOHead from '../components/SEOHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
-import FloatingButtons from '../components/FloatingButtons.astro';
-import MobileCTA from '../components/MobileCTA.astro';
+import SiteContactD from '../components/SiteContactD.astro';
 import { buildOrganizationJsonLd, buildBreadcrumbJsonLd } from '../data/seo-structure';
 import '../styles/global.css';
+import '../styles/site-d.css';
 
 interface Props {
   title: string;
@@ -19,6 +19,8 @@ interface Props {
 
 const { title, description, lang, noindex = false, singleLanguage = false } = Astro.props;
 const currentPath = Astro.url.pathname;
+const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const effectiveNoindex = noindex || isPreview;
 
 // 首页/内容页都输出 Organization 实体（语言无关，每页至多 1 个）；正式内容页另输出 BreadcrumbList；占位页不输出
 const isHome = currentPath === `/${lang}/` || currentPath === `/${lang}`;
@@ -29,18 +31,18 @@ const crumbLd = !isHome && !noindex ? buildBreadcrumbJsonLd(currentPath) : null;
 <!DOCTYPE html>
 <html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
 <head>
-  <SEOHead title={title} description={description} lang={lang} noindex={noindex} singleLanguage={singleLanguage} />
+  <SEOHead title={title} description={description} lang={lang} noindex={effectiveNoindex} singleLanguage={singleLanguage} />
   <Analytics />
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
 </head>
-<body>
+<body class="site-d" data-phase="23-c">
+  <a class="skip-link" href="#main">{lang === 'zh' ? '跳到主要内容' : 'Skip to main content'}</a>
   <Header lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
-  <main>
+  <main id="main">
     <slot />
   </main>
   <Footer lang={lang} />
-  <FloatingButtons lang={lang} />
-  <MobileCTA lang={lang} />
+  <SiteContactD lang={lang} />
 </body>
 </html>

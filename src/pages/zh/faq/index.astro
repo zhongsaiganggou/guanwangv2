@@ -5,18 +5,99 @@ const title = '常见问题 | 中赛钢构';
 const description = '中赛钢构常见问题解答，包括钢结构设计、制造、出口、安装等方面的问题。';
 const lang = 'zh';
 const canonical = 'https://zhongsai-steelstructure.com/zh/resources/';
+
+const topics = [
+  {
+    num: '01',
+    title: '设计与工程',
+    desc: '图纸如何审核、协调，并转化为可用于制造的深化图与加工文件。',
+    href: '/zh/engineering-design/',
+    link: '工程与深化'
+  },
+  {
+    num: '02',
+    title: '制造与质量',
+    desc: '下料、组立、焊接、尺寸检验、表面处理与检验记录。',
+    href: '/zh/manufacturing-quality/',
+    link: '制造与质量'
+  },
+  {
+    num: '03',
+    title: '包装与出口交付',
+    desc: '构件编号、包装方案、装柜、出口单证与航运协调。',
+    href: '/zh/export-delivery/',
+    link: '出口交付'
+  },
+  {
+    num: '04',
+    title: '安装指导',
+    desc: '安装图、构件识别、安装顺序指导，以及面向当地施工团队的技术支持。',
+    href: '/zh/installation-guidance/',
+    link: '安装指导'
+  },
+  {
+    num: '05',
+    title: '钢结构构件',
+    desc: '按项目图纸供应梁、柱、桁架、檩条与围护系统。',
+    href: '/zh/components/',
+    link: '构件目录'
+  },
+  {
+    num: '06',
+    title: '报价与项目接洽',
+    desc: '询价前需要准备什么，以及首轮工程评审如何推进。',
+    href: '/zh/steel-structure-quote/',
+    link: '获取报价'
+  }
+];
 ---
 
 <BaseLayout title={title} description={description} lang={lang} canonical={canonical}>
-  <section style="padding: 80px 0; text-align: center; background: #f8f9fa;">
+  <section class="detail-hero">
+    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg')"></div>
+    <div class="detail-hero-overlay"></div>
+    <div class="detail-hero-content">
+      <div class="hub-breadcrumb">
+        <a href="/zh/">首页</a><span>/</span><span>常见问题</span>
+      </div>
+      <p class="eyebrow">资源中心 · 常见问题</p>
+      <h1>钢结构项目常见问题</h1>
+      <p class="lead">汇总海外业主与工程承包商最常咨询的问题，涵盖钢结构设计、制造、出口交付、安装支持与项目报价。每个主题都可进入对应的技术页面查看完整说明。</p>
+    </div>
+  </section>
+
+  <section class="detail-section">
     <div class="container">
-      <h1 style="font-size: 1.8rem; color: #0a3d62; margin-bottom: 16px;">常见问题</h1>
-      <p style="font-size: 1.05rem; color: #555; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">
-        关于钢结构设计、制造、出口交付和安装技术支持的常见问题，请访问技术资源中心获取详细解答。
-      </p>
-      <a href="/zh/resources/" class="btn btn-primary" style="display: inline-block; padding: 14px 32px; font-size: 1rem;">
-        访问技术资源中心 →
-      </a>
+      <div class="section-heading">
+        <div class="section-index">01 · 按主题浏览</div>
+        <h2>买家通常从哪里开始</h2>
+        <p>按项目阶段选择对应主题，查看技术说明、范围边界与项目实证。</p>
+      </div>
+
+      <div class="d-faq-grid">
+        {topics.map(topic => (
+          <a class="d-faq-card" href={topic.href}>
+            <span class="d-faq-num">{topic.num}</span>
+            <h3>{topic.title}</h3>
+            <p>{topic.desc}</p>
+            <span class="d-faq-link">{topic.link} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-index">02 · 直接答复</div>
+        <h2>还需要针对项目的具体答案？</h2>
+        <p>请提供项目所在国家、建筑类型、尺寸和现有图纸。工程团队会审核需求，并给出对应的技术澄清。</p>
+      </div>
+      <div class="detail-hero-actions" style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/zh/contact/" class="btn btn-primary">联系工程团队</a>
+        <a href="/zh/resources/" class="btn btn-outline">浏览技术资源</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

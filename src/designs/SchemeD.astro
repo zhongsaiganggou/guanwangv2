@@ -1,0 +1,594 @@
+---
+import '../styles/global.css';
+import '../styles/design-system.css';
+import '../styles/design-d.css';
+import '../styles/site-d.css';
+import SEOHead from '../components/SEOHead.astro';
+import Analytics from '../components/Analytics.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SiteContactD from '../components/SiteContactD.astro';
+import { buildOrganizationJsonLd } from '../data/seo-structure';
+import { brand, certs, solutions, nav, t } from './content';
+
+interface Props { lang: 'en' | 'zh'; path: string; noindex?: boolean; }
+const { lang, path, noindex = false } = Astro.props;
+const c = lang === 'zh';
+const href = (en: string, zh: string) => (lang === 'zh' ? zh : en);
+const altLangHref = c ? '/en/' : '/zh/';
+const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const orgLd = buildOrganizationJsonLd();
+
+const copy = c
+  ? {
+      navQuote: '获取项目报价',
+      menu: '打开菜单',
+      heroEyebrow: '钢结构制造与项目供货商 · 中国广东',
+      heroLine1: '从图纸',
+      heroLine2: '到施工现场。',
+      heroLead: '中赛是中国的钢结构制造与项目供货商。我们为海外项目提供设计协调与深化、制造与质检、包装装柜、出口交付及安装技术指导。',
+      heroPrimary: '获取项目报价',
+      heroSecondary: '查看代表项目',
+      heroCaption: '制造基地航拍 · 广东',
+      stat1: '年钢结构经验',
+      stat2: '年出口经验',
+      stat3: '制造基地面积',
+      stat4: '国际项目市场',
+      trustEyebrow: '我们控制什么',
+      trustTitle: '钢构包的好坏，看证据。',
+      trustLead: '不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。',
+      trustItems: [
+        { n: '01', k: '工程支持', d: '设计协调、节点深化与加工图，在切割前完成可制造性复核。' },
+        { n: '02', k: '制造', d: '东莞、惠州两个制造基地承担切割、钻孔、组立、焊接与表面处理。' },
+        { n: '03', k: '质量', d: '尺寸检验、焊缝检验、涂层厚度与可追溯批次记录。' },
+        { n: '04', k: '出口交付', d: '构件标记、装箱单、装柜方案与出口单证成套交付。' },
+      ],
+      certLine: '认证与体系',
+      solEyebrow: '按项目应用',
+      solTitle: '从建筑类型开始，不从产品清单开始。',
+      solLead: '四个核心应用方向覆盖大多数出口询价。每个方向都对应明确的构件范围与交付文件。',
+      solAll: '全部解决方案',
+      solFeatureCaption: '车间制造 · 广东',
+      solRows: [
+        { title: '仓储与物流', line: '配送中心、装卸月台与高货架库区布置。', caption: '装柜与出口发运' },
+        { title: '矿业、能源与重工业', line: '筛分站、输送廊、管廊、料仓与筒仓支撑结构。', caption: '石化管廊项目现场' },
+        { title: '交通与基础设施', line: '机场结构、车站、桥梁、龙门架与声屏障。', caption: '机场 Kingpost 构件' },
+      ],
+      solAlso: '此外还有：农业与养殖、商业与公共建筑',
+      mfgEyebrow: '制造与质量',
+      mfgTitle: '从钢板到集装箱，一套质量体系。',
+      mfgLead: '东莞、惠州两个制造基地承担切割、钻孔、组立、焊接、表面处理与包装。每个批次随附尺寸与涂层记录、构件标记与装柜方案。',
+      mfgBandTitle: '从钢板，到集装箱。',
+      mfgBandLead: '切割、焊接、表面处理、检验与装柜在同一条受控链路内完成。',
+      mfgBandCaption: '钢构堆场与龙门吊 · 广东制造基地',
+      mfgChecks: [
+        { k: '切割与钻孔', d: '按加工图数控切割、钻孔与坡口加工。' },
+        { k: '组立与焊接', d: '按焊接工艺文件组立、焊接并留存检验记录。' },
+        { k: '表面处理', d: '抛丸、底漆与涂层厚度检测。' },
+        { k: '标记与装柜', d: '构件编号、装箱单与装柜方案成套。' },
+      ],
+      mfgCerts: '认证与体系',
+      mfgLink: '查看制造与质量',
+      projEyebrow: '代表工程记录',
+      projTitle: '三个项目，三种精度要求。',
+      projLead: '石化裂解炉框架、管廊塔架与机场 Kingpost 构件包。每项只列项目数据中已记录的参数。',
+      projAll: '全部项目',
+      projRecord: '工程记录',
+      projFeatureNote: '重型工艺框架按设备平台分层分段制造。现场吊装由总包与当地安装单位完成。',
+      projRows: [
+        { note: '大型石化管廊框架，主框架与支撑系统成套制造。' },
+        { note: '机场扩建 Kingpost 构件包，构件端部栓钉密集。' },
+      ],
+      projFootnote: '参数按项目记录口径列出，不代表第三方认证结论；标注“项目资料图”的图片为项目资料视觉，不全是现场摄影。',
+      asideKicker: '记录纪律',
+      asideQuote: '不在记录里的数字，不上页面。',
+      asideBody: '项目名称、吨位与尺寸在进入报价或案例之前，均按制造数据复核。',
+      asideMarkLabel: '个入选工程记录',
+      procEyebrow: '采购流程',
+      procTitle: '六个阶段，六项交付物。',
+      procLead: '每个阶段都有明确产出与责任边界。下列范围由中赛控制，其余由当地相关方负责。',
+      steps: [
+        { n: '01', k: '项目评审', d: '确认地点、用途、尺寸、荷载依据与已有图纸。', out: '范围说明 / 缺件清单' },
+        { n: '02', k: '工程与深化', d: '加工图、节点深化与切割前可制造性复核。', out: '深化图纸包' },
+        { n: '03', k: '制造与质检', d: '切割、焊接、尺寸检验与涂层检测。', out: '检验记录' },
+        { n: '04', k: '标记、包装与装柜', d: '构件编号、装箱单与集装箱装载方案。', out: '发运文件包' },
+        { n: '05', k: '出口协调', d: '出口单证、港口操作与现场进度匹配的到货顺序。', out: '交付排程' },
+        { n: '06', k: '安装技术指导', d: '安装图、螺栓顺序与安装期间远程技术支持。', out: '技术支持' },
+      ],
+      boundaryOurs: '中赛负责',
+      boundaryTheirs: '当地负责',
+      ours: ['设计协调与深化', '制造与质检', '标记、包装与装柜', '出口协调', '安装技术指导'],
+      theirs: ['许可与注册工程师', '基础与土建', '本地人工与现场吊装', '主管部门申报'],
+      rfqEyebrow: '获取报价',
+      rfqTitle: '把已有资料发来，我们来明确其余。',
+      rfqLead: '两种起点，都不要求完整图纸。',
+      rfqA: '已有图纸或工程量清单',
+      rfqAdesc: '把结构图、建筑图或工程量清单发到邮箱。我们复核可制造性，并回复制造范围。',
+      rfqActA: '发送图纸',
+      rfqB: '暂无完整图纸',
+      rfqBdesc: '提供项目国家、建筑用途、大致尺寸与已知荷载信息。我们先协助明确范围，再进入报价。',
+      rfqActB: '填写项目简述',
+      formTitle: '项目简述',
+      formNote: '静态预览：不提交数据，也不上传文件。正式站 QuoteForm 与 Turnstile 规则不变。',
+      labels: { name: '姓名', company: '公司', email: '邮箱', country: '项目国家', application: '应用类型', docs: '已有资料', notes: '需求说明' },
+      select: '请选择',
+      docOptions: ['结构图', '建筑图', '工程量清单', '仅有草图或尺寸'],
+      submit: '预览模式，不可提交',
+      formOr: '或发送至',
+      footerSolutions: '应用',
+      footerCapabilities: '能力',
+      footerCompany: '公司',
+      footerContact: '联系',
+      footerNote: '内部评审用设计预览。不参与索引、不加载统计、不提交表单。',
+    }
+  : {
+      navQuote: 'Get a project quote',
+      menu: 'Open menu',
+      heroEyebrow: 'Steel structure manufacturer & project supplier · Guangdong, China',
+      heroLine1: 'From drawings',
+      heroLine2: 'to construction site.',
+      heroLead: 'ZhongSai is a China-based steel structure manufacturer and project supplier. We support overseas projects from engineering coordination and detailing through fabrication, QC, packing, export delivery and installation guidance.',
+      heroPrimary: 'Get a project quote',
+      heroSecondary: 'View selected projects',
+      heroCaption: 'Manufacturing base · Guangdong, China',
+      stat1: 'years in steel structures',
+      stat2: 'years exporting',
+      stat3: 'manufacturing base',
+      stat4: 'international project markets',
+      trustEyebrow: 'What we control',
+      trustTitle: 'A steel package is only as good as the evidence behind it.',
+      trustLead: 'Not a catalogue of adjectives. Four functions that determine whether steel arrives fit for erection — and the records we keep for each.',
+      trustItems: [
+        { n: '01', k: 'Engineering support', d: 'Design coordination, connection detailing and shop drawings reviewed for buildability before cutting.' },
+        { n: '02', k: 'Fabrication', d: 'Cutting, drilling, assembly, welding and surface treatment across two manufacturing bases in Dongguan and Huizhou.' },
+        { n: '03', k: 'Quality control', d: 'Dimensional checks, weld inspection, coating thickness and traceable batch records.' },
+        { n: '04', k: 'Export delivery', d: 'Member marking, packing lists, container loading plans and shipping documents issued as one set.' },
+      ],
+      certLine: 'Certifications & systems',
+      solEyebrow: 'Solutions by application',
+      solTitle: 'Start with the building, not the product list.',
+      solLead: 'Four core application families cover most export enquiries. Each links to the structural scope and documents we actually deliver.',
+      solAll: 'All solutions',
+      solFeatureCaption: 'Workshop fabrication · Guangdong',
+      solRows: [
+        { title: 'Warehousing & Logistics', line: 'Distribution centres, loading docks and high-bay racking layouts.', caption: 'Container loading & export dispatch' },
+        { title: 'Mining, Energy & Heavy Industry', line: 'Screen houses, conveyor galleries, pipe racks, silo and bin support structures.', caption: 'Petrochemical pipe-rack site' },
+        { title: 'Transport & Infrastructure', line: 'Airport structures, stations, bridges, gantries and noise barriers.', caption: 'Airport kingpost components' },
+      ],
+      solAlso: 'Also: agriculture & livestock, commercial & public buildings',
+      mfgEyebrow: 'Manufacturing & quality',
+      mfgTitle: 'From plate to container, under one quality system.',
+      mfgLead: 'Two manufacturing bases in Dongguan and Huizhou handle cutting, drilling, assembly, welding, surface treatment and packing. Each package leaves with dimensional and coating records, member marks and a loading plan.',
+      mfgBandTitle: 'From plate to container.',
+      mfgBandLead: 'Cutting, welding, surface treatment, inspection and loading run through one controlled chain.',
+      mfgBandCaption: 'Steel yard & gantry cranes · Guangdong manufacturing base',
+      mfgChecks: [
+        { k: 'Cutting & drilling', d: 'CNC cutting, drilling and edge preparation to shop drawings.' },
+        { k: 'Assembly & welding', d: 'Assembly and welding to welding procedure documents, with inspection records.' },
+        { k: 'Surface treatment', d: 'Blasting, primer and dry-film thickness checks.' },
+        { k: 'Marking & loading', d: 'Member IDs, packing lists and container plans issued as one set.' },
+      ],
+      mfgCerts: 'Certifications & systems',
+      mfgLink: 'View manufacturing & quality',
+      projEyebrow: 'Selected engineering records',
+      projTitle: 'Three projects. Three different tolerances.',
+      projLead: 'A petrochemical furnace frame, a pipe-rack tower and an airport kingpost package. Each record states only the figures already held in project data.',
+      projAll: 'All projects',
+      projRecord: 'Project record',
+      projFeatureNote: 'Heavy process frame fabricated in segments matched by platform level. Site erection by the main contractor and local installation teams.',
+      projRows: [
+        { note: 'Large petrochemical pipe-rack frame; main frame and support system fabricated as one package.' },
+        { note: 'Airport expansion kingpost package with densely studded member ends.' },
+      ],
+      projFootnote: 'Figures are stated as recorded in project data; they are not a third-party certification result. Images marked as project record visuals are supplied project visuals, not all site photographs.',
+      asideKicker: 'Record discipline',
+      asideQuote: 'If the figure is not in the record, it does not go on the page.',
+      asideBody: 'Project names, tonnages and dimensions are checked against fabrication data before they appear in a proposal or a case study.',
+      asideMarkLabel: 'project records in this selection',
+      procEyebrow: 'Procurement journey',
+      procTitle: 'Six stages, six deliverables.',
+      procLead: 'Every stage has a defined output and a boundary. ZhongSai controls the scope below; local parties control the rest.',
+      steps: [
+        { n: '01', k: 'Project review', d: 'Location, use, dimensions, loading basis and what drawings already exist.', out: 'Scope note / missing-items list' },
+        { n: '02', k: 'Engineering & detailing', d: 'Shop drawings, connection detailing and a buildability review before steel is cut.', out: 'Detailing package' },
+        { n: '03', k: 'Fabrication & QC', d: 'Cutting, welding, dimensional inspection and coating checks.', out: 'Inspection records' },
+        { n: '04', k: 'Marking, packing & loading', d: 'Component marks, packing lists and container loading plans.', out: 'Shipping document set' },
+        { n: '05', k: 'Export coordination', d: 'Shipping documents, port handling and a delivery sequence aligned to site programme.', out: 'Delivery schedule' },
+        { n: '06', k: 'Installation guidance', d: 'Erection drawings, bolt sequence and remote technical support during installation.', out: 'Technical support' },
+      ],
+      boundaryOurs: 'ZhongSai scope',
+      boundaryTheirs: 'Local scope',
+      ours: ['Design coordination and detailing', 'Fabrication and QC', 'Marking, packing and container loading', 'Export coordination', 'Installation technical guidance'],
+      theirs: ['Permits and registered engineer', 'Foundations and civil works', 'Local labour and physical erection', 'Authority submissions'],
+      rfqEyebrow: 'Request for quotation',
+      rfqTitle: 'Send what you have. We will define the rest.',
+      rfqLead: 'Two starting points. Neither requires a complete drawing set.',
+      rfqA: 'I have drawings or a BOQ',
+      rfqAdesc: 'Email structural drawings, architectural drawings or a BOQ. We review buildability and revert with a fabrication scope.',
+      rfqActA: 'Email drawings',
+      rfqB: 'I do not have complete drawings',
+      rfqBdesc: 'Send the country, building use, approximate dimensions and any loading information. We help define the scope before pricing.',
+      rfqActB: 'Start a project brief',
+      formTitle: 'Project brief',
+      formNote: 'Static preview: no data is submitted and no file is uploaded. Production QuoteForm and Turnstile rules are unchanged.',
+      labels: { name: 'Name', company: 'Company', email: 'Email', country: 'Project country', application: 'Application', docs: 'Documents available', notes: 'Requirements' },
+      select: 'Please select',
+      docOptions: ['Structural drawings', 'Architectural drawings', 'Bill of quantities', 'Sketch or dimensions only'],
+      submit: 'Preview only — not submittable',
+      formOr: 'Or email',
+      footerSolutions: 'Applications',
+      footerCapabilities: 'Capabilities',
+      footerCompany: 'Company',
+      footerContact: 'Contact',
+      footerNote: 'Design preview for internal evaluation. Not indexed, no analytics, no form submission.',
+    };
+
+const mailtoDrawings = `mailto:${brand.email}?subject=${encodeURIComponent('Steel Structure Inquiry — Drawings / BOQ')}`;
+const dImage = (name, width, ext) => `/images/optimized/design-d/${name}-${width}.${ext}`;
+const dSrcset = (name, widths, ext) => widths.map((w) => `${dImage(name, w, ext)} ${w}w`).join(', ');
+---
+<html lang={c ? 'zh-CN' : 'en'}>
+<head>
+  <SEOHead
+    title={c ? '中赛钢构｜钢结构设计、深化、制造与出口交付' : 'ZhongSai Steel Structure | Design, Fabrication & Export'}
+    description={c ? '中赛钢构是钢结构出口制造商，提供结构设计、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导。' : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects. 100,000 m² manufacturing base.'}
+    lang={lang}
+    noindex={isPreview || noindex}
+  />
+  <Analytics />
+  <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />
+  <link rel="icon" href="/images/logo-official-transparent.png" />
+</head>
+<body class:list={['site-d', 'dD', c ? 'is-zh' : 'is-en']} data-phase="23-c">
+  <a class="skip-link" href="#main">{c ? '跳到主要内容' : 'Skip to content'}</a>
+
+  <Header lang={lang} currentPath={path} />
+
+  <main id="main">
+    <!-- 02 HERO -->
+    <section class="d-hero">
+      <picture class="d-hero-pic">
+        <source type="image/avif" srcset={dSrcset('hero-manufacturing-base', [768, 1280, 1800], 'avif')} sizes="100vw" />
+        <source type="image/webp" srcset={dSrcset('hero-manufacturing-base', [768, 1280, 1800], 'webp')} sizes="100vw" />
+        <img class="d-hero-img" src={dImage('hero-manufacturing-base', 1800, 'jpg')}
+          srcset={dSrcset('hero-manufacturing-base', [768, 1280, 1800], 'jpg')}
+          sizes="100vw"
+          alt={c ? '中赛钢构制造基地航拍，堆场、龙门吊与厂房' : 'Aerial view of the ZhongSai manufacturing base, steel yard and gantry cranes'}
+          width="1800" height="1016" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="d-hero-shade" aria-hidden="true"></div>
+      <div class="d-wrap d-hero-inner">
+        <p class="d-eyebrow d-eyebrow--light">{copy.heroEyebrow}</p>
+        <h1><span>{copy.heroLine1}</span><span class="d-h1-em">{copy.heroLine2}</span></h1>
+        <p class="d-hero-lead">{copy.heroLead}</p>
+        <div class="d-hero-actions">
+          <a class="d-btn d-btn--brass" href="#rfq">{copy.heroPrimary}<span aria-hidden="true">↗</span></a>
+          <a class="d-btn d-btn--ghost" href="#projects">{copy.heroSecondary}</a>
+        </div>
+      </div>
+      <p class="d-hero-caption">{copy.heroCaption}</p>
+      <div class="d-wrap d-hero-stats" role="list">
+        <div role="listitem"><b>{brand.facts.yearsSteel}</b><span>{copy.stat1}</span></div>
+        <div role="listitem"><b>{brand.facts.yearsExport}</b><span>{copy.stat2}</span></div>
+        <div role="listitem"><b>{brand.facts.baseM2}<sup>m²</sup></b><span>{copy.stat3}</span></div>
+        <div role="listitem"><b>{brand.facts.countries}</b><span>{copy.stat4}</span></div>
+      </div>
+    </section>
+
+    <!-- 03 TRUST EVIDENCE -->
+    <section class="d-trust" aria-labelledby="d-trust-title">
+      <div class="d-wrap">
+        <div class="d-trust-head">
+          <div>
+            <p class="d-eyebrow">{copy.trustEyebrow}</p>
+            <h2 id="d-trust-title">{copy.trustTitle}</h2>
+          </div>
+          <p>{copy.trustLead}</p>
+        </div>
+        <div class="d-trust-grid">
+          {copy.trustItems.map((x) => (
+            <div class="d-trust-item">
+              <span class="d-trust-n">{x.n}</span>
+              <h3>{x.k}</h3>
+              <p>{x.d}</p>
+            </div>
+          ))}
+        </div>
+        <div class="d-certline" aria-label={copy.certLine}>
+          <span>{copy.certLine}</span>
+          {certs.map((x) => <b>{x.code}</b>)}
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 SOLUTIONS -->
+    <section class="d-section d-solutions" id="solutions" aria-labelledby="d-sol-title">
+      <div class="d-wrap">
+        <div class="d-sec-head">
+          <div>
+            <p class="d-eyebrow">{copy.solEyebrow}</p>
+            <h2 id="d-sol-title">{copy.solTitle}</h2>
+          </div>
+          <div class="d-sec-head-side">
+            <p>{copy.solLead}</p>
+            <a class="d-textlink" href={href('/en/solutions/', '/zh/solutions/')}>{copy.solAll}<span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="d-sol-grid">
+          <a class="d-sol-feature" href={href(solutions[0].href, solutions[0].hrefZh)}>
+            <figure>
+              <picture class="d-sol-feature-pic">
+                <source type="image/avif" srcset={dSrcset('mfg-workshop-wide', [640, 960, 1600], 'avif')} sizes="(max-width: 980px) 100vw, 60vw" />
+                <source type="image/webp" srcset={dSrcset('mfg-workshop-wide', [640, 960, 1600], 'webp')} sizes="(max-width: 980px) 100vw, 60vw" />
+                <img src={dImage('mfg-workshop-wide', 1600, 'jpg')}
+                  srcset={dSrcset('mfg-workshop-wide', [640, 960, 1600], 'jpg')}
+                  sizes="(max-width: 980px) 100vw, 60vw"
+                  alt={c ? '制造基地车间全景' : 'Workshop overview at the manufacturing base'} loading="lazy" decoding="async" width="1600" height="1200" />
+              </picture>
+              <figcaption>{copy.solFeatureCaption}</figcaption>
+            </figure>
+            <div class="d-sol-feature-body">
+              <span class="d-sol-index">01</span>
+              <h3>{t(solutions[0].title, lang)}</h3>
+              <p>{t(solutions[0].line, lang)}</p>
+              <span class="d-link-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <div class="d-sol-list">
+            {[
+              { s: solutions[1], name: 'mfg-loading', widths: [480, 800, 1200], w: 800, h: 600, caption: copy.solRows[0].caption },
+              { s: solutions[2], name: 'project-cnooc-pr6-pipe-rack', widths: [480, 800, 955], w: 955, h: 992, caption: copy.solRows[1].caption },
+              { s: solutions[5], name: 'project-singapore-t2-kingpost-detail', widths: [480, 855], w: 467, h: 290, caption: copy.solRows[2].caption },
+            ].map((row, i) => (
+              <a class="d-sol-row" href={href(row.s.href, row.s.hrefZh)}>
+                <figure>
+                  <picture class="d-sol-row-pic">
+                    <source type="image/avif" srcset={dSrcset(row.name, row.widths, 'avif')} sizes="(max-width: 600px) 74px, 120px" />
+                    <source type="image/webp" srcset={dSrcset(row.name, row.widths, 'webp')} sizes="(max-width: 600px) 74px, 120px" />
+                    <img src={dImage(row.name, row.widths[0], 'jpg')} srcset={dSrcset(row.name, row.widths, 'jpg')} sizes="(max-width: 600px) 74px, 120px" alt={copy.solRows[i].caption} loading="lazy" decoding="async" width={row.w} height={row.h} />
+                  </picture>
+                </figure>
+                <div>
+                  <span class="d-sol-num">{String(i + 2).padStart(2, '0')}</span>
+                  <h3>{t(row.s.title, lang)}</h3>
+                  <p>{copy.solRows[i].line}</p>
+                  <small>{row.caption}</small>
+                </div>
+                <span class="d-row-arrow" aria-hidden="true">→</span>
+              </a>
+            ))}
+            <p class="d-sol-also">{copy.solAlso} <a href={href('/en/solutions/', '/zh/solutions/')}>→</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 MANUFACTURING -->
+    <section class="d-mfg" aria-labelledby="d-mfg-title">
+      <div class="d-mfg-band">
+        <img src="/images/design/factory-yard-gantry-crane.jpg" alt={c ? '钢结构堆场、龙门吊与待发运构件' : 'Steel yard with gantry cranes and fabricated members awaiting dispatch'} loading="lazy" width="1600" height="1200" />
+        <div class="d-mfg-band-shade" aria-hidden="true"></div>
+        <div class="d-wrap d-mfg-band-copy">
+          <p class="d-eyebrow d-eyebrow--light">{copy.mfgEyebrow}</p>
+          <h2 id="d-mfg-title">{copy.mfgBandTitle}</h2>
+          <p>{copy.mfgBandLead}</p>
+        </div>
+        <p class="d-mfg-caption">{copy.mfgBandCaption}</p>
+      </div>
+
+      <div class="d-wrap d-mfg-body">
+        <div class="d-mfg-copy">
+          <p class="d-eyebrow">{copy.mfgEyebrow}</p>
+          <h3>{copy.mfgTitle}</h3>
+          <p class="d-mfg-lead">{copy.mfgLead}</p>
+          <ul class="d-mfg-list">
+            {copy.mfgChecks.map((x, i) => (
+              <li><span>{String(i + 1).padStart(2, '0')}</span><div><b>{x.k}</b><small>{x.d}</small></div></li>
+            ))}
+          </ul>
+          <div class="d-mfg-certs">
+            <span>{copy.mfgCerts}</span>
+            <div>{certs.map((x) => <b>{x.code}</b>)}</div>
+          </div>
+          <a class="d-textlink" href={href('/en/manufacturing-quality/', '/zh/manufacturing-quality/')}>{copy.mfgLink}<span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="d-mfg-grid">
+          {[
+            { name: 'mfg-cutting', cap: c ? '钢材切割' : 'Steel cutting' },
+            { name: 'mfg-welding', cap: c ? '组立与焊接' : 'Assembly & welding' },
+            { name: 'mfg-inspection', cap: c ? '焊缝检验' : 'Weld inspection' },
+            { name: 'mfg-loading', cap: c ? '构件装柜' : 'Container loading' },
+          ].map((x) => (
+            <figure>
+              <picture class="d-mfg-pic">
+                <source type="image/avif" srcset={dSrcset(x.name, [480, 800, 1200], 'avif')} sizes="(max-width: 700px) 46vw, 23vw" />
+                <source type="image/webp" srcset={dSrcset(x.name, [480, 800, 1200], 'webp')} sizes="(max-width: 700px) 46vw, 23vw" />
+                <img src={dImage(x.name, 480, 'jpg')} srcset={dSrcset(x.name, [480, 800, 1200], 'jpg')} sizes="(max-width: 700px) 46vw, 23vw" alt={x.cap} loading="lazy" decoding="async" width="1200" height="900" />
+              </picture>
+              <figcaption>{x.cap}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PROJECTS -->
+    <section class="d-projects" id="projects" aria-labelledby="d-proj-title">
+      <div class="d-wrap">
+        <div class="d-sec-head d-sec-head--dark">
+          <div>
+            <p class="d-eyebrow d-eyebrow--light">{copy.projEyebrow}</p>
+            <h2 id="d-proj-title">{copy.projTitle}</h2>
+          </div>
+          <div class="d-sec-head-side">
+            <p>{copy.projLead}</p>
+            <a class="d-textlink d-textlink--light" href={href('/en/projects/', '/zh/projects/')}>{copy.projAll}<span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="d-project-grid">
+          <a class="d-project-feature" href={href('/en/projects/cnpc-cracking-furnace/', '/zh/projects/cnpc-cracking-furnace/')}>
+            <figure>
+              <img src={dImage('project-cnpc-cracking-furnace', 800, 'jpg')}
+                srcset={dSrcset('project-cnpc-cracking-furnace', [480, 800, 1055], 'jpg')}
+                sizes="(max-width: 980px) 100vw, 60vw"
+                alt={c ? '中油六建裂解炉主框架，项目资料图' : 'CNPC cracking furnace main frame, project record visual'} loading="lazy" decoding="async" width="1055" height="992" />
+              <figcaption>{c ? '裂解炉主框架 · 项目资料图' : 'Cracking furnace main frame · project record visual'}</figcaption>
+            </figure>
+            <div class="d-project-feature-body">
+              <span class="d-record-tag">{copy.projRecord} 01</span>
+              <h3>{c ? '中油六建裂解炉项目' : 'CNPC Sixth Construction Cracking Furnace'}</h3>
+              <p class="d-project-meta">{c ? '石化能源 · 广东' : 'Energy & petrochemical · Guangdong'}</p>
+              <dl class="d-project-data">
+                <div><dt>{c ? '用钢量' : 'Steel'}</dt><dd>{c ? '约 6,000 吨' : 'approx. 6,000 t'}</dd></div>
+                <div><dt>{c ? '高度' : 'Height'}</dt><dd>{c ? '77.7 米' : '77.7 m'}</dd></div>
+                <div><dt>{c ? '设备平台' : 'Platforms'}</dt><dd>{c ? '22 层' : '22 levels'}</dd></div>
+              </dl>
+              <p class="d-project-note">{copy.projFeatureNote}</p>
+              <span class="d-link-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <div class="d-project-list">
+            <a class="d-project-row" href={href('/en/projects/cnooc-pr6-pipe-rack/', '/zh/projects/cnooc-pr6-pipe-rack/')}>
+              <figure><img src={dImage('project-cnooc-pr6-pipe-rack', 480, 'jpg')}
+                srcset={dSrcset('project-cnooc-pr6-pipe-rack', [480, 800, 955], 'jpg')}
+                sizes="(max-width: 600px) 74px, 120px"
+                alt={c ? '中海油 PR6 管廊钢结构塔架，项目资料图' : 'CNOOC PR6 pipe-rack steel tower, project record visual'} loading="lazy" decoding="async" width="955" height="992" /></figure>
+              <div>
+                <span class="d-project-row-n">{c ? '02' : '02'}</span>
+                <h3>{c ? '中海油 PR6 管廊 4-SS2 框架' : 'CNOOC PR6 Pipe Rack 4-SS2 Frame'}</h3>
+                <p>{c ? '约 5,000 吨 · 高 23 米 · 长 150 米' : 'approx. 5,000 t · 23 m high · 150 m long'}</p>
+                <small>{copy.projRows[0].note}</small>
+              </div>
+              <span class="d-row-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="d-project-row" href={href('/en/projects/singapore-airport-t2-connect/', '/zh/projects/singapore-airport-t2-connect/')}>
+              <figure><img src={dImage('project-singapore-t2-kingpost', 480, 'jpg')}
+                srcset={dSrcset('project-singapore-t2-kingpost', [480, 855], 'jpg')}
+                sizes="(max-width: 600px) 74px, 120px"
+                alt={c ? '新加坡樟宜机场 T2 Kingpost 构件，端部密集栓钉' : 'Singapore Changi T2 kingpost components with dense shear studs'} loading="lazy" decoding="async" width="855" height="345" /></figure>
+              <div>
+                <span class="d-project-row-n">03</span>
+                <h3>{c ? '新加坡樟宜机场 T2 Connect' : 'Singapore Changi Airport T2 Connect'}</h3>
+                <p>{c ? '209 根 Kingpost · 约 4,600 吨' : '209 kingposts · approx. 4,600 t'}</p>
+                <small>{copy.projRows[1].note}</small>
+              </div>
+              <span class="d-row-arrow" aria-hidden="true">→</span>
+            </a>
+            <p class="d-projects-note">{copy.projFootnote}</p>
+            <div class="d-project-aside">
+              <span class="d-project-aside-kicker">{copy.asideKicker}</span>
+              <p class="d-project-aside-quote">“{copy.asideQuote}”</p>
+              <p class="d-project-aside-body">{copy.asideBody}</p>
+              <span class="d-project-aside-mark">3<small>{copy.asideMarkLabel}</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 PROCESS -->
+    <section class="d-process" aria-labelledby="d-proc-title">
+      <div class="d-wrap d-process-grid">
+        <div class="d-process-head">
+          <p class="d-eyebrow">{copy.procEyebrow}</p>
+          <h2 id="d-proc-title">{copy.procTitle}</h2>
+          <p>{copy.procLead}</p>
+          <div class="d-boundary">
+            <div>
+              <h4>{copy.boundaryOurs}</h4>
+              <ul>{copy.ours.map((x) => <li>{x}</li>)}</ul>
+            </div>
+            <div>
+              <h4>{copy.boundaryTheirs}</h4>
+              <ul>{copy.theirs.map((x) => <li>{x}</li>)}</ul>
+            </div>
+          </div>
+        </div>
+        <ol class="d-process-list">
+          {copy.steps.map((s) => (
+            <li>
+              <span class="d-step-n">{s.n}</span>
+              <div class="d-step-body">
+                <h3>{s.k}</h3>
+                <p>{s.d}</p>
+              </div>
+              <span class="d-step-out">{s.out}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- 08 RFQ -->
+    <section class="d-rfq" id="rfq" aria-labelledby="d-rfq-title">
+      <div class="d-wrap d-rfq-grid">
+        <div class="d-rfq-copy">
+          <p class="d-eyebrow d-eyebrow--light">{copy.rfqEyebrow}</p>
+          <h2 id="d-rfq-title">{copy.rfqTitle}</h2>
+          <p class="d-rfq-lead">{copy.rfqLead}</p>
+
+          <div class="d-rfq-path">
+            <span>01</span>
+            <div>
+              <h3>{copy.rfqA}</h3>
+              <p>{copy.rfqAdesc}</p>
+              <a href={mailtoDrawings}>{copy.rfqActA}<span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="d-rfq-path">
+            <span>02</span>
+            <div>
+              <h3>{copy.rfqB}</h3>
+              <p>{copy.rfqBdesc}</p>
+              <a href="#project-brief">{copy.rfqActB}<span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-form" id="project-brief" role="group" aria-labelledby="d-form-title">
+          <div class="d-form-head">
+            <h3 id="d-form-title">{copy.formTitle}</h3>
+            <span>{c ? '预览模式' : 'Preview mode'}</span>
+          </div>
+          <p class="d-form-note">{copy.formNote}</p>
+          <form onsubmit="return false" novalidate>
+            <div class="d-form-row">
+              <label>{copy.labels.name}<input type="text" name="name" autocomplete="off" /></label>
+              <label>{copy.labels.company}<input type="text" name="company" autocomplete="off" /></label>
+            </div>
+            <div class="d-form-row">
+              <label>{copy.labels.email}<input type="email" name="email" autocomplete="off" /></label>
+              <label>{copy.labels.country}<input type="text" name="country" autocomplete="off" /></label>
+            </div>
+            <label>{copy.labels.application}
+              <select name="application">
+                <option>{copy.select}</option>
+                {solutions.map((s) => <option>{t(s.title, lang)}</option>)}
+              </select>
+            </label>
+            <label>{copy.labels.docs}
+              <select name="documents">
+                {copy.docOptions.map((x) => <option>{x}</option>)}
+              </select>
+            </label>
+            <label>{copy.labels.notes}<textarea name="message" rows="4"></textarea></label>
+            <button type="submit" disabled>{copy.submit}</button>
+          </form>
+          <p class="d-form-mail">{copy.formOr} <a href={`mailto:${brand.email}`}>{brand.email}</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer lang={lang} />
+
+  <div class="d-preview-note" role="note">PHASE 23-C · HYBRID DESIGN D · PREVIEW</div>
+
+  <SiteContactD lang={lang} />
+</body>
+</html>

@@ -137,6 +137,9 @@ main {
   text-decoration: none;
 }
 
+.brand-logo-pic { display: flex; align-items: center; }
+.footer-logo-pic { display: block; }
+
 .brand-logo {
   width: 40px;
   height: 40px;

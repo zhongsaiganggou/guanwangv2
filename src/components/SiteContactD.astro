@@ -1,0 +1,280 @@
+---
+/* PHASE 23-C — full-site floating contact rail.
+   Four fixed channels, same production destinations and analytics class names.
+   PHASE 23-C7: remove visitor-based WhatsApp / Email rotation so every visitor
+   reaches the same published channel; add an explicit, non-hover QR entry for
+   WeCom on pointer, touch and keyboard; keep the approved email-copy action. */
+import '../styles/design-d.css';
+const waText = 'Hi ZhongSai, I have a steel structure project and would like to discuss the requirements.';
+const waNumber = '8613113270408';
+const emailAddress = 'iris@zhongsai-steelstructure.com';
+const waTextEncoded = encodeURIComponent(waText);
+const emailSubjectEncoded = encodeURIComponent('Steel Structure Inquiry');
+const whatsappWebUrl = `https://wa.me/${waNumber}?text=${waTextEncoded}`;
+const wecomUrl = 'https://work.weixin.qq.com/ca/cawcdecda029b5c';
+const emailUrl = `mailto:${emailAddress}?subject=${emailSubjectEncoded}`;
+const kfUrl = 'https://work.weixin.qq.com/kfid/kfc0e249308343e2ace';
+const { lang = 'zh' } = Astro.props;
+const t = lang === 'zh'
+  ? { wecom: '企业微信', email: '邮箱', support: '在线客服', wa: 'WhatsApp', scan: '企业微信扫码添加', same: '与右侧按钮同一官方链接', open: '打开企业微信', qr: '显示企业微信二维码', close: '关闭二维码' }
+  : { wecom: 'WeChat', email: 'Email', support: 'Support', wa: 'WhatsApp', scan: 'Scan to add on WeCom', same: 'Same official contact link as the button', open: 'Open WeCom', qr: 'Show WeCom QR code', close: 'Close QR code' };
+---
+<div class="dD site-contact-d">
+<div class="floating-social d-contact" aria-label={lang === 'zh' ? '快速联系渠道' : 'Quick contact channels'}>
+  <a href={whatsappWebUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp d-float-whatsapp" aria-label={lang === 'zh' ? '通过 WhatsApp 联系中赛钢构' : 'Contact ZhongSai on WhatsApp'} title="WhatsApp">
+    <img src="/images/whatsapp-logo.png" alt="" width="48" height="48" aria-hidden="true" class="float-wa-img" />
+    <span class="float-label">{t.wa}</span>
+  </a>
+
+  <div class="d-wecom-wrap">
+    <a href={wecomUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-wecom d-float-wecom" aria-label={lang === 'zh' ? '通过企业微信联系中赛钢构' : 'Contact ZhongSai on WeCom'} title={t.wecom}>
+      <img src="/images/wecom-logo.png" alt="" width="26" height="26" aria-hidden="true" class="d-wecom-img" />
+      <span class="float-label">{t.wecom}</span>
+    </a>
+    <button type="button" class="d-wecom-qr-btn" data-wecom-toggle="desktop" aria-controls="d-wecom-panel-desktop" aria-expanded="false" aria-haspopup="dialog" aria-label={t.qr} title={t.qr}>
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><rect x="3" y="15" width="6" height="6"/><path d="M15 15h2v2h-2zM19 19h2v2h-2zM15 21h2M21 15v2"/></svg>
+    </button>
+    <div class="d-wecom-panel" id="d-wecom-panel-desktop" role="dialog" aria-modal="false" aria-hidden="true" aria-label={t.scan}>
+      <button type="button" class="d-wecom-close" data-wecom-close aria-label={t.close}>×</button>
+      <img src="/images/design/d/wecom-qr-official.png" alt={lang === 'zh' ? '企业微信官方联系二维码' : 'Official WeCom contact QR code'} width="440" height="440" />
+      <strong>{t.scan}</strong>
+      <span>{t.same}</span>
+      <a class="d-wecom-open" href={wecomUrl} target="_blank" rel="noopener noreferrer">{t.open} ↗</a>
+    </div>
+  </div>
+
+  <div class="float-email-wrap d-email-wrap">
+    <button type="button" class="float-email-copy d-email-copy" data-email-copy data-email={emailAddress} data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+    </button>
+    <a href={emailUrl} class="float-btn float-email d-float-email" aria-label={lang === 'zh' ? '通过 Email 联系中赛钢构' : 'Contact ZhongSai by Email'} title={t.email}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-10 6L2 7"/>
+      </svg>
+      <span class="float-label">{t.email}</span>
+    </a>
+  </div>
+
+  <a href={kfUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-kf d-float-kf" aria-label={lang === 'zh' ? '在线客服' : 'Customer service'} title={t.support}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+      <path d="M4 14h3v5H5a1 1 0 0 1-1-1v-4Z"/>
+      <path d="M20 14h-3v5h2a1 1 0 0 0 1-1v-4Z"/>
+      <path d="M4 19a4 4 0 0 0 4 4h2"/>
+    </svg>
+    <span class="float-label">{t.support}</span>
+  </a>
+</div>
+
+<div class="mobile-cta-bar d-mobile-cta" aria-label={lang === 'zh' ? '快速联系' : 'Quick contact'}>
+  <a href={whatsappWebUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn mobile-cta-whatsapp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <button type="button" class="mobile-cta-btn mobile-cta-wechat" data-wecom-toggle="mobile" aria-controls="d-wecom-panel-mobile" aria-expanded="false" aria-haspopup="dialog" aria-label={t.qr}>
+    <img src="/images/wecom-logo.png" alt="" width="16" height="16" aria-hidden="true" />
+    <span>{t.wecom}</span>
+  </button>
+  <a href={emailUrl} class="mobile-cta-btn mobile-cta-email">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m22 7-10 6L2 7"/>
+    </svg>
+    <span>{t.email}</span>
+  </a>
+  <a href={kfUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn mobile-cta-support">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+      <path d="M4 14h3v5H5a1 1 0 0 1-1-1v-4Z"/>
+      <path d="M20 14h-3v5h2a1 1 0 0 0 1-1v-4Z"/>
+      <path d="M4 19a4 4 0 0 0 4 4h2"/>
+    </svg>
+    <span>{t.support}</span>
+  </a>
+  <button type="button" class="mobile-cta-copy" data-email-copy data-email={emailAddress} data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+    <span>{lang === 'zh' ? '复制' : 'COPY'}</span>
+  </button>
+</div>
+
+<div class="d-wecom-mobile-shell" id="d-wecom-mobile-shell" aria-hidden="true">
+  <div class="d-wecom-mobile-panel" id="d-wecom-panel-mobile" role="dialog" aria-modal="true" aria-label={t.scan}>
+    <button type="button" class="d-wecom-close" data-wecom-close aria-label={t.close}>×</button>
+    <img src="/images/design/d/wecom-qr-official.png" alt={lang === 'zh' ? '企业微信官方联系二维码' : 'Official WeCom contact QR code'} width="440" height="440" />
+    <strong>{t.scan}</strong>
+    <span>{t.same}</span>
+    <a class="d-wecom-open" href={wecomUrl} target="_blank" rel="noopener noreferrer">{t.open} ↗</a>
+  </div>
+</div>
+</div>
+
+<script is:inline>
+  (function () {
+    var desktopWrap = document.querySelector('.d-wecom-wrap');
+    var desktopPanel = document.getElementById('d-wecom-panel-desktop');
+    var mobileShell = document.getElementById('d-wecom-mobile-shell');
+    var mobilePanel = document.getElementById('d-wecom-panel-mobile');
+    var mobileToggle = document.querySelector('[data-wecom-toggle="mobile"]');
+
+    function setDesktop(open) {
+      if (!desktopWrap || !desktopPanel) return;
+      desktopWrap.classList.toggle('is-open', open);
+      syncDesktop();
+    }
+
+    function syncDesktop() {
+      if (!desktopWrap || !desktopPanel) return;
+      var open = desktopWrap.classList.contains('is-open') || desktopWrap.classList.contains('is-hover');
+      desktopPanel.setAttribute('aria-hidden', open ? 'false' : 'true');
+      var btn = desktopWrap.querySelector('[data-wecom-toggle="desktop"]');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function setMobile(open) {
+      if (!mobileShell || !mobileToggle) return;
+      mobileShell.classList.toggle('is-open', open);
+      mobileShell.setAttribute('aria-hidden', open ? 'false' : 'true');
+      mobileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open && mobilePanel) {
+        var close = mobilePanel.querySelector('[data-wecom-close]');
+        if (close) close.focus();
+      }
+    }
+
+    function closeAll() {
+      if (desktopWrap) desktopWrap.classList.remove('is-hover');
+      setDesktop(false);
+      setMobile(false);
+    }
+
+    if (desktopWrap) {
+      var qrBtn = desktopWrap.querySelector('[data-wecom-toggle="desktop"]');
+      if (qrBtn) qrBtn.addEventListener('click', function (event) {
+        event.preventDefault();
+        desktopWrap.classList.add('is-open');
+        syncDesktop();
+      });
+      desktopWrap.addEventListener('mouseenter', function () {
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+          desktopWrap.classList.add('is-hover');
+          syncDesktop();
+        }
+      });
+      desktopWrap.addEventListener('mouseleave', function () {
+        desktopWrap.classList.remove('is-hover');
+        syncDesktop();
+      });
+      desktopWrap.addEventListener('focusin', function () {
+        desktopWrap.classList.add('is-hover');
+        syncDesktop();
+      });
+      desktopWrap.addEventListener('focusout', function (event) {
+        if (!desktopWrap.contains(event.relatedTarget)) {
+          desktopWrap.classList.remove('is-hover');
+          syncDesktop();
+        }
+      });
+    }
+
+    if (mobileToggle) mobileToggle.addEventListener('click', function (event) {
+      event.preventDefault();
+      setMobile(!mobileShell.classList.contains('is-open'));
+    });
+
+    document.querySelectorAll('[data-wecom-close]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        closeAll();
+        if (mobileToggle) mobileToggle.focus();
+      });
+    });
+
+    if (mobileShell) mobileShell.addEventListener('click', function (event) {
+      if (event.target === mobileShell) closeAll();
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeAll();
+    });
+
+    var mobileBar = document.querySelector('.d-mobile-cta');
+    // C8: keep the quick-contact bar available from the first screen, not only
+    // after scrolling. Hide it while an editable form control is focused so the
+    // phone keyboard can be operated without the fixed bar covering inputs.
+    document.addEventListener('focusin', function (event) {
+      if (mobileBar && event.target && event.target.closest('input, select, textarea')) {
+        mobileBar.classList.add('is-keyboard');
+      }
+    });
+    document.addEventListener('focusout', function (event) {
+      if (!mobileBar) return;
+      var next = event.relatedTarget;
+      if (!next || !next.closest('input, select, textarea')) mobileBar.classList.remove('is-keyboard');
+    });
+
+    // C7: bind copy-email directly in this component. The previous shared
+    // module import did not bind on the deployed page, leaving the buttons inert.
+    var toast = null;
+    function showCopyToast(message) {
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'zs-email-toast';
+        toast.className = 'email-copy-toast';
+        toast.setAttribute('role', 'status');
+        toast.setAttribute('aria-live', 'polite');
+        (document.querySelector('.site-contact-d') || document.body).appendChild(toast);
+      }
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toast._hideTimer);
+      toast._hideTimer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+    }
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function bindCopy(btn) {
+      if (btn._zsEmailBound) return;
+      btn._zsEmailBound = true;
+      btn.addEventListener('click', async function (event) {
+        event.preventDefault();
+        var email = (btn.getAttribute('data-email') || '').trim();
+        if (!email) return;
+        var ok = false;
+        if (navigator.clipboard && window.isSecureContext) {
+          try { await navigator.clipboard.writeText(email); ok = true; }
+          catch (err) { ok = legacyCopy(email); }
+        } else {
+          ok = legacyCopy(email);
+        }
+        if (!ok) {
+          showCopyToast(document.documentElement.lang.toLowerCase().startsWith('zh')
+            ? '复制失败，请手动选择地址'
+            : 'Copy failed — please select the address manually');
+          return;
+        }
+        showCopyToast(document.documentElement.lang.toLowerCase().startsWith('zh')
+          ? '邮箱已复制 ✓'
+          : 'Email copied ✓');
+        if (typeof window.trackEvent === 'function') {
+          window.trackEvent('contact_email_copy', {
+            destination: email,
+            cta_text: (btn.getAttribute('data-cta-label') || btn.textContent || 'Copy email').trim().replace(/\s+/g, ' ').slice(0, 80),
+          });
+        }
+      });
+    }
+    document.querySelectorAll('[data-email-copy]').forEach(bindCopy);
+  })();
+</script>

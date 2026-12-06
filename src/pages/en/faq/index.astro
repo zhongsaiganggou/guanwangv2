@@ -5,18 +5,99 @@ const title = 'FAQ | ZhongSai Steel Structure';
 const description = 'Frequently asked questions about steel structure design, fabrication, export delivery and installation technical support.';
 const lang = 'en';
 const canonical = 'https://zhongsai-steelstructure.com/en/resources/';
+
+const topics = [
+  {
+    num: '01',
+    title: 'Design & Engineering',
+    desc: 'How drawings are reviewed, coordinated and developed into fabrication-ready shop documentation.',
+    href: '/en/engineering-design/',
+    link: 'Engineering & detailing'
+  },
+  {
+    num: '02',
+    title: 'Manufacturing & Quality',
+    desc: 'Cutting, fit-up, welding, dimensional checks, surface treatment and inspection records.',
+    href: '/en/manufacturing-quality/',
+    link: 'Manufacturing & quality'
+  },
+  {
+    num: '03',
+    title: 'Packing & Export Delivery',
+    desc: 'Component marking, packing plans, container loading, export documents and shipping coordination.',
+    href: '/en/export-delivery/',
+    link: 'Export delivery'
+  },
+  {
+    num: '04',
+    title: 'Installation Guidance',
+    desc: 'Erection drawings, member identification, sequence guidance and technical support for local teams.',
+    href: '/en/installation-guidance/',
+    link: 'Installation guidance'
+  },
+  {
+    num: '05',
+    title: 'Steel Components',
+    desc: 'Beams, columns, trusses, purlins and cladding systems supplied to project drawings.',
+    href: '/en/components/',
+    link: 'Component catalogue'
+  },
+  {
+    num: '06',
+    title: 'Quote & Project Intake',
+    desc: 'What to prepare before requesting a quote, and how the first engineering review is handled.',
+    href: '/en/steel-structure-quote/',
+    link: 'Request a quote'
+  }
+];
 ---
 
 <BaseLayout title={title} description={description} lang={lang} canonical={canonical}>
-  <section style="padding: 80px 0; text-align: center; background: #f8f9fa;">
+  <section class="detail-hero">
+    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg')"></div>
+    <div class="detail-hero-overlay"></div>
+    <div class="detail-hero-content">
+      <div class="hub-breadcrumb">
+        <a href="/en/">Home</a><span>/</span><span>FAQ</span>
+      </div>
+      <p class="eyebrow">RESOURCES · FAQ</p>
+      <h1>Frequently Asked Questions</h1>
+      <p class="lead">Answers to the questions buyers ask most often about steel structure design, fabrication, export delivery, installation support and project quoting. Each topic links to the detailed technical page.</p>
+    </div>
+  </section>
+
+  <section class="detail-section">
     <div class="container">
-      <h1 style="font-size: 1.8rem; color: #0a3d62; margin-bottom: 16px;">Frequently Asked Questions</h1>
-      <p style="font-size: 1.05rem; color: #555; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">
-        For frequently asked questions about steel structure design, fabrication, export delivery and installation technical support, please visit our technical resource center.
-      </p>
-      <a href="/en/resources/" class="btn btn-primary" style="display: inline-block; padding: 14px 32px; font-size: 1rem;">
-        Visit Technical Resource Center →
-      </a>
+      <div class="section-heading">
+        <div class="section-index">01 · BROWSE BY TOPIC</div>
+        <h2>Where Buyers Usually Start</h2>
+        <p>Select the stage of your project to open the relevant technical guide, scope boundary and project evidence.</p>
+      </div>
+
+      <div class="d-faq-grid">
+        {topics.map(topic => (
+          <a class="d-faq-card" href={topic.href}>
+            <span class="d-faq-num">{topic.num}</span>
+            <h3>{topic.title}</h3>
+            <p>{topic.desc}</p>
+            <span class="d-faq-link">{topic.link} →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-index">02 · DIRECT ANSWER</div>
+        <h2>Still Need a Specific Answer?</h2>
+        <p>Send your project country, building type, dimensions and any available drawings. The engineering team will review the requirement and reply with the relevant technical clarification.</p>
+      </div>
+      <div class="detail-hero-actions" style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/en/contact/" class="btn btn-primary">Contact the Engineering Team</a>
+        <a href="/en/resources/" class="btn btn-outline">Browse Technical Resources</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

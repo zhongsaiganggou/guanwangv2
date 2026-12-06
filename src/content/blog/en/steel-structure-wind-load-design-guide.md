@@ -171,6 +171,6 @@ A: Taller buildings generally face higher basic wind speeds and more significant
 
 ## Next Step
 
-If you have an overseas steel structure project, share your project information. ZhongSai's engineering team can review wind loads against your project's local code requirements through the [engineering design service](/en/engineering-design/).
+If you have an overseas steel structure project, share your project information. ZhongSai's engineering team can review wind loads against your project's local code requirements through the [engineering design service](/en/engineering-design/). For the fabrication scope, see [steel workshop building solutions](/en/steel-workshop/).
 
-**CTA**: [Send your project drawings or basic project information](/en/contact/#quote-form) (country, application, dimensions) for engineering review.
+**Next step**: [Send your project drawings or basic project information](/en/contact/#quote-form) (country, application, dimensions) for engineering review.

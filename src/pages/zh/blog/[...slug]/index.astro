@@ -9,14 +9,22 @@ export async function getStaticPaths() {
   });
   return posts.map((post) => {
     const slug = post.id.replace(/^zh\//, '').replace(/\.md$/, '');
+    const sameCategory = posts.filter((p) => p.id !== post.id && p.data.category === post.data.category);
+    const fallback = posts.filter((p) => p.id !== post.id);
+    const related = (sameCategory.length ? sameCategory : fallback).slice(0, 3).map((p) => ({
+      slug: p.id.replace(/^zh\//, '').replace(/\.md$/, ''),
+      title: p.data.title,
+      category: p.data.category || '文章',
+      excerpt: p.data.excerpt || '',
+    }));
     return {
       params: { slug: slug },
-      props: { post },
+      props: { post, related },
     };
   });
 }
 
-const { post } = Astro.props;
+const { post, related } = Astro.props;
 const { Content } = await post.render();
 
 // PHASE 18 / S1：响应式封面 + 预留空间（CLS）。
@@ -100,9 +108,20 @@ const articleJsonLd = {
   canonical={canonical}
   lang="zh"
 >
-  <main class="article-page">
+  <div class="article-page" role="main">
     <div class="container">
-      <article class="article-content-wrapper">
+      <div class="article-layout">
+        <aside class="article-toc" aria-label="本页目录">
+          <p class="article-toc-title">本页目录</p>
+          <ol class="article-toc-list" data-article-toc></ol>
+        </aside>
+
+        <details class="article-toc-mobile">
+          <summary>本页目录</summary>
+          <ol class="article-toc-list" data-article-toc></ol>
+        </details>
+
+        <article class="article-content-wrapper">
         <header class="article-header">
           <div class="article-breadcrumb">
             <a href="/zh/">首页</a> / <a href="/zh/resources/">技术资源</a> / <span>{post.data.category}</span>
@@ -156,9 +175,26 @@ const articleJsonLd = {
             <a href="/zh/contact/#quote-form" class="btn btn-primary">提交项目需求</a>
           </div>
         </footer>
-      </article>
+
+        {related.length > 0 && (
+          <section class="article-related" aria-label="相关阅读">
+            <p class="article-related-eyebrow">相关阅读</p>
+            <div class="article-related-grid">
+              {related.map((item) => (
+                <a class="article-related-card" href={`/zh/blog/${item.slug}/`}>
+                  <span class="article-related-cat">{item.category}</span>
+                  <h3>{item.title}</h3>
+                  {item.excerpt && <p>{item.excerpt}</p>}
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+        </article>
+      </div>
     </div>
-  </main>
+  </div>
+  <script is:inline src="/scripts/article-toc.js" defer></script>
 </BaseLayout>
 
 <style>

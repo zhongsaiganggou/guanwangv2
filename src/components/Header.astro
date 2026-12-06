@@ -17,7 +17,11 @@ const { lang, currentPath, singleLanguage = false } = Astro.props;
   <div class="container">
     <div class="header-inner">
       <a href={`/${lang}/`} class="brand" aria-label="ZhongSai Steel Structure">
-        <img src="/images/logo-official-transparent-cropped.png" alt="ZhongSai Steel Structure Logo" class="brand-logo-img" width="359" height="38">
+        <picture class="brand-logo-pic">
+          <source type="image/avif" srcset="/images/optimized/design-d/logo-horizontal-white-360.avif 360w, /images/optimized/design-d/logo-horizontal-white-720.avif 720w" sizes="(max-width: 768px) 260px, 359px" />
+          <source type="image/webp" srcset="/images/optimized/design-d/logo-horizontal-white-360.webp 360w, /images/optimized/design-d/logo-horizontal-white-720.webp 720w" sizes="(max-width: 768px) 260px, 359px" />
+          <img src="/images/logo-horizontal-white-clean.png" alt="ZhongSai Steel Structure Logo" class="brand-logo-img" width="359" height="38" decoding="async" />
+        </picture>
       </a>
 
       <DesktopNav lang={lang} currentPath={currentPath} />
@@ -25,7 +29,7 @@ const { lang, currentPath, singleLanguage = false } = Astro.props;
       <div class="header-actions">
         <LanguageSwitch lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
         <a href={`/${lang}/contact/#quote-form`} class="btn btn-primary btn-small">
-          {lang === 'zh' ? '提交项目需求' : 'Send Project Requirements'}
+          {lang === 'zh' ? '获取报价' : 'Get a quote'}
         </a>
         <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label={lang === 'zh' ? '打开菜单' : 'Open menu'} aria-expanded="false" aria-controls="mobile-nav">
           <span></span>

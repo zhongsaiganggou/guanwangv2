@@ -1,7 +1,7 @@
 {
   "_comment": "ZhongSai Steel Structure - Company Facts Database (First-party Data Source)",
   "_note": "All data must be verified before publishing. Empty fields mean data not yet confirmed.",
-  "_last_updated": "2026-09-10",
+  "_last_updated": "2026-12-06",
   "_data_source": "User-provided company materials and official documents",
 
   "company": {
@@ -54,13 +54,19 @@
   },
 
   "certifications": {
-    "_note": "Only include certifications that can be verified with actual certificates",
+    "_note": "Only include certifications that can be verified with actual certificates. Holder names and scope are recorded from the certificate documents; ZhongSai coordinates with the certificate-holding manufacturing partners.",
     "iso_9001": true,
-    "iso_9001_note": "ISO 9001 Quality Management (confirmed in trust bar)",
-    "ce": false,
-    "ce_note": "To be verified",
-    "cidb": false,
-    "cidb_note": "To be verified",
+    "iso_9001_note": "ISO 9001:2015, holder Huizhou Huijing Steel Structure Co., Ltd., cert NOA2502483, valid 2025-04-09 to 2028-04-08",
+    "iso_14001": true,
+    "iso_14001_note": "ISO 14001:2015, holder Huizhou Huijing Steel Structure Co., Ltd., cert NOA2502482, valid 2025-04-09 to 2028-04-08",
+    "iso_45001": true,
+    "iso_45001_note": "ISO 45001:2018, holder Huizhou Huijing Steel Structure Co., Ltd., cert NOA2502481, valid 2025-04-09 to 2028-04-08",
+    "iso_3834_2": true,
+    "iso_3834_2_note": "EN ISO 3834-2:2021, manufacturer Huizhou Donghong Steel Structure Co., Ltd., cert 26/1354-3834, issued 2026-08-25, valid until 2029-08-24",
+    "ce": true,
+    "ce_note": "EN 1090-1:2009+A1:2011 factory production control, holder Huizhou Donghong Steel Structure Co., Ltd., cert 1381-CPR-1204, execution classes EXC1-EXC3, issued 2026-08-26",
+    "cidb": true,
+    "cidb_note": "CIDB IBS registration IBS231/039, holder CFS Trading & Construction Sdn. Bhd., category Distributor, registered factory Huizhou Huijing Steel Structure Co., Ltd., certified 2026-01-23, valid until 2027-01-23",
     "other": []
   },
 
