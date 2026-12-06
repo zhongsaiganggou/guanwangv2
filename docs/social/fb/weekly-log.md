@@ -23,3 +23,4 @@
 | 2026-12-03 | 存量优化 | 钢结构隔墙：4 个 GEO 问答、4 条内链、报批责任行、Direct Answer 重写与禁用词修正 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-partition-walls/ |
 | 2026-12-04 | 存量优化 | 钢结构风荷载：输入决策表、责任边界表、采购清单、4 个 GEO 问答、5 条内链与 Direct Answer 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-wind-load-design-guide/ |
 | 2026-12-05 | 存量优化 | 钢结构加工公差与制造精度：4 个 GEO 问答、5 条内链、检验记录与责任边界补充 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-fabrication-tolerances-guide/ |
+| 2026-12-06 | 存量优化 | 钢结构防腐涂层与防锈完整指南：补责任边界表、5 条采购 FAQ、4 个 GEO 问答、5 条内链、translationKey 配对修复与无依据参数修正 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-corrosion-protection-coating-guide/ |
