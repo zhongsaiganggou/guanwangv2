@@ -4,11 +4,14 @@
    PHASE 23-C7: remove visitor-based WhatsApp / Email rotation so every visitor
    reaches the same published channel; keep the approved email-copy action.
    PHASE 23-C8: WeCom uses the customer-acquisition assistant link. The QR
-   panel is temporarily removed until a verified QR is approved for publication. */
+   panel is temporarily removed until a verified QR is approved for publication.
+   PHASE 23-C8.2: restore two published mailboxes. Every email jump or copy uses
+   the next address, sharing one persisted click counter across both controls. */
 import '../styles/design-d.css';
 const waText = 'Hi ZhongSai, I have a steel structure project and would like to discuss the requirements.';
 const waNumber = '8613113270408';
-const emailAddress = 'iris@zhongsai-steelstructure.com';
+const emailAddresses = ['iris@zhongsai-steelstructure.com', 'tangshuyu@zhongsai-steelstructure.com'];
+const emailAddress = emailAddresses[0];
 const waTextEncoded = encodeURIComponent(waText);
 const emailSubjectEncoded = encodeURIComponent('Steel Structure Inquiry');
 const whatsappWebUrl = `https://wa.me/${waNumber}?text=${waTextEncoded}`;
@@ -88,8 +91,54 @@ const t = lang === 'zh'
 </div>
 </div>
 
-<script is:inline>
+<script is:inline define:vars={{ emailAddresses, emailSubjectEncoded }}>
   (function () {
+    var EMAIL_KEY = 'zs_email_rotate';
+    var emailCount = null;
+
+    function getEmailCount() {
+      if (emailCount !== null) return emailCount;
+      try { emailCount = parseInt(localStorage.getItem(EMAIL_KEY) || '0', 10) || 0; }
+      catch (err) { emailCount = 0; }
+      return emailCount;
+    }
+
+    function setEmailCount(n) {
+      emailCount = n;
+      try { localStorage.setItem(EMAIL_KEY, String(n)); } catch (err) {}
+    }
+
+    function currentEmail() {
+      return emailAddresses[getEmailCount() % emailAddresses.length];
+    }
+
+    function mailHref(address) {
+      return 'mailto:' + address + '?subject=' + emailSubjectEncoded;
+    }
+
+    function syncEmailTargets() {
+      var address = currentEmail();
+      document.querySelectorAll('.float-email, .mobile-cta-email').forEach(function (link) {
+        link.setAttribute('href', mailHref(address));
+      });
+      document.querySelectorAll('[data-email-copy]').forEach(function (btn) {
+        btn.setAttribute('data-email', address);
+      });
+    }
+
+    function bindEmailLink(link) {
+      if (link._zsEmailBound) return;
+      link._zsEmailBound = true;
+      link.addEventListener('click', function () {
+        var address = currentEmail();
+        link.setAttribute('href', mailHref(address));
+        setEmailCount(getEmailCount() + 1);
+      });
+    }
+
+    syncEmailTargets();
+    document.querySelectorAll('.float-email, .mobile-cta-email').forEach(bindEmailLink);
+
     var mobileBar = document.querySelector('.d-mobile-cta');
     // C8: keep the quick-contact bar available from the first screen, not only
     // after scrolling. Hide it while an editable form control is focused so the
@@ -142,8 +191,11 @@ const t = lang === 'zh'
       btn._zsEmailBound = true;
       btn.addEventListener('click', async function (event) {
         event.preventDefault();
-        var email = (btn.getAttribute('data-email') || '').trim();
+        var email = currentEmail();
         if (!email) return;
+        var nextCount = getEmailCount() + 1;
+        setEmailCount(nextCount);
+        syncEmailTargets();
         var ok = false;
         if (navigator.clipboard && window.isSecureContext) {
           try { await navigator.clipboard.writeText(email); ok = true; }
