@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-06 | 2026-12-06 | 周日存量优化 `steel-structure-corrosion-protection-coating-guide`（补责任边界表、5 条采购 FAQ、4 个 GEO 块、5 条博客内链 + 制造质量能力页链接、translationKey 配对修复；删除无依据成本占比/节省倍数/固定寿命表述；既有 12 表保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://52c4a714.zhongsai-website-v2.pages.dev` | 2026-12-06 | 上轮 `c7367a4e`；起手 HEAD `9955739`（含他人 12-05 外链登记提交 `6b28db4`） |
-| 最近 commit | `2772744`（content: improve corrosion-coating EN/ZH + weekly FB roundup）+ baseline 回填 | 2026-12-06 | 存量轮：corrosion 两篇 md + weekly-log + weekly-20261206.md，无新增图片/路由 |
+| 最近 commit | `2772744`（content: improve corrosion-coating EN/ZH + weekly FB roundup）+ `f720d56`（baseline） | 2026-12-06 | 存量轮：corrosion 两篇 md + weekly-log + weekly-20261206.md，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
