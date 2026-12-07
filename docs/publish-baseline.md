@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 379 | 2026-12-06 | 存量优化轮 `steel-structure-corrosion-protection-coating-guide`，页数与 loc 与基线持平（不新增 URL，generate-routes 378） |
-| sitemap `<loc>` | 372 | 2026-12-06 | 存量优化轮持平，dangling 0 |
-| paired en/zh | 327 | 2026-12-06 | 防腐涂层页补 translationKey 后 EN/ZH 配对修复，paired 325→327（+2，非新增 URL）；dangling 0 |
+| build 页数 | 380 | 2026-12-07 | 存量优化轮 `portal-frame-vs-truss-steel-building`；loc 与基线持平（不新增 URL）。页数 379→380、routes 378→379 来自上游 PHASE 23-C8 提交 `6982867` 新增的 `/design/d/zh/` 页面，非本轮产出 |
+| sitemap `<loc>` | 372 | 2026-12-07 | 存量优化轮持平，dangling 0 |
+| paired en/zh | 329 | 2026-12-07 | 门式刚架 vs 桁架页补 translationKey 后 EN/ZH 配对修复，paired 327→329（+2，非新增 URL）；dangling 0 |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-06 | 2026-12-06 | 周日存量优化 `steel-structure-corrosion-protection-coating-guide`（补责任边界表、5 条采购 FAQ、4 个 GEO 块、5 条博客内链 + 制造质量能力页链接、translationKey 配对修复；删除无依据成本占比/节省倍数/固定寿命表述；既有 12 表保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://52c4a714.zhongsai-website-v2.pages.dev` | 2026-12-06 | 上轮 `c7367a4e`；起手 HEAD `9955739`（含他人 12-05 外链登记提交 `6b28db4`） |
-| 最近 commit | `2772744`（content: improve corrosion-coating EN/ZH + weekly FB roundup）+ `f720d56`（baseline） | 2026-12-06 | 存量轮：corrosion 两篇 md + weekly-log + weekly-20261206.md，无新增图片/路由 |
+| 最近活动 | 2026-12-07 | 2026-12-07 | 存量优化 `portal-frame-vs-truss-steel-building`（补责任边界表、6 条 FAQ、5 个 GEO 块、4 条博客内链 + 工程设计能力页、translationKey 配对修复；软化固定跨度/吨位/成本表述，禁用词 best/cheap 清除；既有 2 图保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://fca864c4.zhongsai-website-v2.pages.dev` | 2026-12-07 | 上轮 `52c4a714`；起手 HEAD `9e369c8`（含上游 PHASE 23-C8 三个提交） |
+| 最近 commit | `9f1775c`（content: improve portal-frame-vs-truss EN/ZH）+ baseline 回填 | 2026-12-07 | 存量轮：portal-frame 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -23,7 +23,7 @@
 
 | slug | 发布日期 | 观察天数 | 判定 |
 |---|---|---|---|
-| （暂无确认未索引的案例） | — | — | 2026-12-06 周日回检：GSC 导出窗口仍止于 2026-11-02（已 34 天未更新，VM 直连 Google 不通）；11-15～12-06 发布/优化的文章均在窗口之后，导出中无展现不能判定未索引；满 14 天的 11-15～11-27 篇目待新导出复核，不写入名单 |
+| （暂无确认未索引的案例） | — | — | 2026-12-07：GSC 导出窗口仍止于 2026-11-02（已 35 天未更新，VM 直连 Google 不通）；11-15～12-07 发布/优化的文章均在窗口之后，导出中无展现不能判定未索引；满 14 天的 11-15～11-27 篇目待新导出复核，不写入名单 |
 
 ## 已知风险与待决
 
@@ -40,3 +40,4 @@
 - 2026-12-04：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 门槛，继续转存量优化。目标 `steel-structure-wind-load-design-guide`：GSC EN 126 曝光 pos 8.6（6 点击）+ ZH 62 曝光 pos 9.1，合计 188 曝光；原页 EN 769 词、0 GEO、0 内链、无输入表。本轮补 Direct Answer、输入决策表、责任边界表、采购清单、4 GEO 块、5 条内链、第 5 条 FAQ，并补 translationKey 修复 EN/ZH 配对（paired 323→325，非新增 URL）；删除原 ZH FAQ 中无依据的“高度不超过 15 米”固定值。build 379 / loc 372 持平，paired 325。GSC 导出仍止于 2026-11-02，已 32 天未更新。
 - 2026-12-05：存量优化轮，未新增 URL；缺口池新文候选（substation/sugar mill/jetty/shipyard/flour-rice mill/sports hall/hospital/brewery/boiler house 等）仍无 GSC 信号、评分 24–27 低于 32 新建门槛，继续转存量优化。目标 `steel-structure-fabrication-tolerances-guide`：GSC EN 76 曝光 pos 7.5（3 点击）+ ZH 10 曝光 pos 7.2，合计 86 曝光；原页 3 表 8 FAQ 已齐，但 0 GEO 块、0 博客内链。本轮补 4 个 GEO 块、5 条博客内链（加工流程、加工图文件、锚栓安装、NDT、材质证明）+ 制造质量能力页链接；未新增图片、未改路由/元数据结构。build 379 / loc 372 / paired 325 持平。GSC 导出仍止于 2026-11-02，已 33 天未更新。
 - 2026-12-06：周日存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 新建门槛。目标 `steel-structure-corrosion-protection-coating-guide`：GSC EN 72 曝光 pos 17.0 + ZH 36 曝光 pos 10.7，合计 108 曝光；原页内容厚重（12 表），但缺 translationKey 导致 EN/ZH 未配对、0 博客内链、无独立 FAQ 与责任边界块，且存在无依据成本占比（8–15%）、节省倍数（2–5×、50–100%）与固定寿命（50–100 年/5–10 年）表述。本轮补责任边界表、5 条采购 FAQ、4 个 GEO 块、5 条博客内链 + 能力页链接，补 translationKey 修复配对（paired 325→327），删除/软化上述无依据参数；既有 12 表保留，未新增图片。build 379 / loc 372 持平。GSC 导出仍止于 2026-11-02，已 34 天未更新；§7A 回检无法判定索引状态。
+- 2026-12-07：存量优化轮，未新增 URL；缺口池新文候选（substation/sugar mill/jetty/shipyard/rice-flour mill/sports hall/hospital/brewery/boiler house 等）仍无 GSC 信号、评分 21–24 低于 32 新建门槛。目标 `portal-frame-vs-truss-steel-building`：GSC 合计 57 曝光 pos 6.5，直查对比类 query「difference between portal frame and truss」；原页 668 EN 词/1022 字，缺 translationKey、0 FAQ、0 GEO、0 内链，且含固定跨度（30 m / 12–35 m）、固定吊车吨位（~10 t）与禁用词 best/cheap。本轮补责任边界表、6 条 FAQ、5 个 GEO 块、4 条博客内链 + 工程设计能力页，补 translationKey 修复配对（paired 327→329），固定参数改为定性 depends-on 表述；既有 2 图保留，未新增图片。build 380（上游 `/design/d/zh/` +1）、loc 372 持平。GSC 导出仍止于 2026-11-02，已 35 天未更新。
