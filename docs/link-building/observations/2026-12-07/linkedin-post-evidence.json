@@ -6,11 +6,13 @@
   "topic_slug": "mining-equipment-steel-structure-guide",
   "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535562006855176192/",
   "share_urn": "urn:li:share:7535562006855176192",
-  "publish_result": "成功发布动态（全局公开）；同日编辑更正 WhatsApp 并保存成功",
+  "publish_result": "成功发布动态（全局公开）；同日两次编辑（WhatsApp 与双语标签）并保存成功",
   "visibility": "public",
   "last_edited": "2026-12-07",
-  "character_count": 2304,
+  "character_count": 2349,
   "character_count_method": "LinkedIn post page innerText",
+  "hashtag_count": 16,
+  "hashtags_bilingual": true,
   "external_link_count": 2,
   "landing_page": {
     "url": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
@@ -40,10 +42,10 @@
   ],
   "post_edit": {
     "edited_at": "2026-12-07",
-    "reason": "unify social WhatsApp number to user preference wa.me/8613192007378",
+    "reason": "unify social WhatsApp number to user preference wa.me/8613192007378; add bilingual Chinese hashtags",
     "old_short_link": "https://lnkd.in/ghE-TRG5",
     "new_short_link": "https://lnkd.in/gDvKAeQ2",
-    "result": "更改已保存"
+    "result": "更改已保存（WhatsApp 与标签两次编辑）"
   },
   "link_preview": {
     "title": "Steel Structure for Mining Equipment: Loads | ZhongSai",
@@ -51,7 +53,7 @@
     "destination": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/"
   },
   "observation": {
-    "same_day": "post 200 and visible in feed; no pending review or restricted visibility notice; preview card loaded; official short link resolves to the production article; WhatsApp edited to unified B number and saved successfully; new short link opens LinkedIn external-warning page pointing to https://wa.me/8613192007378",
+    "same_day": "post 200 and visible in feed; no pending review or restricted visibility notice; preview card loaded; official short link resolves to the production article; WhatsApp edited to unified B number and saved successfully; 16 bilingual hashtags present; new short link opens LinkedIn external-warning page pointing to https://wa.me/8613192007378",
     "24h": "pending: re-read post survival and link reachability",
     "7_14d": "pending: index discovery and GA4 referral review; do not infer indexation from HTTP 200"
   },
@@ -59,6 +61,7 @@
     "forbidden_terms_found": false,
     "unverified_capacity_or_worker_numbers_found": false,
     "social_whatsapp_unified": true,
+    "hashtags_bilingual": true,
     "links": 2
   }
 }

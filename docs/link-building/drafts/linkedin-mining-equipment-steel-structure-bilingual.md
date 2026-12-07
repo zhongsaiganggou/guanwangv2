@@ -4,7 +4,7 @@
 - EN 落地页：https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/
 - 平台格式：LinkedIn 普通帖正文 URL 自动成短链，无法给词加超链接；中英双语分段；整帖仅保留 1 个官网链接 + 1 个 WhatsApp 链接
 - 口径：`manufacturing bases`，不使用 `own factory`；不使用未核实产能/人数数字
-- 状态：已发布并同日更正（2026-12-07，WhatsApp 统一为 B 号）
+- 状态：已发布并同日两次编辑（2026-12-07；WhatsApp 统一为 B 号、标签补齐中英双语）
 
 ---
 
@@ -52,7 +52,7 @@ https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-gui
 项目沟通 / Project discussion:
 https://wa.me/8613192007378
 
-#steelstructure #miningequipment #steelfabrication #prefabricatedsteel #bulkhandling #conveyorgallery #engineering #export
+#steelstructure #miningequipment #steelfabrication #prefabricatedsteel #bulkhandling #conveyorgallery #engineering #export #钢结构 #采矿设备 #钢结构加工 #装配式钢结构 #散料输送 #输送廊 #工程 #出口
 
 ---
 
@@ -66,6 +66,7 @@ https://wa.me/8613192007378
 - WhatsApp 短链：https://lnkd.in/gDvKAeQ2 → https://wa.me/8613192007378
 - 链接形态：LinkedIn 把裸 URL 转为 `lnkd.in` 短链，再经 `/safety/go/?url=` 包装；渲染 `<a>` 无 `rel`，打开时出现 LinkedIn 外部链接提示页
 - 预览卡片：`Steel Structure for Mining Equipment: Loads | ZhongSai` / `zhongsai-steelstructure.com`
-- 正文长度：2304 字符（LinkedIn 页面 innerText 回读）；外链 2 条（官网 + WhatsApp）
-- 发布后同日更正：WhatsApp 已按社媒统一口径改为 B 号 `wa.me/8613192007378`，旧短链 `lnkd.in/ghE-TRG5` 已被新短链 `lnkd.in/gDvKAeQ2` 取代；保存后页面提示“更改已保存”。
+- 正文长度：2349 字符（LinkedIn 页面 innerText 回读）；外链 2 条（官网 + WhatsApp）
+- 话题标签：16 个，中英双语各 8 个
+- 发布后同日两次编辑：WhatsApp 按社媒统一口径改为 B 号 `wa.me/8613192007378`，旧短链 `lnkd.in/ghE-TRG5` 已被新短链 `lnkd.in/gDvKAeQ2` 取代；话题标签补齐为中英双语；两次保存后页面均提示“更改已保存”。
 - 观测：发布当天帖子 200；短链目标页为 Production 文章；24h 回读存活、收录与 GA4 引荐
