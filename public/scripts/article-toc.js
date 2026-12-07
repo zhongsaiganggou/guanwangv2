@@ -1,4 +1,11 @@
+/* ==========================================================================
+   PHASE 23-C9 — article table of contents
+   Builds the TOC from rendered HTML and adds a scroll-active state.
+   Reading progress is handled by /scripts/motion-c9.js.
+   ========================================================================== */
 (function () {
+  'use strict';
+
   function slugify(text) {
     return (text || '')
       .toLowerCase()
@@ -11,6 +18,8 @@
   function init() {
     var bodies = document.querySelectorAll('.article-body');
     if (!bodies.length) return;
+
+    var allItems = [];
 
     bodies.forEach(function (body) {
       var headings = Array.prototype.slice.call(body.querySelectorAll('h2, h3'));
@@ -34,6 +43,8 @@
         };
       });
 
+      allItems = items;
+
       var lists = document.querySelectorAll('[data-article-toc]');
       lists.forEach(function (list) {
         if (list.getAttribute('data-filled') === 'true') return;
@@ -50,10 +61,58 @@
         list.setAttribute('data-filled', 'true');
       });
     });
+
+    if (!allItems.length) return;
+    setupScrollSpy(allItems);
+  }
+
+  function setupScrollSpy(items) {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.article-toc-list a'));
+    if (!links.length) return;
+
+    var headings = items.map(function (item) {
+      return document.getElementById(item.id);
+    }).filter(Boolean);
+    if (!headings.length) return;
+
+    var activeId = '';
+    var ticking = false;
+
+    function setActive(id) {
+      if (id === activeId) return;
+      activeId = id;
+      links.forEach(function (link) {
+        var match = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('is-active', match);
+        if (match) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    function update() {
+      ticking = false;
+      var line = window.innerHeight * 0.34;
+      var current = headings[0] ? headings[0].id : '';
+      headings.forEach(function (heading) {
+        if (heading.getBoundingClientRect().top <= line) current = heading.id;
+      });
+      setActive(current);
+    }
+
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }

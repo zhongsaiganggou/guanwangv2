@@ -13,6 +13,18 @@ const heroStrip = ['图纸审核', '材料准备', '制造与焊接', '质量控
 
 const flowSteps = ['批准图纸', '材料准备', '制造加工', '检验', '表面处理', '包装与交付准备'];
 
+// C9：8 个已核实阶段，对应页面现有内容区块。
+const timelineSteps = [
+  { name: '图纸审核', target: 'mfg-overview' },
+  { name: '材料准备', target: 'mfg-stage-1' },
+  { name: '切割与钻孔', target: 'mfg-stage-2' },
+  { name: '组立与焊接', target: 'mfg-stage-3' },
+  { name: '尺寸检验', target: 'mfg-stage-4' },
+  { name: '表面处理', target: 'mfg-stage-5' },
+  { name: '编号与包装', target: 'mfg-stage-6' },
+  { name: '出口交付准备', target: 'mfg-export' }
+];
+
 const mfgSteps = [
   {
     num: '01',
@@ -101,9 +113,6 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'ISO 9001', desc: '质量管理体系认证', holder: '惠州市汇景钢结构有限公司', valid: '2025-04-09 至 2028-04-08' },
-  { name: 'ISO 14001', desc: '环境管理体系认证', holder: '惠州市汇景钢结构有限公司', valid: '2025-04-09 至 2028-04-08' },
-  { name: 'ISO 45001', desc: '职业健康安全管理体系', holder: '惠州市汇景钢结构有限公司', valid: '2025-04-09 至 2028-04-08' },
   { name: 'ISO 3834-2', desc: '熔焊质量综合要求', holder: '惠州市东弘钢构有限公司', valid: '2026-08-25 至 2029-08-24' },
   { name: 'EN 1090 EXC1–EXC3', desc: '钢结构构件 CE/CPR 工厂生产控制', holder: '惠州市东弘钢构有限公司', valid: '2026-08-26 签发' },
   { name: 'CIDB IBS', desc: '马来西亚工业化建筑系统注册（经销商类别）', holder: 'CFS Trading & Construction Sdn. Bhd. / 惠州汇景工厂', valid: '2026-01-23 至 2027-01-23' }
@@ -156,7 +165,7 @@ const relatedLinks = [
     <div class="detail-hero-content">
       <span class="eyebrow">制造与质量 · 从图纸到出口交付</span>
       <h1>海外钢结构项目<br>制造与质量控制</h1>
-      <p class="lead">基于批准的工程图纸和加工图，中赛通过东莞、惠州的生产协作资源，配合完成钢结构构件的下料、组立、焊接、检查、表面处理、编号及出口交付准备。</p>
+      <p class="lead">基于批准的工程图纸和加工图，中赛在自有工厂完成钢结构构件制造，并以东莞、惠州的生产协作产能补充，覆盖下料、组立、焊接、检查、表面处理、编号及出口交付准备。</p>
       <div class="detail-hero-actions">
         <a href="#quote" class="btn btn-primary">提交图纸进行制造评审</a>
         <a href="/zh/export-delivery/" class="btn btn-outline">查看出口交付能力</a>
@@ -183,7 +192,7 @@ const relatedLinks = [
   </nav>
 
   <!-- 01 / 制造概述：从图纸到成品 -->
-  <section class="detail-section alt">
+  <section class="detail-section alt" id="mfg-overview">
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">概述</p>
@@ -216,9 +225,30 @@ const relatedLinks = [
         <h2>制造流程：从材料到出口构件</h2>
         <p>制造按批准图纸和项目技术要求组织，每个阶段均进行相应检查，重要工序以真实生产照片说明。</p>
       </div>
+      <div class="mfg-timeline reveal" data-c9-timeline aria-label="制造流程阶段">
+        <div class="mfg-timeline-head">
+          <strong>制造流程</strong>
+          <span>8 个已核实阶段 · 点击阶段可定位到对应内容</span>
+        </div>
+        <div class="mfg-timeline-list">
+          <span class="mfg-timeline-progress" aria-hidden="true"></span>
+          {timelineSteps.map((step, i) => (
+            <button
+              type="button"
+              class:list={['mfg-timeline-step', { 'is-active': i === 0 }]}
+              data-c9-step={i}
+              data-target={step.target}
+              aria-pressed={i === 0 ? 'true' : 'false'}
+            >
+              <span class="mfg-timeline-num">0{i + 1}</span>
+              <span class="mfg-timeline-name">{step.name}</span>
+            </button>
+          ))}
+        </div>
+      </div>
       <div class="mfg-grid">
         {mfgSteps.map((step, i) => (
-          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`}>
+          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
             <div class="mfg-img">
               <img src={step.img} alt={step.alt} loading={i < 2 ? "eager" : "lazy"} width="400" height="220">
               <span class="mfg-num">{step.num}</span>
@@ -335,7 +365,7 @@ const relatedLinks = [
   </section>
 
   <!-- 07 / 构件编号与出口交付准备 -->
-  <section class="detail-section alt">
+  <section class="detail-section alt" id="mfg-export">
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">编号</p>
@@ -365,8 +395,8 @@ const relatedLinks = [
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">基地</p>
-        <h2>制造协作网络与认证</h2>
-        <p>关键制造环节由东莞、惠州的生产协作资源配合完成，涵盖检验、表面处理、编号、包装与出口交付准备。</p>
+        <h2>自有工厂、制造协作网络与认证</h2>
+        <p>关键制造环节在自有工厂完成，东莞、惠州协作产能用于补充产能与工序配套，涵盖检验、表面处理、编号、包装与出口交付准备。</p>
       </div>
       <div class="cert-grid">
         {certifications.map((cert, i) => (
@@ -378,7 +408,7 @@ const relatedLinks = [
         ))}
       </div>
       <div style="margin-top: 20px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>证书主体、证书编号、有效期和适用范围应以原始证书文件为准。如证书由关联生产基地或制造实体持有而非出口公司本体，将明确说明主体关系。我们不主张不适用于相关主体或范围的认证。</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>证书主体、证书编号、有效期和适用范围应以原始证书文件为准。如证书由自有工厂或关联制造实体持有而非出口公司本体，将明确说明主体关系。我们不主张不适用于相关主体或范围的认证。</p>
       </div>
     </div>
   </section>
@@ -1004,23 +1034,4 @@ const relatedLinks = [
     });
   });
 
-  // Scroll reveal
-  const revealElements = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    revealElements.forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(24px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(el);
-    });
-  }
 </script>

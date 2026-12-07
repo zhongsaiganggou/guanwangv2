@@ -1,0 +1,867 @@
+/* ==========================================================================
+   PHASE 23-C9 — Motion Design System
+   Site-wide, CSS-first. No content is hidden unless motion-c9.js successfully
+   starts and adds `c9-motion-ready` to <body>.
+   ========================================================================== */
+
+body.site-d {
+  --c9-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --c9-dur-hover: 180ms;
+  --c9-dur-fast: 220ms;
+  --c9-dur-base: 400ms;
+  --c9-dur-slow: 720ms;
+  --c9-shift: 18px;
+  --c9-stagger: 60ms;
+}
+
+/* --------------------------------------------------------------------------
+   01 — HERO ENTRANCE
+   Classes are added by JS after DOM ready. Without JS, no class = fully visible.
+   -------------------------------------------------------------------------- */
+
+body.site-d .c9-hero {
+  opacity: 1;
+  transform: translate3d(0, 18px, 0);
+  animation: c9-hero-in var(--c9-dur-slow) var(--c9-ease) both;
+  animation-delay: calc(var(--c9-hero-i, 0) * 80ms);
+  backface-visibility: hidden;
+}
+
+/* LCP-safe entrance: text is visibly rendered from the first frame and only
+   firms up from 70% opacity. Never animate the hero copy from opacity: 0 —
+   Chrome would postpone LCP until the animation finishes. */
+@keyframes c9-hero-in {
+  from { opacity: .7; transform: translate3d(0, 18px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+body.site-d .c9-hero--media {
+  opacity: 1;
+  animation-name: c9-hero-media;
+  animation-duration: 900ms;
+  transform-origin: 50% 50%;
+}
+
+@keyframes c9-hero-media {
+  from { opacity: .86; transform: scale(1.04); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Home only: slow engineering-blueprint grid over the hero image. Composited
+   transform; stops on mobile and reduced motion. */
+body.site-d .d-hero::after {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: .14;
+  background-image:
+    repeating-linear-gradient(to right, rgba(255,255,255,.16) 0 1px, transparent 1px 120px),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,.12) 0 1px, transparent 1px 120px);
+  animation: c9-grid-drift 24s linear infinite;
+  will-change: transform;
+}
+
+@keyframes c9-grid-drift {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-120px, -120px, 0); }
+}
+
+@media (max-width: 760px) {
+  body.site-d .d-hero::after {
+    animation: none;
+    opacity: .1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   02 — SCROLL REVEAL
+   -------------------------------------------------------------------------- */
+
+body.site-d.c9-motion-ready .c9-reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--c9-shift), 0);
+  transition:
+    opacity var(--c9-dur-base) var(--c9-ease) var(--c9-delay, 0ms),
+    transform var(--c9-dur-base) var(--c9-ease) var(--c9-delay, 0ms);
+}
+
+body.site-d.c9-motion-ready .c9-reveal.is-inview {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* After reveal, no retained compositing state on mobile GPUs. */
+
+/* Stagger utility used by page-specific filter animation. */
+body.site-d .c9-filter-in {
+  animation: c9-filter-in 360ms var(--c9-ease) both;
+  animation-delay: var(--c9-filter-delay, 0ms);
+}
+
+@keyframes c9-filter-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* --------------------------------------------------------------------------
+   03 — HOVER / MICRO-INTERACTIONS
+   Uses `translate` (individual transform property) so it composes with reveal
+   `transform` instead of overwriting it.
+   -------------------------------------------------------------------------- */
+
+body.site-d :where(
+  .d-trust-item,
+  .d-sol-feature,
+  .d-sol-row,
+  .d-project-row,
+  .d-project-aside,
+  .d-faq-card,
+  .project-card-wrapper,
+  .mfg-card,
+  .cert-card,
+  .evidence-item,
+  .highlight-card,
+  .gallery-item,
+  .related-link-card,
+  .related-project-card,
+  .feature-card,
+  .capability-item,
+  .industry-card,
+  .requirement-card,
+  .component-category-card,
+  .product-card,
+  .dual-path-card,
+  .contact-card,
+  .trust-item,
+  .support-item,
+  .process-step,
+  .cap-card,
+  .about-fact-card,
+  .factory-tile,
+  .company-fact-item,
+  .article-related-card,
+  .related-card
+) {
+  transition:
+    translate var(--c9-dur-hover) var(--c9-ease),
+    border-color var(--c9-dur-hover) var(--c9-ease),
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    box-shadow var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d :where(
+  .d-trust-item:hover,
+  .d-sol-feature:hover,
+  .d-sol-row:hover,
+  .d-project-row:hover,
+  .d-project-aside:hover,
+  .d-faq-card:hover,
+  .project-card-wrapper:hover,
+  .mfg-card:hover,
+  .cert-card:hover,
+  .evidence-item:hover,
+  .highlight-card:hover,
+  .related-link-card:hover,
+  .related-project-card:hover,
+  .feature-card:hover,
+  .capability-item:hover,
+  .industry-card:hover,
+  .requirement-card:hover,
+  .component-category-card:hover,
+  .product-card:hover,
+  .dual-path-card:hover,
+  .contact-card:hover,
+  .trust-item:hover,
+  .support-item:hover,
+  .process-step:hover,
+  .cap-card:hover,
+  .about-fact-card:hover,
+  .factory-tile:hover,
+  .company-fact-item:hover,
+  .article-related-card:hover,
+  .related-card:hover
+) {
+  translate: 0 -3px;
+}
+
+/* Buttons and text links */
+body.site-d :is(.btn, .d-btn, .filter-btn, .form-path-btn, .type-chip) {
+  transition:
+    translate var(--c9-dur-hover) var(--c9-ease),
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    color var(--c9-dur-hover) var(--c9-ease),
+    border-color var(--c9-dur-hover) var(--c9-ease),
+    box-shadow var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d :is(.btn, .d-btn, .filter-btn, .form-path-btn):hover {
+  translate: 0 -1px;
+}
+
+body.site-d :is(.btn, .d-btn, .d-textlink, .related-arrow, .rl-arrow) > :where([aria-hidden="true"], .related-arrow, .rl-arrow) {
+  transition: translate var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d :is(.btn, .d-btn, .d-textlink, .related-link-card, .article-related-card):hover > :where([aria-hidden="true"], .related-arrow, .rl-arrow) {
+  translate: 3px 0;
+}
+
+body.site-d .d-link-arrow,
+body.site-d .d-row-arrow,
+body.site-d .related-arrow {
+  transition: translate var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d :is(.d-sol-feature, .d-sol-row, .d-project-feature, .d-project-row):hover .d-link-arrow,
+body.site-d :is(.d-sol-feature, .d-sol-row, .d-project-feature, .d-project-row):hover .d-row-arrow,
+body.site-d .related-link-card:hover .related-arrow {
+  translate: 4px 0;
+}
+
+/* Images: keep existing object-fit; only add gentle scale where a hover parent
+   is already a link/card. */
+body.site-d :where(
+  .d-sol-row,
+  .d-project-row,
+  .mfg-card,
+  .cert-card,
+  .evidence-item,
+  .gallery-item,
+  .feature-card,
+  .capability-item,
+  .industry-card,
+  .product-card,
+  .component-category-card
+) :where(img) {
+  transition: scale var(--c9-dur-base) var(--c9-ease);
+}
+
+body.site-d :where(
+  .d-sol-row,
+  .d-project-row,
+  .mfg-card,
+  .cert-card,
+  .evidence-item,
+  .gallery-item,
+  .feature-card,
+  .capability-item,
+  .industry-card,
+  .product-card,
+  .component-category-card
+):hover :where(img) {
+  scale: 1.03;
+}
+
+/* Keyboard focus is never hover-only. */
+body.site-d :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--d-brass, #b08d57);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   04 — NAV / HEADER / FOOTER
+   -------------------------------------------------------------------------- */
+
+/* Keyboard access to desktop dropdowns: focusing the trigger reveals the menu,
+   so Tab can reach its links. */
+body.site-d .nav-dropdown:focus-within .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+body.site-d .site-footer a {
+  transition: color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .footer-social-link {
+  transition:
+    translate var(--c9-dur-hover) var(--c9-ease),
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    border-color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .footer-social-link:hover {
+  translate: 0 -2px;
+}
+
+/* Back to top */
+body.site-d .c9-back-top {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 95;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.28);
+  background: var(--d-ink, #0b1f2f);
+  color: #fff;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 10px;
+  transition:
+    opacity var(--c9-dur-fast) var(--c9-ease),
+    visibility var(--c9-dur-fast) var(--c9-ease),
+    translate var(--c9-dur-fast) var(--c9-ease),
+    background-color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .c9-back-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+}
+
+body.site-d .c9-back-top:hover {
+  background: var(--d-brass, #b08d57);
+}
+
+@media (max-width: 1024px) {
+  body.site-d .c9-back-top {
+    bottom: 84px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   05 — FAQ
+   -------------------------------------------------------------------------- */
+
+body.site-d .faq-answer {
+  transition:
+    max-height 380ms var(--c9-ease),
+    opacity var(--c9-dur-fast) var(--c9-ease);
+}
+
+body.site-d .faq-icon {
+  transition: transform 360ms var(--c9-ease);
+}
+
+body.site-d .faq-question[aria-expanded="true"] .faq-icon,
+body.site-d .faq-item.open .faq-question .faq-icon {
+  transform: rotate(45deg);
+}
+
+body.site-d .faq-question {
+  transition:
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    color var(--c9-dur-hover) var(--c9-ease);
+}
+
+/* --------------------------------------------------------------------------
+   06 — CONTACT RAIL / FORM FEEDBACK
+   -------------------------------------------------------------------------- */
+
+body.site-d .float-btn {
+  transition:
+    translate var(--c9-dur-hover) var(--c9-ease),
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    box-shadow var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .float-btn:hover,
+body.site-d .float-btn:focus-visible {
+  translate: -3px 0;
+}
+
+body.site-d .quote-form .form-field:focus-within > label {
+  color: var(--d-brass, #b08d57) !important;
+}
+
+body.site-d .quote-form .form-field > label {
+  transition: color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .form-field.error .field-error {
+  animation: c9-error-in 220ms var(--c9-ease) both;
+}
+
+@keyframes c9-error-in {
+  from { opacity: 0; transform: translate3d(0, -3px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* --------------------------------------------------------------------------
+   07 — MANUFACTURING PROCESS TIMELINE
+   Desktop: horizontal rail with a brass progress line.
+   Mobile: vertical list with a vertical progress line.
+   -------------------------------------------------------------------------- */
+
+body.site-d .mfg-timeline {
+  margin: 34px 0 36px;
+  padding: 0;
+  border: 1px solid var(--d-line, #d8dde2);
+  background: #fff;
+}
+
+body.site-d .mfg-timeline-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 92px 14px 20px;
+  border-bottom: 1px solid var(--d-line, #d8dde2);
+}
+
+body.site-d .mfg-timeline-head strong {
+  color: var(--d-ink, #102a3a);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+body.site-d .mfg-timeline-head span {
+  color: var(--d-muted, #67747d);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+body.site-d .mfg-timeline-list {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  border-top: 1px solid transparent;
+}
+
+body.site-d .mfg-timeline-progress {
+  position: absolute;
+  z-index: 2;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--d-brass, #b08d57);
+  transform: scaleX(var(--c9-progress, .125));
+  transform-origin: 0 50%;
+  transition: transform 520ms var(--c9-ease);
+}
+
+body.site-d .mfg-timeline-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  padding: 17px 12px 18px;
+  border: 0;
+  border-right: 1px solid var(--d-line, #d8dde2);
+  background: transparent;
+  color: var(--d-ink, #102a3a);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .mfg-timeline-step:last-child {
+  border-right: 0;
+}
+
+body.site-d .mfg-timeline-step::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 12px;
+  width: 7px;
+  height: 7px;
+  background: var(--d-line, #d8dde2);
+  transform: rotate(45deg);
+  transition: background-color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .mfg-timeline-step:hover {
+  background: #fbf9f4;
+}
+
+body.site-d .mfg-timeline-step.is-active {
+  background: #f7f2e8;
+  color: var(--d-ink, #102a3a);
+}
+
+body.site-d .mfg-timeline-step.is-active::before {
+  background: var(--d-brass, #b08d57);
+}
+
+body.site-d .mfg-timeline-step:focus-visible {
+  outline: 2px solid var(--d-brass, #b08d57);
+  outline-offset: -2px;
+}
+
+body.site-d .mfg-timeline-num {
+  color: var(--d-brass, #b08d57);
+  font-family: var(--zs-serif, Georgia, serif);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+body.site-d .mfg-timeline-name {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+body.site-d .mfg-timeline-step.is-active .mfg-timeline-name {
+  font-weight: 700;
+}
+
+body.site-d .c9-step-current {
+  outline: 1px solid rgba(176, 141, 87, .6);
+  outline-offset: 7px;
+  transition: outline-color var(--c9-dur-base) var(--c9-ease);
+}
+
+@media (max-width: 900px) {
+  body.site-d .mfg-timeline-head {
+    display: block;
+    padding: 16px 16px 12px;
+  }
+
+  body.site-d .mfg-timeline-head span {
+    display: block;
+    margin-top: 6px;
+  }
+
+  body.site-d .mfg-timeline-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.site-d .mfg-timeline-progress {
+    top: 0;
+    left: -1px;
+    width: 2px;
+    height: 100%;
+    transform: scaleY(var(--c9-progress, .125));
+    transform-origin: 50% 0;
+  }
+
+  body.site-d .mfg-timeline-step {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+    padding: 12px 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--d-line, #d8dde2);
+  }
+
+  body.site-d .mfg-timeline-step::before {
+    top: 50%;
+    left: -4px;
+    transform: translateY(-50%) rotate(45deg);
+  }
+
+  body.site-d .mfg-timeline-step:last-child {
+    border-bottom: 0;
+  }
+
+  body.site-d .mfg-timeline-step::before {
+    top: 50%;
+    left: -4px;
+    translate: 0 -50%;
+  }
+
+  body.site-d .mfg-timeline-name {
+    font-size: 12px;
+  }
+}
+
+/* When a step is clicked, its target gets a short-lived brass outline. */
+body.site-d .mfg-card,
+body.site-d .office-evidence,
+body.site-d #mfg-overview,
+body.site-d #mfg-export {
+  scroll-margin-top: 108px;
+}
+
+/* --------------------------------------------------------------------------
+   08 — ARTICLE READING EXPERIENCE
+   -------------------------------------------------------------------------- */
+
+body.site-d .c9-read-progress {
+  position: fixed;
+  z-index: 80;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--d-brass, #b08d57);
+  transform: scaleX(var(--c9-read, 0));
+  transform-origin: 0 50%;
+  pointer-events: none;
+  transition: transform 120ms linear;
+}
+
+body.site-d .article-toc-list a.is-active,
+body.site-d .article-toc-list a[aria-current="location"] {
+  color: var(--d-ink, #102a3a);
+  font-weight: 700;
+  background-image: linear-gradient(var(--d-brass, #b08d57), var(--d-brass, #b08d57));
+  background-repeat: no-repeat;
+  background-size: 2px 100%;
+  background-position: 0 50%;
+  padding-left: 8px;
+  transition:
+    color var(--c9-dur-hover) var(--c9-ease),
+    background-size var(--c9-dur-hover) var(--c9-ease),
+    padding-left var(--c9-dur-hover) var(--c9-ease);
+}
+
+/* --------------------------------------------------------------------------
+   09 — LIGHTBOX
+   -------------------------------------------------------------------------- */
+
+body.site-d .gallery-image-wrap img,
+body.site-d .evidence-item img,
+body.site-d .article-body img,
+body.site-d .legacy-article-body img {
+  cursor: zoom-in;
+}
+
+body.site-d.c9-lightbox-open {
+  overflow: hidden;
+}
+
+body.site-d .c9-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  place-items: center;
+  padding: 28px;
+  background: rgba(4, 13, 22, .94);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--c9-dur-fast) var(--c9-ease),
+    visibility var(--c9-dur-fast) var(--c9-ease);
+}
+
+body.site-d .c9-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.site-d .c9-lightbox-figure {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+body.site-d .c9-lightbox-img {
+  max-width: min(92vw, 1440px);
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .45);
+}
+
+body.site-d .c9-lightbox-caption {
+  max-width: min(92vw, 1000px);
+  margin: 14px 0 0;
+  color: rgba(255, 255, 255, .72);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+body.site-d .c9-lightbox-close,
+body.site-d .c9-lightbox-prev,
+body.site-d .c9-lightbox-next {
+  position: fixed;
+  z-index: 302;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, .34);
+  background: rgba(8, 20, 30, .72);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition:
+    background-color var(--c9-dur-hover) var(--c9-ease),
+    border-color var(--c9-dur-hover) var(--c9-ease);
+}
+
+body.site-d .c9-lightbox-close:hover,
+body.site-d .c9-lightbox-prev:hover,
+body.site-d .c9-lightbox-next:hover {
+  background: var(--d-brass, #b08d57);
+}
+
+body.site-d .c9-lightbox-close:focus-visible,
+body.site-d .c9-lightbox-prev:focus-visible,
+body.site-d .c9-lightbox-next:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px rgba(176, 141, 87, .65);
+}
+
+/* Header is a fixed stacking context at z-index 1000. Keep the modal below
+   it so navigation remains unobstructed, and place the close control in the
+   header-safe band instead of raising global z-index values. */
+body.site-d .c9-lightbox-close {
+  top: calc(var(--header-height) + 12px);
+  right: 18px;
+}
+
+body.site-d .c9-lightbox-prev {
+  top: 50%;
+  left: 18px;
+  translate: 0 -50%;
+}
+
+body.site-d .c9-lightbox-next {
+  top: 50%;
+  right: 18px;
+  translate: 0 -50%;
+}
+
+body.site-d .c9-lightbox[data-single="true"] .c9-lightbox-prev,
+body.site-d .c9-lightbox[data-single="true"] .c9-lightbox-next {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  body.site-d .c9-lightbox {
+    padding: 62px 14px 18px;
+  }
+
+  body.site-d .c9-lightbox-img {
+    max-width: 96vw;
+    max-height: 72vh;
+  }
+
+  body.site-d .c9-lightbox-prev,
+  body.site-d .c9-lightbox-next {
+    top: auto;
+    bottom: 18px;
+    translate: none;
+  }
+
+  body.site-d .c9-lightbox-prev { left: calc(50% - 54px); }
+  body.site-d .c9-lightbox-next { right: calc(50% - 54px); }
+}
+
+/* --------------------------------------------------------------------------
+   10 — MOBILE ARTICLE WIDTH SAFETY
+   Keeps long tables and code blocks from widening the layout at 1024px and
+   below. Content stays in HTML; only the overflow container changes.
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  body.site-d .article-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.site-d .article-layout .article-content-wrapper,
+  body.site-d .article-body,
+  body.site-d .legacy-article-body {
+    min-width: 0;
+    max-width: 100% !important;
+  }
+
+  body.site-d .article-body table,
+  body.site-d .legacy-article-body table,
+  body.site-d .article-body pre,
+  body.site-d .legacy-article-body pre {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   11 — REDUCED MOTION
+   Cancel non-essential motion, large displacement, parallax and looping.
+   Content and interaction stay fully available.
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  body.site-d,
+  body.site-d *,
+  body.site-d *::before,
+  body.site-d *::after {
+    scroll-behavior: auto !important;
+  }
+
+  body.site-d .c9-hero,
+  body.site-d .c9-hero--media,
+  body.site-d .c9-reveal,
+  body.site-d .c9-filter-in {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  body.site-d .d-hero::after {
+    animation: none !important;
+    opacity: .08 !important;
+  }
+
+  body.site-d :where(
+    .d-trust-item, .d-sol-feature, .d-sol-row, .d-project-row, .d-project-aside,
+    .d-faq-card, .project-card-wrapper, .mfg-card, .cert-card, .evidence-item,
+    .highlight-card, .gallery-item, .related-link-card, .related-project-card,
+    .feature-card, .capability-item, .industry-card, .requirement-card,
+    .component-category-card, .product-card, .dual-path-card, .contact-card,
+    .trust-item, .support-item, .process-step, .cap-card, .about-fact-card,
+    .factory-tile, .company-fact-item, .article-related-card, .related-card,
+    .float-btn, .footer-social-link, .c9-back-top
+  ) {
+    transition: none !important;
+  }
+
+  body.site-d :where(
+    .d-trust-item:hover, .d-sol-feature:hover, .d-sol-row:hover, .d-project-row:hover,
+    .d-project-aside:hover, .d-faq-card:hover, .project-card-wrapper:hover,
+    .mfg-card:hover, .cert-card:hover, .evidence-item:hover, .highlight-card:hover,
+    .gallery-item:hover, .related-link-card:hover, .related-project-card:hover,
+    .feature-card:hover, .capability-item:hover, .industry-card:hover,
+    .requirement-card:hover, .component-category-card:hover, .product-card:hover,
+    .dual-path-card:hover, .contact-card:hover, .trust-item:hover, .support-item:hover,
+    .process-step:hover, .cap-card:hover, .about-fact-card:hover, .factory-tile:hover,
+    .company-fact-item:hover, .article-related-card:hover, .related-card:hover,
+    .float-btn:hover, .footer-social-link:hover
+  ) {
+    translate: none !important;
+  }
+
+  body.site-d :where(img) {
+    scale: none !important;
+    transition: none !important;
+  }
+
+  body.site-d .c9-read-progress {
+    transition: none !important;
+  }
+
+  body.site-d .mfg-timeline-progress {
+    transition: none !important;
+  }
+
+  body.site-d .c9-lightbox,
+  body.site-d .c9-lightbox-close,
+  body.site-d .c9-lightbox-prev,
+  body.site-d .c9-lightbox-next {
+    transition: none !important;
+  }
+}

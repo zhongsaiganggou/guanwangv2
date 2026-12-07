@@ -31,9 +31,7 @@ export const brand = {
 export const certs = [
   { code: 'CE EN 1090', label: { en: 'Execution Class 1–3', zh: '执行等级 1–3' } },
   { code: 'CIDB', label: { en: 'Malaysia, IBS', zh: '马来西亚 CIDB' } },
-  { code: 'ISO 9001', label: { en: 'Quality management', zh: '质量管理体系' } },
   { code: 'ISO 3834-2', label: { en: 'Welding quality', zh: '焊接质量体系' } },
-  { code: 'ISO 14001', label: { en: 'Environmental', zh: '环境管理体系' } },
 ];
 
 export const solutions = [

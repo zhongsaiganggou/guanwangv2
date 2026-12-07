@@ -1588,7 +1588,7 @@
 }
 
 .site-d .hero-strip span {
-  color: rgba(255, 255, 255, 0.74) !important;
+  color: var(--d-muted) !important;
 }
 
 .site-d .hero-strip span::before {

@@ -1,0 +1,522 @@
+/* ==========================================================================
+   PHASE 23-C9 — motion-c9.js
+   Native JS only. No dependencies. All effects are additive:
+   if this script fails, or prefers-reduced-motion is on, content stays visible.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  } catch (err) {
+    reduceMotion = false;
+  }
+
+  var isZH = (document.documentElement.lang || '').toLowerCase().indexOf('zh') === 0;
+
+  function onReady(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn, { once: true });
+    } else {
+      fn();
+    }
+  }
+
+  function addClass(el, name) {
+    if (el && el.classList) el.classList.add(name);
+  }
+
+  /* Shared accordion helper for the custom FAQ blocks that still use the
+     legacy `hidden` attribute. Keeps max-height animation while preserving
+     the no-JS visible state. */
+  window.c9ToggleFaqAnswer = function (answer, open) {
+    if (!answer) return;
+    var item = answer.closest('.faq-item');
+    answer.style.overflow = 'hidden';
+    if (open) {
+      window.clearTimeout(answer.__c9CloseTimer);
+      answer.hidden = false;
+      answer.style.maxHeight = '0px';
+      void answer.offsetHeight;
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    } else {
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+      void answer.offsetHeight;
+      answer.style.maxHeight = '0px';
+      window.clearTimeout(answer.__c9CloseTimer);
+      answer.__c9CloseTimer = window.setTimeout(function () {
+        if (!item || !item.classList.contains('open')) {
+          answer.hidden = true;
+          answer.style.maxHeight = '';
+        }
+      }, 380);
+    }
+  };
+
+  /* ----------------------------------------------------------------------
+     01 — Hero entrance
+     ---------------------------------------------------------------------- */
+  function setupHero() {
+    if (reduceMotion) return;
+    var roots = document.querySelectorAll(
+      'main section[class*="hero"], main .d-hero, main .article-header, main .legacy-article-header'
+    );
+    if (!roots.length) return;
+
+    var root = roots[0];
+    if (!root) return;
+
+    var seq = 0;
+    var seen = new Set();
+
+    function mark(el, index, media) {
+      if (!el || !el.nodeType || seen.has(el)) return;
+      seen.add(el);
+      el.style.setProperty('--c9-hero-i', String(index));
+      el.classList.add(media ? 'c9-hero--media' : 'c9-hero');
+    }
+
+    var eyebrow = root.querySelector('.eyebrow, .d-eyebrow, .hub-breadcrumb, .article-breadcrumb, .article-category');
+    mark(eyebrow, 0);
+
+    var h1 = root.querySelector('h1');
+    if (h1) {
+      var titleParts = h1.querySelectorAll(':scope > span');
+      if (titleParts.length > 1) {
+        for (var i = 0; i < titleParts.length; i++) {
+          mark(titleParts[i], 1 + i);
+        }
+        seq = 1 + titleParts.length;
+      } else {
+        mark(h1, 1);
+        seq = 2;
+      }
+    }
+
+    var lead = root.querySelector('.lead, .hero-lead, .d-hero-lead, .projects-subtitle, .article-excerpt, .article-intro, .hero-capabilities');
+    mark(lead, seq);
+    seq += 1;
+
+    var actions = root.querySelector('.detail-hero-actions, .d-hero-actions, .hero-capabilities, .contact-hero-ctas');
+    if (actions) { mark(actions, seq); seq += 1; }
+
+    var mediaRoot = root.classList.contains('d-hero')
+      ? root.querySelector('.d-hero-pic')
+      : root.querySelector('.detail-hero-bg, .project-hero-image, .hub-hero-bg, .contact-hero-visual, .article-cover picture, picture, img');
+    if (mediaRoot) mark(mediaRoot, 1, true);
+
+    var tail = root.querySelector('.d-hero-stats, .hero-strip, .hero-capabilities, .article-meta');
+    if (tail) mark(tail, seq + 1);
+  }
+
+  /* ----------------------------------------------------------------------
+     02 — Scroll reveal
+     ---------------------------------------------------------------------- */
+  function setupReveal() {
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+
+    var revealSelectors = [
+      '.reveal',
+      '.section-heading',
+      '.d-trust-head',
+      '.d-sec-head',
+      '.d-mfg-copy > *',
+      '.d-process-head',
+      '.hub-section-head',
+      '.contact-hero-text',
+      '.about-intro',
+      '.d-trust-item',
+      '.d-sol-feature',
+      '.d-sol-row',
+      '.d-project-feature',
+      '.d-project-row',
+      '.d-project-aside',
+      '.d-mfg-pic',
+      '.d-process-list li',
+      '.d-certline',
+      '.d-faq-card',
+      '.project-card-wrapper',
+      '.mfg-card',
+      '.cert-card',
+      '.evidence-item',
+      '.highlight-card',
+      '.gallery-item',
+      '.related-link-card',
+      '.related-project-card',
+      '.feature-card',
+      '.capability-item',
+      '.industry-card',
+      '.requirement-card',
+      '.component-category-card',
+      '.product-card',
+      '.dual-path-card',
+      '.contact-card',
+      '.trust-item',
+      '.support-item',
+      '.process-step',
+      '.cap-card',
+      '.about-fact-card',
+      '.factory-tile',
+      '.company-fact-item',
+      '.article-related-card',
+      '.legacy-related .related-card',
+      '.article-cover',
+      '.article-body > h2',
+      '.legacy-article-body > h2',
+      '.footer-grid > *'
+    ];
+
+    var candidates = [];
+    revealSelectors.forEach(function (selector) {
+      document.querySelectorAll(selector).forEach(function (el) {
+        if (el.closest('.site-contact-d, .site-header, .mobile-nav, .no-projects')) return;
+        if (el.hasAttribute('data-no-motion')) return;
+        if (el.classList.contains('c9-reveal')) return;
+        candidates.push(el);
+      });
+    });
+
+    if (!candidates.length) {
+      document.body.classList.add('c9-motion-ready');
+      return;
+    }
+
+    var seen = new Set();
+    var unique = [];
+    candidates.forEach(function (el) {
+      if (seen.has(el)) return;
+      seen.add(el);
+      if (el.offsetWidth === 0 && el.offsetHeight === 0) return;
+      unique.push(el);
+    });
+
+    if (!unique.length) {
+      document.body.classList.add('c9-motion-ready');
+      return;
+    }
+
+    var groupCount = new Map();
+    unique.forEach(function (el) {
+      var parent = el.parentElement || document.body;
+      var count = groupCount.get(parent) || 0;
+      groupCount.set(parent, count + 1);
+      var delay = count === 0 ? 0 : Math.min(count, 5) * 60;
+      el.style.setProperty('--c9-delay', delay + 'ms');
+    });
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-inview');
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+
+    unique.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92) {
+        el.classList.add('is-inview');
+        return;
+      }
+      el.classList.add('c9-reveal');
+      observer.observe(el);
+    });
+
+    document.body.classList.add('c9-motion-ready');
+
+    // Safety net: never leave content hidden if the observer is throttled
+    // (background tab, print, unusual browser) or an element never intersects.
+    window.setTimeout(function () {
+      document.querySelectorAll('.c9-reveal:not(.is-inview)').forEach(function (el) {
+        el.classList.add('is-inview');
+      });
+    }, 6000);
+  }
+
+  /* ----------------------------------------------------------------------
+     03 — Manufacturing process timeline
+     ---------------------------------------------------------------------- */
+  function setupManufacturingTimeline() {
+    var timeline = document.querySelector('[data-c9-timeline]');
+    if (!timeline) return;
+
+    var buttons = Array.prototype.slice.call(timeline.querySelectorAll('[data-c9-step]'));
+    if (!buttons.length) return;
+
+    var progress = timeline.querySelector('.mfg-timeline-progress');
+    var targets = buttons.map(function (btn) {
+      var id = btn.getAttribute('data-target');
+      return id ? document.getElementById(id) : null;
+    });
+    var activeIndex = 0;
+    var currentTimer = null;
+    var ticking = false;
+    var lockUntil = 0;
+
+    function setActive(index, shouldScroll) {
+      if (index < 0 || index >= buttons.length) return;
+      activeIndex = index;
+      buttons.forEach(function (btn, i) {
+        var active = i === index;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      if (progress) {
+        progress.style.setProperty('--c9-progress', String((index + 1) / buttons.length));
+      }
+
+      document.querySelectorAll('.c9-step-current').forEach(function (el) {
+        el.classList.remove('c9-step-current');
+      });
+      var target = targets[index];
+      if (target) {
+        target.classList.add('c9-step-current');
+        window.clearTimeout(currentTimer);
+        currentTimer = window.setTimeout(function () {
+          target.classList.remove('c9-step-current');
+        }, 2400);
+        if (shouldScroll) {
+          target.scrollIntoView({
+            behavior: reduceMotion ? 'auto' : 'smooth',
+            block: target.classList.contains('mfg-card') ? 'center' : 'start'
+          });
+        }
+      }
+    }
+
+    buttons.forEach(function (btn, index) {
+      btn.addEventListener('click', function () {
+        lockUntil = Date.now() + 1000;
+        setActive(index, true);
+      });
+      btn.addEventListener('keydown', function (event) {
+        var key = event.key;
+        var next = null;
+        if (key === 'ArrowRight' || key === 'ArrowDown') next = Math.min(buttons.length - 1, index + 1);
+        if (key === 'ArrowLeft' || key === 'ArrowUp') next = Math.max(0, index - 1);
+        if (key === 'Home') next = 0;
+        if (key === 'End') next = buttons.length - 1;
+        if (next === null) return;
+        event.preventDefault();
+        buttons[next].focus();
+        setActive(next, false);
+      });
+    });
+
+    function updateFromScroll() {
+      ticking = false;
+      if (!targets.length) return;
+      if (Date.now() < lockUntil) return;
+      var line = window.innerHeight * 0.46;
+      var next = 0;
+      targets.forEach(function (target, index) {
+        if (!target) return;
+        if (target.getBoundingClientRect().top <= line) next = index;
+      });
+      if (next !== activeIndex) setActive(next, false);
+    }
+
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(updateFromScroll);
+    }, { passive: true });
+
+    setActive(0, false);
+  }
+
+  /* ----------------------------------------------------------------------
+     04 — Gallery / article image lightbox
+     ---------------------------------------------------------------------- */
+  function setupLightbox() {
+    var images = Array.prototype.slice.call(document.querySelectorAll(
+      'main .gallery-item img, main .evidence-item img, main .article-body img, main .legacy-article-body img'
+    )).filter(function (img) {
+      if (!img || !img.getAttribute('src')) return false;
+      if (img.closest('a')) return false;
+      if (img.closest('.c9-lightbox')) return false;
+      return true;
+    });
+
+    if (!images.length) return;
+
+    var overlay = null;
+    var current = 0;
+    var opener = null;
+
+    function captionFor(img) {
+      var figure = img.closest('figure');
+      var caption = figure ? figure.querySelector('figcaption') : null;
+      return (caption && caption.textContent ? caption.textContent.trim() : '') || img.getAttribute('alt') || '';
+    }
+
+    function build() {
+      overlay = document.createElement('div');
+      overlay.className = 'c9-lightbox';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-label', isZH ? '图片查看器' : 'Image viewer');
+      overlay.innerHTML =
+        '<figure class="c9-lightbox-figure">' +
+          '<img class="c9-lightbox-img" alt="">' +
+          '<p class="c9-lightbox-caption"></p>' +
+        '</figure>' +
+        '<button type="button" class="c9-lightbox-close" aria-label="' + (isZH ? '关闭图片查看器' : 'Close image viewer') + '">×</button>' +
+        '<button type="button" class="c9-lightbox-prev" aria-label="' + (isZH ? '上一张' : 'Previous image') + '">‹</button>' +
+        '<button type="button" class="c9-lightbox-next" aria-label="' + (isZH ? '下一张' : 'Next image') + '">›</button>';
+      document.body.appendChild(overlay);
+
+      overlay.querySelector('.c9-lightbox-close').addEventListener('click', close);
+      overlay.querySelector('.c9-lightbox-prev').addEventListener('click', function () { show(current - 1); });
+      overlay.querySelector('.c9-lightbox-next').addEventListener('click', function () { show(current + 1); });
+      overlay.addEventListener('click', function (event) {
+        if (event.target === overlay) close();
+      });
+      document.addEventListener('keydown', keyHandler);
+    }
+
+    function show(index) {
+      if (!overlay) return;
+      if (index < 0) index = images.length - 1;
+      if (index >= images.length) index = 0;
+      current = index;
+      var img = images[index];
+      var large = overlay.querySelector('.c9-lightbox-img');
+      var caption = overlay.querySelector('.c9-lightbox-caption');
+      large.src = img.currentSrc || img.src;
+      large.alt = img.getAttribute('alt') || '';
+      caption.textContent = captionFor(img);
+      overlay.setAttribute('data-single', images.length <= 1 ? 'true' : 'false');
+    }
+
+    function open(index, trigger) {
+      if (!overlay) build();
+      opener = trigger || null;
+      show(index);
+      document.body.classList.add('c9-lightbox-open');
+      overlay.classList.add('is-open');
+      window.setTimeout(function () {
+        var closeBtn = overlay.querySelector('.c9-lightbox-close');
+        if (closeBtn) closeBtn.focus();
+      }, 30);
+    }
+
+    function close() {
+      if (!overlay) return;
+      overlay.classList.remove('is-open');
+      document.body.classList.remove('c9-lightbox-open');
+      if (opener && typeof opener.focus === 'function') {
+        window.setTimeout(function () { opener.focus(); }, 30);
+      }
+    }
+
+    function keyHandler(event) {
+      if (!overlay || !overlay.classList.contains('is-open')) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        close();
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        show(current - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        show(current + 1);
+      } else if (event.key === 'Tab') {
+        var focusables = Array.prototype.slice.call(overlay.querySelectorAll('button'));
+        if (!focusables.length) return;
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    }
+
+    images.forEach(function (img, index) {
+      img.setAttribute('tabindex', '0');
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', (isZH ? '查看大图：' : 'Open image: ') + (img.getAttribute('alt') || ''));
+      img.addEventListener('click', function () { open(index, img); });
+      img.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          open(index, img);
+        }
+      });
+    });
+  }
+
+  /* ----------------------------------------------------------------------
+     05 — Back to top
+     ---------------------------------------------------------------------- */
+  function setupBackToTop() {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'c9-back-top';
+    button.setAttribute('aria-label', isZH ? '返回顶部' : 'Back to top');
+    button.innerHTML = '↑';
+    document.body.appendChild(button);
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      button.classList.toggle('is-visible', window.scrollY > 480);
+    }
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }, { passive: true });
+    update();
+
+    button.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
+
+  /* ----------------------------------------------------------------------
+     06 — Article reading progress
+     ---------------------------------------------------------------------- */
+  function setupReadingProgress() {
+    var hasArticle = document.querySelector('.article-body, .legacy-article-body, .article-content');
+    if (!hasArticle) return;
+
+    var bar = document.createElement('div');
+    bar.className = 'c9-read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - window.innerHeight;
+      var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      bar.style.setProperty('--c9-read', ratio.toFixed(4));
+    }
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+  }
+
+  /* ----------------------------------------------------------------------
+     07 — Init
+     ---------------------------------------------------------------------- */
+  onReady(function () {
+    setupHero();
+    setupReveal();
+    setupManufacturingTimeline();
+    setupLightbox();
+    setupBackToTop();
+    setupReadingProgress();
+  });
+})();

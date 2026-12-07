@@ -13,6 +13,18 @@ const heroStrip = ['Drawing Review', 'Material Preparation', 'Fabrication & Weld
 
 const flowSteps = ['Approved Drawings', 'Material Preparation', 'Fabrication', 'Inspection', 'Surface Treatment', 'Packing & Delivery'];
 
+// C9: eight verified stages, mapped to existing page content blocks.
+const timelineSteps = [
+  { name: 'Drawing Review', target: 'mfg-overview' },
+  { name: 'Material Preparation', target: 'mfg-stage-1' },
+  { name: 'Cutting & Drilling', target: 'mfg-stage-2' },
+  { name: 'Fit-up & Welding', target: 'mfg-stage-3' },
+  { name: 'Dimensional Inspection', target: 'mfg-stage-4' },
+  { name: 'Surface Treatment', target: 'mfg-stage-5' },
+  { name: 'Marking & Packing', target: 'mfg-stage-6' },
+  { name: 'Export Delivery Prep', target: 'mfg-export' }
+];
+
 const mfgSteps = [
   {
     num: '01',
@@ -101,9 +113,6 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'ISO 9001', desc: 'Quality management system', holder: 'Huizhou Huijing Steel Structure Co., Ltd.', valid: '2025-04-09 – 2028-04-08' },
-  { name: 'ISO 14001', desc: 'Environmental management system', holder: 'Huizhou Huijing Steel Structure Co., Ltd.', valid: '2025-04-09 – 2028-04-08' },
-  { name: 'ISO 45001', desc: 'Occupational health & safety management', holder: 'Huizhou Huijing Steel Structure Co., Ltd.', valid: '2025-04-09 – 2028-04-08' },
   { name: 'ISO 3834-2', desc: 'Comprehensive quality requirements for fusion welding', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: '2026-08-25 – 2029-08-24' },
   { name: 'EN 1090 EXC1–EXC3', desc: 'CE/CPR factory production control for structural steel components', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: 'Issued 2026-08-26' },
   { name: 'CIDB IBS', desc: 'Malaysian Industrialised Building System registration (Distributor category)', holder: 'CFS Trading & Construction Sdn. Bhd. / Huizhou Huijing factory', valid: '2026-01-23 – 2027-01-23' }
@@ -156,7 +165,7 @@ const relatedLinks = [
     <div class="detail-hero-content">
       <span class="eyebrow">MANUFACTURING · From Drawings to Export Delivery</span>
       <h1>Steel Structure Manufacturing<br>and Quality Control for Overseas Projects</h1>
-      <p class="lead">Based on approved engineering and shop drawings, ZhongSai coordinates steel structure component cutting, fit-up, welding, inspection, surface treatment, marking and export delivery preparation through production resources in Dongguan and Huizhou.</p>
+      <p class="lead">Based on approved engineering and shop drawings, ZhongSai manufactures steel components at its own factory, supplemented by coordinated production capacity in Dongguan and Huizhou, covering cutting, fit-up, welding, inspection, surface treatment, marking and export delivery preparation.</p>
       <div class="detail-hero-actions">
         <a href="#quote" class="btn btn-primary">Send Drawings for Manufacturing Review</a>
         <a href="/en/export-delivery/" class="btn btn-outline">View Export Delivery</a>
@@ -183,7 +192,7 @@ const relatedLinks = [
   </nav>
 
   <!-- 01 / Manufacturing Overview -->
-  <section class="detail-section alt">
+  <section class="detail-section alt" id="mfg-overview">
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">Overview</p>
@@ -216,9 +225,30 @@ const relatedLinks = [
         <h2>Manufacturing Process: From Material to Export Components</h2>
         <p>Fabrication is organized according to approved drawings and project technical requirements, with inspection at each stage and key processes illustrated with real production photos.</p>
       </div>
+      <div class="mfg-timeline reveal" data-c9-timeline aria-label="Manufacturing process stages">
+        <div class="mfg-timeline-head">
+          <strong>Manufacturing Flow</strong>
+          <span>8 stages · click a stage to locate the relevant verified content</span>
+        </div>
+        <div class="mfg-timeline-list">
+          <span class="mfg-timeline-progress" aria-hidden="true"></span>
+          {timelineSteps.map((step, i) => (
+            <button
+              type="button"
+              class:list={['mfg-timeline-step', { 'is-active': i === 0 }]}
+              data-c9-step={i}
+              data-target={step.target}
+              aria-pressed={i === 0 ? 'true' : 'false'}
+            >
+              <span class="mfg-timeline-num">0{i + 1}</span>
+              <span class="mfg-timeline-name">{step.name}</span>
+            </button>
+          ))}
+        </div>
+      </div>
       <div class="mfg-grid">
         {mfgSteps.map((step, i) => (
-          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`}>
+          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
             <div class="mfg-img">
               <img src={step.img} alt={step.alt} loading={i < 2 ? "eager" : "lazy"} width="400" height="220">
               <span class="mfg-num">{step.num}</span>
@@ -335,7 +365,7 @@ const relatedLinks = [
   </section>
 
   <!-- 07 / Marking & Export Delivery Preparation -->
-  <section class="detail-section alt">
+  <section class="detail-section alt" id="mfg-export">
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">Marking</p>
@@ -365,8 +395,8 @@ const relatedLinks = [
     <div class="container">
       <div class="section-heading reveal">
         <p class="section-index">Bases</p>
-        <h2>Production Network & Certifications</h2>
-        <p>Key fabrication stages are supported through production resources in Dongguan and Huizhou, covering inspection, surface treatment, marking, packing and export delivery preparation.</p>
+        <h2>Own Factory, Production Network & Certifications</h2>
+        <p>Key fabrication stages are completed at our own factory, with coordinated capacity in Dongguan and Huizhou supporting inspection, surface treatment, marking, packing and export delivery preparation.</p>
       </div>
       <div class="cert-grid">
         {certifications.map((cert, i) => (
@@ -378,7 +408,7 @@ const relatedLinks = [
         ))}
       </div>
       <div style="margin-top: 20px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>Note:</strong> Certificate holder, certificate number, validity and scope should be confirmed against the original certificate documents. Where certificates are held by related manufacturing bases or entities rather than the exporting company itself, the relationship is stated clearly. We do not claim certifications that do not apply to the relevant entity or scope.</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>Note:</strong> Certificate holder, certificate number, validity and scope should be confirmed against the original certificate documents. Where certificates are held by our own factory or a related manufacturing entity rather than the exporting company itself, the relationship is stated clearly. We do not claim certifications that do not apply to the relevant entity or scope.</p>
       </div>
     </div>
   </section>
@@ -1004,23 +1034,4 @@ const relatedLinks = [
     });
   });
 
-  // Scroll reveal
-  const revealElements = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    revealElements.forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(24px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(el);
-    });
-  }
 </script>

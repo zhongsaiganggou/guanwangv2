@@ -77,23 +77,41 @@ document.addEventListener('DOMContentLoaded', function() {
   const filterBtns = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.project-card-wrapper');
   const noProjects = document.getElementById('noProjects');
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', function() {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      this.classList.add('active');
-      const category = this.getAttribute('data-category');
-      let visibleCount = 0;
-      cards.forEach(card => {
-        if (category === 'all' || card.getAttribute('data-category') === category) {
-          card.style.display = '';
-          visibleCount++;
-        } else {
-          card.style.display = 'none';
-        }
-      });
-      if (noProjects) {
-        noProjects.style.display = visibleCount === 0 ? 'block' : 'none';
+
+  function syncPressed(activeBtn) {
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', b === activeBtn ? 'true' : 'false'));
+  }
+
+  function applyFilter(category, activeBtn) {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    if (activeBtn) activeBtn.classList.add('active');
+    syncPressed(activeBtn);
+
+    let visibleCount = 0;
+    cards.forEach((card, index) => {
+      const matches = category === 'all' || card.getAttribute('data-category') === category;
+      if (matches) {
+        card.style.display = '';
+        card.classList.remove('c9-filter-in');
+        void card.offsetWidth;
+        card.style.setProperty('--c9-filter-delay', `${Math.min(index, 7) * 55}ms`);
+        card.classList.add('c9-filter-in');
+        visibleCount++;
+      } else {
+        card.classList.remove('c9-filter-in');
+        card.style.display = 'none';
       }
+    });
+
+    if (noProjects) {
+      noProjects.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+  }
+
+  filterBtns.forEach(btn => {
+    btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false');
+    btn.addEventListener('click', function() {
+      applyFilter(this.getAttribute('data-category'), this);
     });
   });
 });

@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/design-system.css';
 import '../styles/design-d.css';
 import '../styles/site-d.css';
+import '../styles/motion-c9.css';
 import SEOHead from '../components/SEOHead.astro';
 import Analytics from '../components/Analytics.astro';
 import Header from '../components/Header.astro';
@@ -590,5 +591,6 @@ const dSrcset = (name, widths, ext) => widths.map((w) => `${dImage(name, w, ext)
   <div class="d-preview-note" role="note">PHASE 23-C · HYBRID DESIGN D · PREVIEW</div>
 
   <SiteContactD lang={lang} />
+  <script is:inline src="/scripts/motion-c9.js" defer></script>
 </body>
 </html>
