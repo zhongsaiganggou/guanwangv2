@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "weekday": "Monday",
+  "channel": "LinkedIn personal profile",
+  "author": "阎喜政 / 深圳市中赛钢结构进出口有限公司总经理",
+  "topic_slug": "mining-equipment-steel-structure-guide",
+  "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535562006855176192/",
+  "share_urn": "urn:li:share:7535562006855176192",
+  "publish_result": "成功发布动态（全局公开）",
+  "visibility": "public",
+  "character_count": 2392,
+  "external_link_count": 2,
+  "landing_page": {
+    "url": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
+    "http_status": 200,
+    "verification": "real browser, before publishing",
+    "title": "Steel Structure for Mining Equipment: Loads | ZhongSai"
+  },
+  "links": [
+    {
+      "label": "official article",
+      "display_text": "https://lnkd.in/gwsjXqT8",
+      "rendered_href_shape": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgwsjXqT8&urlhash=Two2&isSdui=true",
+      "rendered_rel": null,
+      "target": "_blank",
+      "short_link_target": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
+      "form": "lnkd.in short link + LinkedIn /safety/go/ wrapper; external warning interstitial"
+    },
+    {
+      "label": "WhatsApp",
+      "display_text": "https://lnkd.in/ghE-TRG5",
+      "rendered_href_shape": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FghE-TRG5&urlhash=bF2C&isSdui=true",
+      "rendered_rel": null,
+      "target": "_blank",
+      "short_link_target": "https://wa.me/8613113270408",
+      "form": "lnkd.in short link + LinkedIn /safety/go/ wrapper"
+    }
+  ],
+  "link_preview": {
+    "title": "Steel Structure for Mining Equipment: Loads | ZhongSai",
+    "domain": "zhongsai-steelstructure.com",
+    "destination": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/"
+  },
+  "observation": {
+    "same_day": "post 200 and visible in feed; no pending review or restricted visibility notice; preview card loaded; short link resolves to the production article",
+    "24h": "pending: re-read post survival and link reachability",
+    "7_14d": "pending: index discovery and GA4 referral review; do not infer indexation from HTTP 200"
+  },
+  "compliance": {
+    "forbidden_terms_found": false,
+    "unverified_capacity_or_worker_numbers_found": false,
+    "links": 2
+  }
+}
