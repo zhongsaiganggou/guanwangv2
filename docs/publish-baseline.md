@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-07 | 2026-12-07 | 存量优化 `portal-frame-vs-truss-steel-building`（补责任边界表、6 条 FAQ、5 个 GEO 块、4 条博客内链 + 工程设计能力页、translationKey 配对修复；软化固定跨度/吨位/成本表述，禁用词 best/cheap 清除；既有 2 图保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://fca864c4.zhongsai-website-v2.pages.dev` | 2026-12-07 | 上轮 `52c4a714`；起手 HEAD `9e369c8`（含上游 PHASE 23-C8 三个提交） |
-| 最近 commit | `9f1775c`（content: improve portal-frame-vs-truss EN/ZH）+ baseline 回填 | 2026-12-07 | 存量轮：portal-frame 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `9f1775c`（content: improve portal-frame-vs-truss EN/ZH）+ `fc211ea`（baseline） | 2026-12-07 | 存量轮：portal-frame 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
