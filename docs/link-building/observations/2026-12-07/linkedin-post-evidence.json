@@ -8,7 +8,8 @@
   "share_urn": "urn:li:share:7535562006855176192",
   "publish_result": "成功发布动态（全局公开）",
   "visibility": "public",
-  "character_count": 2392,
+  "character_count": 2304,
+  "character_count_method": "LinkedIn post page innerText",
   "external_link_count": 2,
   "landing_page": {
     "url": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",

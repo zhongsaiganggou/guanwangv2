@@ -66,5 +66,5 @@ https://wa.me/8613113270408
 - WhatsApp 短链：https://lnkd.in/ghE-TRG5 → `https://wa.me/8613113270408`
 - 链接形态：LinkedIn 把裸 URL 转为 `lnkd.in` 短链，再经 `/safety/go/?url=` 包装；渲染 `<a>` 无 `rel`，打开时出现 LinkedIn 外部链接提示页
 - 预览卡片：`Steel Structure for Mining Equipment: Loads | ZhongSai` / `zhongsai-steelstructure.com`
-- 正文长度：2392 字符；外链 2 条（官网 + WhatsApp）
+- 正文长度：2304 字符（LinkedIn 页面 innerText 回读）；外链 2 条（官网 + WhatsApp）
 - 观测：发布当天帖子 200；短链目标页为 Production 文章；24h 回读存活、收录与 GA4 引荐
