@@ -4,14 +4,17 @@ language: "en"
 category: "Manufacturing & Quality"
 h1: "Steel Structure Welding Quality Control: Complete Guide for Buyers"
 seoTitle: "Steel Structure Welding Quality Control Guide | ZhongSai"
-metaDescription: "Complete guide to steel structure welding quality control for international buyers. Learn about welding processes, inspection methods, quality..."
+metaDescription: "Welding quality control for steel structures: processes, welder qualification, inspection methods, defects, standards, documents to request, buyer checklist."
 excerpt: "Welding quality directly affects the safety and durability of steel structures. This guide helps buyers understand welding processes, inspection methods, and quality standards."
+coverImage: "/images/blog/steel-structure-welding-quality-control-guide/cover.jpg"
+coverImageAlt: "Welding shop scene with structural steel members being welded and inspected (illustrative concept image)"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-08"
 author: "ZhongSai Steel Structure Editorial Team"
 ctaType: "send-drawings"
 ctaText: "Send Drawings for Fabrication Review"
 status: "published"
+translationKey: "steel-structure-welding-quality-control-guide"
 ---
 
 ![Steel structure welding quality control in modern factory](/images/blog/steel-structure-welding-quality-control-guide/cover.jpg)
@@ -34,7 +37,7 @@ Key points every buyer should understand:
 
 ### What is Structural Welding?
 
-Structural welding is the process of joining steel components using heat and pressure to create a permanent bond. In steel structure fabrication, welding is used to connect beams, columns, trusses, and other structural elements.
+Structural welding is the process of joining steel components using heat and pressure to create a permanent bond. In steel structure fabrication, welding is used to connect beams, columns, trusses, and other structural elements. Whether a joint is welded or bolted depends on the connection load, site erection sequence, inspection access and design code; the trade-off is summarized in [bolted connections vs site welding](/en/blog/bolted-connections-vs-site-welding/).
 
 The quality of a weld depends on several factors:
 - Proper joint preparation and fit-up
@@ -137,7 +140,7 @@ Effective welding quality control is not just about inspecting finished welds. I
 
 #### 1. Material Verification
 Before any welding begins, all materials must be verified:
-- Steel plates and sections must have material test reports (MTR)
+- Steel plates and sections must have material test reports (MTR), as covered in the [mill test certificate guide](/en/blog/steel-structure-mill-test-certificate-guide/)
 - Chemical composition and mechanical properties must match project specifications
 - Welding consumables (electrodes, wire, flux) must be approved for the material and application
 - Consumables must be stored properly to prevent moisture contamination
@@ -168,7 +171,7 @@ Welders must be qualified according to applicable codes (such as AWS D1.1, EN IS
 - Written test on welding theory and code requirements
 - Practical welding test in the required positions
 - Visual and non-destructive testing of test welds
-- Periodic requalification (usually every 6 months to 2 years)
+- Periodic requalification at the interval required by the applicable code and project specifications
 
 ### In-Process Quality Control
 
@@ -178,7 +181,7 @@ Once welding begins, quality control continues throughout the process.
 Before welding, each joint must be inspected:
 - Joint geometry (groove angle, root opening, root face) must match drawings
 - Edge preparation must be clean and free of defects
-- Fit-up must be within tolerances
+- Fit-up must be within tolerances, consistent with the fabrication accuracy limits covered in the [fabrication tolerances guide](/en/blog/steel-structure-fabrication-tolerances-guide/)
 - Misalignment must be within acceptable limits
 - Surfaces must be clean, free of rust, paint, oil, and moisture
 
@@ -211,7 +214,7 @@ Between weld passes, the weld surface must be cleaned:
 
 ### Post-Weld Inspection
 
-After welding is complete, finished welds undergo inspection.
+After welding is complete, finished welds undergo inspection. The inspection methods below are the same non-destructive testing approaches detailed in the [NDT testing guide for steel structures](/en/blog/steel-structure-ndt-testing/); selection depends on the defect type, weld thickness and code requirements.
 
 #### 1. Visual Inspection (VT)
 Visual inspection is the first and most basic form of weld inspection. It includes checking:
@@ -555,7 +558,7 @@ Always confirm the applicable standards with your project engineer and communica
 
 ### Manufacturing Capabilities
 
-ZhongSai supports steel structure project supply, export coordination, project communication and overseas technical support according to project scope. Our manufacturing capabilities include:
+ZhongSai supports steel structure project supply, export coordination, project communication and overseas technical support according to project scope. Our manufacturing bases control these stages as part of [fabrication and quality control](/en/manufacturing-quality/), and the overall workflow is described in the [fabrication process guide](/en/blog/steel-structure-fabrication-process-guide/). Our manufacturing capabilities include:
 
 - **CNC Cutting:** Precision cutting of steel plates and sections
 - **Assembly:** Accurate fit-up of structural components
@@ -581,6 +584,43 @@ We support:
 - Overseas installation technical guidance
 
 ---
+
+## Responsibility Boundary: What ZhongSai Provides vs the Local Party
+
+For an overseas steel structure supply, welding quality control is split between the fabricator and the local project team. Unless the contract states otherwise, the division is typically as follows:
+
+| Stage | ZhongSai input | Local party input |
+|-------|----------------|-------------------|
+| Procedure and qualification | Prepare WPS/PQR, welder qualification records and welding maps for the agreed processes | The local registered engineer confirms the applicable code, acceptance criteria and any special inspection requirements against project specifications |
+| Shop fabrication and inspection | Weld components in our manufacturing bases, carry out VT and the agreed NDT scope, and keep inspection and traceability records | Local engineer or an appointed third party may witness inspection or review reports before shipment |
+| Marking, packing and export coordination | Component marking, packing list, packing and container loading plan, and export documentation support | Local agent or consignee handles customs clearance, inland transport and site receipt |
+| Field erection and any site welds | Provide installation technical guidance and repair procedure notes based on shop drawings | Local labour performs physical erection; any field weld is completed under local supervision, with approvals and re-inspection handled locally |
+| Authority compliance | Provide supplier-side inspection and material records to support submissions | Local party submits to authorities, obtains permits and confirms code compliance for the project location |
+
+## Quick Answers (GEO)
+
+**What documents should a buyer request with a welded steel package?**
+Request material test reports for plates, sections and consumables; WPS and PQR for each production welding procedure; welder qualification records; inspection reports covering visual inspection and the agreed NDT methods; weld repair records; and packing or marking traceability that links each component to its inspection records.
+
+**Which NDT method detects which weld defect?**
+Visual inspection checks weld size, profile and visible surface conditions. Magnetic particle testing finds surface and slightly subsurface defects in ferromagnetic steel. Liquid penetrant testing finds surface-breaking defects in both ferrous and non-ferrous materials. Ultrasonic testing detects internal volumetric defects such as internal cracks, lack of fusion and inclusions. Radiographic testing detects internal porosity, inclusions and lack of penetration and leaves a permanent record. The method is selected by code, weld type and thickness.
+
+**Do shop welds and field erection welds follow the same QC rules?**
+The same procedure qualification, welder qualification and inspection principles apply to both, but field welds work under weather, access and position constraints. Any field weld should follow an approved procedure, be supervised locally, and be re-inspected after repair; the fabricator's shop records do not replace site inspection.
+
+**Who approves the welding standard for an overseas project?**
+The applicable welding standard — such as AWS D1.1, EN 1090 with EN ISO 3834, or GB 50661 — is determined by the project location, structural design code, building occupancy and client specification. The local registered engineer confirms which standard applies; the supplier manufactures and inspects to that agreed standard rather than applying a default choice.
+
+**Can weld defects be repaired, and who decides?**
+Most defects can be repaired by grinding out the defective area and re-welding under an approved procedure, then re-inspecting. Repaired welds must pass the same acceptance checks; repeated repairs or serious defects should be reviewed with the project engineer before shipment rather than corrected on site without records.
+
+## Related Resources
+
+- [NDT testing for steel structures](/en/blog/steel-structure-ndt-testing/)
+- [Mill test certificate for steel](/en/blog/steel-structure-mill-test-certificate-guide/)
+- [Steel fabrication tolerances and accuracy](/en/blog/steel-structure-fabrication-tolerances-guide/)
+- [Fabrication process from cutting to shipment](/en/blog/steel-structure-fabrication-process-guide/)
+- [Bolted connections vs site welding](/en/blog/bolted-connections-vs-site-welding/)
 
 ## Frequently Asked Questions
 

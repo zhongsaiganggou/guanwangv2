@@ -25,3 +25,4 @@
 | 2026-12-05 | 存量优化 | 钢结构加工公差与制造精度：4 个 GEO 问答、5 条内链、检验记录与责任边界补充 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-fabrication-tolerances-guide/ |
 | 2026-12-06 | 存量优化 | 钢结构防腐涂层与防锈完整指南：补责任边界表、5 条采购 FAQ、4 个 GEO 问答、5 条内链、translationKey 配对修复与无依据参数修正 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-corrosion-protection-coating-guide/ |
 | 2026-12-07 | 存量优化 | 门式刚架与桁架体系对比：补责任边界表、6 条 FAQ、5 个 GEO 问答、4 条内链 + 能力页、translationKey 配对修复与固定跨度/吨位参数软化 | https://zhongsai-steelstructure.com/zh/blog/portal-frame-vs-truss-steel-building/ |
+| 2026-12-08 | 存量优化 | 钢结构焊接质量控制：补责任边界表、5 个 GEO 问答、5 条内链 + 制造质量能力页、translationKey 配对修复、封面字段与元数据补全，软化焊工复评周期表述 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-welding-quality-control-guide/ |
