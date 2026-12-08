@@ -15,7 +15,7 @@
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
 | 最近活动 | 2026-12-08 | 2026-12-08 | 存量优化 `steel-structure-welding-quality-control-guide`（补责任边界表、5 个 GEO 块、5 条博客内链 + 制造质量能力页、Related Resources、translationKey 配对修复、封面字段与元数据补全；软化焊工复评周期表述；既有 6 图保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://9fd5a6e4.zhongsai-website-v2.pages.dev` | 2026-12-08 | 上轮 `fca864c4`；起手 HEAD `ff01daf`（含上游 PHASE 23-C10 D 站 UI 与 C9 motion、外链登记若干提交） |
-| 最近 commit | `09af071`（content: improve welding-quality-control EN/ZH）+ baseline 回填 | 2026-12-08 | 存量轮：welding 两篇 md + weekly-log，无新增图片/路由 |
+| 最近 commit | `09af071`（content: improve welding-quality-control EN/ZH）+ `0b01be2`（baseline） | 2026-12-08 | 存量轮：welding 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
