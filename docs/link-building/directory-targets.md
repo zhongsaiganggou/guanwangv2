@@ -24,7 +24,7 @@
 | Global Trade Plaza（globaltradeplaza.com） | ❌ 资料保存未持久化 | 账号已建、邮箱 OTP 已验证、Seller 可登录；条款已接受；但分 Tab 公司资料填写后点 Save 刷新仍全空（前端校验/状态卡点，无可见报错）；全站无独立官网字段，URL 只能写简介纯文本；产品未发布 |
 | ExportersIndia（exportersindia.com，印度系） | ❌ IEC 证件卡点 | 账号已建、邮箱 OTP 已验证、后台可登录；官网字段与 3 条产品已存后台；但 Statutory Details 强制印度 IEC Code + IEC 证书上传，中国主体无 IEC；产品 Approved 0、公开主页 URL 待 IEC 通过，公开站暂未索引 |
 | ECVV（ecvv.com） | ❌ 连接超时 | 浏览器导航与 HTTP GET 均 read timeout，站点不可达/过慢，未进入注册 |
-| Hotfrog（hotfrog.com，美国免费本地目录） | ⏳ 待审核 / 公开页 404 | 用户账号已建、邮箱已验证；商家条目已提交成功（分类 Building Materials & Equipment，官网/电话/邮箱/中国地址 516100 已填后台）；后台状态 Pending；公开公司页 2026-12-06 第 4 次回查仍 404，待审核通过后生效；归类 Hotfrog US。条目 ID AaH23WvocA-rTJhVCwPfkg，待审核链接 https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg |
+| Hotfrog（hotfrog.com，美国免费本地目录） | ⏳ 待审核 / 公开页 404 | 用户账号已建、邮箱已验证；商家条目已提交成功（分类 Building Materials & Equipment，官网/电话/邮箱/中国地址 516100 已填后台）；后台状态 Pending；公开公司页 2026-12-08 第 5 次回查仍 404（11-27、12-01、12-04、12-06、12-08），待审核通过后生效；归类 Hotfrog US。条目 ID AaH23WvocA-rTJhVCwPfkg，待审核链接 https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg |
 | Africa Business Pages（africabusinesspages.com） | ❌ 域名不可解析 | DNS getaddrinfo failed，浏览器导航与 HTTP GET 均无法解析，站点不存在/已下线 |
 | gulfio.com（Gulf Industry Online） | ❌ 域名停放待售 | 打开跳 GoDaddy 待售页「gulfio.com 正在出售」，非运营站点 |
 | BizVibe（bizvibe.com） | ❌ 买家侧 SaaS 不适用 | 注册为「Start Free Trial」买家情报试用（connect.bizvibe.com/signup），无供应商自助建档/官网字段；公司资料由平台 AI 抓取，不产出公开外链 |
@@ -40,10 +40,10 @@
 | IndiaMART | ❌ 429 限流 + 本地验证门槛（2026-11-23） | 印度站，本地主体/验证要求高 |
 | Made-in-China / Global Sources | ❌ 付费平台（2026-11-23） | 前者有验证墙；两者均为付费 B2B/展会模式，不产出免费目录外链 |
 | ghana-yellowpages.com / southafricayellowpages.co.za | ❌ SSL 握手失败（2026-11-23） | 站点不可达 |
-| Link Centre（linkcentre.com，1996 年起老牌人工目录） | ✅ 已上线（2026-12-06 复检） | 免费队列审核通过，公开 profile https://www.linkcentre.com/profile/zhongsai/ ；分类 Steel Structure Manufacturing；两条官网链接均无 rel（dofollow 直链）；无 CAPTCHA、无回链要求；描述为真实口径；2026-12-06 profile/review 均 200，页面 `index,follow` |
+| Link Centre（linkcentre.com，1996 年起老牌人工目录） | ✅ 已上线（2026-12-08 复检） | 免费队列审核通过，公开 profile https://www.linkcentre.com/profile/zhongsai/ ；分类 Steel Structure Manufacturing；profile 两条官网链接均无 rel（dofollow 直链）；无 CAPTCHA、无回链要求；描述为真实口径；2026-12-08 profile 200、`index,follow`、canonical 自身；review 页 200，但 canonical 归并到 `/review/1752251/`，本轮不再直接链官网、只链 profile |
 | LaunchFree（launchfree.co） | ❌ 域名不可解析（2026-12-04 实测） | launchfree.co 在 Google 8.8.8.8 与 Cloudflare 1.1.1.1 均 NXDOMAIN、www 也不解析，浏览器 ERR_CONNECTION_CLOSED、命令行 TLS 失败；平台疑似下线/停止运营，原 The Runway 待审条目不会再上线，不再访问 |
 | ToolsNoCode（toolsnocode.com） | ❌ 条目失效（2026-12-06 回读 404） | 原条目 https://toolsnocode.com/tools/zhongsai-steel-structure 现返回 404 “Tool not found”，页面 `noindex,nofollow`；平台已删除该条目，不再作为存活外链，转入暂停表 |
-| BuildShipper（buildshipper.com） | ❌ 条目不可访问（2026-12-06 回读 500） | 原条目 https://buildshipper.com/p/zhongsai-steel-structure 连续 3 次返回 500 “The page did not load”；页面 `noindex,follow`；待平台恢复后再复核，当前按不可用处理 |
+| BuildShipper（buildshipper.com） | ❌ 条目不可用（2026-12-08 回读 402） | 原条目 https://buildshipper.com/p/zhongsai-steel-structure 2026-12-06 连续 3 次 500，2026-12-08 返回 **HTTP 402 Payment Required**；页面已不可免费访问，按付费/不可用归档，不再重复请求 |
 
 ## 二、按市场国的目标（优先级从高到低）
 
@@ -63,9 +63,9 @@
 ### 阿联酋
 
 - 平台：Yellow Pages UAE（https://www.yellowpages-uae.com/pages/list-your-business）
-- 状态：⏳ **已提交成功**，页面回「Thank you for your interest in listing your business」，等人工审核上线
+- 状态：⏳ **已提交成功**，页面回「Thank you for your interest in listing your business」，等人工审核上线；2026-12-08 回读 `/uae/zhongsai` 25s 超时、curl 90s 0 bytes，本轮无法确认，上次 2026-12-06 仍只有路由 slug 回显和 Timpex 结果、无我方条目
 - 提交内容：公司名、业务（钢结构制作：预制仓库/车间/屋架/管廊）、地址 Yuanzhou Town, Boluo County / Huizhou / China、官网 https://zhongsai-steelstructure.com、电话 +86 8613113270408
-- 备注：免费、无需邮箱验证、接受境外地址（Country 为自由文本）；审核后需回查条目页 URL
+- 备注：免费、无需邮箱验证、接受境外地址（Country 为自由文本）；审核后需回查条目页 URL；不能把 `/uae/zhongsai` 路由页当作已上线条目
 
 ### 墨西哥 / 巴西 / 南非 / 加纳 / 埃塞俄比亚 / 阿尔巴尼亚
 
@@ -119,3 +119,15 @@
 - 邮箱：`zb@zhongsai-steelstructure.com`
 - 简介：`company-profile-pack.md` 里的 EN 长描述
 - 分类：Fabricated Structural Metal Manufacturing；备选 Construction → Structural Steel Contractors
+
+## 七、2026-12-08 周二 Tier C 回查与候选探测
+
+- **Hotfrog**：公开页第 5 次 404；后台仍 Pending，无公开页。建议降为低频观察，60 天仍无页则按平台未收录关闭，不重复提交。
+- **Yellow Pages UAE**：`/uae/zhongsai` 25s Invoke-WebRequest 超时、curl 90s 0 bytes；本轮无法回读。上次 2026-12-06 仅 Next.js 路由 slug 回显 + 1 条 Timpex，无我方条目；不把路由页当已上线。
+- **go4WorldBusiness**：未重登、未触碰人机验证，状态不变。
+- **BuildShipper**：由 2026-12-06 的 500 变为 **HTTP 402 Payment Required**；免费访问不可用，按付费/不可用归档。
+- **Link Centre**：profile 200、`index,follow`、canonical 自身，2 条官网链接无 `rel`（dofollow）；review 页 200，但 canonical 归并到 `/review/1752251/`，本轮不再直接链官网、只链 profile。
+- **WhatLaunched / NextGenTools**：均无公开条目（WhatLaunched sitemap 6,911 条 URL 中 0 条含 `zhongsai`；NextGenTools 搜索显示 `Couldn't find what you're looking for!`）；分别维持 Pending 与 Airtable 审核。
+- **新候选探测：IndustryStock**（V2 候选库 76 分、标注免费 Basic）。`/en/`、`/en/register`、`/en/registration` 均返回 HTTP 403，页面 `Just a moment...`（Cloudflare 人机挑战）；未绕过、未注册、未提交表单，免费 Basic 资格与官网字段未核实。本轮不新增目录条目；待有可用浏览器会话时由本人正常通过页面验证后再进入评分/提交流程。
+- **环境限制**：本轮两个可用 Windows 环境的内置浏览器均返回 `BrowserUse sending window is unavailable`，因此只用 HTTP/HTML 与 sitemap 回读；403/超时不直接判死，已人工可访问的页面仍以浏览器复核为优先。
+- **证据**：`observations/2026-12-08/directory-recheck.md`、`observations/2026-12-08/http-check.json`。

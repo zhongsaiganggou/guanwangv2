@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-08",
+  "weekday": "Tuesday",
+  "unit_type": "Tier C directory recheck + optional new-directory probe",
+  "environment": "client:582478:533704906923292",
+  "browser_availability": "Unavailable: omni_device_use returned \"BrowserUse sending window is unavailable\" on client:582478:533704906923292 and client:582478:3946586893981834; HTTP checks used instead",
+  "landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "status": 200,
+      "canonical": "https://zhongsai-steelstructure.com/en/",
+      "robots": "index, follow"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "status": 200,
+      "canonical": "https://zhongsai-steelstructure.com/zh/",
+      "robots": "index, follow"
+    }
+  ],
+  "checks": [
+    {
+      "target": "Hotfrog #6",
+      "url": "https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg",
+      "status": 404,
+      "method": "browser (first check) + Invoke-WebRequest",
+      "observation": "Public company page still 404; this is the 5th public recheck (11-27, 12-01, 12-04, 12-06, 12-08); backend Pending, no public entry"
+    },
+    {
+      "target": "Yellow Pages UAE #7",
+      "url": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "status": "no response",
+      "method": "Invoke-WebRequest 25s timeout; curl.exe 90s, 0 bytes received",
+      "observation": "Public page unreachable from this network this round; last verified 2026-12-06 was HTTP 200 but only Next.js slug echo with a Timpex result, no ZhongSai entry; status unchanged and not reclassified as dead"
+    },
+    {
+      "target": "WhatLaunched #13",
+      "url": "https://whatlaunched.today/",
+      "status": 200,
+      "method": "Invoke-WebRequest + sitemap scan",
+      "observation": "Home 200; sitemap index has 4 child sitemaps with 6,911 URLs total and 0 URLs containing zhongsai; no public listing found; internal q/s pages return identical full homepage (JS search, not server-side); Pending and Launch date 2027-04-25 unchanged"
+    },
+    {
+      "target": "NextGenTools #23",
+      "url": "https://nextgentools.me/?s=zhongsai",
+      "status": 200,
+      "method": "Invoke-WebRequest",
+      "observation": "Submit page 200; search result page says Couldn't find what you're looking for!; no public listing; still Airtable review only"
+    },
+    {
+      "target": "BuildShipper #19",
+      "url": "https://buildshipper.com/p/zhongsai-steel-structure",
+      "status": 402,
+      "method": "Invoke-WebRequest",
+      "observation": "HTTP 402 Payment Required, changed from 2026-12-06 HTTP 500; page is no longer freely reachable; treat as paid/unavailable and stop retrying"
+    },
+    {
+      "target": "Link Centre #28 profile",
+      "url": "https://www.linkcentre.com/profile/zhongsai/",
+      "status": 200,
+      "method": "Invoke-WebRequest + HTML regex",
+      "observation": "200; meta robots index, follow; canonical self; two <a href=\"https://zhongsai-steelstructure.com\"> links, neither has rel attribute (dofollow)"
+    },
+    {
+      "target": "Link Centre #28 review",
+      "url": "https://www.linkcentre.com/review/1752251/zhongsai-steelstructure-com",
+      "status": 200,
+      "method": "Invoke-WebRequest + HTML regex",
+      "observation": "200; canonical now https://www.linkcentre.com/review/1752251/ (branded slug consolidated); no direct zhongsai-steelstructure.com link found on review page this round, only links to /profile/zhongsai/"
+    },
+    {
+      "target": "IndustryStock (new candidate probe)",
+      "url": "https://www.industrystock.com/en/register",
+      "status": 403,
+      "method": "Invoke-WebRequest + curl.exe",
+      "observation": "Cloudflare \"Just a moment...\" page on /en/, /en/register and /en/registration; not bypassed, no account or form submitted; free Basic eligibility unverified; candidate not added to register"
+    }
+  ],
+  "new_directory_probe": "IndustryStock (listed in V2 candidate library as free Basic, score 76). Probe blocked by Cloudflare bot challenge; no bypass. No new directory entry this round.",
+  "conclusion": "Tier C recheck completed. No new backlink published. #6 Hotfrog still 404; #7 UAE unreachable this round and still no public entry; #13 WhatLaunched no public listing in 6,911 sitemap URLs; #23 NextGenTools no public listing; #19 BuildShipper now 402 and should be archived; #28 Link Centre profile still live with 2 dofollow links, review page no longer has direct site links. New candidate IndustryStock blocked by Cloudflare challenge; no submission."
+}
