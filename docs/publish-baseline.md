@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 380 | 2026-12-08 | 存量优化轮 `steel-structure-welding-quality-control-guide`；loc 与基线持平（不新增 URL）。页数 380、routes 379 与上轮持平，上游 `/design/d/zh/` 页面维持 |
-| sitemap `<loc>` | 372 | 2026-12-08 | 存量优化轮持平，dangling 0 |
-| paired en/zh | 331 | 2026-12-08 | 焊接质控页补 translationKey 后 EN/ZH 配对修复，paired 329→331（+2，非新增 URL）；dangling 0 |
+| build 页数 | 380 | 2026-12-09 | 存量优化轮 `steel-structure-eave-height-clear-height-planning`；loc 与基线持平（不新增 URL）。页数 380、routes 379 与上轮持平，上游 `/design/d/zh/` 页面维持 |
+| sitemap `<loc>` | 372 | 2026-12-09 | 存量优化轮持平，dangling 0 |
+| paired en/zh | 331 | 2026-12-09 | 存量轮持平；dangling 0 |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-08 | 2026-12-08 | 存量优化 `steel-structure-welding-quality-control-guide`（补责任边界表、5 个 GEO 块、5 条博客内链 + 制造质量能力页、Related Resources、translationKey 配对修复、封面字段与元数据补全；软化焊工复评周期表述；既有 6 图保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://9fd5a6e4.zhongsai-website-v2.pages.dev` | 2026-12-08 | 上轮 `fca864c4`；起手 HEAD `ff01daf`（含上游 PHASE 23-C10 D 站 UI 与 C9 motion、外链登记若干提交） |
-| 最近 commit | `09af071`（content: improve welding-quality-control EN/ZH）+ `0b01be2`（baseline） | 2026-12-08 | 存量轮：welding 两篇 md + weekly-log，无新增图片/路由 |
+| 最近活动 | 2026-12-09 | 2026-12-09 | 存量优化 `steel-structure-eave-height-clear-height-planning`（5 个 GEO 问答、6 条博客内链 + 工程设计能力页、Related Resources、ZH 元数据补全；既有 4 图保留，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://2aa897a7.zhongsai-website-v2.pages.dev` | 2026-12-09 | 上轮 `9fd5a6e4`；起手 HEAD `2cafb5d` |
+| 最近 commit | `e09299d`（content: improve eave-height-clear-height-planning EN/ZH）+ baseline 回填提交 | 2026-12-09 | 存量轮：eave-height 两篇 md + weekly-log，无新增图片/路由 |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -23,7 +23,7 @@
 
 | slug | 发布日期 | 观察天数 | 判定 |
 |---|---|---|---|
-| （暂无确认未索引的案例） | — | — | 2026-12-08：GSC 导出窗口仍止于 2026-11-02（已 36 天未更新，VM 直连 Google 不通）；11-15～12-08 发布/优化的文章均在窗口之后，导出中无展现不能判定未索引；满 14 天的 11-15～11-27 篇目待新导出复核，不写入名单 |
+| （暂无确认未索引的案例） | — | — | 2026-12-09：GSC 导出窗口仍止于 2026-11-02（已 37 天未更新，VM 直连 Google 不通）；11-15～12-09 发布/优化的文章均在窗口之后，导出中无展现不能判定未索引；满 14 天的 11-15～11-27 篇目待新导出复核，不写入名单 |
 
 ## 已知风险与待决
 
@@ -42,3 +42,5 @@
 - 2026-12-06：周日存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 新建门槛。目标 `steel-structure-corrosion-protection-coating-guide`：GSC EN 72 曝光 pos 17.0 + ZH 36 曝光 pos 10.7，合计 108 曝光；原页内容厚重（12 表），但缺 translationKey 导致 EN/ZH 未配对、0 博客内链、无独立 FAQ 与责任边界块，且存在无依据成本占比（8–15%）、节省倍数（2–5×、50–100%）与固定寿命（50–100 年/5–10 年）表述。本轮补责任边界表、5 条采购 FAQ、4 个 GEO 块、5 条博客内链 + 能力页链接，补 translationKey 修复配对（paired 325→327），删除/软化上述无依据参数；既有 12 表保留，未新增图片。build 379 / loc 372 持平。GSC 导出仍止于 2026-11-02，已 34 天未更新；§7A 回检无法判定索引状态。
 - 2026-12-07：存量优化轮，未新增 URL；缺口池新文候选（substation/sugar mill/jetty/shipyard/rice-flour mill/sports hall/hospital/brewery/boiler house 等）仍无 GSC 信号、评分 21–24 低于 32 新建门槛。目标 `portal-frame-vs-truss-steel-building`：GSC 合计 57 曝光 pos 6.5，直查对比类 query「difference between portal frame and truss」；原页 668 EN 词/1022 字，缺 translationKey、0 FAQ、0 GEO、0 内链，且含固定跨度（30 m / 12–35 m）、固定吊车吨位（~10 t）与禁用词 best/cheap。本轮补责任边界表、6 条 FAQ、5 个 GEO 块、4 条博客内链 + 工程设计能力页，补 translationKey 修复配对（paired 327→329），固定参数改为定性 depends-on 表述；既有 2 图保留，未新增图片。build 380（上游 `/design/d/zh/` +1）、loc 372 持平。GSC 导出仍止于 2026-11-02，已 35 天未更新。
 - 2026-12-08：存量优化轮，未新增 URL；缺口池新文候选仍无 GSC 信号、评分低于 32 新建门槛。目标 `steel-structure-welding-quality-control-guide`：GSC 页面 50 曝光 pos 10.5；原页缺 translationKey（EN/ZH 未配对）、0 博客内链、0 GEO 块、无责任边界表，meta 截断为省略号，封面字段缺失。本轮补责任边界表（5 行）、5 个独立 GEO 块、5 条博客内链（NDT、材质证明、加工公差、加工流程、螺栓 vs 焊接）+ 制造质量能力页、Related Resources 列表，补 translationKey 修复配对（paired 329→331），补 coverImage/coverImageAlt，meta 重写；软化焊工复评周期（不再写固定 6 个月–2 年）；既有 6 图保留，未新增图片/路由。build 380、loc 372 持平。GSC 导出仍止于 2026-11-02，已 36 天未更新。
+- 2026-12-09：存量优化轮，未新增 URL；缺口池新文候选（substation/switchyard、sugar mill、jetty、shipyard、rice/flour mill、sports hall、hospital/clinic、brewery、boiler house、glass plant、automotive、paper mill、PEB 术语等）仍无 GSC 信号、评分 21–24 低于 32 新建门槛，继续转存量优化。目标 `steel-structure-eave-height-clear-height-planning`：GSC 页面 119 曝光 pos 6.6（query「eave height」23 曝光 pos 13.4），为存量页中信号最强之一；原页 2 表 8 FAQ 边界表已齐，但 0 独立 GEO 块、0 博客内链、无 Related Resources，ZH meta 偏短（66 字）。本轮补 5 个独立 GEO 块、6 条博客内链（吊车梁轨道、既有厂房加吊车、加建夹层、截面规格、风荷载、基础设计）+ 工程设计能力页、Related Resources，ZH meta 扩至 79 字；既有 4 图保留，未新增图片/路由。build 380 / loc 372 / paired 331 持平。GSC 导出仍止于 2026-11-02，已 37 天未更新。
+- 2026-12-09：Cloudflare API Token 失效处置。旧 `CLOUDFLARE_API_TOKEN` 被服务端判 401 code 10000（whoami 9109 Invalid access token，冷却后仍 401，非限流/非抖动），本轮首轮部署被阻断、未部署未 push；后由用户提供新令牌，已替换 `credentials.env`（旧文件备份为 `credentials.env.bak-20261209`），wrangler whoami 解析账户 `9af6fa79254dc65458026924d8698775`，Pages 项目 `zhongsai-website-v2` 可见，部署成功别名 `2aa897a7`。注意：`/user/tokens/verify` 对 `cfat_` 前缀返回 code 1000 属格式校验差异，账户级接口（accounts/Pages）可正常鉴权。
