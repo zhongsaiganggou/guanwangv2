@@ -2,7 +2,9 @@
 
 本目录是外链任务的唯一工作目录：
 
-`D:\zhongsai-website-v2\docs\link-building`
+`D:\中赛钢构官网\zhongsai-website-v2\docs\link-building`
+
+> 2026-12-10：本地仓库从 `D:\zhongsai-website-v2` 整体移动到 `D:\中赛钢构官网\zhongsai-website-v2`，Git 提交与远端保持一致（`042bf8d`）。旧路径已不存在，历史文档里出现的旧路径只作记录。
 
 ## 目录结构
 
