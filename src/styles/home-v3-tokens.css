@@ -1,0 +1,153 @@
+/* 中赛钢构 · 首页样板设计令牌（v2）
+   一套变量，命名空间 --zs-。旧的 design-d / 通用蓝 / c9 三套变量全部收敛于此，不再并存。
+   直接粘进 :root 即可，无依赖、无预处理器。 */
+
+:root {
+  /* ---------- 颜色：纸与墨 ---------- */
+  --zs-paper:          #f5f2ea;
+  --zs-paper-deep:     #ece7dc;
+  --zs-surface:        #ffffff;
+  --zs-ink:            #0b1a28;
+  --zs-ink-panel:      #132638;
+  --zs-ink-raise:      #1a3148;
+
+  /* ---------- 文字 ---------- */
+  --zs-text:           #35434f;   /* 纸底正文 9.08:1 */
+  --zs-text-muted:     #5b6a75;   /* 纸底辅助 4.99:1（原 #6f787f 4.02:1 退役） */
+  --zs-on-dark:        #f5f2ea;   /* 墨底正文 15.74:1 */
+  --zs-on-dark-muted:  #a8b2ba;   /* 墨底辅助 8.17:1 */
+  --zs-on-dark-line:   rgba(245,242,234,.14);
+  --zs-on-dark-line-2: rgba(245,242,234,.28);
+  --zs-line:           #d8d4c9;   /* 纸底分隔线 */
+
+  /* ---------- 动作与强调 ---------- */
+  --zs-steel:          #1f4a70;
+  --zs-steel-deep:     #16344d;
+  --zs-brass:          #b8863b;   /* 底上文字必须用 ink：纸白压黄铜=2.88:1 不合规，墨黑=5.46:1 */
+  --zs-brass-light:    #d2a55f;   /* 墨底数字与细线 7.79:1 */
+  --zs-brass-ink:      #8a6526;   /* 纸底黄铜小字 4.73:1 */
+  --zs-brass-hi:       #e6c087;   /* v2.3：玻璃导航上的悬停黄铜 5.72:1，替代 brass-light 的 4.33:1 */
+  --zs-on-steel:       #f5f2ea;
+  --zs-focus:          #1f4a70;
+  --zs-focus-dark:     #d2a55f;
+
+  /* ---------- 影像覆盖层 ---------- */
+  --zs-scrim-hero: linear-gradient(180deg,
+      rgba(11,26,40,.90) 0%, rgba(11,26,40,.62) 26%,
+      rgba(11,26,40,.34) 48%, rgba(11,26,40,.72) 74%, rgba(11,26,40,.96) 100%);
+  --zs-scrim-band: linear-gradient(90deg,
+      rgba(11,26,40,.94) 0%, rgba(11,26,40,.55) 46%, rgba(11,26,40,.10) 100%);
+  --zs-glass:      rgba(11,26,40,.42);
+  --zs-glass-line: rgba(245,242,234,.20);
+
+  /* ---------- S0 导航玻璃两态（v2.3） ---------- */
+  --zs-glass-nav-top: rgba(11,26,40,.36);   /* 压首屏：靠首屏图顶部 .90 scrim 保证落在暗部 */
+  --zs-glass-nav:     rgba(11,26,40,.80);   /* 滚动后：纸白正文 8.76:1 / muted 4.54:1，80% 是下限 */
+  --zs-blur-nav-top:  blur(14px) saturate(1.1);
+  --zs-blur-nav:      blur(18px) saturate(1.1);
+
+  /* ---------- 字号阶梯 ---------- */
+  --zs-fs-11: .6875rem;
+  --zs-fs-12: .75rem;
+  --zs-fs-13: .8125rem;
+  --zs-fs-15: .9375rem;
+  --zs-fs-17: 1.0625rem;
+  --zs-fs-18: 1.125rem;
+  --zs-fs-20: 1.25rem;
+  --zs-fs-22: 1.375rem;
+  --zs-fs-26: 1.625rem;
+  --zs-fs-34: 2.125rem;
+  --zs-fs-44: 2.75rem;
+  --zs-fs-64: 4rem;
+  --zs-fs-hero: clamp(3rem, 1.55rem + 6.05vw, 6.5rem);   /* 48 → 104 */
+  --zs-fs-h2:   clamp(2rem, 1.2rem + 2.55vw, 3.5rem);    /* 32 → 56 */
+  --zs-fs-quote: clamp(1.5rem, 1.05rem + 1.9vw, 2.375rem);
+
+  --zs-lh-tight: 1.04;
+  --zs-lh-snug:  1.18;
+  --zs-lh-body:  1.65;
+  --zs-ls-hero: -.035em;
+  --zs-ls-tight: -.02em;
+  --zs-ls-label: .14em;
+  --zs-measure: 60ch;
+
+  /* ---------- 间距 ---------- */
+  --zs-space-1: 4px;  --zs-space-2: 8px;  --zs-space-3: 12px;
+  --zs-space-4: 16px; --zs-space-5: 24px; --zs-space-6: 32px;
+  --zs-space-7: 48px; --zs-space-8: 64px; --zs-space-9: 96px; --zs-space-10: 128px;
+  --zs-section-y: clamp(72px, 9vw, 152px);
+  --zs-gutter:    clamp(20px, 4vw, 48px);
+  --zs-grid-gap:  clamp(12px, 1.6vw, 20px);
+  --zs-hair: 1px;
+
+  /* ---------- 图纸网格（工业感来源，非字体） ---------- */
+  --zs-blueprint: repeating-linear-gradient(0deg,
+      rgba(11,26,40,.055) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg,
+      rgba(11,26,40,.055) 0 1px, transparent 1px 32px);
+  --zs-blueprint-dark: repeating-linear-gradient(0deg,
+      rgba(245,242,234,.045) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(90deg,
+      rgba(245,242,234,.045) 0 1px, transparent 1px 40px);
+
+  /* ---------- 圆角：工业感不加圆角 ---------- */
+  --zs-radius-0: 0px; --zs-radius-1: 2px; --zs-radius-2: 6px; --zs-radius-pill: 999px;
+
+  /* ---------- 阴影 ---------- */
+  --zs-shadow-1: 0 1px 0 rgba(11,26,40,.06);
+  --zs-shadow-2: 0 18px 40px -24px rgba(11,26,40,.55);
+  --zs-shadow-focus: 0 0 0 3px rgba(31,74,112,.28);
+
+  /* ---------- 动效（8 条清单的取值） ---------- */
+  --zs-dur-1: 120ms;
+  --zs-dur-2: 180ms;
+  --zs-dur-3: 260ms;
+  --zs-dur-4: 480ms;
+  --zs-dur-5: 900ms;
+  --zs-ease-out:    cubic-bezier(.22,.61,.36,1);
+  --zs-ease-in-out: cubic-bezier(.4,0,.2,1);
+  --zs-reveal-shift: 14px;
+  --zs-reveal-stagger: 60ms;
+
+  /* ---------- 布局 ---------- */
+  --zs-container: 1280px;
+  --zs-container-wide: 1600px;
+  --zs-container-narrow: 960px;
+  --zs-header-h: 84px;
+  --zs-header-h-scrolled: 68px;
+  --zs-hero-min-h: 100svh;
+  --zs-z-header: 100;
+  --zs-z-overlay: 200;
+
+  /* ---------- 字体：0 webfont ---------- */
+  --zs-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+             "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* 数字等宽，滚动时不抖宽 */
+.zs-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+
+/* 工业标牌式小标签 */
+.zs-label {
+  font-size: var(--zs-fs-12);
+  letter-spacing: var(--zs-ls-label);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* 黄铜规则线 */
+.zs-rule-brass { height: 2px; background: var(--zs-brass); border: 0; }
+
+/* 减弱动效：所有时长与位移归零（与页面开关 html[data-rm="1"] 共用同一套值） */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --zs-dur-1: 0ms; --zs-dur-2: 0ms; --zs-dur-3: 0ms;
+    --zs-dur-4: 0ms; --zs-dur-5: 0ms;
+    --zs-reveal-shift: 0px; --zs-reveal-stagger: 0ms;
+  }
+}
+html[data-rm="1"] {
+  --zs-dur-1: 0ms; --zs-dur-2: 0ms; --zs-dur-3: 0ms;
+  --zs-dur-4: 0ms; --zs-dur-5: 0ms;
+  --zs-reveal-shift: 0px; --zs-reveal-stagger: 0ms;
+}

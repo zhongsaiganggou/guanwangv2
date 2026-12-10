@@ -1,0 +1,1034 @@
+---
+// HomeV3 — homepage redesign v3 (ported from approved sample v2.8).
+// Replaces SchemeD as the /zh/ and /en/ homepage. Self-contained document shell:
+// own CSS bundle, GTM-KTPL3HPN (no direct GA4 — page_view comes from the container's
+// GA4 config tag), SEOHead for canonical/hreflang/OG, Organization JSON-LD.
+// All other routes, the shared Header/Footer and SiteContactD are untouched.
+import '../styles/home-v3-tokens.css';
+import '../styles/home-v3.css';
+import SEOHead from '../components/SEOHead.astro';
+import { buildOrganizationJsonLd } from '../data/seo-structure';
+
+interface Props { lang: 'en' | 'zh'; }
+const { lang } = Astro.props;
+const c = lang === 'zh';
+const base = c ? '/zh/' : '/en/';
+const u = (p: string) => base + p;
+const langHref = base;
+const altLangHref = c ? '/en/' : '/zh/';
+const quoteHref = u('steel-structure-quote/');
+const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const orgLd = buildOrganizationJsonLd();
+const year = new Date().getFullYear();
+const title = c
+  ? '中赛钢构｜钢结构设计、深化、制造与出口交付'
+  : 'ZhongSai Steel Structure | Design, Fabrication & Export';
+const description = c
+  ? '中赛钢构是钢结构出口制造商，提供结构设计、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导。'
+  : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects. 100,000 m² manufacturing base.';
+
+const zhT = {
+  "hero.h1": "从图纸<br>到施工现场。",
+  "hero.lead": "钢板进厂，集装箱出厂。<span class=\"nw\">深化</span>、<span class=\"nw\">切割</span>、<span class=\"nw\">组立</span>、<span class=\"nw\">焊接</span>、<span class=\"nw\">涂装</span>、<span class=\"nw\">质检</span>、<span class=\"nw\">装柜</span>，一条链路在自己的厂里走完。",
+  "s2.h2": "<span class=\"cl\">两个基地，</span><span class=\"cl\">一条受控链路。</span>",
+  "s3.h2": "<span class=\"cl\">209 根 Kingpost，</span><span class=\"cl\">端部栓钉密集。</span>",
+  "s4.h2": "<span class=\"cl\">钢构包的好坏，</span><span class=\"cl\">看证据。</span>",
+  "s5.h2": "<span class=\"cl\">从钢板，</span><span class=\"cl\">到集装箱。</span>",
+  "s6.h2": "<span class=\"cl\">三个项目，</span><span class=\"cl\">三种精度要求。</span>",
+  "s7.h2": "<span class=\"cl\">从建筑类型开始，</span><span class=\"cl\">不从产品清单开始。</span>",
+  "s8.h2": "<span class=\"cl\">六个阶段，</span><span class=\"cl\">六项交付物。</span>",
+  "s9.h2": "<span class=\"cl\">把已有资料发来，</span><span class=\"cl\">我们来明确其余。</span>",
+  "a11y.skip": "跳到主要内容",
+  "brand": "中赛钢构",
+  "brand.sub": "ZHONGSAI STEEL",
+  "nav.solutions": "解决方案",
+  "s7.c1.t": "工业厂房与生产建筑",
+  "s7.c2.t": "仓储与物流建筑",
+  "s7.c3.t": "矿业、能源与重工业结构",
+  "s7.c4.t": "农业与养殖建筑",
+  "s7.c5.t": "商业与公共建筑",
+  "s7.c6.t": "交通与基础设施钢结构",
+  "s7.c7.t": "特种与定制钢结构",
+  "nav.mfg": "制造与质量",
+  "nav.projects": "项目",
+  "nav.about": "关于",
+  "cta.quote": "获取项目报价",
+  "hero.eyebrow": "广东 · 东莞 / 惠州 厂区 · 深圳出口",
+  "hero.cta2": "查看代表项目",
+  "rail.1": "年钢结构经验",
+  "rail.2": "年出口经验",
+  "rail.3": "制造基地面积",
+  "rail.4": "国际项目市场",
+  "s2.label": "制造基地",
+  "s2.base": "基地",
+  "s2.baseVal": "东莞 · 惠州",
+  "s2.area": "面积",
+  "s2.areaVal": "100,000 m²",
+  "s2.process": "工序",
+  "s2.processVal": "切割 · 钻孔 · 组立 · 焊接 · 表面处理 · 包装",
+  "s2.caption": "钢构堆场与龙门吊 · 广东制造基地",
+  "s3.label": "构件包",
+  "s3.steel": "用钢量",
+  "s3.steelVal": "约 4,600 吨",
+  "s3.proj": "项目",
+  "s3.projVal": "新加坡樟宜机场 T2 Connect",
+  "s4.label": "我们控制什么",
+  "s4.note": "不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。",
+  "s4.c1.t": "工程支持",
+  "s4.c1.d": "设计协调、节点深化与加工图，在切割前完成可制造性复核。",
+  "s4.c2.t": "制造",
+  "s4.c2.d": "东莞、惠州两个制造基地承担切割、钻孔、组立、焊接与表面处理。",
+  "s4.c3.t": "质量",
+  "s4.c3.d": "尺寸检验、焊缝检验、涂层厚度与可追溯批次记录。",
+  "s4.c4.t": "出口交付",
+  "s4.c4.d": "构件标记、装箱单、装柜方案与出口单证成套交付。",
+  "s4.quote": "“不在记录里的数字，不上页面。”",
+  "s4.quotNote": "记录纪律 · 项目名称、吨位与尺寸在进入报价或案例之前，均按制造数据复核。",
+  "s5.label": "制造与质量",
+  "s5.lead": "切割、焊接、表面处理、检验与装柜在同一条受控链路内完成。",
+  "s5.s1.t": "切割与钻孔",
+  "s5.s1.d": "按加工图数控切割、钻孔与坡口加工。",
+  "s5.s2.t": "组立与焊接",
+  "s5.s2.d": "按焊接工艺文件组立、焊接并留存检验记录。",
+  "s5.s3.t": "表面处理",
+  "s5.s3.d": "抛丸、底漆与涂层厚度检测。",
+  "s5.s4.t": "标记与装柜",
+  "s5.s4.d": "构件编号、装箱单与装柜方案成套。",
+  "s5.link": "查看制造与质量",
+  "s5.t2cap": "组立与焊接 · 东莞",
+  "s5.t1cap": "切割与钻孔",
+  "s5.t3cap": "焊缝检验",
+  "s5.t4cap": "表面处理",
+  "s5.flabel": "自有工厂 · 现场",
+  "s5.f1": "车间全景",
+  "s5.f2": "数控切割",
+  "s5.f3": "大件组立",
+  "s5.f4": "大直径管段环焊",
+  "s6.label": "代表工程记录",
+  "s6.all": "全部项目",
+  "s6.r1.idx": "工程记录 01",
+  "s6.r1.meta": "石化能源 · 广东",
+  "s6.r1.title": "中油六建裂解炉项目",
+  "s6.r1.sub": "裂解炉主框架 · 项目资料图",
+  "label.steel": "用钢量",
+  "s6.r1.steel": "约 6,000 吨",
+  "label.height": "高度",
+  "s6.r1.height": "77.7 米",
+  "label.platforms": "设备平台",
+  "s6.r1.platforms": "22 层",
+  "s6.r2.idx": "工程记录 02",
+  "s6.r2.meta": "石化能源 · 广东",
+  "s6.r2.title": "中海油 PR6 管廊 4-SS2 框架",
+  "s6.r2.steel": "约 5,000 吨",
+  "s6.r2.height": "23 米",
+  "label.length": "长度",
+  "s6.r2.length": "150 米",
+  "s6.r3.idx": "工程记录 03",
+  "s6.r3.meta": "机场扩建 · 新加坡",
+  "s6.r3.title": "新加坡樟宜机场 T2 Connect",
+  "label.kingpost": "Kingpost",
+  "s6.r3.pcs": "209 根",
+  "s6.r3.steel": "约 4,600 吨",
+  "label.detail": "构件特征",
+  "s6.r3.detail": "端部栓钉密集",
+  "s6.i1": "香港",
+  "s6.i2": "新加坡",
+  "s6.i3": "深圳",
+  "s6.i4": "汕头 · 项目资料图",
+  "s6.disclaimer": "参数按项目记录口径列出，不代表第三方认证结论；标注“项目资料图”的图片为项目资料视觉，不全是现场摄影。",
+  "s7.label": "按建筑应用",
+  "s7.note": "七类建筑应用与线上「解决方案」的全部类别一一对应，每类都对应明确的构件范围与交付文件。",
+  "s7.c1.d": "大跨度钢结构厂房、生产车间、装配车间、冶炼钢厂、混凝土搅拌站，支持行车、设备布局、通风与重载需求。",
+  "s7.more": "查看",
+  "s7.c2.d": "钢结构仓库、配送中心、物流枢纽、装卸平台、雨棚、停车棚，支持大净空、货架布局、保温与高仓存储需求。",
+  "s7.c3.d": "矿山输送结构、电厂钢架、石油管架、设备支撑平台、重工业建筑钢结构、烟囱、料仓，面向重载、振动与恶劣环境设计。",
+  "s7.c4.d": "农业仓储建筑、畜牧棚舍、养鸡场、养牛场、养猪场、温室钢架，考虑通风、防潮、耐腐蚀与使用环境要求。",
+  "s7.c5.d": "钢结构购物中心、超市、展厅、汽车 4S 店、医院、学校、酒店、写字楼、博物馆、体育馆，支持大跨度、灵活布局与公共安全要求。",
+  "s7.c6.d": "钢桥梁、人行天桥、飞机库、地铁高铁钢结构、码头港口钢结构、候车亭、隔音屏、高速公路龙门架，按工程规格加工制造。",
+  "s7.c7.d": "异形与双扭曲钢结构、旋转楼梯、LED 显示屏支撑钢架、雨棚结构、夹层、钢平台、幕墙支撑框架、建筑造型钢结构，按图纸定制加工。",
+  "s8.label": "采购流程",
+  "s8.note": "每个阶段都有明确产出与责任边界。下列范围由中赛控制，其余由当地相关方负责。",
+  "s8.st1.t": "项目评审",
+  "s8.st1.d": "范围说明 / 缺件清单",
+  "s8.st2.t": "工程与深化",
+  "s8.st2.d": "深化图纸包",
+  "s8.st3.t": "制造与质检",
+  "s8.st3.d": "检验记录",
+  "s8.st4.t": "标记、包装与装柜",
+  "s8.st4.d": "发运文件包",
+  "s8.st5.t": "出口协调",
+  "s8.st5.d": "交付排程",
+  "s8.st6.t": "安装技术指导",
+  "s8.st6.d": "技术支持",
+  "s8.zs": "中赛负责",
+  "s8.zs1": "设计协调与深化",
+  "s8.zs2": "制造与质检",
+  "s8.zs3": "标记、包装与装柜",
+  "s8.zs4": "出口协调",
+  "s8.zs5": "安装技术指导",
+  "s8.local": "当地负责",
+  "s8.lo1": "许可与注册工程师",
+  "s8.lo2": "基础与土建",
+  "s8.lo3": "本地人工与现场吊装",
+  "s8.lo4": "主管部门申报",
+  "s9.label": "获取报价",
+  "s9.sub": "两种起点，都不要求完整图纸。",
+  "s9.start1": "已有图纸或工程量清单",
+  "s9.start2": "只有一个想法与场地",
+  "s9.maillabel": "发送资料至",
+  "s9.addr": "深圳市中赛钢结构进出口有限公司 · 中国广东省深圳市前海深港合作区南山街道恰海大道1167号海运中心主塔楼1310号-080A",
+  "s9.cta": "发送资料",
+  "footer.desc": "钢结构制造与项目供货商 · 设计协调与深化、制造与质检、包装装柜、出口交付及安装技术指导。",
+  "footer.top": "回到顶部 ↑",
+  "footer.legal": "法定公司：深圳市中赛钢结构进出口有限公司 · 中国广东省深圳市前海深港合作区南山街道恰海大道 1167 号海运中心主塔楼 1310 号-080A",
+  "s0b.wa": "WhatsApp",
+  "s0b.wecom": "企业微信",
+  "s0b.copyMail": "复制邮箱",
+  "s0b.copied": "已复制",
+  "s0b.mail": "邮箱",
+  "s0b.kf": "在线客服",
+  "s0b.copy": "复制",
+  "hero.alt": "抛丸除锈与钢梁加工现场",
+  "s3.alt": "樟宜机场 T2 Kingpost 管段构件",
+  "s5.t2": "组立与焊接",
+  "s6.r1.img": "裂解炉主框架 · 项目资料图",
+  "s6.r2.img": "石化管廊项目现场",
+  "s6.r3.img": "机场 Kingpost 构件包",
+  "a11y.solutions": "解决方案分类",
+  "a11y.menu": "打开菜单",
+  "s0b.rail": "快速联系渠道",
+  "s0b.copyMailAria": "复制邮箱地址",
+  "s0b.bar": "快速联系",
+  "a11y.close": "关闭菜单"
+};
+const enT = {
+  "rail.2": "years exporting",
+  "s4.note": "Not a catalogue of adjectives. Four functions that determine whether steel arrives fit for erection — and the records we keep for each.",
+  "s0b.wecom": "WeCom",
+  "s7.c5.d": "Shopping centres, supermarkets, showrooms, car dealerships, hospitals, schools, hotels, offices, museums and gymnasiums, with large spans, flexible layouts and public-safety requirements.",
+  "s3.label": "Component package",
+  "hero.alt": "Steel beams through the shot-blasting and fabrication line",
+  "s2.process": "Processes",
+  "rail.1": "years in steel structures",
+  "s6.i3": "Shenzhen",
+  "s2.area": "Area",
+  "s6.r2.idx": "Project record 02",
+  "s2.label": "Manufacturing base",
+  "s8.note": "Every stage has a defined output and a boundary. ZhongSai controls the scope below; local parties control the rest.",
+  "s7.label": "Solutions by building type",
+  "s8.st1.d": "Scope note / missing-items list",
+  "s5.f3": "Heavy assembly",
+  "nav.about": "About",
+  "s8.st3.t": "Fabrication & QC",
+  "footer.top": "Back to top ↑",
+  "s6.r2.img": "Petrochemical pipe-rack site",
+  "s3.steel": "Steel",
+  "s6.r1.height": "77.7 m",
+  "s6.r1.meta": "Energy & petrochemical · Guangdong",
+  "s6.r3.img": "Airport kingpost package",
+  "s4.quote": "“If the figure is not in the record, it does not go on the page.”",
+  "s6.label": "Selected engineering records",
+  "label.kingpost": "Kingposts",
+  "label.length": "Length",
+  "s8.h2": "Six stages, six deliverables.",
+  "s5.s1.t": "Cutting & drilling",
+  "s5.t1cap": "Cutting & drilling",
+  "s9.start2": "Ideas and a site only",
+  "s6.r1.img": "Cracking furnace main frame · project record visual",
+  "s6.r1.steel": "approx. 6,000 t",
+  "s8.zs": "ZhongSai scope",
+  "s5.flabel": "Own factory · On site",
+  "s8.st4.t": "Marking, packing & loading",
+  "s7.c3.t": "Mining, Energy & Heavy Industry",
+  "s8.label": "Procurement journey",
+  "s5.t3cap": "Weld inspection",
+  "s5.link": "View manufacturing & quality",
+  "s4.c4.t": "Export delivery",
+  "label.detail": "Member detail",
+  "s6.r2.title": "CNOOC PR6 Pipe Rack 4-SS2 Frame",
+  "s8.zs5": "Installation technical guidance",
+  "s7.c1.t": "Industrial Plants & Production Buildings",
+  "s8.local": "Local scope",
+  "s5.f1": "Shop floor overview",
+  "s7.c7.d": "Free-form and double-curved steelwork, spiral stairs, LED screen support frames, canopies, mezzanines, steel platforms, curtain-wall support frames and architectural steelwork, fabricated to custom drawings.",
+  "s6.i2": "Singapore",
+  "s3.alt": "Changi T2 kingpost tube sections",
+  "s8.st5.d": "Delivery schedule",
+  "s7.h2": "Start with the building, not the product list.",
+  "s2.h2": "Two bases, one controlled chain.",
+  "s6.r3.title": "Singapore Changi Airport T2 Connect",
+  "s6.r1.title": "CNPC Sixth Construction Cracking Furnace",
+  "s6.r3.meta": "Airport expansion · Singapore",
+  "s7.c4.t": "Agriculture & Livestock",
+  "s5.f4": "Girth welding, large-diameter pipe",
+  "footer.desc": "Steel structure manufacturer & project supplier · engineering coordination and detailing, fabrication and QC, packing and container loading, export delivery and installation guidance.",
+  "s6.r1.sub": "Cracking furnace main frame · project record visual",
+  "s6.r1.idx": "Project record 01",
+  "label.height": "Height",
+  "rail.4": "international project markets",
+  "s8.st2.d": "Detailing package",
+  "s7.c1.d": "Large-span factory buildings, production and assembly workshops, smelters and concrete batching plants, meeting crane, equipment layout, ventilation and heavy-load requirements.",
+  "s8.lo2": "Foundations and civil works",
+  "s5.s4.d": "Member IDs, packing lists and container plans issued as one set.",
+  "s8.zs1": "Design coordination and detailing",
+  "s7.c7.t": "Special & Custom Steelwork",
+  "s2.areaVal": "100,000 m²",
+  "s7.c2.t": "Warehousing & Logistics",
+  "s6.r1.platforms": "22 levels",
+  "s7.c5.t": "Commercial & Public Buildings",
+  "s4.quotNote": "Record discipline · project names, tonnages and dimensions are checked against fabrication data before they enter a proposal or a case study.",
+  "s2.processVal": "Cutting · drilling · assembly · welding · surface treatment · packing",
+  "s9.h2": "Send what you have. We will define the rest.",
+  "s6.i4": "Shantou · project data image",
+  "brand.sub": "STEEL STRUCTURE",
+  "s5.s4.t": "Marking & loading",
+  "s6.r2.steel": "approx. 5,000 t",
+  "s4.c2.t": "Fabrication",
+  "s4.c4.d": "Member marking, packing lists, container loading plans and shipping documents issued as one set.",
+  "s9.cta": "Send documents",
+  "rail.3": "manufacturing base",
+  "s8.st5.t": "Export coordination",
+  "s6.disclaimer": "Figures are stated as recorded in project data; they are not a third-party certification result. Images marked as project record visuals are supplied project visuals, not all site photographs.",
+  "s6.r3.idx": "Project record 03",
+  "s6.r2.meta": "Energy & petrochemical · Guangdong",
+  "s7.c2.d": "Steel warehouses, distribution centres, logistics hubs, loading platforms, canopies and carports, for large clear height, racking layout, insulation and high-bay storage.",
+  "brand": "ZHONGSAI",
+  "s5.s2.d": "Assembly and welding to welding procedure documents, with inspection records.",
+  "s8.st4.d": "Shipping document set",
+  "s5.s2.t": "Assembly & welding",
+  "hero.lead": "Steel plate in, containers out. Detailing, cutting, assembly, welding, painting, QC, loading — one chain finished inside our own plants.",
+  "s2.base": "Base",
+  "a11y.close": "Close menu",
+  "s0b.rail": "Contact channels",
+  "s9.addr": "Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. · Room 1310-080A, Main Tower, Shipping Center, No. 1167 Qiahai Avenue, Nanshan Sub-district, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China",
+  "s9.start1": "Drawings or bill of quantities available",
+  "s4.c3.d": "Dimensional checks, weld inspection, coating thickness and traceable batch records.",
+  "s8.st1.t": "Project review",
+  "s4.c1.t": "Engineering support",
+  "s2.caption": "Steel yard & gantry cranes · Guangdong manufacturing base",
+  "s7.c3.d": "Mine conveying structures, power plant steelwork, petrochemical pipe racks, equipment support platforms, heavy industrial buildings, chimneys and silos, designed for heavy loads, vibration and harsh environments.",
+  "s0b.wa": "WhatsApp",
+  "s5.t4cap": "Surface treatment",
+  "s8.st3.d": "Inspection records",
+  "label.steel": "Steel",
+  "s6.all": "All projects",
+  "s5.h2": "From plate to container.",
+  "hero.cta2": "View selected projects",
+  "s9.label": "Get a quote",
+  "s3.steelVal": "approx. 4,600 t",
+  "s5.s3.t": "Surface treatment",
+  "cta.quote": "Get a project quote",
+  "s4.label": "What we control",
+  "s0b.bar": "Quick contact",
+  "s8.st2.t": "Engineering & detailing",
+  "s2.baseVal": "Dongguan · Huizhou",
+  "s8.zs2": "Fabrication and QC",
+  "s5.label": "Manufacturing & quality",
+  "s5.t2cap": "Assembly & welding · Dongguan",
+  "nav.solutions": "Solutions",
+  "s6.h2": "Three projects. Three different tolerances.",
+  "s6.r3.steel": "approx. 4,600 t",
+  "s4.c3.t": "Quality control",
+  "s6.r2.height": "23 m",
+  "s8.zs4": "Export coordination",
+  "s5.lead": "Cutting, welding, surface treatment, inspection and loading run through one controlled chain.",
+  "s6.r3.pcs": "209 pcs",
+  "s8.st6.t": "Installation guidance",
+  "s0b.mail": "Email",
+  "hero.h1": "From drawings<br>to construction site.",
+  "s5.f2": "CNC cutting",
+  "s0b.copied": "Copied",
+  "s4.c1.d": "Design coordination, connection detailing and shop drawings reviewed for buildability before cutting.",
+  "s7.more": "View",
+  "a11y.skip": "Skip to main content",
+  "s0b.kf": "Live support",
+  "s8.zs3": "Marking, packing and container loading",
+  "label.platforms": "Platforms",
+  "footer.legal": "Legal Entity: Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. · Room 1310-080A, Main Tower, Shipping Center, No. 1167 Qiahai Avenue, Nanshan Sub-district, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China",
+  "s7.c6.d": "Steel bridges, pedestrian bridges, aircraft hangars, metro and high-speed rail structures, port and harbour steelwork, shelters, noise barriers and highway gantries, fabricated to project specification.",
+  "nav.mfg": "Manufacturing & Quality",
+  "s8.lo4": "Authority submissions",
+  "hero.eyebrow": "Guangdong · Dongguan / Huizhou plants · Shenzhen export",
+  "s8.lo1": "Permits and registered engineer",
+  "s5.s3.d": "Blasting, primer and dry-film thickness checks.",
+  "s4.c2.d": "Cutting, drilling, assembly, welding and surface treatment across two manufacturing bases in Dongguan and Huizhou.",
+  "s9.sub": "Two starting points. Neither requires a complete drawing set.",
+  "s6.r2.length": "150 m",
+  "s3.projVal": "Singapore Changi Airport T2 Connect",
+  "s5.t2": "Assembly & welding",
+  "s0b.copy": "Copy",
+  "s4.h2": "A steel package is only as good as the evidence behind it.",
+  "s7.c6.t": "Transport & Infrastructure",
+  "s7.note": "Seven building applications map one-to-one to the full online solutions list; each states the structural scope and documents we deliver.",
+  "s8.lo3": "Local labour and physical erection",
+  "s3.h2": "209 kingposts, densely studded ends.",
+  "s3.proj": "Project",
+  "s0b.copyMail": "Copy email",
+  "s8.st6.d": "Technical support",
+  "nav.projects": "Projects",
+  "s9.maillabel": "Send documents to",
+  "a11y.menu": "Open menu",
+  "s6.i1": "Hong Kong",
+  "a11y.solutions": "Solutions by building type",
+  "s5.s1.d": "CNC cutting, drilling and edge preparation to shop drawings.",
+  "s7.c4.d": "Agricultural storage buildings, livestock sheds, poultry, cattle and pig farms, greenhouse steel frames, designed for ventilation, damp resistance, corrosion and the operating environment.",
+  "s6.r3.detail": "Densely studded ends",
+  "s0b.copyMailAria": "Copy email address"
+};
+const t = c ? zhT : enT;
+const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
+---
+
+<!DOCTYPE html>
+<html lang={c ? 'zh-CN' : 'en'}>
+<head>
+  <SEOHead title={title} description={description} lang={lang} noindex={isPreview} />
+  <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
+  <script is:inline>document.documentElement.className += ' js';</script>
+  <link rel="preload" as="image" href="/images/home-v3/hero-1536.jpg" fetchpriority="high" />
+  <script is:inline set:html={gtmInit}></script>
+  {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
+  {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
+</head>
+<body>
+  
+
+{!isPreview && (<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTPL3HPN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>)}
+
+<a class="skip-link" href="#main">{t['a11y.skip']}</a>
+
+
+
+
+
+  <!-- S0 导航 -->
+  <header class="site-header" id="siteHeader" data-screen-label="S0 导航">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="中赛钢构 首页">
+        <span class="brand-main">{t['brand']}</span>
+        <span class="brand-sub">{t['brand.sub']}</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <div class="nav-item" id="navSolutionsItem" data-open="false">
+          <a class="nav-link nav-trigger" href="#solutions" id="navSolutions" aria-haspopup="true" aria-expanded="false" aria-controls="navSolutionsMenu">
+            <span>{t['nav.solutions']}</span>
+            <svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8.5l4-4"></path></svg>
+          </a>
+          <div class="nav-menu" id="navSolutionsMenu" aria-label={t['a11y.solutions']}>
+            <a class="nav-menu-item" href={u('steel-workshop/')}><span class="nm-idx">01</span><span>{t['s7.c1.t']}</span></a>
+            <a class="nav-menu-item" href={u('steel-warehouse/')}><span class="nm-idx">02</span><span>{t['s7.c2.t']}</span></a>
+            <a class="nav-menu-item" href={u('steel-mining-factory/')}><span class="nm-idx">03</span><span>{t['s7.c3.t']}</span></a>
+            <a class="nav-menu-item" href={u('agricultural-steel-buildings/')}><span class="nm-idx">04</span><span>{t['s7.c4.t']}</span></a>
+            <a class="nav-menu-item" href={u('commercial-public-steel-buildings/')}><span class="nm-idx">05</span><span>{t['s7.c5.t']}</span></a>
+            <a class="nav-menu-item" href={u('transportation-infrastructure-steel/')}><span class="nm-idx">06</span><span>{t['s7.c6.t']}</span></a>
+            <a class="nav-menu-item" href={u('special-custom-steel-structures/')}><span class="nm-idx">07</span><span>{t['s7.c7.t']}</span></a>
+          </div>
+        </div>
+        <a class="nav-link" href={u('manufacturing-quality/')}>{t['nav.mfg']}</a>
+        <a class="nav-link" href={u('projects/')}>{t['nav.projects']}</a>
+        <a class="nav-link" href={u('about/')}>{t['nav.about']}</a>
+      </nav>
+      <div class="header-actions">
+        
+        <a class="btn btn-brass" href={quoteHref} data-quote-link>
+          <span>{t['cta.quote']}</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="lang" role="group" aria-label="语言 / Language">
+          <a class="lang-btn is-active" href={langHref} aria-current="page">{c ? '中' : 'EN'}</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a class="lang-btn" href={altLangHref}>{c ? 'EN' : '中'}</a>
+        </div><button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="drawer" aria-label={t['a11y.menu']}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- S1 首屏 -->
+    <section class="hero" id="top" data-screen-label="S1 首屏">
+      <img class="hero-bg" src="/images/home-v3/hero-1536.jpg"
+           srcset="/images/home-v3/hero-960.jpg 960w, /images/home-v3/hero-1536.jpg 1536w" sizes="100vw"
+           width="1536" height="864" fetchpriority="high" decoding="async"
+           alt={t['hero.alt']}>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="sec-label hero-line" style="--d:0ms">
+            <span>{t['hero.eyebrow']}</span>
+          </p>
+          <h1 class="h1 hero-line" style="--d:80ms" set:html={t['hero.h1']}></h1>
+          <p class="hero-lead hero-line" style="--d:160ms" set:html={t['hero.lead']}></p>
+          <div class="hero-actions hero-line" style="--d:240ms">
+            <a class="btn btn-brass" href={quoteHref} data-quote-link>
+              <span>{t['cta.quote']}</span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="tlink" href={u('projects/')}>
+              <span>{t['hero.cta2']}</span><span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="data-rail">
+        <div class="container-wide rail-grid">
+          <div class="rail-cell">
+            <div class="rail-num"><span data-count="20">20</span></div>
+            <p class="rail-label">{t['rail.1']}</p>
+          </div>
+          <div class="rail-cell">
+            <div class="rail-num"><span data-count="15">15</span></div>
+            <p class="rail-label">{t['rail.2']}</p>
+          </div>
+          <div class="rail-cell">
+            <div class="rail-num"><span data-count="100000">100,000</span><span class="rail-unit">m²</span></div>
+            <p class="rail-label">{t['rail.3']}</p>
+          </div>
+          <div class="rail-cell">
+            <div class="rail-num"><span class="rail-word">Global</span></div>
+            <p class="rail-label">{t['rail.4']}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S2 基地全景带 -->
+    <section class="band band-aerial" id="base" data-screen-label="S2 基地全景带">
+      <img class="band-img" src="/images/home-v3/plant-aerial-1920.jpg"
+           srcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" sizes="100vw"
+           width="1920" height="820" loading="lazy" decoding="async"
+           alt={t['s2.caption']}>
+      <div class="band-scrim" aria-hidden="true"></div>
+      <div class="container band-inner">
+        <div class="band-copy" data-reveal>
+          <p class="sec-label"><span class="idx">02</span><span>{t['s2.label']}</span></p>
+          <h2 class="h2" set:html={t['s2.h2']}></h2>
+          <dl class="spec-list">
+            <div class="spec-row"><dt>{t['s2.base']}</dt><dd>{t['s2.baseVal']}</dd></div>
+            <div class="spec-row"><dt>{t['s2.area']}</dt><dd class="zs-num">{t['s2.areaVal']}</dd></div>
+            <div class="spec-row"><dt>{t['s2.process']}</dt><dd>{t['s2.processVal']}</dd></div>
+          </dl>
+          <div class="chips">
+            <span class="chip">CE EN 1090</span><span class="chip">CIDB</span><span class="chip">ISO 3834-2</span>
+          </div>
+        </div>
+      </div>
+      <p class="band-caption">{t['s2.caption']}</p>
+    </section>
+
+    <!-- S3 构件超宽带 -->
+    <section class="band band-steel" id="precision" data-screen-label="S3 构件超宽带">
+      <img class="band-img" src="/images/home-v3/eng-kingpost-1750.jpg" width="1750" height="660"
+           loading="lazy" decoding="async" alt={t['s3.alt']}>
+      <div class="band-scrim" aria-hidden="true"></div>
+      <div class="container band-inner">
+        <div class="steel-panel" data-reveal>
+          <p class="sec-label"><span class="idx">03</span><span>{t['s3.label']}</span></p>
+          <h2 class="h2" set:html={t['s3.h2']}></h2>
+          <dl class="spec-list">
+            <div class="spec-row"><dt>{t['s3.steel']}</dt><dd class="zs-num">{t['s3.steelVal']}</dd></div>
+            <div class="spec-row"><dt>{t['s3.proj']}</dt><dd>{t['s3.projVal']}</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- S4 我们控制什么 -->
+    <section class="section s-paper" id="control" data-screen-label="S4 我们控制什么">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="sec-label"><span class="idx">04</span><span>{t['s4.label']}</span></p>
+            <h2 class="h2" set:html={t['s4.h2']}></h2>
+          </div>
+          <p class="head-note">{t['s4.note']}</p>
+        </div>
+        <div class="control-grid">
+          <article class="control" data-reveal style="--reveal-delay:0ms">
+            <p class="control-idx">01</p>
+            <h3 class="control-title">{t['s4.c1.t']}</h3>
+            <p class="control-text">{t['s4.c1.d']}</p>
+          </article>
+          <article class="control" data-reveal style="--reveal-delay:60ms">
+            <p class="control-idx">02</p>
+            <h3 class="control-title">{t['s4.c2.t']}</h3>
+            <p class="control-text">{t['s4.c2.d']}</p>
+          </article>
+          <article class="control" data-reveal style="--reveal-delay:120ms">
+            <p class="control-idx">03</p>
+            <h3 class="control-title">{t['s4.c3.t']}</h3>
+            <p class="control-text">{t['s4.c3.d']}</p>
+          </article>
+          <article class="control" data-reveal style="--reveal-delay:180ms">
+            <p class="control-idx">04</p>
+            <h3 class="control-title">{t['s4.c4.t']}</h3>
+            <p class="control-text">{t['s4.c4.d']}</p>
+          </article>
+        </div>
+        <div class="quote-strip" data-reveal>
+          <blockquote class="quote">{t['s4.quote']}</blockquote>
+          <p class="quote-note">{t['s4.quotNote']}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- S5 制造能力 -->
+    <section class="section s-ink" id="manufacturing" data-screen-label="S5 制造能力">
+      <div class="container">
+        <div class="mfg-layout">
+          <div class="mfg-copy" data-reveal>
+            <p class="sec-label"><span class="idx">05</span><span>{t['s5.label']}</span></p>
+            <h2 class="h2" set:html={t['s5.h2']}></h2>
+            <p class="lead">{t['s5.lead']}</p>
+            <ol class="mfg-steps">
+              <li class="mfg-step"><span class="n">01</span><span><b>{t['s5.s1.t']}</b> · <span>{t['s5.s1.d']}</span></span></li>
+              <li class="mfg-step"><span class="n">02</span><span><b>{t['s5.s2.t']}</b> · <span>{t['s5.s2.d']}</span></span></li>
+              <li class="mfg-step"><span class="n">03</span><span><b>{t['s5.s3.t']}</b> · <span>{t['s5.s3.d']}</span></span></li>
+              <li class="mfg-step"><span class="n">04</span><span><b>{t['s5.s4.t']}</b> · <span>{t['s5.s4.d']}</span></span></li>
+            </ol>
+            <p class="mfg-foot">
+              <a class="tlink" href={u('manufacturing-quality/')}><span>{t['s5.link']}</span><span class="arrow" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+          <div class="mfg-gallery" data-reveal style="--reveal-delay:60ms">
+            <figure class="tile g-a">
+              <img src="/images/home-v3/mfg-2-welding.jpg" width="800" height="533" loading="lazy" decoding="async" alt={t['s5.t2']}>
+              <figcaption class="tile-cap">{t['s5.t2cap']}</figcaption>
+            </figure>
+            <figure class="tile g-b">
+              <img src="/images/home-v3/mfg-1-cnc-cutting.jpg" width="800" height="533" loading="lazy" decoding="async" alt={t['s5.t1cap']}>
+              <figcaption class="tile-cap">{t['s5.t1cap']}</figcaption>
+            </figure>
+            <figure class="tile g-c">
+              <img src="/images/home-v3/mfg-3-qc.jpg" width="800" height="533" loading="lazy" decoding="async" alt={t['s5.t3cap']}>
+              <figcaption class="tile-cap">{t['s5.t3cap']}</figcaption>
+            </figure>
+            <figure class="tile g-d">
+              <img src="/images/home-v3/mfg-4-painting.jpg" width="800" height="533" loading="lazy" decoding="async" alt={t['s5.t4cap']}>
+              <figcaption class="tile-cap">{t['s5.t4cap']}</figcaption>
+            </figure>
+            <figure class="tile g-e tile-sm">
+              <img src="/images/home-v3/shop-drilling.jpg" width="620" height="620" loading="lazy" decoding="async" alt="车间钻孔作业">
+            </figure>
+            <figure class="tile g-f tile-sm">
+              <img src="/images/home-v3/shop-workshop.jpg" width="820" height="615" loading="lazy" decoding="async" alt="制造车间全景">
+            </figure>
+          </div>
+        </div>
+        <div class="mfg-factory" data-reveal style="--reveal-delay:120ms">
+          <p class="factory-head">{t['s5.flabel']}</p>
+          <div class="factory-grid">
+            <figure class="tile factory">
+              <img src="/images/home-v3/fct-1-floor.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f1']}>
+              <figcaption class="tile-cap">{t['s5.f1']}</figcaption>
+            </figure>
+            <figure class="tile factory">
+              <img src="/images/home-v3/fct-2-cutting.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f2']}>
+              <figcaption class="tile-cap">{t['s5.f2']}</figcaption>
+            </figure>
+            <figure class="tile factory">
+              <img src="/images/home-v3/fct-3-assembly.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f3']}>
+              <figcaption class="tile-cap">{t['s5.f3']}</figcaption>
+            </figure>
+            <figure class="tile factory">
+              <img src="/images/home-v3/fct-4-pipeweld.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f4']}>
+              <figcaption class="tile-cap">{t['s5.f4']}</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S6 工程记录 -->
+    <section class="section s-paper-deep" id="projects" data-screen-label="S6 工程记录">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="sec-label"><span class="idx">06</span><span>{t['s6.label']}</span></p>
+            <h2 class="h2" set:html={t['s6.h2']}></h2>
+          </div>
+          <a class="tlink head-link" href={u('projects/')}><span>{t['s6.all']}</span><span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="records">
+          <article class="rec-main" data-reveal>
+            <figure class="rec-media">
+              <img src="/images/home-v3/prj-cnpc.jpg" width="820" height="540" loading="lazy" decoding="async" alt={t['s6.r1.img']}>
+            </figure>
+            <div class="rec-head">
+              <span class="rec-index">{t['s6.r1.idx']}</span>
+              <span class="rec-meta">{t['s6.r1.meta']}</span>
+            </div>
+            <h3 class="rec-title">{t['s6.r1.title']}</h3>
+            <p class="rec-sub">{t['s6.r1.sub']}</p>
+            <dl class="param-table">
+              <div class="row"><dt>{t['label.steel']}</dt><dd>{t['s6.r1.steel']}</dd></div>
+              <div class="row"><dt>{t['label.height']}</dt><dd>{t['s6.r1.height']}</dd></div>
+              <div class="row"><dt>{t['label.platforms']}</dt><dd>{t['s6.r1.platforms']}</dd></div>
+            </dl>
+          </article>
+          <div class="rec-side">
+            <article data-reveal style="--reveal-delay:60ms">
+              <figure class="rec-media">
+                <img src="/images/home-v3/prj-cnooc.jpg" width="970" height="540" loading="lazy" decoding="async" alt={t['s6.r2.img']}>
+              </figure>
+              <div class="rec-head">
+                <span class="rec-index">{t['s6.r2.idx']}</span>
+                <span class="rec-meta">{t['s6.r2.meta']}</span>
+              </div>
+              <h3 class="rec-title">{t['s6.r2.title']}</h3>
+              <dl class="param-table">
+                <div class="row"><dt>{t['label.steel']}</dt><dd>{t['s6.r2.steel']}</dd></div>
+                <div class="row"><dt>{t['label.height']}</dt><dd>{t['s6.r2.height']}</dd></div>
+                <div class="row"><dt>{t['label.length']}</dt><dd>{t['s6.r2.length']}</dd></div>
+              </dl>
+            </article>
+            <article data-reveal style="--reveal-delay:120ms">
+              <figure class="rec-media">
+                <img src="/images/home-v3/prj-sats.jpg" width="760" height="760" loading="lazy" decoding="async" alt={t['s6.r3.img']}>
+              </figure>
+              <div class="rec-head">
+                <span class="rec-index">{t['s6.r3.idx']}</span>
+                <span class="rec-meta">{t['s6.r3.meta']}</span>
+              </div>
+              <h3 class="rec-title">{t['s6.r3.title']}</h3>
+              <dl class="param-table">
+                <div class="row"><dt>{t['label.kingpost']}</dt><dd>{t['s6.r3.pcs']}</dd></div>
+                <div class="row"><dt>{t['label.steel']}</dt><dd>{t['s6.r3.steel']}</dd></div>
+                <div class="row"><dt>{t['label.detail']}</dt><dd>{t['s6.r3.detail']}</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+        <div class="index-strip" data-reveal>
+          <div class="index-item">
+            <img class="index-thumb" src="/images/home-v3/idx-mcc.jpg" width="240" height="160" loading="lazy" decoding="async" alt="MCC InnoCentre">
+            <p class="n">04</p>
+            <p class="name">MCC InnoCentre</p>
+            <p class="loc">{t['s6.i1']}</p>
+          </div>
+          <div class="index-item">
+            <img class="index-thumb" src="/images/home-v3/idx-j102.jpg" width="240" height="160" loading="lazy" decoding="async" alt="J102 Station">
+            <p class="n">05</p>
+            <p class="name">J102 Station</p>
+            <p class="loc">{t['s6.i2']}</p>
+          </div>
+          <div class="index-item">
+            <img class="index-thumb" src="/images/home-v3/idx-qianhai.jpg" width="240" height="160" loading="lazy" decoding="async" alt="Qianhai DreamFactory">
+            <p class="n">06</p>
+            <p class="name">Qianhai DreamFactory</p>
+            <p class="loc">{t['s6.i3']}</p>
+          </div>
+          <div class="index-item">
+            <img class="index-thumb" src="/images/home-v3/idx-luxshare.jpg" width="240" height="160" loading="lazy" decoding="async" alt="Luxshare 精密电子">
+            <p class="n">07</p>
+            <p class="name">Luxshare 精密电子</p>
+            <p class="loc">{t['s6.i4']}</p>
+          </div>
+        </div>
+        <p class="disclaimer" data-reveal>{t['s6.disclaimer']}</p>
+      </div>
+    </section>
+
+    <!-- S7 应用方向 -->
+    <section class="section s-panel" id="solutions" data-screen-label="S7 应用方向">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="sec-label"><span class="idx">07</span><span>{t['s7.label']}</span></p>
+            <h2 class="h2" set:html={t['s7.h2']}></h2>
+          </div>
+          <p class="head-note">{t['s7.note']}</p>
+        </div>
+        <div class="solution-grid">
+          <a class="solution" href={u('steel-workshop/')} data-reveal style="--reveal-delay:0ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-industrial.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c1.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">01</p>
+              <h3 class="solution-title">{t['s7.c1.t']}</h3>
+              <p class="solution-text">{t['s7.c1.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('steel-warehouse/')} data-reveal style="--reveal-delay:60ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-warehouse.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c2.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">02</p>
+              <h3 class="solution-title">{t['s7.c2.t']}</h3>
+              <p class="solution-text">{t['s7.c2.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('steel-mining-factory/')} data-reveal style="--reveal-delay:120ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-mining.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c3.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">03</p>
+              <h3 class="solution-title">{t['s7.c3.t']}</h3>
+              <p class="solution-text">{t['s7.c3.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('agricultural-steel-buildings/')} data-reveal style="--reveal-delay:0ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-agri.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c4.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">04</p>
+              <h3 class="solution-title">{t['s7.c4.t']}</h3>
+              <p class="solution-text">{t['s7.c4.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('commercial-public-steel-buildings/')} data-reveal style="--reveal-delay:60ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-commercial.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c5.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">05</p>
+              <h3 class="solution-title">{t['s7.c5.t']}</h3>
+              <p class="solution-text">{t['s7.c5.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('transportation-infrastructure-steel/')} data-reveal style="--reveal-delay:120ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-transport.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c6.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">06</p>
+              <h3 class="solution-title">{t['s7.c6.t']}</h3>
+              <p class="solution-text">{t['s7.c6.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="solution" href={u('special-custom-steel-structures/')} data-reveal style="--reveal-delay:180ms">
+            <div class="solution-media">
+              <img src="/images/home-v3/prod-special.jpg" width="800" height="450" loading="lazy" decoding="async" alt={t['s7.c7.t']}>
+            </div>
+            <div class="solution-body">
+              <p class="solution-idx">07</p>
+              <h3 class="solution-title">{t['s7.c7.t']}</h3>
+              <p class="solution-text">{t['s7.c7.d']}</p>
+              <span class="solution-more"><span>{t['s7.more']}</span><span class="arrow" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- S8 采购流程 -->
+    <section class="section s-paper flat" id="process" data-screen-label="S8 采购流程">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="sec-label"><span class="idx">08</span><span>{t['s8.label']}</span></p>
+            <h2 class="h2" set:html={t['s8.h2']}></h2>
+          </div>
+          <p class="head-note">{t['s8.note']}</p>
+        </div>
+        <div class="process-layout">
+          <div class="stage-grid" data-reveal>
+            <div class="stage"><span class="n">01</span><div><h3 class="stage-title">{t['s8.st1.t']}</h3><p class="stage-deliver">{t['s8.st1.d']}</p></div></div>
+            <div class="stage"><span class="n">02</span><div><h3 class="stage-title">{t['s8.st2.t']}</h3><p class="stage-deliver">{t['s8.st2.d']}</p></div></div>
+            <div class="stage"><span class="n">03</span><div><h3 class="stage-title">{t['s8.st3.t']}</h3><p class="stage-deliver">{t['s8.st3.d']}</p></div></div>
+            <div class="stage"><span class="n">04</span><div><h3 class="stage-title">{t['s8.st4.t']}</h3><p class="stage-deliver">{t['s8.st4.d']}</p></div></div>
+            <div class="stage"><span class="n">05</span><div><h3 class="stage-title">{t['s8.st5.t']}</h3><p class="stage-deliver">{t['s8.st5.d']}</p></div></div>
+            <div class="stage"><span class="n">06</span><div><h3 class="stage-title">{t['s8.st6.t']}</h3><p class="stage-deliver">{t['s8.st6.d']}</p></div></div>
+          </div>
+          <div class="scope-col" data-reveal style="--reveal-delay:60ms">
+            <div class="scope-block">
+              <h3 class="scope-title">{t['s8.zs']}</h3>
+              <ul class="scope-list">
+                <li>{t['s8.zs1']}</li>
+                <li>{t['s8.zs2']}</li>
+                <li>{t['s8.zs3']}</li>
+                <li>{t['s8.zs4']}</li>
+                <li>{t['s8.zs5']}</li>
+              </ul>
+            </div>
+            <div class="scope-block">
+              <h3 class="scope-title">{t['s8.local']}</h3>
+              <ul class="scope-list">
+                <li>{t['s8.lo1']}</li>
+                <li>{t['s8.lo2']}</li>
+                <li>{t['s8.lo3']}</li>
+                <li>{t['s8.lo4']}</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S9 询价 -->
+    <section class="cta" id="rfq" data-screen-label="S9 询价">
+      <img class="cta-bg" src="/images/home-v3/mfg-4-painting.jpg" width="800" height="533" loading="lazy" decoding="async" alt="">
+      <div class="container cta-layout">
+        <div class="cta-copy" data-reveal>
+          <p class="sec-label"><span class="idx">09</span><span>{t['s9.label']}</span></p>
+          <h2 class="h2" set:html={t['s9.h2']}></h2>
+          <p class="cta-sub">{t['s9.sub']}</p>
+          <div class="start-list">
+            <div class="start-item"><span class="n">01</span><span>{t['s9.start1']}</span></div>
+            <div class="start-item"><span class="n">02</span><span>{t['s9.start2']}</span></div>
+          </div>
+        </div>
+        <div class="cta-panel" data-reveal style="--reveal-delay:60ms">
+          <p class="contact-label">{t['s9.maillabel']}</p>
+          <a class="cta-mail" href="mailto:zb@zhongsai-steelstructure.com">zb@zhongsai-steelstructure.com</a>
+          <div class="cta-lines">
+            <span class="zs-num">WhatsApp +86 131 1327 0408</span>
+            <span>{t['s9.addr']}</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-brass" href={quoteHref} data-quote-link>
+              <span>{t['s9.cta']}</span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="tlink" href={u('projects/')}>
+            <span>{c ? '查看全部项目' : 'View all projects'}</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer" data-screen-label="S9 页脚">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">ZHONGSAI STEEL</p>
+        <p class="footer-desc">{t['footer.desc']}</p>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href={u('solutions/')}>{t['nav.solutions']}</a>
+        <a href={u('manufacturing-quality/')}>{t['nav.mfg']}</a>
+        <a href={u('projects/')}>{t['nav.projects']}</a>
+        <a href={u('about/')}>{t['nav.about']}</a>
+        <a href={u('contact/')}>{c ? '联系我们' : 'Contact us'}</a>
+        <a href={u('steel-structure-quote/')}>{t['cta.quote']}</a>
+      </nav>
+      <div class="footer-right">
+        <div class="chips">
+          <span class="chip">CE EN 1090</span><span class="chip">CIDB</span><span class="chip">ISO 3834-2</span>
+        </div>
+        <div class="footer-tools">
+          
+          <div class="lang" role="group" aria-label="语言 / Language">
+          <a class="lang-btn is-active" href={langHref} aria-current="page">{c ? '中' : 'EN'}</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a class="lang-btn" href={altLangHref}>{c ? 'EN' : '中'}</a>
+        </div><button class="footer-link" type="button" id="backToTop">{t['footer.top']}</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p class="footer-legal-entity">{t['footer.legal']}</p>
+      <p class="footer-meta">© {year} {c ? '深圳市中赛钢结构进出口有限公司。保留所有权利。' : 'Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. All rights reserved.'}</p>
+    </div>
+  </footer>
+
+  <!-- S0b 右侧悬浮联系栏（≥1024，对齐线上 ≤1023 切点）· v2.6 渠道：WhatsApp / 企业微信 / 邮箱+复制 / 在线客服，无电话 -->
+  <aside class="contact-rail" aria-label={t['s0b.rail']}>
+    <a class="cr-btn" href="https://wa.me/8613113270408?text=%E6%82%A8%E5%A5%BD%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84%EF%BC%8C%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E9%92%A2%E7%BB%93%E6%9E%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E6%83%B3%E6%B2%9F%E9%80%9A%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E3%80%82" target="_blank" rel="noopener" aria-label={t['s0b.wa']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"></path><path d="M8.9 8.4c.4 2.6 2.1 4.4 4.8 5l1.1-1.3 1.7.7c-.3 1.4-1.4 2-2.7 1.8-3-.5-5.4-2.9-5.9-5.9-.2-1.3.4-2.4 1.8-2.7l.7 1.7-1.5.7Z"></path></svg>
+      <span class="cr-label">{t['s0b.wa']}</span>
+    </a>
+    <a class="cr-btn" href="https://work.weixin.qq.com/ca/cawcdecda029b5c" target="_blank" rel="noopener" aria-label={t['s0b.wecom']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 4.6c3 0 5.4 1.9 5.4 4.2 0 .5-.1.9-.3 1.4"></path><path d="M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z"></path><path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"></path></svg>
+      <span class="cr-label">{t['s0b.wecom']}</span>
+    </a>
+    <div class="cr-row">
+      <button class="cr-copy" type="button" data-copy-mail="iris@zhongsai-steelstructure.com" aria-label={t['s0b.copyMailAria']}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15"></path></svg>
+        <span class="cr-tip">{t['s0b.copyMail']}</span>
+        <span class="cr-tip cr-tip-done">{t['s0b.copied']}</span>
+      </button>
+      <a class="cr-btn cr-mail" href="mailto:iris@zhongsai-steelstructure.com" aria-label={t['s0b.mail']}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
+        <span class="cr-label">{t['s0b.mail']}</span>
+      </a>
+    </div>
+    <a class="cr-btn" href="https://work.weixin.qq.com/kfid/kfc0e249308343e2ace" target="_blank" rel="noopener" aria-label={t['s0b.kf']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14v-2.5a7.5 7.5 0 0 1 15 0V14"></path><rect x="2.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><rect x="17.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><path d="M19.5 19.6c0 1.4-1.6 2.4-4.3 2.4"></path></svg>
+      <span class="cr-label">{t['s0b.kf']}</span>
+    </a>
+  </aside>
+
+  <!-- S0b 底部固定操作条（≤1023，平板也用这一档）· 五格：WhatsApp / 企业微信 / 邮箱 / 在线客服 / 复制 -->
+  <div class="mobile-bar" role="group" aria-label={t['s0b.bar']}>
+    <a class="mb-cell" href="https://wa.me/8613113270408?text=%E6%82%A8%E5%A5%BD%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84%EF%BC%8C%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E9%92%A2%E7%BB%93%E6%9E%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E6%83%B3%E6%B2%9F%E9%80%9A%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E3%80%82" target="_blank" rel="noopener" aria-label={t['s0b.wa']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"></path><path d="M8.9 8.4c.4 2.6 2.1 4.4 4.8 5l1.1-1.3 1.7.7c-.3 1.4-1.4 2-2.7 1.8-3-.5-5.4-2.9-5.9-5.9-.2-1.3.4-2.4 1.8-2.7l.7 1.7-1.5.7Z"></path></svg>
+      <span>{t['s0b.wa']}</span>
+    </a>
+    <a class="mb-cell" href="https://work.weixin.qq.com/ca/cawcdecda029b5c" target="_blank" rel="noopener" aria-label={t['s0b.wecom']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 4.6c3 0 5.4 1.9 5.4 4.2 0 .5-.1.9-.3 1.4"></path><path d="M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z"></path><path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"></path></svg>
+      <span>{t['s0b.wecom']}</span>
+    </a>
+    <a class="mb-cell" href="mailto:iris@zhongsai-steelstructure.com" aria-label={t['s0b.mail']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
+      <span>{t['s0b.mail']}</span>
+    </a>
+    <a class="mb-cell" href="https://work.weixin.qq.com/kfid/kfc0e249308343e2ace" target="_blank" rel="noopener" aria-label={t['s0b.kf']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14v-2.5a7.5 7.5 0 0 1 15 0V14"></path><rect x="2.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><rect x="17.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><path d="M19.5 19.6c0 1.4-1.6 2.4-4.3 2.4"></path></svg>
+      <span>{t['s0b.kf']}</span>
+    </a>
+    <button class="mb-cell" type="button" data-copy-mail="iris@zhongsai-steelstructure.com" aria-label={t['s0b.copyMailAria']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15"></path></svg>
+      <span class="mb-text">{t['s0b.copy']}</span>
+      <span class="mb-text mb-text-done">{t['s0b.copied']}</span>
+    </button>
+  </div>
+
+
+<!-- 设计说明 -->
+
+
+<!-- 提示弹层 -->
+
+
+<!-- 移动抽屉 -->
+<div class="drawer" id="drawer" data-open="false" aria-hidden="true">
+  <button class="drawer-scrim" type="button" data-drawer-close tabindex="-1" aria-label="关闭菜单"></button>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="菜单">
+    <div class="drawer-head">
+      <span class="brand-main">{t['brand']}</span>
+      <button class="drawer-close" type="button" data-drawer-close aria-label={t['a11y.close']}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="移动导航">
+      <a class="drawer-link" href={u('solutions/')}>{t['nav.solutions']}</a>
+      <a class="drawer-link" href={u('manufacturing-quality/')}>{t['nav.mfg']}</a>
+      <a class="drawer-link" href={u('projects/')}>{t['nav.projects']}</a>
+      <a class="drawer-link" href={u('about/')}>{t['nav.about']}</a>
+    </nav>
+    <div class="drawer-foot">
+      <div class="drawer-lang">
+        <button class="lang-btn" type="button" data-lang="zh" aria-pressed="true">中</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <div class="lang" role="group" aria-label="语言 / Language">
+          <a class="lang-btn is-active" href={langHref} aria-current="page">{c ? '中' : 'EN'}</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a class="lang-btn" href={altLangHref}>{c ? 'EN' : '中'}</a>
+        </div><a class="btn btn-brass" href={quoteHref} data-quote-link>
+        <span>{t['cta.quote']}</span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
+
+  <script src="../scripts/home-v3.js"></script>
+</body>
+</html>
