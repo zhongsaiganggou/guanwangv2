@@ -155,12 +155,18 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
-          cat > pages-preview.toml <<'TOML'
+          cp wrangler.toml /tmp/wt.orig
+          cat > wrangler.toml <<'TOML'
           name = "zhongsai-website-v2-preview"
           compatibility_date = "2024-09-01"
-          pages_build_output_dir = "dist-preview"
           TOML
-          $WRANGLER pages deploy dist-preview --config pages-preview.toml --project-name "$PREVIEW_PROJECT" --branch main --commit-dirty=true | tee /tmp/preview-deploy.log
+          set +e
+          $WRANGLER pages deploy dist-preview --project-name "$PREVIEW_PROJECT" --branch main --commit-dirty=true 2>&1 | tee /tmp/preview-deploy.log
+          rc=${PIPESTATUS[0]}
+          set -e
+          cp /tmp/wt.orig wrangler.toml
+          echo "preview deploy exit=$rc"
+          [ "$rc" -eq 0 ] || exit "$rc"
           echo "PREVIEW_HOST=${PREVIEW_PROJECT}.pages.dev" >> "$GITHUB_ENV"
 
       - name: Smoke test preview
