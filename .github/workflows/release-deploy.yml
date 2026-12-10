@@ -79,7 +79,7 @@ jobs:
         run: |
           set -euo pipefail
           cat > /tmp/d1_exec.py <<'PY'
-          import json, os, re, sys, urllib.request
+          import json, os, re, sys, urllib.error, urllib.request
 
           acct = os.environ["CLOUDFLARE_ACCOUNT_ID"]
           token = os.environ["CLOUDFLARE_API_TOKEN"]
@@ -121,14 +121,24 @@ jobs:
                       headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
                       method="POST",
                   )
+                  d = None
                   try:
                       with urllib.request.urlopen(req, timeout=30) as r:
                           d = json.load(r)
+                  except urllib.error.HTTPError as e:
+                      raw = e.read().decode("utf-8", "replace")
+                      try:
+                          d = json.loads(raw)
+                      except Exception:
+                          d = {"success": False, "errors": [{"message": raw[:200]}]}
                   except Exception as e:
-                      print(path, f"#{i}", "ERROR", str(e)[:200]); rc = 1; continue
-                  ok = d.get("success")
-                  errs = [x.get("message") for x in d.get("errors", [])][:2]
-                  if not ok:
+                      print(path, f"#{i}", "NETWORK_ERROR", str(e)[:200]); rc = 1; continue
+                  errs = [str(x.get("message")) for x in (d or {}).get("errors", [])][:2]
+                  ok = bool((d or {}).get("success"))
+                  tolerated = any(("duplicate column name" in m) or ("already exists" in m) for m in errs)
+                  if not ok and tolerated:
+                      print(path, f"#{i}", "SKIP already-applied", errs)
+                  elif not ok:
                       print(path, f"#{i}", "FAILED", errs, stmt[:60].replace("\n", " ")); rc = 1
               print(path, f"done ({len(stmts)} statements)")
           sys.exit(rc)
@@ -145,7 +155,12 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
-          $WRANGLER pages deploy dist-preview --project-name "$PREVIEW_PROJECT" --branch main --commit-dirty=true | tee /tmp/preview-deploy.log
+          cat > pages-preview.toml <<'TOML'
+          name = "zhongsai-website-v2-preview"
+          compatibility_date = "2024-09-01"
+          pages_build_output_dir = "dist-preview"
+          TOML
+          $WRANGLER pages deploy dist-preview --config pages-preview.toml --project-name "$PREVIEW_PROJECT" --branch main --commit-dirty=true | tee /tmp/preview-deploy.log
           echo "PREVIEW_HOST=${PREVIEW_PROJECT}.pages.dev" >> "$GITHUB_ENV"
 
       - name: Smoke test preview
@@ -235,7 +250,7 @@ jobs:
         run: |
           set -euo pipefail
           cat > /tmp/d1_exec.py <<'PY'
-          import json, os, sys, urllib.request
+          import json, os, sys, urllib.error, urllib.request
 
           acct = os.environ["CLOUDFLARE_ACCOUNT_ID"]
           token = os.environ["CLOUDFLARE_API_TOKEN"]
@@ -276,14 +291,24 @@ jobs:
                       headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
                       method="POST",
                   )
+                  d = None
                   try:
                       with urllib.request.urlopen(req, timeout=30) as r:
                           d = json.load(r)
+                  except urllib.error.HTTPError as e:
+                      raw = e.read().decode("utf-8", "replace")
+                      try:
+                          d = json.loads(raw)
+                      except Exception:
+                          d = {"success": False, "errors": [{"message": raw[:200]}]}
                   except Exception as e:
-                      print(path, f"#{i}", "ERROR", str(e)[:200]); rc = 1; continue
-                  ok = d.get("success")
-                  errs = [x.get("message") for x in d.get("errors", [])][:2]
-                  if not ok:
+                      print(path, f"#{i}", "NETWORK_ERROR", str(e)[:200]); rc = 1; continue
+                  errs = [str(x.get("message")) for x in (d or {}).get("errors", [])][:2]
+                  ok = bool((d or {}).get("success"))
+                  tolerated = any(("duplicate column name" in m) or ("already exists" in m) for m in errs)
+                  if not ok and tolerated:
+                      print(path, f"#{i}", "SKIP already-applied", errs)
+                  elif not ok:
                       print(path, f"#{i}", "FAILED", errs, stmt[:60].replace("\n", " ")); rc = 1
               print(path, f"done ({len(stmts)} statements)")
           sys.exit(rc)
