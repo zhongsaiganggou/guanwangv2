@@ -1,0 +1,727 @@
+diff --git a/docs/seo/2026-12-09-technical-seo-fixes.md b/docs/seo/2026-12-09-technical-seo-fixes.md
+new file mode 100644
+index 0000000..28a6499
+--- /dev/null
++++ b/docs/seo/2026-12-09-technical-seo-fixes.md
+@@ -0,0 +1,506 @@
++# SEO 技术项修复（2026-12-09 实抓基线）
++
++分支 `seo/technical-fixes`，基线 `main@2cafb5d`。不含首页页面文件、不含样式、不含 sitemap、不部署。
++
++| 项 | 文件 | 变更类型 | 依据 |
++| --- | --- | --- | --- |
++| 1 安全响应头 | `public/_headers` | 改（+2 行） | 线上 `/en/`、`/zh/solutions/` 响应头实测 |
++| 2 AI 爬虫策略 | `public/robots.txt` | 改（+40 行） | 线上 robots.txt + 厂商文档 |
++| 3 LLM 索引 | `public/llms.txt` | 新增 | 29 个 URL 全部校验命中 `functions/_routes.js` |
++| 4 根域 301 | 无代码改动 | 分析 + 复验方法 | 5 轮空跳计时 + 代码定位 |
++| 5 /zh/ 孤立页 | 无代码改动 | 证伪 + 计数证据 | 11 个 ZH 页源码解析 |
++
++## 0. 取证口径（先说清楚测量边界）
++
++所有线上数据采集于 2026-12-09，出口落在 Cloudflare AMS 节点（响应头 `cf-ray: ...-AMS`）。这个测量点本身噪声很大：完全命中边缘缓存、`cache-control: immutable` 的静态 CSS，TTFB 实测也是 0.67–1.80 s。**因此本报告不使用任何绝对毫秒数作为结论依据**，凡是需要归因的地方都用结构性证据（响应头、缓存状态、响应体内容、代码路径），而不是"我这边测到多少毫秒"。
++
++---
++
++## 1. `public/_headers`
++
++### 1.1 线上现状（改动前）
++
++`/en/` 与 `/zh/solutions/` 都返回：
++
++```
++x-content-type-options: nosniff
++referrer-policy: strict-origin-when-cross-origin
++x-frame-options: SAMEORIGIN
++permissions-policy: camera=(), microphone=(), geolocation=()
++cache-control: public, max-age=0, must-revalidate
++cf-cache-status: DYNAMIC
++```
++
++**没有任何 `strict-transport-security`，也没有任何 `content-security-policy`。** 这两项是体检里唯一真实缺口。
++
++任务里提到"X-Content-Type-Options、Referrer-Policy 顺手补齐"——这两项**已经在 `_headers` 里且线上生效**，不需要补。若再加一遍只会产生重复头，所以本次 diff 不含这两行（避免把"已存在"写成"新增"）。
++
++### 1.2 HSTS
++
++```
++Strict-Transport-Security: max-age=31536000
++```
++
++**只给 max-age，不给 `includeSubDomains`，不给 `preload`。**
++
++- **不加 `includeSubDomains` 的理由**：这个头一旦下发，浏览器在 max-age（1 年）内对本域**所有子域**强制 HTTPS，且**无法撤回**（只能等过期）。仓库里没有任何子域清单，`www.`、`mail.`、`staging.`、`cdn.` 是否存在、是否跑纯 HTTP 服务，我方无从验证。若其中任一子域只有 HTTP，加 `includeSubDomains` 会立刻打断它，且一年内无解。**风险大于收益**——主域已经全站 HTTPS，`includeSubDomains` 只多保护"可能被降级的子域"，代价却是不可逆。
++- **不加 `preload` 的理由**：preload 是把域名硬编码进浏览器内置列表（chrome://net-internals 的 HSTS preload），移除要走提交+数月生效流程，且提交前提就是 `includeSubDomains` + 所有子域 HTTPS。在子域未审计前提交属于给自己上锁。
++- **建议路径**：先按本 diff 上线 `max-age=31536000`，观察 4 周；同时把子域清单查清（DNS 区域文件 / Cloudflare 面板的 DNS 记录即可枚举）；确认全部子域 HTTPS 后，再单独评估是否升级到 `includeSubDomains`；`preload` 留到最后，且要业务方书面确认。max-age 也建议分两步：先 `max-age=300` 跑 1 天验证无误，再拉到 31536000（本 diff 直接给一年，如果希望更稳可以先改成 300）。
++
++### 1.3 CSP：先盘点，再写策略
++
++#### 1.3.1 代码侧盘点
++
++`src/**/*.astro` 共 167 个文件：
++
++- 57 个含 `<script` 标签
++- **42 个含可执行脚本**（排除只有 `application/ld+json` 的 15 个）
++- 15 个只含 JSON-LD 数据块
++
++> 与需求文档里"38 个 .astro 含可执行 script"的口径差 4 个。我的口径是"文件内至少有一个非 `application/ld+json` 的 `<script>` 标签（含带 `src` 的）"，统计方式见附录 A 脚本。差异可能来自是否把 `src` 型脚本算进去，量级一致，不影响结论。
++
++`src` + `functions` 中出现的全部外部主机（`grep` 统计）：
++
++| 主机 | 出现次数 | 性质 | 是否 CSP 相关 |
++| --- | --- | --- | --- |
++| `zhongsai-steelstructure.com` | 109 | 站内绝对地址 / JSON-LD | 否（'self'） |
++| `wa.me` | 34 | `<a href>` 外链 | 否 |
++| `schema.org` | 34 | JSON-LD `@context` | 否（不加载） |
++| `www.youtube.com` | 6 | `<a href>` 外链 / `window.open` | 否（未嵌入） |
++| `work.weixin.qq.com` | 5 | `<a href>` 外链 | 否 |
++| `www.tiktok.com` / `instagram.com` / `facebook.com` | 2 / 2 / 2 | `<a href>` 外链 | 否 |
++| `www.googletagmanager.com` | 1 | GA4 `gtag.js` 动态插入 | **是 → script-src** |
++| `challenges.cloudflare.com` | 1 | Turnstile `api.js` 动态插入 | **是 → script-src / frame-src / connect-src** |
++
++代码里**没有** `eval`、`new Function`、`new Worker`、`serviceWorker`、`blob:`、`createObjectURL`（`grep` 无命中），所以不需要 `'unsafe-eval'`、`worker-src`。
++
++#### 1.3.2 线上 HTML 盘点（12 页抽样）
++
++脚本：`artifacts/inventory.py`（lxml 解析真实响应体）。12 页合计：105 个 `<script>` 标签，其中 36 个带 `src`（**全部同源**：`/_astro/*.js`、`/scripts/motion-c9.js`、`/cdn-cgi/scripts/.../email-decode.min.js`），45 个内联可执行脚本（每页 3–4 个），其余为 JSON-LD。
++
++| 页面 | 字节 | script | 外链 | 内联可执行 | style 块 | style 属性 | iframe | img |
++| --- | --- | --- | --- | --- | --- | --- | --- | --- |
++| en.html | 58816 | 7 | 3 | 3 | 1 | 0 | 0 | 18 |
++| en_blog_steel-warehouse-cost-complete-guide.html | 124549 | 11 | 3 | 4 | 2 | 1 | 0 | 8 |
++| en_contact.html | 110667 | 9 | 3 | 4 | 1 | 1 | 0 | 6 |
++| en_steel-workshop.html | 138739 | 9 | 3 | 4 | 2 | 23 | 0 | 14 |
++| zh.html | 56920 | 7 | 3 | 3 | 1 | 0 | 0 | 18 |
++| zh_about.html | 122153 | 9 | 3 | 4 | 2 | 2 | 0 | 16 |
++| zh_components_steel-trusses.html | 132441 | 9 | 3 | 4 | 2 | 8 | 0 | 17 |
++| zh_markets.html | 32987 | 8 | 3 | 3 | 0 | 8 | 0 | 5 |
++| zh_products.html | 114928 | 9 | 3 | 4 | 2 | 12 | 0 | 13 |
++| zh_solutions.html | 117220 | 9 | 3 | 4 | 1 | 8 | 0 | 12 |
++| zh_steel-warehouse.html | 138513 | 9 | 3 | 4 | 2 | 23 | 0 | 12 |
++| zh_steel-workshop.html | 135784 | 9 | 3 | 4 | 2 | 23 | 0 | 14 |
++
++12 页合计：`<style>` 块 18 个，`style=` 属性 109 个，`<img>` 153 个（**全部 `/images/*` 同源**），iframe 0 个。
++
++内联脚本内容（每页首条，`inventory.py` 原样输出）：
++
++```
++window.__VISITOR_COUNTRY__="CN";
++```
++
++这条是 `functions/_middleware.js` 在 HTML 里注入的，**每页都有**。它意味着 `script-src` 必须有 `'unsafe-inline'`（或 nonce/hash），否则全站每页都会报违规。另外 12 页里共 2 个 `onsubmit=` 内联事件处理器，同样需要 `'unsafe-inline'`。
++
++样式侧：18 个 `<style>` 块 + 109 个 `style=` 属性，`style-src` 同样需要 `'unsafe-inline'`。
++
++表单：12 页共 11 个 `<form>`，**全部没有 `action` 属性**（`QuoteForm.astro` 用 `fetch('/api/project-inquiry')` 提交），所以 `form-action 'self'` 足够，不需要放开外部目标。
++
++iframe：12 页 0 个。`/en/export-delivery/shipments/`、`/zh/export-delivery/shipments/` 各有一个 iframe，但 `src=""`（空），源码里 `iframe` 的 `src` 从未被赋值，点击封面是 `window.open('https://www.youtube.com/playlist?list=...', '_blank')`——**开新标签页，不是嵌入**。所以 `frame-src` 只需要给 Turnstile 用，不需要给 YouTube。
++
++Cloudflare 注入：`/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js` 每页都在，说明 **Cloudflare Email Obfuscation 已开启**。它是同源路径（`'self'` 覆盖），但它也说明页面脚本清单会随 Cloudflare 开关变化，这是必须 Report-Only 观察而不能直接 enforce 的理由之一。
++
++#### 1.3.3 策略与逐条理由
++
++```http
++Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com; report-uri /api/csp-report
++```
++
++| 指令 | 取值 | 依据 |
++| --- | --- | --- |
++| `default-src` | `'self'` | 所有资源基线同源 |
++| `script-src` | `'self' 'unsafe-inline'` + googletagmanager + challenges.cloudflare | `'self'`：36/36 外链脚本同源；`'unsafe-inline'`：45 个内联脚本 + 2 个 `onsubmit` + 中间件注入脚本；两个外部主机来自 `Analytics.astro:51` 与 `TurnstileWidget.astro:25` |
++| `style-src` | `'self' 'unsafe-inline'` | 18 个 `<style>` 块 + 109 个 `style=` 属性 |
++| `img-src` | `'self' data:` | 153/153 图片 `/images/*` 同源；`data:` 兜底内联小图标 |
++| `font-src` | `'self' data:` | 字体随构建产物同源，抽样中无外部字体 URL |
++| `connect-src` | `'self'` + GA4 收集域 + gtag + Turnstile | `'self'` 覆盖 `fetch('/api/project-inquiry')`；GA4 的 `collect` 请求走 `google-analytics.com` 系列域（GA4 产品行为，非本仓库代码可见，属厂商文档级事实，故给出通配）；Turnstile 校验需要回连 |
++| `frame-src` | `'self'` + challenges.cloudflare | Turnstile 会插入 `challenges.cloudflare.com` 的 iframe（`TurnstileWidget.astro:119-138` 有 `.cf-turnstile iframe` 样式）；YouTube 未嵌入，不放开 |
++| `form-action` | `'self'` | 11/11 表单无 `action`，提交走同源 `fetch` |
++| `frame-ancestors` | `'self'` | 与现有 `X-Frame-Options: SAMEORIGIN` 一致，不改变既有点击劫持防护 |
++| `base-uri` / `object-src` | `'self'` / `'none'` | 无 `<base>`、无插件内容，纯收紧 |
++| `report-uri` | `/api/csp-report` | 本分支新增的收集端点（见 §1.5） |
++
++**这份策略的真实价值要说清楚**：因为 `'unsafe-inline'` 不得不保留，它**挡不住内联 XSS**。它能挡的是"页面被塞进一个指向陌生域名的 `<script src>` / `<iframe>` / `connect`"——即供应链与外部注入类攻击。想拿到真正的 XSS 防护，必须把内联脚本改成 nonce 或 hash，那是下一阶段的事（见 §1.4），不在本次范围。
++
++#### 1.3.4 为什么是 Report-Only 而不是 enforce
++
++三个硬理由：
++
++1. **抽样覆盖不到全站**。12 页 / 约 380 条路由。博客文章、后台 `/admin/`、`/design/` 等页面没有逐页验证，其中任何一页有漏掉的第三方主机，enforce 就是白屏。
++2. **Cloudflare 侧注入不受本仓库控制**。Email Obfuscation 已经在注入脚本；若有人打开 Rocket Loader、Web Analytics、Bot Fight Mode 的挑战页，注入的主机/内联脚本会变，CSP 立刻失效。这不是代码能保证的。
++3. **`'unsafe-inline'` 决定了 enforce 的收益有限**，但 enforce 的破坏性是 100% 的。收益/风险不匹配。
++
++#### 1.4 Report-Only → enforce 的推进步骤
++
++1. 上线后 14 天内，用 `wrangler pages deployment tail` 抓 `csp-report` 日志（见 §1.5）。
++2. 分母口径：至少覆盖 `sitemap.xml` 里全部 URL 各访问一次（可用爬虫脚本），确保不是"没人访问所以没报告"。
++3. 判据：`blocked-uri` 里除已知的 `googletagmanager` / `challenges.cloudflare` 之外**零新增主机**，且 `effective-directive` 无 `script-src-elem` 命中自有 `/_astro/*` 或 `/_astro` 内联。
++4. 满足后再分两步走：先把 `script-src` 的 `'unsafe-inline'` 换成 nonce（中间件本来就在重写 HTML，可以在同一处给所有 `<script>` 注入 nonce——这是可行路径，但要改 `_middleware.js`，与 `fix/security-hardening` 分支冲突，需在其合并后再做）；再把 header 名从 `Content-Security-Policy-Report-Only` 改为 `Content-Security-Policy`。
++5. 回滚：删掉该行即可，`_headers` 是静态文件，一次部署还原。
++
++#### 1.5 报告收集端点
++
++新增 `functions/api/csp-report.js`（`POST /api/csp-report`）：
++
++- 只收 POST，其他方法 405；
++- 超过 8 KB 的报文体直接丢弃，不解析；
++- 每条报告只写一行 `console.warn`，字段截断，`document-uri` 去掉查询串（避免把访客参数写进日志）；
++- 永远返回 204，不落库、不回显请求体。
++
++选它而不是外部收集服务的原因：不引入第三方依赖、不产生跨境数据传输、日志直接进 Cloudflare 的 `wrangler tail`。CSP 转 enforce 后这个路由可以删掉。
++
++注意：中间件对 `/api/*` 不做 HTML 重写（`isHtmlNavigation` 里有 `!path.startsWith('/api/')`），所以这个端点不会被 `response.text()` 拖慢。
++
++### 1.6 验证方法（部署后执行）
++
++```bash
++# 1) 三个头必须出现，且 CSP 必须是 Report-Only 形态
++curl -sSI https://zhongsai-steelstructure.com/en/ \
++  | tr -d '\r' \
++  | grep -Ei 'strict-transport-security|content-security-policy|x-content-type-options|referrer-policy'
++```
++
++预期输出（4 行，顺序无关）：
++
++```
++strict-transport-security: max-age=31536000
++content-security-policy-report-only: default-src 'self'; base-uri 'self'; object-src 'none'; ...
++x-content-type-options: nosniff
++referrer-policy: strict-origin-when-cross-origin
++```
++
++```bash
++# 2) 反证：不能出现"已生效"的 CSP 头（避免误把 Report-Only 写成 enforcing）
++curl -sSI https://zhongsai-steelstructure.com/en/ | tr -d '\r' | grep -iE '^content-security-policy:' ; echo "exit=$?"
++```
++
++预期：无输出，`exit=1`（grep 没匹配到）。
++
++```bash
++# 3) HSTS 不得带 includeSubDomains / preload（本次刻意不加）
++curl -sSI https://zhongsai-steelstructure.com/en/ | tr -d '\r' | grep -i strict-transport-security | grep -Ei 'includeSubDomains|preload' ; echo "exit=$?"
++```
++
++预期：无输出，`exit=1`。
++
++```bash
++# 4) 收集端点存活（应返回 204）
++curl -sS -o /dev/null -w '%{http_code}\n' -X POST \
++  -H 'Content-Type: application/csp-report' \
++  --data '{"csp-report":{"effective-directive":"img-src","blocked-uri":"https://example.com/a.png","document-uri":"https://zhongsai-steelstructure.com/en/?x=1","disposition":"report"}}' \
++  https://zhongsai-steelstructure.com/api/csp-report
++```
++
++预期：`204`。同时在 `wrangler pages deployment tail` 里应看到一行 `csp-report {"d":"img-src","b":"https://example.com/a.png","u":"https://zhongsai-steelstructure.com/en/","x":"report"}`（注意 `u` 已去掉 `?x=1`）。
++
++```bash
++# 5) 浏览器侧：打开 /en/，DevTools Console 里不应有 "Refused to ..." 报错，
++#    但在 Network/Console 里应能看到 CSP 报告被 POST 到 /api/csp-report（若有违规源）。
++```
++
++### 1.7 已知边界（不修，但要写明）
++
++`_headers` 只作用于**静态资源响应**。线上证据：`/` 的 301 响应头里**没有** `x-frame-options` / `referrer-policy` / `nosniff`，而 `/en/` 的 200 有——说明中间件用 `new Response(...)` 自己造的响应不经过 `_headers`。
++
++含义：**`/` 的 301、所有 `EXACT`/`PATTERNS` 跳转、410 页面不会带 HSTS/CSP。** 这不影响功能（跳转响应不渲染页面，HSTS 在目标页拿到即可），但如果要求"每条响应都带 HSTS"，得在 `_middleware.js` 的 `redirect()` 与 `gone()` 里补头——那属于安全分支的文件，本分支不改，避免与 `fix/security-hardening` 冲突。
++
++---
++
++## 2. `public/robots.txt`
++
++### 2.1 名单与依据
++
++原有三行（`User-agent: *` / `Allow: /` / `Sitemap`）**一字未改**，在 `Allow: /` 与 `Sitemap` 之间插入 11 个显式组，每组 `Allow: /`。
++
++| # | UA token | 归属 | 依据 |
++| --- | --- | --- | --- |
++| 1 | `GPTBot` | OpenAI 训练抓取 | OpenAI 官方 crawler 文档（本次检索到） |
++| 2 | `OAI-SearchBot` | OpenAI 搜索索引 | 同上 |
++| 3 | `ChatGPT-User` | ChatGPT 用户触发的取页 | 同上 |
++| 4 | `ClaudeBot` | Anthropic 抓取 | Anthropic 帮助中心《Does Anthropic crawl data from the web…》（2026-11-05，明确列三个 robots：ClaudeBot / Claude-User / Claude-SearchBot，并支持 Crawl-delay） |
++| 5 | `Claude-SearchBot` | Anthropic 搜索 | 同上 |
++| 6 | `Claude-User` | Claude 用户触发的取页 | 同上 |
++| 7 | `PerplexityBot` | Perplexity 索引 | Perplexity 官方 crawler 文档（本次检索到） |
++| 8 | `Perplexity-User` | Perplexity 用户触发的取页 | 同上 |
++| 9 | `Google-Extended` | Gemini/Vertex 使用内容（训练/grounding 控制位，不抓页） | **通用知识，本次未能打开 Google 官方文档（网络失败），未获厂商级确认** |
++| 10 | `Applebot-Extended` | Apple Intelligence 使用内容 | Apple 支持文档《About Applebot》（确认 `Applebot` 与 `Applebot-Extended` 并存） |
++| 11 | `CCBot` | Common Crawl（AI 训练语料主要来源） | Common Crawl 公开规范（通用知识） |
++
++`Google-Extended` 与 `CCBot` 我标注了"未获本次厂商文档确认"。这不影响写入——它们是业界通行的 token，且**写成 `Allow: /` 时最坏情况是"该 UA 名不存在，规则被忽略"，不会误伤任何真实爬虫**。这是 allow 策略的天然安全性：拼错一个 allow 组等于没写，拼错一个 disallow 组才会出事。
++
++### 2.2 语义说明（为什么每组都要重复 `Allow: /`）
++
++RFC 9309 §2.2.1：一个爬虫如果匹配到具名组，就**只**遵守该具名组，`*` 组对它失效。反过来说，如果我写 `User-agent: GPTBot` 但下面不写任何规则，GPTBot 会落进"空组"，行为取决于实现（多数按全允许，但不保证）。所以每组显式写 `Allow: /`，既是可审计的策略声明，也能在将来 `*` 组收紧时保护这些爬虫不受牵连。
++
++`Sitemap` 不是组内指令，是全局的，位置无关；本 diff 把它留在文件末尾，只调了顺序、没改内容。
++
++### 2.3 可切换（产品决策位）
++
++当前策略 = **显式允许**（B2B 出海站要 AI 曝光）。若产品侧要改成"允许搜索索引、禁止训练"，改法是：`GPTBot` / `ClaudeBot` / `CCBot` / `Google-Extended` / `Applebot-Extended` 改成 `Disallow: /`，保留 `OAI-SearchBot` / `Claude-SearchBot` / `PerplexityBot` / `Perplexity-User` / `ChatGPT-User` / `Claude-User` 为 `Allow`。每个 UA 独立成组正是为了这种逐条切换，不需要动 `*` 组。
++
++未纳入本次 11 个名单、但可能需要显式管理的：`Bytespider`（字节）、`Amazonbot`、`Meta-ExternalAgent`、`cohere-ai`、`YouBot`、`Diffbot`。这些未被体检标记，且各自政策需产品拍板，本 diff 不写——写进去等于替产品做决定。
++
++### 2.4 验证方法
++
++```bash
++# 组数必须是 12（1 个 * + 11 个 AI），且每个 AI 组都有 Allow
++curl -sS https://zhongsai-steelstructure.com/robots.txt | grep -c 'User-agent:'
++```
++
++预期：`12`。
++
++```bash
++curl -sS https://zhongsai-steelstructure.com/robots.txt
++```
++
++预期：`User-agent: *` / `Allow: /` 三行原样保留；11 个 AI 组各两行；末尾 `Sitemap: https://zhongsai-steelstructure.com/sitemap.xml`。
++
++```bash
++# 抓取验证：GPTBot 口径拿到的仍是完整页面（不是 403/挑战页）
++curl -sS -o /dev/null -w '%{http_code} %{size_download}\n' \
++  -A 'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot' \
++  https://zhongsai-steelstructure.com/en/
++```
++
++预期：`200` + 约 58 KB 的 HTML。本次已实测 7 种 UA（GPTBot / OAI-SearchBot / ChatGPT-User / ClaudeBot / PerplexityBot / CCBot / Googlebot）全部 200 + 58816 B，说明 Cloudflare 侧没有对这些 UA 设卡，robots 的允许才是有意义的。
++
++---
++
++## 3. `public/llms.txt`
++
++按 llmstxt.org 约定：H1 站名 + 一段 `>` 摘要 + 分节链接列表。全部内容来自线上已有事实，逐条溯源：
++
++| 内容 | 来源 |
++| --- | --- |
++| 站名 `ZhongSai Steel Structure` | 首页 JSON-LD `Organization.name` |
++| 签约主体 `Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd.` + 具备进出口资质 | `/en/contact/` 正文 + JSON-LD `legalName` |
++| 摘要里的业务描述（设计/详图/制造/构件/包装/装柜/出口协调/海外安装指导） | 首页 JSON-LD `Organization.description`（逐句对应，未加内容） |
++| 广东自有工厂 | 同上 + `/en/about/` meta |
++| 29 个页面链接 | 全部用 `functions/_routes.js` 的 `ROUTES` 校验命中（脚本输出：`NOT in ROUTES: none`） |
++| 各页一句话描述 | 取自各页线上 `meta description` 与 H1，未新增卖点 |
++| 案例：CNOOC PR6（Huizhou, Guangdong）、CNPC 裂解炉（Guangdong）、樟宜 T2、LTA J102 | 四个 case 页线上 `meta description` 原文 |
++| 邮箱 `zb@zhongsai-steelstructure.com` | 首页 JSON-LD `email` + `/en/contact/` 正文 |
++| 电话 `+86 131 9200 7378` | 首页 JSON-LD `telephone` |
++| 地址 `Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China` | `/en/contact/` 地址行（见下方说明） |
++| 市场国别（ID/MY/SG/TH/SA/AE/TZ） | `/en/markets/*` 七个真实路由 |
++
++**刻意没写的东西**（都因为无法 100% 溯源）：
++
++- **产能"100,000 m²"**：线上 meta description 里是 `100,000 mÂ²`（UTF-8 被二次编码的乱码），我无法确认原文到底是 `m²` 还是 `m2`，写错单位比不写更糟 → 不写。
++- **完整街道地址**：`/en/contact/` 原文是 `oom 1310-080A, Main Tower, Shipping Center, No. 1167 Qiahai Avenue...`，其中 `oom`（应为 Room）被截断、`Qiahai`（应为 Qianhai）是原文拼写错误。我不改原文、也不复制错字，只写到可验证的行政区层级（前海深港合作区 / 深圳 / 广东）。
++- **认证、客户名、营业额、交付周期、价格**：线上没有任何一处可引用的原文。
++
++验证方法：
++
++```bash
++curl -sS -o /dev/null -w '%{http_code} %{content_type}\n' https://zhongsai-steelstructure.com/llms.txt
++```
++
++预期：`200 text/plain; charset=utf-8`（Cloudflare Pages 对 `.txt` 的默认类型；若返回 `text/plain` 无 charset 也属正常）。
++
++```bash
++# 结构自检：H1 在第一行、摘要以 > 开头、链接数 29
++curl -sS https://zhongsai-steelstructure.com/llms.txt | head -3
++curl -sS https://zhongsai-steelstructure.com/llms.txt | grep -c 'https://zhongsai-steelstructure.com'
++```
++
++预期：首行 `# ZhongSai Steel Structure`，第二行空行，第三行以 `> ` 开头；链接计数 ≥ 29。
++
++---
++
++## 4. 根域 301 跳 `/en/` 的 1.8 秒
++
++### 4.1 先定位：这 1.8 秒到底花在哪一跳
++
++代码路径（`functions/_middleware.js`）：
++
++```js
++if (raw === '/' || raw === '/index.html') {
++  return redirect('/en/');        // Response(null, {status:301, Location:'/en/'})
++}
++```
++
++`redirect()` 返回的是 `new Response(null, ...)` —— **没有响应体**。所以这个跳转**根本不经过** `addPreviewHeader()` 里那段 `await response.text()` 的正文重建。
++
++线上响应头也印证：`/` 的 301 只有 `location` / `cache-control: public, max-age=3600` / `server: cloudflare` / `cf-cache-status: DYNAMIC`，连 `_headers` 里的 `nosniff` 都没有——它确实是中间件直接造的裸响应。
++
++### 4.2 实测（2026-12-09，AMS 节点，n=5/3）
++
++| 测法 | 结果 |
++| --- | --- |
++| `/` 不跟随（只量 301 这一跳） | TTFB 0.78 / 0.78 / 1.71 / 0.81 / 1.86 s，`total` 与 TTFB 几乎相等（无正文） |
++| `/` 跟随（`-L`，量整条链路） | total 1.25 / 1.46 / 1.25 s，其中 `time_redirect` 0.68 / 0.81 / 0.71 s，末跳 TTFB 0.99 / 1.12 / 1.21 s |
++| `/en/` 直连 | TTFB 0.79 / 1.84 / 2.52 s，total 1.29 / 3.09 / 3.35 s |
++| **对照：边缘命中、`immutable` 的静态 CSS** | TTFB 0.67 / 0.77 / 0.90 / 1.15 / 1.80 s，`cf-cache-status: HIT` |
++
++### 4.3 结论
++
++**（a）1.8 秒不是中间件正文重建造成的。** 301 这一跳无正文、不走 `text()`；而一个完全命中边缘缓存、连函数都不碰的静态 CSS，在我这个测量点 TTFB 也能到 1.80 s。也就是说：**1.8 s 落在这个测量点的网络噪声带内，单凭这个数字无法归因到中间件 CPU。** 如果 1.8 s 是"跟随跳转后的整条链路"，那它的大头在 `/en/` 这个 HTML 上，不在 301 上。
++
++**（b）但"与中间件 DYNAMIC 有关"这半句是成立的，机制要说准。** 真正的问题是：所有 HTML 路由都被中间件接管，`cf-cache-status` 恒为 `DYNAMIC`、`cache-control: public, max-age=0, must-revalidate`，**HTML 永远不从边缘缓存出**。于是每次请求都要：到边缘 → 调 Pages Function → 拉静态资源 → `await response.text()` 全文重建（58–139 KB）→ 重新构造 Response。这条链上的函数调用、冷启动、正文重建都是可省的，但它们省的是"每页几十毫秒级"的量，不是 1.8 s 的全部。
++
++**（c）所以"修复后预期降到多少"我给不出可信的毫秒数，也不打算编一个。** 理由：本测量点连 HIT 静态资源都有 0.67–1.80 s 的抖动，任何"降到 X ms"的说法都无法在此环境验证。能给的是**结构性预期**：
++
++1. 安全分支修掉 `text()` 重建后，每页省掉一次全文缓冲 + 重建（页面越大省得越多，样本页 58–139 KB），并恢复 `Content-Length` 的稳定性（目前每页都被 `newHeaders.set('Content-Length', ...)` 覆盖）。
++2. 但这**不会让 301 这一跳变快**（那跳本来就没有重建）。
++3. 真正的大杠杆是**让 HTML 可被边缘缓存**：把"按访客国家注入 `window.__VISITOR_COUNTRY__`"从"改 HTML 正文"改成"回一个 `X-Visitor-Country` 响应头 / 独立 `/api/visitor-country` 端点，由前端读取"。正文不再逐请求变化，HTML 才可能从 `DYNAMIC` 变 `HIT`，TTFB 才会收敛到静态资源那一档（也就是上面 0.67–1.80 s 的区间——注意，那已经是这台的噪声上限了）。
++4. 这一条要改 `_middleware.js` 与前端调用点，**与 `fix/security-hardening` 分支同文件，也会碰到页面脚本**，所以不在本分支做，只作为结论输出。
++
++### 4.4 要不要在 `public/_redirects` 或 Cloudflare 层再加一道规则
++
++**`_redirects`：不要加，加了也不会生效。** 依据是仓库自己的文件头注释：
++
++```
++// Runs BEFORE static assets and the static `_redirects` file.
++```
++
++`functions/_middleware.js` 在静态资源与 `_redirects` **之前**执行。`/` 在中间件第一段就 `return redirect('/en/')`，永远走不到 `_redirects`。加一条 `/ /en/ 301` 只会变成死规则，还会让后来的人误以为它在生效。
++
++**Cloudflare 层（Rules → Redirect Rules）：可以加，但收益有限。** 区域级 Redirect Rule 在 Pages Functions 之前执行，能把 `/` 这一跳从"调函数"变成"边缘直接回 301"。收益 = 省掉一次函数调用 + 可能的冷启动；**但省不掉到边缘的 RTT**，所以不要指望它把 1.8 s 变成 0.2 s。建议：如果 `/` 的流量占比确实高（从 GSC/日志确认），加这条规则；否则不值得多一处与中间件重复的跳转逻辑（两处都改时容易不一致）。
++
++### 4.5 部署后如何实测复验
++
++在同一台机器、同一时段、同一出口，改动前后各跑 20 次取 p50/p95，**不要跨地区比**：
++
++```bash
++# A. 只量 301 这一跳（不跟随）
++for i in $(seq 20); do curl -sS -o /dev/null -w '%{time_starttransfer}\n' \
++  https://zhongsai-steelstructure.com/; done \
++  | sort -n | awk '{a[NR]=$1} END{printf "n=%d p50=%.3f p95=%.3f\n", NR, a[int(NR*0.5)], a[int(NR*0.95)]}'
++
++# B. 量整条链路（301 + /en/）
++for i in $(seq 20); do curl -sSL -o /dev/null -w '%{time_starttransfer} %{time_redirect} %{time_total}\n' \
++  https://zhongsai-steelstructure.com/; done \
++  | awk '{printf "%s %s %s\n", $1, $2, $3}'
++
++# C. 对照组：当前构建里的任意静态 CSS（无函数参与），用来扣掉网络底噪
++CSS=$(curl -sS https://zhongsai-steelstructure.com/en/ | grep -o '/_astro/[^"]*\.css' | head -1)
++for i in $(seq 20); do curl -sS -o /dev/null -w '%{time_starttransfer}\n' \
++  "https://zhongsai-steelstructure.com$CSS"; done | sort -n | tail -1
++
++# D. 缓存状态：这是判断"HTML 是否终于可缓存"的唯一硬指标
++curl -sSI https://zhongsai-steelstructure.com/en/ | tr -d '\r' \
++  | grep -Ei 'cf-cache-status|cache-control|content-length'
++```
++
++判读规则：
++
++- **A 的变化**：安全分支上线后 A 应该变化不大（301 本来就没重建）。若 A 明显下降，说明之前确实有函数冷启动在拖。
++- **B 的变化**：安全分支修完 `text()` 后，B 的末跳 TTFB 应下降；下降幅度用 C 作为底噪校准（B - C 才是函数成本）。
++- **D 的判据**：`cf-cache-status` 若仍是 `DYNAMIC`，说明 HTML 仍不可缓存，§4.3(c) 那条大杠杆没做；只有变成 `HIT` 才是真正的结构性改善。`content-length` 是否稳定（同一页面多次请求应完全一致）可用来验证正文重建是否已去掉——重建会重算 Content-Length，去掉后应回到静态文件的固定值。
++
++---
++
++## 5. 中文版"孤立页"结论：**证伪**
++
++### 5.1 抽样与计数（源码级）
++
++抓 11 个 `/zh/` 页面真实响应体（`artifacts/zh_links.py`，lxml 解析 `<a href>`，按最近祖先归到 `header/nav`、`footer`、`main`）：
++
++| 页面 | `/zh/` 链接总数 | 去重目标数 | header/nav | footer | main | 指向 `/en/` |
++| --- | --- | --- | --- | --- | --- | --- |
++| `/zh/` | 72 | 31 | 38 | 23 | 11 | 2 |
++| `/zh/about/` | 66 | 30 | 38 | 23 | 5 | 2 |
++| `/zh/components/steel-trusses/` | 74 | 29 | 40 | 23 | 11 | 2 |
++| `/zh/markets/` | 64 | 29 | 38 | 23 | 3 | 2 |
++| `/zh/products/` | 71 | 27 | 38 | 23 | 10 | 2 |
++| `/zh/export-delivery/shipments/` | 62 | 27 | 38 | 23 | 1 | 2 |
++| `/zh/solutions/` | 85 | 32 | 40 | 23 | 22 | 2 |
++| `/zh/steel-warehouse/` | 76 | 32 | 40 | 23 | 13 | 2 |
++| `/zh/steel-workshop/` | 77 | 32 | 40 | 23 | 14 | 2 |
++
++结论直读：**每个 `/zh/` 子页自带 38–40 条 header/nav 内的 `/zh/` 链接 + 23 条 footer 内 `/zh/` 链接**，合计 62–85 条，去重后指向 27–32 个不同 `/zh/` 目标。所谓"只有 1 条内链"与源码不符。
++
++### 5.2 交叉入链（in-degree）：9 个 ZH 页里有多少页指向它
++
++| 目标 | 指向它的 ZH 页数（共 9） | 链接实例数 | nofollow |
++| --- | --- | --- | --- |
++| `/zh/steel-workshop/` | 9 | 40 | 0 |
++| `/zh/steel-warehouse/` | 9 | 40 | 0 |
++| `/zh/steel-mining-factory/` | 9 | 30 | 0 |
++| `/zh/special-custom-steel-structures/` | 9 | 30 | 0 |
++| `/zh/agricultural-steel-buildings/` | 9 | 29 | 0 |
++| `/zh/contact/` | 9 | 28 | 0 |
++| `/zh/projects/` | 9 | 32 | 0 |
++| `/zh/resources/` | 9 | 27 | 0 |
++| `/zh/products/custom-engineering/` | 9 | 14 | 0 |
++| `/zh/transportation-infrastructure-steel/` | 9 | 22 | 0 |
++| `/zh/commercial-public-steel-buildings/` | 9 | 21 | 0 |
++
++**9/9，全站无 nofollow。** 这已经不是"孤立页"，是标准的全站导航互链。
++
++### 5.3 那 SEO 工具的"1 条"是怎么数出来的
++
++反向验证：抓英文页，数它们指向 `/zh/` 的链接——
++
++| 英文页 | 指向 `/zh/` 的链接 | 目标 |
++| --- | --- | --- |
++| `/en/` | 2 | 只有 `/zh/` |
++| `/en/contact/` | 2 | 只有 `/zh/contact/` |
++| `/en/steel-workshop/` | 2 | 只有 `/zh/steel-workshop/` |
++| `/en/export-delivery/shipments/` | 2 | 只有 `/zh/export-delivery/shipments/` |
++| `/en/blog/steel-warehouse-cost-complete-guide/` | 0 | — |
++
++英文侧对每个中文页只有 **2 条链接、1 个目标**，就是语言切换器（页头 + 页脚各一处）。这条链路与工具的结论完全吻合：工具以英文版为种子、深度 1 抓取，它看到的 `/zh/` 入链**就是切换器那一条**（2 条标记在去重后通常算 1 条入链），于是判定"孤立"。
++
++**所以这是抓取口径造成的假阳性，不是站内链问题。** 站内 `/zh/` 之间的互链是完整且密集的。
++
++> 方法学备注：修复方式不在站内——让工具从 `/zh/` 作为种子跑一次，或在工具里指定"双语言分别建站"。这属于 SEO 工具配置，不属于代码改动，本分支不动。
++
++### 5.4 顺带查出的一个真问题（不在本次修复范围）
++
++抽查 `/zh/` 全部 9 个页 + `/zh/markets/` 的国别子页，**`/zh/markets/` 一次都没被链接到**（9 个 ZH 页 0 条，`/zh/markets/indonesia/` 自己也不链回上级）。它是 ZH 侧唯一一个真正"没有入链"的枢纽页。
++
++没在本分支修，原因：补它要改页头/页脚导航组件，那是全站共享组件，改一次等于动首页布局——与本任务"不碰首页页面文件与样式（改版并行中）"直接冲突。留给改版一并处理，或者由 sitemap/内链专项任务接管（sitemap 已在另一任务手里）。
++
++---
++
++## 6. 没有改的东西（以及为什么）
++
++| 范围 | 状态 | 原因 |
++| --- | --- | --- |
++| `src/pages/**` 首页与任何页面文件 | 未改 | 改版并行中，任务明确禁止 |
++| 任何 `.astro` / CSS / 样式 | 未改 | 同上 |
++| `public/sitemap.xml`（含生成脚本） | 未改 | 另一任务在管 |
++| `functions/_middleware.js` | 未改 | `fix/security-hardening` 分支在同文件有大改，改动会冲突；§1.7 与 §4.3 的建议留给该分支合并后处理 |
++| `public/_redirects` | 未加规则 | 中间件先于 `_redirects` 执行，加了是死规则（§4.4） |
++| `X-Content-Type-Options` / `Referrer-Policy` | 未改 | 线上已存在且生效，重复添加只会产生重复头 |
++
++## 7. 应用、验证与回滚
++
++```bash
++# 应用（在 2cafb5d 的干净工作区）
++git apply --check seo-technical-fixes.patch && git apply seo-technical-fixes.patch
++# 或按提交逐个审阅
++git am 000*.patch
++
++# 本地起服务看头（wrangler 会读 _headers）
++npx wrangler pages dev dist --compatibility-date=2024-01-01
++curl -sSI http://127.0.0.1:8788/en/ | grep -i strict-transport
++
++# 回滚：整支分支丢弃，未推 main、未部署，生产零影响
++git checkout main && git branch -D seo/technical-fixes
++```
++
++部署顺序建议：`_headers` 的 HSTS 与 Report-Only CSP、`robots.txt`、`llms.txt` 可以同一次部署；`functions/api/csp-report.js` 必须在 CSP 之前或同批上线，否则 `report-uri` 打到一个 404，报告全丢（不影响页面，只是白观察）。
++
++---
++
++## 附录 A：统计口径可复现
++
++- 内联/外链脚本、样式、图片、iframe：`inventory.py`（lxml `//script`、`//link[@rel=stylesheet]`、`//style`、`//*[@style]`、`//iframe`、`//img`），输入为 12 个真实响应体样本。
++- `.astro` 可执行脚本计数：正则遍历 `src/**/*.astro` 的 `<script ...>` 标签，排除 `type` 含 `ld+json` 者，命中即计 1 个文件。
++- `/zh/` 内链：`zh_links.py`，`//a[@href]` 中 `href` 以 `/zh/` 开头者，按最近祖先 `header|nav` / `footer` / `main` 归类。
++- 时序：`curl -w '%{time_starttransfer} %{time_redirect} %{time_total}'`，2026-12-09，出口 AMS。
++- 路由校验：`public/llms.txt` 中每个 URL 去域名后与 `functions/_routes.js` 的 `ROUTES` 集合比对，29/29 命中，0 例外。
+diff --git a/functions/api/csp-report.js b/functions/api/csp-report.js
+new file mode 100644
+index 0000000..7404e00
+--- /dev/null
++++ b/functions/api/csp-report.js
+@@ -0,0 +1,88 @@
++/**
++ * ZhongSai V2 - CSP violation collector
++ * Cloudflare Pages Function: POST /api/csp-report
++ *
++ * Purpose: receive reports during the Content-Security-Policy-Report-Only
++ * observation window (see docs/seo/2026-12-09-technical-seo-fixes.md) so the
++ * policy can be promoted to enforcing based on real blocked-uri data instead of
++ * guesswork.
++ *
++ * Accepts both payload shapes:
++ *   - application/csp-report  -> { "csp-report": { ... } }        (report-uri)
++ *   - application/reports+json -> [ { type: "csp-violation", body: {...} } ]
++ *
++ * Always answers 204 with no body. Nothing is stored and no request body is
++ * echoed back; only a truncated, single-line summary is written to the Pages
++ * Function log (read with `wrangler pages deployment tail`).
++ * Remove this route once the CSP is switched from Report-Only to enforcing.
++ */
++
++const MAX_BODY_BYTES = 8192;
++const MAX_REPORTS_PER_REQUEST = 5;
++
++function truncate(value, maxLength) {
++  if (typeof value !== 'string') return '';
++  const cleaned = value.replace(/[\x00-\x1F\x7F]/g, '');
++  return cleaned.length > maxLength ? cleaned.slice(0, maxLength) : cleaned;
++}
++
++// Query strings on the reporting URL can carry visitor data; keep origin + path only.
++function stripQuery(value) {
++  const cleaned = truncate(value, 512);
++  const q = cleaned.indexOf('?');
++  return q === -1 ? cleaned : cleaned.slice(0, q);
++}
++
++function logReport(payload) {
++  // Normalise the legacy (csp-report) and Reporting API (body) shapes.
++  const p = payload && (payload['csp-report'] || payload.body) ? (payload['csp-report'] || payload.body) : payload;
++  if (!p || typeof p !== 'object') return;
++
++  const directive = truncate(p['effective-directive'] || p['effectiveDirective'] || p['violated-directive'] || p['violatedDirective'], 64);
++  const blocked = truncate(p['blocked-uri'] || p['blockedURL'] || '', 200);
++  const documentUrl = stripQuery(p['document-uri'] || p['documentURL'] || '');
++  const disposition = truncate(p['disposition'] || '', 16);
++
++  console.warn('csp-report ' + JSON.stringify({
++    d: directive,
++    b: blocked,
++    u: documentUrl,
++    x: disposition,
++  }));
++}
++
++export async function onRequest(context) {
++  const { request } = context;
++
++  if (request.method !== 'POST') {
++    return new Response(null, { status: 405, headers: { Allow: 'POST', 'Cache-Control': 'no-store' } });
++  }
++
++  try {
++    const declaredLength = Number(request.headers.get('content-length') || 0);
++    if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
++      return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
++    }
++
++    const raw = await request.text();
++    if (!raw || raw.length > MAX_BODY_BYTES) {
++      return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
++    }
++
++    let parsed;
++    try {
++      parsed = JSON.parse(raw);
++    } catch {
++      return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
++    }
++
++    const reports = Array.isArray(parsed) ? parsed.slice(0, MAX_REPORTS_PER_REQUEST) : [parsed];
++    for (const report of reports) {
++      logReport(report);
++    }
++  } catch (error) {
++    console.warn('csp-report-error ' + truncate(error && error.message, 120));
++  }
++
++  return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
++}
+diff --git a/public/_headers b/public/_headers
+index d23630a..8fbe3ff 100644
+--- a/public/_headers
++++ b/public/_headers
+@@ -3,6 +3,8 @@
+   Referrer-Policy: strict-origin-when-cross-origin
+   X-Frame-Options: SAMEORIGIN
+   Permissions-Policy: camera=(), microphone=(), geolocation=()
++  Strict-Transport-Security: max-age=31536000
++  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com; report-uri /api/csp-report
+ 
+ /_astro/*
+   Cache-Control: public, max-age=31536000, immutable
+diff --git a/public/llms.txt b/public/llms.txt
+new file mode 100644
+index 0000000..70cb28c
+--- /dev/null
++++ b/public/llms.txt
+@@ -0,0 +1,53 @@
++# ZhongSai Steel Structure
++
++> China-based steel structure manufacturer and exporter. In-house structural steel design and detailing, fabrication, structural steel component supply, packing and container loading, export coordination, and overseas installation technical guidance. Core steel components are fabricated at the company's own factory in Guangdong; contracting and export are handled by Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd., which holds import/export qualification.
++
++Site: https://zhongsai-steelstructure.com/en/ (English) | https://zhongsai-steelstructure.com/zh/ (Chinese)
++
++## Business and services
++
++- [Steel structure solutions by industry](https://zhongsai-steelstructure.com/en/solutions/): industrial, commercial, agricultural, mining, infrastructure and other industries.
++- [Engineering design and detailing](https://zhongsai-steelstructure.com/en/engineering-design/): engineering and detailing support for overseas projects, including drawing review.
++- [Manufacturing and quality control](https://zhongsai-steelstructure.com/en/manufacturing-quality/): project-based fabrication, raw material control, CNC cutting, assembly and welding.
++- [Export and overseas delivery](https://zhongsai-steelstructure.com/en/export-delivery/): fabrication planning, component marking, packing, container loading and export coordination.
++- [Installation guidance](https://zhongsai-steelstructure.com/en/installation-guidance/): overseas installation technical support and erection drawings.
++
++## Product and solution pages
++
++- [Steel structure workshop](https://zhongsai-steelstructure.com/en/steel-workshop/): steel structure workshops and industrial buildings engineered, fabricated and exported from China.
++- [Steel structure warehouse](https://zhongsai-steelstructure.com/en/steel-warehouse/): steel structure warehouses and logistics buildings.
++- [Mining and heavy industry steel structures](https://zhongsai-steelstructure.com/en/steel-mining-factory/): steel structures for mining plants, processing facilities and conveyor systems.
++- [Commercial and public steel buildings](https://zhongsai-steelstructure.com/en/commercial-public-steel-buildings/): commercial and public steel building solutions.
++- [Agricultural and livestock steel buildings](https://zhongsai-steelstructure.com/en/agricultural-steel-buildings/): steel buildings for poultry farms, cattle barns and livestock facilities.
++- [Transportation and infrastructure steel](https://zhongsai-steelstructure.com/en/transportation-infrastructure-steel/): steel structures for transportation and infrastructure, including pedestrian bridges and walkways.
++- [Special and custom steel structures](https://zhongsai-steelstructure.com/en/special-custom-steel-structures/): special and custom steel structure fabrication.
++- [Custom structural steel fabrication](https://zhongsai-steelstructure.com/en/products/custom-engineering/): structural steel fabrication in China for overseas projects.
++- [Steel structure components](https://zhongsai-steelstructure.com/en/components/): fabricated steel components and special steel structures manufactured to project drawings, including beams and columns, purlins, trusses, and roof and wall cladding systems.
++
++## Project references
++
++- [Selected steel structure projects](https://zhongsai-steelstructure.com/en/projects/): project references across logistics, industrial manufacturing and commercial work.
++- [CNOOC PR6 pipe rack 4-SS2 frame project](https://zhongsai-steelstructure.com/en/projects/cnooc-pr6-pipe-rack/): energy and petrochemical project in Huizhou, Guangdong.
++- [CNPC sixth construction cracking furnace project](https://zhongsai-steelstructure.com/en/projects/cnpc-cracking-furnace/): energy and petrochemical project in Guangdong.
++- [Singapore Changi Airport T2 Connect](https://zhongsai-steelstructure.com/en/projects/singapore-airport-t2-connect/): overseas project in Singapore.
++- [Singapore LTA J102 MRT station](https://zhongsai-steelstructure.com/en/projects/singapore-j102-mrt-station/): overseas project in Singapore.
++
++## Company and contact
++
++- [About ZhongSai](https://zhongsai-steelstructure.com/en/about/): steel structure manufacturer and exporter with its own factory in Guangdong.
++- [Contact](https://zhongsai-steelstructure.com/en/contact/): send steel drawings or project requirements for in-house engineering review.
++- [Request a steel structure quote](https://zhongsai-steelstructure.com/en/steel-structure-quote/): factory-direct quotation.
++- [FAQ](https://zhongsai-steelstructure.com/en/faq/): questions about design, fabrication, export delivery and installation.
++- [Technical resources](https://zhongsai-steelstructure.com/en/resources/): import guides, cost factors, shipping and container loading resources.
++
++Email: zb@zhongsai-steelstructure.com
++Phone: +86 131 9200 7378
++Location: Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China
++
++## Optional
++
++- [Export markets](https://zhongsai-steelstructure.com/en/markets/): Indonesia, Malaysia, Singapore, Thailand, Saudi Arabia, UAE, Tanzania.
++- [Chinese home](https://zhongsai-steelstructure.com/zh/)
++- [Chinese solutions](https://zhongsai-steelstructure.com/zh/solutions/)
++- [Chinese projects](https://zhongsai-steelstructure.com/zh/projects/)
++- [Chinese contact](https://zhongsai-steelstructure.com/zh/contact/)
+diff --git a/public/robots.txt b/public/robots.txt
+index e186d40..4012d87 100644
+--- a/public/robots.txt
++++ b/public/robots.txt
+@@ -1,4 +1,44 @@
+ User-agent: *
+ Allow: /
+ 
++# AI crawlers: explicitly allowed. This is a B2B export site that wants
++# visibility in AI answer engines and model training corpora, so the policy is
++# an explicit allow rather than an implicit one. Each crawler gets its own group
++# so the decision is auditable and can be flipped to "Disallow: /" per crawler
++# without touching the general rules above. Per RFC 9309 a named group fully
++# replaces the "*" group for that crawler, so the explicit Allow below is what
++# that crawler actually obeys.
++User-agent: GPTBot
++Allow: /
++
++User-agent: OAI-SearchBot
++Allow: /
++
++User-agent: ChatGPT-User
++Allow: /
++
++User-agent: ClaudeBot
++Allow: /
++
++User-agent: Claude-SearchBot
++Allow: /
++
++User-agent: Claude-User
++Allow: /
++
++User-agent: PerplexityBot
++Allow: /
++
++User-agent: Perplexity-User
++Allow: /
++
++User-agent: Google-Extended
++Allow: /
++
++User-agent: Applebot-Extended
++Allow: /
++
++User-agent: CCBot
++Allow: /
++
+ Sitemap: https://zhongsai-steelstructure.com/sitemap.xml
