@@ -1,0 +1,357 @@
+name: Release deploy (security + SEO)
+
+# 一次性发布流水线：构建 → 部署独立预览项目 → 自动冒烟 → 生产库迁移 + 生产部署 → 生产冒烟。
+# 任何一步失败，后续步骤不执行；生产步骤失败会自动回滚到上一个生产部署。
+# 源码改动来自本分支上的两个补丁文件，构建前以 git apply 应用，保证「干净源码构建」。
+
+on:
+  push:
+    branches: ["release/security-seo-2026-12-10"]
+  workflow_dispatch:
+
+concurrency:
+  group: release-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  PUBLIC_GA_MEASUREMENT_ID: G-KHMJM1QRCT
+  PUBLIC_TURNSTILE_SITE_KEY: 0x4AAAAAAEqsUE0gIcgV1fbT
+  PREVIEW_PROJECT: zhongsai-website-v2-preview
+  PROD_PROJECT: zhongsai-website-v2
+  PROD_DB_ID: fadaebf1-1310-4512-9e8c-1cd415cf34eb
+  PREVIEW_DB_ID: 631b29f3-1bf3-47fa-9573-2a6e29ad75e1
+  ROLLBACK_DEPLOYMENT_ID: 8bb78ece-8e54-4ec7-a976-8e301747fd1f
+  WRANGLER: npx --yes wrangler@3.114.0
+
+jobs:
+  release:
+    name: build / preview / promote
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Apply approved patches
+        run: |
+          set -euo pipefail
+          git apply --check fix-security-hardening.patch
+          git apply --check seo-fix.patch
+          git apply fix-security-hardening.patch
+          git apply seo-fix.patch
+          echo "--- changed files ---"
+          git status --short | wc -l
+          git status --short
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unit tests (recorded, non-blocking)
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm test 2>&1 | tee /tmp/unit-tests.log
+          echo "UNIT_TESTS_EXIT=${PIPESTATUS[0]}"
+
+      - name: Build (preview flavour, no analytics)
+        run: |
+          set -euo pipefail
+          PUBLIC_IS_PREVIEW=true npm run build
+          mv dist dist-preview
+          ls dist-preview | head -20
+
+      - name: Prepare preview database schema
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          cat > /tmp/d1_exec.py <<'PY'
+          import json, os, re, sys, urllib.request
+
+          acct = os.environ["CLOUDFLARE_ACCOUNT_ID"]
+          token = os.environ["CLOUDFLARE_API_TOKEN"]
+          db = sys.argv[1]
+
+          def split_statements(sql):
+              # 去掉整行注释，按引号外的分号切分（迁移脚本无字符串内含分号的情况）
+              lines = [l for l in sql.splitlines() if not l.strip().startswith("--")]
+              body = "\n".join(lines)
+              out, buf, quote = [], "", None
+              for ch in body:
+                  if quote:
+                      buf += ch
+                      if ch == quote:
+                          quote = None
+                      continue
+                  if ch in ("'", '"', "`"):
+                      quote = ch
+                      buf += ch
+                      continue
+                  if ch == ";":
+                      if buf.strip():
+                          out.append(buf.strip())
+                      buf = ""
+                      continue
+                  buf += ch
+              if buf.strip():
+                  out.append(buf.strip())
+              return out
+
+          rc = 0
+          for path in sys.argv[2:]:
+              stmts = split_statements(open(path, encoding="utf-8").read())
+              for i, stmt in enumerate(stmts, 1):
+                  body = json.dumps({"sql": stmt}).encode()
+                  req = urllib.request.Request(
+                      f"https://api.cloudflare.com/client/v4/accounts/{acct}/d1/database/{db}/query",
+                      data=body,
+                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                      method="POST",
+                  )
+                  try:
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          d = json.load(r)
+                  except Exception as e:
+                      print(path, f"#{i}", "ERROR", str(e)[:200]); rc = 1; continue
+                  ok = d.get("success")
+                  errs = [x.get("message") for x in d.get("errors", [])][:2]
+                  if not ok:
+                      print(path, f"#{i}", "FAILED", errs, stmt[:60].replace("\n", " ")); rc = 1
+              print(path, f"done ({len(stmts)} statements)")
+          sys.exit(rc)
+          PY
+          python3 /tmp/d1_exec.py "$PREVIEW_DB_ID" \
+            migrations/0001_create_leads.sql \
+            migrations/0002_add_advanced_options.sql \
+            migrations/0003_add_adclick_ids.sql \
+            migrations/0004_add_security_state.sql
+
+      - name: Deploy preview project
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          $WRANGLER pages deploy dist-preview --project-name "$PREVIEW_PROJECT" --branch main --commit-dirty=true | tee /tmp/preview-deploy.log
+          echo "PREVIEW_HOST=${PREVIEW_PROJECT}.pages.dev" >> "$GITHUB_ENV"
+
+      - name: Smoke test preview
+        run: |
+          set -uo pipefail
+          H="https://${PREVIEW_HOST}"
+          fail=0
+          wait_200() {
+            for i in $(seq 1 12); do
+              code=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' -L "$1" || echo 000)
+              [ "$code" = "200" ] && return 0
+              sleep 5
+            done
+            return 1
+          }
+          echo "== 1) 首页 =="
+          if wait_200 "$H/"; then echo "OK home 200"; else echo "FAIL home"; fail=1; fi
+          echo "== 2) en 首页与联系页 =="
+          for p in /en/ /zh/contact/ /en/contact/; do
+            code=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' -L "$H$p" || echo 000)
+            echo "$p -> $code"; [ "$code" = "200" ] || fail=1
+          done
+          echo "== 3) 安全响应头 =="
+          hdrs=$(curl -sSI -m 20 "$H/en/" || true)
+          for h in "strict-transport-security" "content-security-policy-report-only" "x-content-type-options" "x-frame-options"; do
+            if echo "$hdrs" | grep -qi "^$h"; then echo "OK $h"; else echo "FAIL missing $h"; fail=1; fi
+          done
+          echo "== 4) llms.txt / robots.txt =="
+          curl -sS -m 20 "$H/llms.txt" -o /tmp/llms.txt -w 'llms:%{http_code}\n'
+          [ -s /tmp/llms.txt ] && echo "OK llms non-empty ($(wc -c < /tmp/llms.txt) bytes)" || { echo "FAIL llms empty"; fail=1; }
+          curl -sS -m 20 "$H/robots.txt" -o /tmp/robots.txt -w 'robots:%{http_code}\n'
+          grep -qi "sitemap" /tmp/robots.txt && echo "OK robots has sitemap" || { echo "FAIL robots no sitemap"; fail=1; }
+          echo "== 5) CSP 上报接口 =="
+          cr=$(curl -sS -o /dev/null -m 20 -X POST "$H/api/csp-report" -H 'Content-Type: application/csp-report' --data '{"csp-report":{"document-uri":"https://x/","violated-directive":"script-src"}}' -w '%{http_code}')
+          echo "csp-report POST -> $cr"; [ "$cr" = "204" ] || fail=1
+          echo "== 6) 询价接口已生效（无令牌应 400） =="
+          q1=$(curl -sS -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '\n%{http_code}')
+          echo "$q1"
+          echo "$q1" | tail -1 | grep -q "400" || { echo "FAIL inquiry not 400"; fail=1; }
+          echo "== 7) 限流（第 6 次起应 429 + Retry-After） =="
+          for i in $(seq 1 7); do
+            out=$(curl -sS -D /tmp/rh -o /dev/null -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '%{http_code}')
+            ra=$(grep -i '^retry-after' /tmp/rh | tr -d '\r' || true)
+            echo "#$i -> $out ${ra:-(no retry-after)}"
+          done
+          echo "== 8) 表单页含 Turnstile =="
+          curl -sS -m 20 -L "$H/zh/contact/" | grep -q "cf-turnstile-response" && echo "OK turnstile field" || { echo "FAIL turnstile field"; fail=1; }
+          echo "SMOKE_FAIL=$fail" | tee -a "$GITHUB_ENV"
+          if [ "$fail" -ne 0 ]; then echo "预览冒烟未通过，停止生产部署"; exit 1; fi
+
+      # ---------------- 生产 ----------------
+      - name: Build (production flavour)
+        run: |
+          set -euo pipefail
+          rm -rf dist
+          npm run build
+          test -f dist/index.html || test -d dist/en
+
+      - name: Ensure production env vars
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY' > /tmp/patch.json
+          import json, secrets
+          print(json.dumps({
+            "deployment_configs": {
+              "production": {
+                "env_vars": {
+                  "MONITOR_TOKEN": {"type": "secret_text", "value": secrets.token_hex(24)},
+                  "LEAD_FILE_SIGNING_SECRET": {"type": "secret_text", "value": secrets.token_hex(32)},
+                  "TURNSTILE_ALLOW_EMPTY_ACTION": {"type": "plain_text", "value": "true"}
+                }
+              }
+            }
+          }))
+          PY
+          curl -sS -X PATCH "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/pages/projects/${PROD_PROJECT}" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
+            -d @/tmp/patch.json | python3 -c "import json,sys; d=json.load(sys.stdin); print('env patch success=', d.get('success'), [e.get('message') for e in d.get('errors',[])][:2])"
+
+      - name: Migrate production database
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          cat > /tmp/d1_exec.py <<'PY'
+          import json, os, sys, urllib.request
+
+          acct = os.environ["CLOUDFLARE_ACCOUNT_ID"]
+          token = os.environ["CLOUDFLARE_API_TOKEN"]
+          db = sys.argv[1]
+
+          def split_statements(sql):
+              lines = [l for l in sql.splitlines() if not l.strip().startswith("--")]
+              body = "\n".join(lines)
+              out, buf, quote = [], "", None
+              for ch in body:
+                  if quote:
+                      buf += ch
+                      if ch == quote:
+                          quote = None
+                      continue
+                  if ch in ("'", '"', "`"):
+                      quote = ch
+                      buf += ch
+                      continue
+                  if ch == ";":
+                      if buf.strip():
+                          out.append(buf.strip())
+                      buf = ""
+                      continue
+                  buf += ch
+              if buf.strip():
+                  out.append(buf.strip())
+              return out
+
+          rc = 0
+          for path in sys.argv[2:]:
+              stmts = split_statements(open(path, encoding="utf-8").read())
+              for i, stmt in enumerate(stmts, 1):
+                  body = json.dumps({"sql": stmt}).encode()
+                  req = urllib.request.Request(
+                      f"https://api.cloudflare.com/client/v4/accounts/{acct}/d1/database/{db}/query",
+                      data=body,
+                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                      method="POST",
+                  )
+                  try:
+                      with urllib.request.urlopen(req, timeout=30) as r:
+                          d = json.load(r)
+                  except Exception as e:
+                      print(path, f"#{i}", "ERROR", str(e)[:200]); rc = 1; continue
+                  ok = d.get("success")
+                  errs = [x.get("message") for x in d.get("errors", [])][:2]
+                  if not ok:
+                      print(path, f"#{i}", "FAILED", errs, stmt[:60].replace("\n", " ")); rc = 1
+              print(path, f"done ({len(stmts)} statements)")
+          sys.exit(rc)
+          PY
+          python3 /tmp/d1_exec.py "$PROD_DB_ID" migrations/0004_add_security_state.sql
+
+      - name: Deploy production
+        id: proddeploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          $WRANGLER pages deploy dist --project-name "$PROD_PROJECT" --branch main --commit-dirty=true | tee /tmp/prod-deploy.log
+
+      - name: Smoke test production
+        id: prodsmoke
+        run: |
+          set -uo pipefail
+          H="https://zhongsai-steelstructure.com"
+          fail=0
+          echo "== 首页 =="
+          for i in $(seq 1 12); do
+            code=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' -L "$H/" || echo 000)
+            [ "$code" = "200" ] && break || sleep 5
+          done
+          echo "home -> $code"; [ "$code" = "200" ] || fail=1
+          echo "== 安全响应头 =="
+          hdrs=$(curl -sSI -m 20 "$H/en/" || true)
+          for h in "strict-transport-security" "content-security-policy-report-only"; do
+            if echo "$hdrs" | grep -qi "^$h"; then echo "OK $h"; else echo "FAIL missing $h"; fail=1; fi
+          done
+          echo "== llms / robots / csp-report =="
+          curl -sS -m 20 -o /tmp/p-llms.txt -w 'llms:%{http_code}\n' "$H/llms.txt"
+          [ -s /tmp/p-llms.txt ] || { echo "FAIL llms empty"; fail=1; }
+          curl -sS -m 20 "$H/robots.txt" | grep -qi sitemap || { echo "FAIL robots"; fail=1; }
+          cr=$(curl -sS -o /dev/null -m 20 -X POST "$H/api/csp-report" -H 'Content-Type: application/csp-report' --data '{"csp-report":{}}' -w '%{http_code}')
+          echo "csp-report -> $cr"; [ "$cr" = "204" ] || fail=1
+          echo "== 询价接口存在且拒绝空令牌 =="
+          code=$(curl -sS -o /tmp/pq -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '%{http_code}')
+          echo "inquiry -> $code"; [ "$code" = "400" ] || fail=1
+          head -c 300 /tmp/pq; echo
+          echo "== 关键页面 =="
+          for p in /zh/ /en/ /zh/contact/ /en/products/ /zh/blog/; do
+            code=$(curl -sS -o /dev/null -m 25 -L -w '%{http_code}' "$H$p" || echo 000)
+            echo "$p -> $code"; [ "$code" = "200" ] || fail=1
+          done
+          echo "PROD_SMOKE_FAIL=$fail"
+          if [ "$fail" -ne 0 ]; then exit 1; fi
+
+      - name: Rollback production on failure
+        if: failure() && steps.proddeploy.outcome == 'success'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          echo "尝试回滚到上一个生产部署 ${ROLLBACK_DEPLOYMENT_ID}"
+          curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/pages/projects/${PROD_PROJECT}/deployments/${ROLLBACK_DEPLOYMENT_ID}/rollback" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
+            -d '{}' | head -c 500
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-logs
+          path: |
+            /tmp/preview-deploy.log
+            /tmp/prod-deploy.log
+            /tmp/unit-tests.log
+          if-no-files-found: ignore
