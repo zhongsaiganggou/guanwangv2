@@ -170,6 +170,9 @@ jobs:
           echo "PREVIEW_HOST=${PREVIEW_PROJECT}.pages.dev" >> "$GITHUB_ENV"
 
       - name: Smoke test preview
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -uo pipefail
           H="https://${PREVIEW_HOST}"
@@ -184,15 +187,15 @@ jobs:
           }
           echo "== 1) 首页 =="
           if wait_200 "$H/"; then echo "OK home 200"; else echo "FAIL home"; fail=1; fi
-          echo "== 2) en 首页与联系页 =="
-          for p in /en/ /zh/contact/ /en/contact/; do
-            code=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' -L "$H$p" || echo 000)
-            echo "$p -> $code"; [ "$code" = "200" ] || fail=1
+          echo "== 2) 语言首页与联系页 =="
+          for pg in /en/ /zh/contact/ /en/contact/; do
+            code=$(curl -sS -o /dev/null -m 20 -w '%{http_code}' -L "$H$pg" || echo 000)
+            echo "$pg -> $code"; [ "$code" = "200" ] || fail=1
           done
           echo "== 3) 安全响应头 =="
-          hdrs=$(curl -sSI -m 20 "$H/en/" || true)
-          for h in "strict-transport-security" "content-security-policy-report-only" "x-content-type-options" "x-frame-options"; do
-            if echo "$hdrs" | grep -qi "^$h"; then echo "OK $h"; else echo "FAIL missing $h"; fail=1; fi
+          curl -sSI -m 20 "$H/en/" > /tmp/hdr.txt || true
+          for h in strict-transport-security content-security-policy-report-only x-content-type-options x-frame-options; do
+            if grep -qi "^$h" /tmp/hdr.txt; then echo "OK $h"; else echo "FAIL missing $h"; fail=1; fi
           done
           echo "== 4) llms.txt / robots.txt =="
           curl -sS -m 20 "$H/llms.txt" -o /tmp/llms.txt -w 'llms:%{http_code}\n'
@@ -200,21 +203,28 @@ jobs:
           curl -sS -m 20 "$H/robots.txt" -o /tmp/robots.txt -w 'robots:%{http_code}\n'
           grep -qi "sitemap" /tmp/robots.txt && echo "OK robots has sitemap" || { echo "FAIL robots no sitemap"; fail=1; }
           echo "== 5) CSP 上报接口 =="
-          cr=$(curl -sS -o /dev/null -m 20 -X POST "$H/api/csp-report" -H 'Content-Type: application/csp-report' --data '{"csp-report":{"document-uri":"https://x/","violated-directive":"script-src"}}' -w '%{http_code}')
+          cr=$(curl -sS -o /dev/null -m 20 -X POST "$H/api/csp-report" -H 'Content-Type: application/csp-report' --data '{"csp-report":{}}' -w '%{http_code}')
           echo "csp-report POST -> $cr"; [ "$cr" = "204" ] || fail=1
-          echo "== 6) 询价接口已生效（无令牌应 400） =="
-          q1=$(curl -sS -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '\n%{http_code}')
-          echo "$q1"
-          echo "$q1" | tail -1 | grep -q "400" || { echo "FAIL inquiry not 400"; fail=1; }
-          echo "== 7) 限流（第 6 次起应 429 + Retry-After） =="
-          for i in $(seq 1 7); do
-            out=$(curl -sS -D /tmp/rh -o /dev/null -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '%{http_code}')
-            ra=$(grep -i '^retry-after' /tmp/rh | tr -d '\r' || true)
-            echo "#$i -> $out ${ra:-(no retry-after)}"
+          echo "== 6) 询价接口生效且拒绝无令牌提交 =="
+          curl -sS -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/json' \
+            -d '{"name":"smoke","phone":"1","country":"US","language":"en"}' -o /tmp/inq.json -w 'inquiry:%{http_code}\n'
+          head -c 200 /tmp/inq.json; echo
+          grep -q "TURNSTILE" /tmp/inq.json || { echo "FAIL inquiry did not reject missing token"; fail=1; }
+          echo "== 7) 限流计数落库（同 IP 429 需固定出口 IP，此处校验 D1 写入） =="
+          for i in $(seq 1 5); do
+            curl -sS -o /dev/null -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/json' \
+              -d '{"name":"smoke","phone":"1","country":"US","language":"en"}' -w "req$i=%{http_code} "
           done
+          echo
+          sqlq=$(curl -sS -m 30 -X POST "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/d1/database/${PREVIEW_DB_ID}/query" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" \
+            -d '{"sql":"SELECT COUNT(*) AS n FROM rate_limits"}')
+          rows=$(echo "$sqlq" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['result'][0]['results'][0]['n'] if d.get('success') else -1)")
+          echo "rate_limits rows=$rows"; [ "$rows" -gt 0 ] || { echo "FAIL rate limit not writing to D1"; fail=1; }
           echo "== 8) 表单页含 Turnstile =="
-          curl -sS -m 20 -L "$H/zh/contact/" | grep -q "cf-turnstile-response" && echo "OK turnstile field" || { echo "FAIL turnstile field"; fail=1; }
-          echo "SMOKE_FAIL=$fail" | tee -a "$GITHUB_ENV"
+          curl -sS -m 20 -L "$H/zh/contact/" -o /tmp/c.html
+          grep -q "cf-turnstile-response" /tmp/c.html && echo "OK turnstile field" || { echo "FAIL turnstile field"; fail=1; }
+          echo "SMOKE_FAIL=$fail"
           if [ "$fail" -ne 0 ]; then echo "预览冒烟未通过，停止生产部署"; exit 1; fi
 
       # ---------------- 生产 ----------------
@@ -328,7 +338,15 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -euo pipefail
-          $WRANGLER pages deploy dist --project-name "$PROD_PROJECT" --branch main --commit-dirty=true | tee /tmp/prod-deploy.log
+          cp wrangler.toml /tmp/wt.prod
+          grep -v "pages_build_output_dir" wrangler.toml > /tmp/wt.strip && mv /tmp/wt.strip wrangler.toml
+          set +e
+          $WRANGLER pages deploy dist --project-name "$PROD_PROJECT" --branch main --commit-dirty=true 2>&1 | tee /tmp/prod-deploy.log
+          rc=${PIPESTATUS[0]}
+          set -e
+          cp /tmp/wt.prod wrangler.toml
+          echo "prod deploy exit=$rc"
+          [ "$rc" -eq 0 ] || exit "$rc"
 
       - name: Smoke test production
         id: prodsmoke
@@ -354,7 +372,7 @@ jobs:
           cr=$(curl -sS -o /dev/null -m 20 -X POST "$H/api/csp-report" -H 'Content-Type: application/csp-report' --data '{"csp-report":{}}' -w '%{http_code}')
           echo "csp-report -> $cr"; [ "$cr" = "204" ] || fail=1
           echo "== 询价接口存在且拒绝空令牌 =="
-          code=$(curl -sS -o /tmp/pq -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/x-www-form-urlencoded' --data 'name=x&phone=1&country=US' -w '%{http_code}')
+          code=$(curl -sS -o /tmp/pq -m 20 -X POST "$H/api/project-inquiry" -H 'Content-Type: application/json' -d '{"name":"smoke","phone":"1","country":"US","language":"en"}' -w '%{http_code}')
           echo "inquiry -> $code"; [ "$code" = "400" ] || fail=1
           head -c 300 /tmp/pq; echo
           echo "== 关键页面 =="
