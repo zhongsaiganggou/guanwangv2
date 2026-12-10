@@ -1009,13 +1009,8 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
       <a class="drawer-link" href={u('projects/')}>{t['nav.projects']}</a>
       <a class="drawer-link" href={u('about/')}>{t['nav.about']}</a>
     </nav>
-    <div class="drawer-foot">
-      <div class="drawer-lang">
-        <button class="lang-btn" type="button" data-lang="zh" aria-pressed="true">中</button>
-        <span class="lang-sep" aria-hidden="true">|</span>
-        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-      <div class="lang" role="group" aria-label="语言 / Language">
+          <div class="drawer-foot">
+        <div class="lang" role="group" aria-label="语言 / Language">
           <a class="lang-btn is-active" href={langHref} aria-current="page">{c ? '中' : 'EN'}</a>
           <span class="lang-sep" aria-hidden="true">|</span>
           <a class="lang-btn" href={altLangHref}>{c ? 'EN' : '中'}</a>
