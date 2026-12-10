@@ -1,0 +1,2702 @@
+From a85c20822596412036de5025b008c1fda675d769 Mon Sep 17 00:00:00 2001
+From: security-bot <security@local>
+Date: Wed, 9 Dec 2026 11:36:56 +0800
+Subject: [PATCH] fix(security): harden lead file auth, upload, turnstile,
+ monitor, rate limits, cache, CI
+
+---
+ .github/workflows/ci.yml                      |  76 ++++++
+ .gitignore                                    |   5 +
+ ...4\346\235\241\345\233\236\345\241\253.csv" | 167 ------------
+ ...56\346\215\242\346\226\271\346\241\210.md" | 125 +++++++++
+ functions/_middleware.js                      |  51 ++--
+ functions/api/admin/login.js                  |  22 +-
+ functions/api/admin/upload.js                 | 214 ++++++++--------
+ functions/api/geo.js                          |  24 ++
+ functions/api/lead-file.js                    | 113 +++++---
+ functions/api/monitor.js                      | 145 ++++++++---
+ functions/api/project-inquiry.js              | 100 ++++++--
+ functions/lib/auth.js                         |  72 +++---
+ functions/lib/github.js                       |  22 +-
+ functions/lib/ratelimit.js                    | 236 +++++++++++++++++
+ functions/lib/secure-compare.js               |  23 ++
+ functions/lib/turnstile-guard.js              |  90 +++++++
+ functions/lib/upload-guard.js                 | 198 ++++++++++++++
+ functions/lib/url-sign.js                     |  96 +++++++
+ migrations/0004_add_security_state.sql        |  34 +++
+ src/components/QuoteForm.astro                |  18 +-
+ src/components/TurnstileWidget.astro          |   4 +
+ tests/security-hardening.test.mjs             | 241 ++++++++++++++++++
+ tools/ci/check-syntax.mjs                     | 155 +++++++++++
+ wrangler.toml                                 |  20 +-
+ 24 files changed, 1811 insertions(+), 440 deletions(-)
+ create mode 100644 .github/workflows/ci.yml
+ delete mode 100644 "docs/leads-sheet/\345\216\206\345\217\2624\346\235\241\345\233\236\345\241\253.csv"
+ create mode 100644 "docs/security/\345\216\206\345\217\262\346\225\260\346\215\256\346\270\205\347\220\206\344\270\216\345\257\206\351\222\245\350\275\256\346\215\242\346\226\271\346\241\210.md"
+ create mode 100644 functions/api/geo.js
+ create mode 100644 functions/lib/ratelimit.js
+ create mode 100644 functions/lib/secure-compare.js
+ create mode 100644 functions/lib/turnstile-guard.js
+ create mode 100644 functions/lib/upload-guard.js
+ create mode 100644 functions/lib/url-sign.js
+ create mode 100644 migrations/0004_add_security_state.sql
+ create mode 100644 tests/security-hardening.test.mjs
+ create mode 100644 tools/ci/check-syntax.mjs
+
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+new file mode 100644
+index 0000000..5e2d8eb
+--- /dev/null
++++ b/.github/workflows/ci.yml
+@@ -0,0 +1,76 @@
++name: CI
++
++# 发布链路门禁。
++#
++# 背景：仓库没有 .github/，发布靠本地 `wrangler pages deploy dist`，谁在自己机器上
++# 跑一次就把东西推上生产；历史上已经因此出过事故（手工裁剪 dist 导致图片 404、
++# 后台保存把一个乱码正文写回 main）。这里把「能不能合并」的判断从人转移到 CI：
++# 安装 / 语法与变更卫生 / 测试 / 构建 / SEO 检查，任一步失败即阻断。
++#
++# 注意：本工作流只做校验，不做部署。生产发布仍由维护者按
++# PRODUCTION_RELEASE_RULES.md 执行；若将来要自动化部署，另加 environment 保护。
++
++on:
++  pull_request:
++  push:
++    branches: [main]
++  workflow_dispatch:
++
++concurrency:
++  group: ci-${{ github.ref }}
++  cancel-in-progress: true
++
++permissions:
++  contents: read
++
++jobs:
++  verify:
++    name: install / lint / test / build / seo
++    runs-on: ubuntu-latest
++    timeout-minutes: 40
++
++    steps:
++      - name: Checkout
++        uses: actions/checkout@v4
++        with:
++          # 需要完整历史：diff 卫生检查用 merge-base，SEO 检查要对比变更集
++          fetch-depth: 0
++
++      - name: Setup Node
++        uses: actions/setup-node@v4
++        with:
++          node-version: 20
++          cache: npm
++
++      - name: Resolve base ref for diff checks
++        id: base
++        shell: bash
++        run: |
++          set -euo pipefail
++          if [ "${{ github.event_name }}" = "pull_request" ]; then
++            echo "ref=origin/${{ github.base_ref }}" >> "$GITHUB_OUTPUT"
++          elif [ "${{ github.event_name }}" = "push" ]; then
++            echo "ref=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
++          else
++            echo "ref=origin/main" >> "$GITHUB_OUTPUT"
++          fi
++
++      # ---- 1) 安装 ----
++      - name: Install dependencies
++        run: npm ci
++
++      # ---- 2) Lint：语法 + 变更集卫生（新增超大文件 / 带 PII 的 CSV / 硬编码密钥）----
++      - name: Lint (syntax + diff hygiene)
++        run: node tools/ci/check-syntax.mjs --base "${{ steps.base.outputs.ref }}"
++
++      # ---- 3) 单元测试 ----
++      - name: Unit tests
++        run: npm test
++
++      # ---- 4) 构建（Astro 静态产出 + 路由清单生成）----
++      - name: Build
++        run: npm run build
++
++      # ---- 5) SEO 检查（sitemap hreflang / redirect shadow）----
++      - name: SEO checks
++        run: npm run seo:check
+diff --git a/.gitignore b/.gitignore
+index 1bc0306..8b1ee37 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -60,3 +60,8 @@ tools/auto-publisher/config.local.json
+ 
+ # Link-building account ledger (plaintext passwords, never commit)
+ docs/link-building/accounts.md
++
++# Lead export CSVs contain real customer PII (name / phone / email / dimensions).
++# Only the empty header template may be committed.
++docs/leads-sheet/*.csv
++!docs/leads-sheet/新表头.csv
+diff --git "a/docs/leads-sheet/\345\216\206\345\217\2624\346\235\241\345\233\236\345\241\253.csv" "b/docs/leads-sheet/\345\216\206\345\217\2624\346\235\241\345\233\236\345\241\253.csv"
+deleted file mode 100644
+index bc2a214..0000000
+--- "a/docs/leads-sheet/\345\216\206\345\217\2624\346\235\241\345\233\236\345\241\253.csv"
++++ /dev/null
+@@ -1,167 +0,0 @@
+-线索ID,提交时间(北京),语言,表单版本,提交页面,首次落地页,来源Referrer,姓名,项目国家,国家区号,WhatsApp/电话,微信号,邮箱,客户身份,项目阶段,项目类型,项目用途,项目尺寸,吊车要求,吊车吨位,风荷载,雪荷载,抗震要求,设备荷载,项目描述,是否带图纸,附件数,附件下载链接,提交状态,测试线索,线索来源,UTM Source,UTM Medium,UTM Campaign,UTM Content,UTM Term,GCLID,GBRAID,WBRAID,跟进负责人,跟进状态,线索等级,最后跟进时间,跟进备注
+-4cf94f25-498e-4442-85a7-144be4f4926c,2026-09-15 13:27,en,带图纸,/en/contact/,/en/contact/,https://zhongsai-steelstructure.com/en/,Keshen Gidion,Beseness,+254,+255699247630,Keshen,keshenphilimon@46.gimal.com,,,,,,,,,,,,,是,0,,complete,否,自然搜索/直接访问,,,,,,,,,,待跟进,,,
+-060d1a7a-3850-44e9-aab1-120c3c1562dc,2026-10-15 05:03,en,不带图纸,/en/contact/,/en/,https://zhongsai-steelstructure.com/en/contact/,Eichwald,Europa,+1,7864207572,,info@eventorangerie.com,,,Custom Steel Structure,,45x23x12,Yes,,,,,,"Dear Sir or Madam,
+-
+-We are a European company specializing in the design and sale of high-quality, permanent steel and glass orangeries, conservatories, and event buildings.
+-
+-We are currently looking for a reliable manufacturing partner in China capable of producing complete steel and glass structures for the European market.
+-
+-**An essential requirement is full compliance with applicable European construction standards, including Eurocodes, EN 1090, and CE marking requirements.**
+-
+-Before discussing specific projects, we would like to confirm whether your factory can meet the following requirements.
+-
+-### 1. Steel Structure Manufacturing and CE Certification
+-
+-Can your factory provide the following certifications and documentation?
+-
+-* EN 1090-1 – Certification of Factory Production Control (FPC) by a European Notified Body
+-* EN 1090-2 – Manufacturing and execution of steel structures, minimum Execution Class EXC2
+-* Valid CE marking and Declaration of Performance (DoP) for applicable structural components
+-* EN ISO 3834-2 – Welding quality management certification
+-* ISO 9001 – Quality Management System
+-* EN 10204 Type 3.1 – Material inspection certificates
+-* EN ISO 9606-1 – Welder qualification certificates
+-* EN ISO 15614-1 – Welding Procedure Qualification Records (WPQR)
+-* Approved Welding Procedure Specifications (WPS)
+-
+-Please confirm which certifications you currently hold and provide copies of the valid certificates, including their scope of application and the certified manufacturing location.
+-
+-### 2. Structural Engineering According to Eurocodes
+-
+-Our buildings must comply with European structural design regulations.
+-
+-Can your engineering department provide complete structural calculations according to:
+-
+-* EN 1990 – Basis of Structural Design
+-* EN 1991 – Actions on Structures, including wind and snow loads
+-* EN 1993 – Design of Steel Structures
+-* Relevant National Annexes for countries such as Germany, Spain, and other EU member states
+-
+-Can you provide complete structural calculation reports in English, including connection design, fabrication drawings, and assembly drawings?
+-
+-### 3. Glass, Windows, Doors and Roofing Systems
+-
+-Our buildings consist of steel structures with large glass façades, glass roofs, windows, and doors.
+-
+-Can you manufacture and supply these components with the required European compliance documentation?
+-
+-Relevant standards include:
+-
+-* EN 12150-2 – Thermally toughened safety glass
+-* EN 14449 – Laminated glass and laminated safety glass
+-* EN 1279-5 – Insulating glass units
+-* EN 13830 – Curtain walling, where applicable
+-* EN 14351-1 – Windows and external pedestrian doorsets, where applicable
+-
+-Can you provide the appropriate CE marking, Declarations of Performance, and test reports for the supplied products?
+-
+-### 4. Surface Treatment and Corrosion Protection
+-
+-Our steel structures are generally hot-dip galvanized and powder-coated.
+-
+-Can you provide:
+-
+-* Hot-dip galvanizing according to EN ISO 1461
+-* Suitable powder-coating systems for exterior applications
+-* Coating specifications and quality inspection reports
+-
+-### 5. Complete Technical Documentation
+-
+-For every project, we require a complete technical documentation package suitable for submission to European engineers and building authorities.
+-
+-This should include:
+-
+-* Structural calculations according to Eurocodes
+-* Detailed fabrication and assembly drawings
+-* Material certificates with traceability
+-* Welding documentation and inspection reports
+-* Applicable CE documentation and Declarations of Performance
+-* Factory Production Control certification
+-* Glass and glazing compliance documentation
+-* Surface treatment specifications and inspection reports
+-
+-### 6. Experience with European Projects
+-
+-Please also confirm:
+-
+-1. Have you previously manufactured steel and glass buildings for customers in the European Union?
+-2. Do you currently hold a valid EN 1090-1 FPC certificate issued by a European Notified Body?
+-3. Can you provide references for completed projects in Germany, Spain, or other European countries?
+-4. Are structural engineering, steel fabrication, welding, glazing, and surface treatment carried out in your own factory or by subcontractors?
+-5. Can you provide a sample documentation package from a previous European project?
+-
+-**Please note that full compliance with European regulations is a mandatory condition for any future cooperation.**
+-
+-We are interested in establishing a long-term manufacturing partnership for custom-designed steel and glass buildings.
+-
+-We would appreciate a detailed response confirming which of the above requirements your company can fulfill, together with copies of your existing certifications.
+-
+-We look forward to hearing from you.
+-
+-Best regards,
+-C.M.Eichwald",否,0,,complete,否,AI/其他搜索,chatgpt.com,,,,,,,,,待跟进,,,
+-cb7b2813-5ca2-4127-963f-b3d047adb378,2026-10-27 19:03,en,带图纸,/en/contact/,/en/contact/,https://zhongsai-steelstructure.com/en/steel-mining-factory/,Lisa Blazer,United States,+1,6465430270,,lisa.blazer@conexusmetal.com,,,Mining & Energy,,,,,,,,,"I am interested in learning more about one of your products and would appreciate additional information regarding its features, pricing, and current availability. I look forward to your response at your earliest convenience. Thank you for your time and assistance.",是,0,,complete,否,自然搜索/直接访问,,,,,,,,,,待跟进,,,
+-15da907e-1a02-4838-be03-fcfbc25a43d2,2026-10-30 16:53,en,带图纸,/en/contact/,/en/contact/,https://zhongsai-steelstructure.com/en/,monty,Nigeria,+27,0722103195,,monty@kva.co.za,,,Mining & Energy,,,,,,,,,"Good day,
+-
+-We request your quotation for the supply of structural steel materials for our Data Centre project in Lagos, Nigeria.
+-
+-Please refer to the attached material schedule for the required profiles, specifications, lengths and quantities.
+-
+-We require two separate quotations, as detailed below.
+-
+-OPTION A – RAW STEEL (COMMERCIAL LENGTHS)
+-
+-Please quote the materials in your longest commercially available lengths, preferably 6 metres or longer.
+-
+-Your quotation must indicate:
+-
+-Available lengths for each steel profile, including the maximum available length.
+-
+-Quantity of commercial-length pieces required to satisfy the total material requirement.
+-
+-Total metres and weight being supplied.
+-
+-Unit prices and total material costs.
+-
+-Material availability and lead time.
+-
+-OPTION B – STEEL CUT TO SIZE
+-
+-Please quote the same materials, cut to the individual lengths and quantities specified in the attached material schedule.
+-
+-Your quotation must indicate:
+-
+-Material costs.
+-
+-Cutting costs, separately identified.
+-
+-Total cost, including cutting.
+-
+-Any additional material or wastage charges.
+-
+-Lead time, including cutting.
+-
+-Where specified lengths exceed your available stock lengths or cutting capabilities, please clearly identify these items and indicate the maximum lengths you can supply.
+-
+-GENERAL REQUIREMENTS
+-
+-Material grade: S355JR.
+-
+-Material certificates required.
+-
+-No welding, drilling, bending, fabrication or installation required.
+-
+-Please identify any deviations from the specified material requirements.
+-
+-Please indicate country of origin.
+-
+-Please provide your applicable delivery terms and estimated freight costs to Lagos, Nigeria, separately where available.
+-
+-Alternative material grades or profiles may be proposed separately for technical evaluation.
+-
+-We look forward to receiving your quotation.
+-
+-Kind regards,
+-
+-Monty Maritz
+-Procurement Controller",是,1,https://zhongsai-steelstructure.com/api/lead-file?key=15da907e-1a02-4838-be03-fcfbc25a43d2%2F1793350410568-di74sk-facade_steel_MateriaLlist2026_09_23.pdf,complete,否,自然搜索/直接访问,,,,,,,,,,待跟进,,,
+diff --git "a/docs/security/\345\216\206\345\217\262\346\225\260\346\215\256\346\270\205\347\220\206\344\270\216\345\257\206\351\222\245\350\275\256\346\215\242\346\226\271\346\241\210.md" "b/docs/security/\345\216\206\345\217\262\346\225\260\346\215\256\346\270\205\347\220\206\344\270\216\345\257\206\351\222\245\350\275\256\346\215\242\346\226\271\346\241\210.md"
+new file mode 100644
+index 0000000..2dc2b60
+--- /dev/null
++++ "b/docs/security/\345\216\206\345\217\262\346\225\260\346\215\256\346\270\205\347\220\206\344\270\216\345\257\206\351\222\245\350\275\256\346\215\242\346\226\271\346\241\210.md"
+@@ -0,0 +1,125 @@
++# 历史数据清理与密钥轮换方案
++
++> 状态：**方案已写好，未执行**。本分支只做了「删除文件」这一件事，历史改写与强推需仓库所有者执行。
++
++## 1. 问题
++
++`docs/leads-sheet/历史4条回填.csv`（8794 字节）在公开仓库 `zhongsaiganggou/guanwangv2` 里可直接下载，内容包含 4 条真实客户询盘：姓名、国家、WhatsApp/电话、微信号、邮箱、项目尺寸、项目描述。
++
++删除文件只影响最新一次提交。**历史提交里的那份副本仍可通过 commit SHA、fork、镜像、GitHub 缓存、第三方代码搜索服务访问**，必须改写历史才算真正移除。
++
++## 2. 本分支已做的事
++
++- `git rm docs/leads-sheet/历史4条回填.csv`
++- `.gitignore` 已覆盖该类目录中的账号台账（`docs/link-building/accounts.md`），本次追加对 `docs/leads-sheet/*.csv` 的忽略规则（见 `.gitignore` 末尾），防止再次手滑提交。
++
++## 3. 历史清理（需所有者执行，本分支不执行、不强推）
++
++### 3.1 先做完整备份（不可跳过）
++
++```bash
++# 在仓库目录外执行
++git clone --mirror https://github.com/zhongsaiganggou/guanwangv2.git guanwangv2-backup.git
++tar czf guanwangv2-backup-$(date +%Y%m%d).tar.gz guanwangv2-backup.git
++```
++
++镜像备份是唯一的回滚手段。改写历史不可逆，备份必须先落地并确认可解压。
++
++### 3.2 用 git filter-repo 精确删除单个路径
++
++```bash
++pip install git-filter-repo   # 或 brew install git-filter-repo
++
++git clone --mirror https://github.com/zhongsaiganggou/guanwangv2.git guanwangv2-clean.git
++cd guanwangv2-clean
++
++git filter-repo \
++  --path 'docs/leads-sheet/历史4条回填.csv' \
++  --invert-paths \
++  --prune-empty never
++```
++
++要点：
++
++- `--path` 必须写**相对仓库根的路径**，引号保留中文；`--invert-paths` 表示「删除该路径」而不是「只保留该路径」。
++- 不要加 `--replace-refs delete-no-add`；保留 `refs/replace` 便于事后核对。
++- 不要顺手加 `--path-glob '*.csv'`：`新表头.csv` 是空模板，误删会破坏下游导出脚本。
++
++### 3.3 清理后自检
++
++```bash
++# 1) 文件在任何提交里都不应再出现
++git log --all --oneline -- 'docs/leads-sheet/历史4条回填.csv'      # 期望：无输出
++git rev-list --all --objects | grep -i '历史4条回填'                # 期望：无输出
++
++# 2) 关键客户标识在任何 blob 里都不应再出现（逐个 grep，命中即为未清干净）
++git rev-list --all --objects | awk '{print $2}' | sort -u | while read -r o; do
++  git cat-file -p "$o" 2>/dev/null | grep -q 'keshenphilimon@46.gimal.com' && echo "HIT $o"
++done
++
++# 3) 仓库完整性
++git fsck --full
++```
++
++### 3.4 推送（这一步会改写 main，必须由所有者决定时机）
++
++```bash
++cd guanwangv2-clean
++git push --force-with-lease --all
++git push --force-with-lease --tags
++```
++
++`--force-with-lease` 而不是 `--force`：如果这期间有人推了新提交，推送会被拒绝而不是覆盖。推送前先在群里通知、并确认无人正在提交。
++
++### 3.5 GitHub 侧仍存在的副本
++
++- GitHub 不会因为 force push 立刻删除旧对象。需要向 GitHub Support 提交 DMCA/敏感数据删除请求，明确要求清理 `guanwangv2` 的 unreachable objects 与缓存视图。
++- 所有 fork 都是独立副本，force push 不会传播过去；需要逐个联系 fork 所有者删除或重建。
++- 第三方镜像（如 Gitee 同步、代码搜索站）需要单独申请下架。
++
++## 4. 影响面清单
++
++| 对象 | 影响 | 需要做什么 |
++| --- | --- | --- |
++| `main` 分支全部 commit SHA | 从第一次提交该文件的 commit 起，之后所有 SHA 改变 | 所有本地 clone 必须重新 clone；不要 `git pull` 试图合并 |
++| 已开的 PR / MR | 基于旧 SHA，合并会带回旧历史 | 关闭并按新历史重开 |
++| fork | 仍是含 PII 的副本 | 联系 fork 所有者删除或重建 |
++| 本地未推送分支 | 基于旧 SHA，无法直接推 | 用 `git rebase --onto` 迁移，或重新应用补丁 |
++| CI / Pages 构建 | force push 触发一次全量重建；无功能影响 | 观察一次构建即可 |
++| 企业微信/邮件里的旧 commit 链接 | 指向不存在的对象 | 无关业务，可忽略 |
++| Cloudflare Pages 部署历史 | 与 git 无关，不会自动回滚 | 无需操作 |
++| 备份 tar.gz | 仍含 PII，属于新的泄露面 | 加密存放，清理完成后按留存策略销毁 |
++
++## 5. 密钥轮换（只写方案，不生成、不替换）
++
++**已泄露的密钥：** `tools/lead-integration/google-apps-script.js` 第 14 行
++
++（变量名 `WEBHOOK_SECRET`，值为明文硬编码字符串；此处不复述该值，避免在本文件里再留一份副本。）
++
++该值在公开仓库历史中永久可查（即使做了第 3 节的历史清理，也应视为已泄露，因为已被克隆/镜像）。第 72 行用它比对 Cloudflare 发来的 `X-Webhook-Secret`。
++
++**涉及改动的位置只有两处：**
++
++| # | 位置 | 改什么 |
++| --- | --- | --- |
++| 1 | `tools/lead-integration/google-apps-script.js:14` | 换成新随机值（建议 32 字节 `openssl rand -hex 32`），并改为从 Apps Script「脚本属性」读取，不再硬编码 |
++| 2 | Cloudflare Pages → Settings → Environment variables → Production → `LEAD_WEBHOOK_SECRET` | 换成同一个新值 |
++
++`functions/api/project-inquiry.js` 不需要改代码：它读取 `env.LEAD_WEBHOOK_SECRET` 并作为 `X-Webhook-Secret` 发送。
++
++**轮换顺序（保证轮换窗口内不丢线索）：**
++
++1. **先在 Apps Script 端支持新旧双值**：把校验改成「新值或旧值都接受」，部署新版本（管理部署 → 编辑现有部署 → 版本选新版本，URL 不变）。
++2. **验证旧值仍可用**：在 Cloudflare 触发一次测试提交，确认 Apps Script 执行日志里写入成功（此时两边都用旧值）。
++3. **改 Cloudflare 环境变量** `LEAD_WEBHOOK_SECRET` 为新值，重新部署一次（环境变量变更需要新部署才生效）。
++4. **验证新值可用**：再提交一次测试询盘，确认 Apps Script 仍返回 200。若失败，把环境变量改回旧值，回到第 1 步排查。
++5. **移除旧值**：Apps Script 端删掉旧值分支，再次部署。
++6. **确认无遗留**：`grep -rn "const WEBHOOK_SECRET\s*=\s*['\"]" .` 应无输出——即仓库里不再有硬编码赋值，只保留从脚本属性读取的写法。
++
++**同时建议评估（不在本次范围）：** `ADMIN_PASSWORD`、`ADMIN_SESSION_SECRET`、`TURNSTILE_SECRET_KEY`、`GITHUB_CONTENT_TOKEN` 未出现在仓库历史中（`tools/final-audit/07-security-cache-audit.md` 的扫描结论为 0 命中），但如果这些值曾以明文出现在聊天、工单或截图中，同样应按上述顺序轮换。轮换 `ADMIN_SESSION_SECRET` 会让所有已登录管理员会话立即失效，需提前通知。
++
++## 6. 与本次代码修复的关系
++
++- `fix/security-hardening` 分支里的签名 URL 改动（`functions/lib/url-sign.js`）提高了「key 泄露」的代价：即使 key 出现在通知里，没有签名也无法下载。
++- 但签名 URL 解决不了「附件本身被历史提交带进公开仓库」这类问题（本次 CSV 里只有元信息，没有文件二进制）——历史清理仍是必需的。
++- `functions/lib/upload-guard.js` 与 CI 的 CSV 检查是**防复发**措施：前者禁止后台写入非图片扩展名，后者禁止带客户数据的 CSV 再次进入变更集。
+diff --git a/functions/_middleware.js b/functions/_middleware.js
+index 3e78e0d..43c1595 100644
+--- a/functions/_middleware.js
++++ b/functions/_middleware.js
+@@ -362,46 +362,33 @@ export async function onRequest(context) {
+   return addPreviewHeader(request, await next());
+ }
+ 
+-// Preview hosts must not be indexed. Production custom domain is unaffected.
+-// Also inject visitor country code for auto-selecting phone country code.
++// Preview hosts must not be indexed; production must be left untouched.
++//
++// 修复点：原实现即使在正式域名也会 `await response.text()` 重写 HTML 注入
++// window.__VISITOR_COUNTRY__，这会让 Cloudflare 边缘无法把响应识别为可缓存的
++// 静态资源（线上 /zh/ 实测 cf-cache-status: DYNAMIC、max-age=0），等于全站
++// HTML 走动态回源。现在：
++//   - 正式域名：直接 return response，不读 body、不重建 Response，缓存策略完全交给
++//     静态层与 public/_headers。
++//   - 预览域名（*.pages.dev）：只加 X-Robots-Tag: noindex，不做正文注入。
++// 访客国家改由 /api/geo 提供（src/components/QuoteForm.astro 已改为按需请求）。
+ async function addPreviewHeader(request, response) {
+   const host = request.headers.get('host') || '';
+-  const isPreviewHost = host.endsWith('.pages.dev');
++  if (!host.endsWith('.pages.dev')) {
++    return response;
++  }
++
+   const path = new URL(request.url).pathname;
+   const isHtmlNavigation =
+     request.method === 'GET' &&
+     !path.startsWith('/api/') &&
+     !path.includes('.');
+ 
+-  // Get visitor country from Cloudflare edge
+-  const visitorCountry = request.cf?.country || '';
+-
+-  // Clone response and inject country script into <head>
+-  if (isHtmlNavigation && visitorCountry) {
+-    const contentType = response.headers.get('content-type') || '';
+-    if (contentType.includes('text/html')) {
+-      const originalBody = await response.text();
+-      const scriptTag = `<script>window.__VISITOR_COUNTRY__="${visitorCountry}";</script>`;
+-      // Insert right after <head>
+-      const modifiedBody = originalBody.replace(/<head[^>]*>/i, (match) => `${match}${scriptTag}`);
+-      const newHeaders = new Headers(response.headers);
+-      newHeaders.set('Content-Length', new TextEncoder().encode(modifiedBody).length.toString());
+-      const newResponse = new Response(modifiedBody, {
+-        status: response.status,
+-        statusText: response.statusText,
+-        headers: newHeaders,
+-      });
+-      if (isPreviewHost) {
+-        newResponse.headers.set('X-Robots-Tag', 'noindex, nofollow');
+-      }
+-      return newResponse;
+-    }
++  if (!isHtmlNavigation) {
++    return response;
+   }
+ 
+-  if (isPreviewHost && isHtmlNavigation) {
+-    const previewResponse = new Response(response.body, response);
+-    previewResponse.headers.set('X-Robots-Tag', 'noindex, nofollow');
+-    return previewResponse;
+-  }
+-  return response;
++  const previewResponse = new Response(response.body, response);
++  previewResponse.headers.set('X-Robots-Tag', 'noindex, nofollow');
++  return previewResponse;
+ }
+diff --git a/functions/api/admin/login.js b/functions/api/admin/login.js
+index f7e792d..d1e4444 100644
+--- a/functions/api/admin/login.js
++++ b/functions/api/admin/login.js
+@@ -4,20 +4,24 @@ import { verifySinglePassword, createJWT, setSessionCookie, checkLoginLimit, rec
+ export async function onRequestPost(context) {
+   const { request, env } = context;
+   
+-  // 获取客户端IP用于限速
+-  const ip = request.headers.get('CF-Connecting-IP') || 
+-             request.headers.get('X-Forwarded-For') || 
+-             'unknown';
++  // 获取客户端IP用于限速（X-Forwarded-For 可能含逗号列表，只取第一跳）
++  const rawIp = request.headers.get('CF-Connecting-IP') ||
++                (request.headers.get('X-Forwarded-For') || '').split(',')[0].trim() ||
++                'unknown';
++  const ip = rawIp.slice(0, 100);
+   
+-  // 检查登录限速
+-  const limitCheck = checkLoginLimit(ip);
++  // 检查登录限速（D1 持久计数，跨 isolate 有效）
++  const limitCheck = await checkLoginLimit(env, ip);
+   if (!limitCheck.allowed) {
+     return new Response(JSON.stringify({ 
+       error: 'Too many login attempts', 
+       retryAfter: limitCheck.retryAfter 
+     }), {
+       status: 429,
+-      headers: { 'Content-Type': 'application/json' },
++      headers: {
++        'Content-Type': 'application/json',
++        'Retry-After': String(limitCheck.retryAfter || 60),
++      },
+     });
+   }
+   
+@@ -59,7 +63,7 @@ export async function onRequestPost(context) {
+   const passwordValid = await verifySinglePassword(password, ADMIN_PASSWORD);
+   
+   if (!passwordValid) {
+-    recordLoginFailure(ip);
++    await recordLoginFailure(env, ip);
+     await delay(500); // 密码错误后延迟，防止暴力破解
+     return new Response(JSON.stringify({ error: 'Incorrect password.' }), {
+       status: 401,
+@@ -68,7 +72,7 @@ export async function onRequestPost(context) {
+   }
+   
+   // 登录成功，清除失败记录
+-  clearLoginFailure(ip);
++  await clearLoginFailure(env, ip);
+   
+   // 创建JWT session
+   const token = await createJWT({ role: 'admin', loginAt: new Date().toISOString() }, ADMIN_SESSION_SECRET);
+diff --git a/functions/api/admin/upload.js b/functions/api/admin/upload.js
+index 8e6d19c..75782a7 100644
+--- a/functions/api/admin/upload.js
++++ b/functions/api/admin/upload.js
+@@ -1,152 +1,152 @@
+ // 图片上传API - 通过GitHub API上传图片
+-import { getSession } from '../../lib/auth';
+-import { uploadImage } from '../../lib/github';
++//
++// 修复点：JSON 分支（前端 base64 上传）原先绕过体积与扩展名校验，
++// 扩展名直接取自客户端 filename，可写入任意后缀（.html/.js/.svg 等可被浏览器
++// 解析的类型），等于在站点目录里留了一个可控落地页/存储型 XSS。
++//
++// 现在 JSON 与 multipart 共用同一条校验路径（functions/lib/upload-guard.js）：
++//   扩展名白名单 → base64/字节体积 → 魔数嗅探真实类型 → 声明类型一致
++//   → 落盘扩展名只由「嗅探结果」决定，客户端文件名只用于提供 alt 文案。
++
++import { getSession } from '../../lib/auth.js';
++import { uploadImage } from '../../lib/github.js';
++import {
++  stripDataUrlPrefix,
++  validateBase64Image,
++  validateBinaryImage,
++  MAX_IMAGE_BYTES,
++} from '../../lib/upload-guard.js';
+ 
+ const IMAGE_PATH = 'public/images/blog';
+-const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB
+-const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
++
++function fail(code, message, status = 400) {
++  return new Response(JSON.stringify({ error: message, code }), {
++    status,
++    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
++  });
++}
++
++function buildFilename(ext) {
++  const timestamp = Date.now();
++  const random = Math.random().toString(36).substring(2, 8);
++  return `${timestamp}-${random}.${ext}`;
++}
+ 
+ export async function onRequestPost(context) {
+   const { request, env } = context;
+-  
++
+   // 认证检查
+   const session = await getSession(request, env);
+   if (!session) {
+-    return new Response(JSON.stringify({ error: 'Unauthorized' }), {
+-      status: 401,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
++    return fail('UNAUTHORIZED', 'Unauthorized', 401);
+   }
+-  
++
+   const token = env.GITHUB_CONTENT_TOKEN || env.GITHUB_TOKEN;
+   if (!token) {
+-    return new Response(JSON.stringify({ error: 'GitHub token not configured' }), {
+-      status: 500,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
++    return fail('GITHUB_TOKEN_NOT_CONFIGURED', 'GitHub token not configured', 500);
+   }
+-  
++
+   try {
+     const contentType = request.headers.get('Content-Type') || '';
+-    
+-    // 处理JSON格式的base64上传
++
++    // ---- JSON（base64）分支 ----
+     if (contentType.includes('application/json')) {
+-      const body = await request.json();
+-      const { filename, base64, alt } = body;
+-      
++      let body;
++      try {
++        body = await request.json();
++      } catch {
++        return fail('INVALID_JSON', 'Invalid JSON body');
++      }
++
++      const { filename, base64, alt } = body || {};
+       if (!filename || !base64) {
+-        return new Response(JSON.stringify({ error: 'filename and base64 are required' }), {
+-          status: 400,
+-          headers: { 'Content-Type': 'application/json' },
+-        });
++        return fail('MISSING_FIELDS', 'filename and base64 are required');
+       }
+-      
+-      // 清理base64前缀
+-      const cleanBase64 = base64.replace(/^data:image\/\w+;base64,/, '');
+-      
+-      // 生成安全文件名
+-      const safeFilename = generateSafeFilename(filename);
++      if (typeof filename !== 'string' || typeof base64 !== 'string') {
++        return fail('INVALID_FIELDS', 'filename and base64 must be strings');
++      }
++
++      const check = validateBase64Image({ filename, base64 });
++      if (!check.ok) {
++        const message = check.code === 'TOO_LARGE'
++          ? 'File too large. Max 5MB.'
++          : check.code === 'EXTENSION_NOT_ALLOWED' || check.code === 'MISSING_EXTENSION'
++            ? 'File type not allowed. Use JPG, PNG, WebP, or GIF.'
++            : 'File content does not match an allowed image type.';
++        return fail(check.code, message);
++      }
++
++      const safeFilename = buildFilename(check.ext);
+       const filePath = `${IMAGE_PATH}/${safeFilename}`;
+-      
+-      // 上传到GitHub
+-      const commitMessage = `CMS: Upload image: ${safeFilename}`;
+-      await uploadImage(token, filePath, cleanBase64, commitMessage);
+-      
+-      const publicUrl = `/images/blog/${safeFilename}`;
+-      
++      await uploadImage(token, filePath, stripDataUrlPrefix(base64), `CMS: Upload image: ${safeFilename}`);
++
+       return new Response(JSON.stringify({
+         success: true,
+-        url: publicUrl,
++        url: `/images/blog/${safeFilename}`,
+         filename: safeFilename,
++        type: check.mime,
++        size: check.size,
+         alt: alt || safeFilename,
+       }), {
+         status: 201,
+-        headers: { 'Content-Type': 'application/json' },
++        headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
+       });
+     }
+-    
+-    // 处理multipart/form-data上传
++
++    // ---- multipart 分支 ----
+     if (contentType.includes('multipart/form-data')) {
+       const formData = await request.formData();
+       const file = formData.get('file');
+-      
+-      if (!file) {
+-        return new Response(JSON.stringify({ error: 'No file uploaded' }), {
+-          status: 400,
+-          headers: { 'Content-Type': 'application/json' },
+-        });
++
++      if (!file || typeof file === 'string') {
++        return fail('NO_FILE', 'No file uploaded');
+       }
+-      
+-      // 检查文件大小
+-      if (file.size > MAX_FILE_SIZE) {
+-        return new Response(JSON.stringify({ error: 'File too large. Max 5MB.' }), {
+-          status: 400,
+-          headers: { 'Content-Type': 'application/json' },
+-        });
++
++      if (file.size > MAX_IMAGE_BYTES) {
++        return fail('TOO_LARGE', 'File too large. Max 5MB.');
+       }
+-      
+-      // 检查文件类型
+-      if (!ALLOWED_TYPES.includes(file.type)) {
+-        return new Response(JSON.stringify({ error: 'File type not allowed. Use JPG, PNG, WebP, or GIF.' }), {
+-          status: 400,
+-          headers: { 'Content-Type': 'application/json' },
+-        });
++
++      const buffer = await file.arrayBuffer();
++      const bytes = new Uint8Array(buffer);
++      const check = validateBinaryImage({
++        filename: file.name,
++        declaredMime: file.type || '',
++        bytes,
++      });
++      if (!check.ok) {
++        const message = check.code === 'TOO_LARGE'
++          ? 'File too large. Max 5MB.'
++          : check.code === 'EXTENSION_NOT_ALLOWED' || check.code === 'MISSING_EXTENSION'
++            ? 'File type not allowed. Use JPG, PNG, WebP, or GIF.'
++            : 'File content does not match an allowed image type.';
++        return fail(check.code, message);
+       }
+-      
+-      // 转换为base64
+-      const arrayBuffer = await file.arrayBuffer();
+-      const base64 = arrayBufferToBase64(arrayBuffer);
+-      
+-      // 生成安全文件名
+-      const safeFilename = generateSafeFilename(file.name);
++
++      // 用与 JSON 分支一致的方式转 base64
++      let binary = '';
++      for (let i = 0; i < bytes.length; i += 1) binary += String.fromCharCode(bytes[i]);
++      const base64 = btoa(binary);
++
++      const safeFilename = buildFilename(check.ext);
+       const filePath = `${IMAGE_PATH}/${safeFilename}`;
+-      
+-      // 上传到GitHub
+-      const commitMessage = `CMS: Upload image: ${safeFilename}`;
+-      await uploadImage(token, filePath, base64, commitMessage);
+-      
+-      const publicUrl = `/images/blog/${safeFilename}`;
+-      
++      await uploadImage(token, filePath, base64, `CMS: Upload image: ${safeFilename}`);
++
+       return new Response(JSON.stringify({
+         success: true,
+-        url: publicUrl,
++        url: `/images/blog/${safeFilename}`,
+         filename: safeFilename,
+-        size: file.size,
+-        type: file.type,
++        size: check.size,
++        type: check.mime,
+       }), {
+         status: 201,
+-        headers: { 'Content-Type': 'application/json' },
++        headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
+       });
+     }
+-    
+-    return new Response(JSON.stringify({ error: 'Unsupported content type' }), {
+-      status: 400,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
+-    
+-  } catch (e) {
+-    return new Response(JSON.stringify({ error: e.message }), {
+-      status: 500,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
+-  }
+-}
+ 
+-// 生成安全文件名
+-function generateSafeFilename(originalName) {
+-  const ext = originalName.split('.').pop().toLowerCase();
+-  const timestamp = Date.now();
+-  const random = Math.random().toString(36).substring(2, 8);
+-  return `${timestamp}-${random}.${ext}`;
+-}
++    return fail('UNSUPPORTED_CONTENT_TYPE', 'Unsupported content type');
+ 
+-// ArrayBuffer转base64
+-function arrayBufferToBase64(buffer) {
+-  let binary = '';
+-  const bytes = new Uint8Array(buffer);
+-  const len = bytes.byteLength;
+-  for (let i = 0; i < len; i++) {
+-    binary += String.fromCharCode(bytes[i]);
++  } catch (e) {
++    console.error(JSON.stringify({ route: '/api/admin/upload', stage: 'UPLOAD', error: e.message }));
++    return fail('UPLOAD_FAILED', e.message, 500);
+   }
+-  return btoa(binary);
+ }
+diff --git a/functions/api/geo.js b/functions/api/geo.js
+new file mode 100644
+index 0000000..1351afb
+--- /dev/null
++++ b/functions/api/geo.js
+@@ -0,0 +1,24 @@
++/**
++ * /api/geo - 返回访客国家 ISO2（供表单自动选择区号）
++ *
++ * 背景：原先把 window.__VISITOR_COUNTRY__ 直接注入 HTML，导致正式域名每个
++ * HTML 响应都被 _middleware.js 重写 → 边缘缓存失效（cf-cache-status: DYNAMIC）。
++ * 现在由前端按需请求，响应本身不可缓存、不含任何持久标识。
++ *
++ * 无鉴权：只返回 Cloudflare 已经在每个请求上算好的国家代码，不含 PII。
++ */
++
++export async function onRequestGet(context) {
++  const { request } = context;
++  const raw = (request.cf && request.cf.country) || '';
++  const country = /^[A-Za-z]{2}$/.test(raw) ? raw.toUpperCase() : '';
++
++  return new Response(JSON.stringify({ country }), {
++    status: 200,
++    headers: {
++      'Content-Type': 'application/json',
++      'Cache-Control': 'private, no-store',
++      'X-Content-Type-Options': 'nosniff',
++    },
++  });
++}
+diff --git a/functions/api/lead-file.js b/functions/api/lead-file.js
+index 7aca9ed..381c99c 100644
+--- a/functions/api/lead-file.js
++++ b/functions/api/lead-file.js
+@@ -1,64 +1,119 @@
+ /**
+  * ZhongSai V2 - Lead File Download API
+- * Cloudflare Pages Function: GET /api/lead-file?key=xxx
+- * 
+- * Downloads a file from R2 by key. Validates that the key exists in lead_files table.
+- * Used for attachment download links in WeChat Work notifications.
++ * Cloudflare Pages Function: GET /api/lead-file
++ *
++ * 下载线索附件（R2）。鉴权分两条路：
++ *   1) 带时效的签名链接：?key=<fileKey>&exp=<unix秒>&sig=<hmac>
++ *      —— 由 /api/project-inquiry 在写库后生成，写进企业微信/Webhook 通知。
++ *   2) 管理员会话 cookie（后台排查用）。
++ *
++ * 设计要点（修复「凭 key 即可下载客户图纸」）：
++ *   - 先鉴权、再查库：未通过鉴权的请求拿不到「文件是否存在」的信息，避免枚举。
++ *   - 签名密钥只存在于服务端 env，客户端无法伪造或延期。
++ *   - 链接默认 7 天过期（env.LEAD_FILE_URL_TTL_SECONDS 可调）。
++ *   - 未配置签名密钥时不再退化为明文 key 链接，一律 403 并记日志。
++ *   - 响应强制 application/octet-stream + attachment，避免浏览器解析上传内容。
+  */
+ 
++import { getSession } from '../lib/auth.js';
++import { getSigningSecret, verifyFileSignature } from '../lib/url-sign.js';
++
++const JSON_HEADERS = {
++  'Content-Type': 'application/json',
++  'Cache-Control': 'no-store',
++  'X-Content-Type-Options': 'nosniff',
++};
++
++function jsonError(code, status) {
++  return new Response(JSON.stringify({ error: code }), { status, headers: JSON_HEADERS });
++}
++
++/**
++ * 生成同时兼容老浏览器与 UTF-8 文件名的 Content-Disposition。
++ * @param {string} filename
++ * @returns {string}
++ */
++export function contentDisposition(filename) {
++  const name = String(filename || 'download');
++  const fallback = name
++    .replace(/[^\x20-\x7E]/g, '_')
++    .replace(/["\\]/g, '_')
++    .slice(0, 150) || 'download';
++  return `attachment; filename="${fallback}"; filename*=UTF-8''${encodeURIComponent(name)}`;
++}
++
+ export async function onRequestGet(context) {
+   const { request, env } = context;
+   const url = new URL(request.url);
+   const fileKey = url.searchParams.get('key');
+ 
+   if (!fileKey) {
+-    return new Response(JSON.stringify({ error: 'Missing key parameter' }), {
+-      status: 400,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
++    return jsonError('MISSING_KEY', 400);
++  }
++
++  if (!env.LEADS_DB || !env.LEAD_FILES) {
++    console.error(JSON.stringify({ route: '/api/lead-file', stage: 'BINDINGS', code: 'NOT_CONFIGURED' }));
++    return jsonError('NOT_CONFIGURED', 500);
++  }
++
++  // ---- 1) 鉴权（先于任何数据库查询） ----
++  const secret = getSigningSecret(env);
++  const signature = await verifyFileSignature({
++    fileKey,
++    exp: url.searchParams.get('exp'),
++    sig: url.searchParams.get('sig'),
++    secret,
++  });
++
++  let authorizedBy = signature.ok ? 'signature' : null;
++  if (!signature.ok) {
++    const session = await getSession(request, env);
++    if (session) {
++      authorizedBy = 'session';
++    } else {
++      // 只记 code，不回显给客户端，避免泄露「签名错 / 过期 / 缺密钥」的差异
++      console.error(JSON.stringify({
++        route: '/api/lead-file',
++        stage: 'AUTH',
++        code: signature.code || 'NO_SESSION',
++        hasSecret: Boolean(secret),
++      }));
++      return jsonError('FORBIDDEN', 403);
++    }
+   }
+ 
+   try {
+-    // Validate that the file exists in lead_files table
+     const fileRecord = await env.LEADS_DB.prepare(
+       'SELECT id, lead_id, original_filename, content_type, size FROM lead_files WHERE file_key = ?'
+     ).bind(fileKey).first();
+ 
+     if (!fileRecord) {
+-      return new Response(JSON.stringify({ error: 'File not found' }), {
+-        status: 404,
+-        headers: { 'Content-Type': 'application/json' },
+-      });
++      return jsonError('NOT_FOUND', 404);
+     }
+ 
+-    // Get file from R2
+     const object = await env.LEAD_FILES.get(fileKey);
+ 
+     if (!object) {
+-      return new Response(JSON.stringify({ error: 'File not found in storage' }), {
+-        status: 404,
+-        headers: { 'Content-Type': 'application/json' },
+-      });
++      return jsonError('NOT_FOUND', 404);
+     }
+ 
+-    // Set response headers
+     const headers = new Headers();
+-    object.writeHttpMetadata(headers);
+-    headers.set('Content-Length', object.size);
+-    headers.set('Content-Disposition', `attachment; filename="${encodeURIComponent(fileRecord.original_filename)}"`);
+-    headers.set('Cache-Control', 'private, max-age=3600');
++    headers.set('Content-Type', 'application/octet-stream');
++    headers.set('Content-Length', String(object.size));
++    headers.set('Content-Disposition', contentDisposition(fileRecord.original_filename));
++    headers.set('Cache-Control', 'private, no-store');
++    headers.set('X-Content-Type-Options', 'nosniff');
++    headers.set('Content-Security-Policy', "sandbox; default-src 'none'");
++    headers.set('Referrer-Policy', 'no-referrer');
++    headers.set('X-Authorized-By', authorizedBy);
+ 
+-    // Return the file
+     return new Response(object.body, {
+       status: 200,
+       headers,
+     });
+ 
+   } catch (error) {
+-    console.error(JSON.stringify({route: '/api/lead-file', stage: 'R2_DOWNLOAD', error: error.message}));
+-    return new Response(JSON.stringify({ error: 'Internal server error' }), {
+-      status: 500,
+-      headers: { 'Content-Type': 'application/json' },
+-    });
++    console.error(JSON.stringify({ route: '/api/lead-file', stage: 'R2_DOWNLOAD', error: error.message }));
++    return jsonError('INTERNAL_ERROR', 500);
+   }
+ }
+diff --git a/functions/api/monitor.js b/functions/api/monitor.js
+index 1aa9fe8..b8b3cff 100644
+--- a/functions/api/monitor.js
++++ b/functions/api/monitor.js
+@@ -1,11 +1,69 @@
+-// /api/monitor - Daily lead count monitor + auto alert
+-// GET ?check=1  triggers alert check: if 0 leads in 24h, sends WeCom alert
++// /api/monitor - 线索量监控 + 告警
++//
++// 修复点：
++//   1) 原先无鉴权，任何人 GET /api/monitor 都能读到线索量（业务情报泄露），
++//      并能用 ?check=1 触发企业微信告警（可被刷成骚扰/掩盖真实告警）。
++//   2) 告警无最小间隔，一次故障可被反复触发。
++//
++// 方案：
++//   - env.MONITOR_TOKEN 必填，缺失时直接 503（内部端点，fail-closed）。
++//   - 令牌支持 Authorization: Bearer / X-Monitor-Token / ?token=，恒定时间比较。
++//   - 告警用 monitor_state 做 6 小时一次性抢占（跨 isolate 有效）。
++//   - 顺带清理过期的限流行，避免 rate_limits 无限增长。
++
++import { timingSafeEqual } from '../lib/secure-compare.js';
++import { claimOnce, MONITOR_ALERT_MIN_INTERVAL } from '../lib/ratelimit.js';
++
++const ALERT_CLAIM_NAME = 'lead_zero_alert';
++
++function json(data, status = 200) {
++  return new Response(JSON.stringify(data), {
++    status,
++    headers: {
++      'Content-Type': 'application/json',
++      'Cache-Control': 'no-store',
++      'X-Content-Type-Options': 'nosniff',
++    },
++  });
++}
++
++/**
++ * 从请求中提取监控令牌。
++ * @param {Request} request
++ * @returns {string}
++ */
++export function extractMonitorToken(request) {
++  const auth = request.headers.get('authorization') || '';
++  if (auth.toLowerCase().startsWith('bearer ')) return auth.slice(7).trim();
++  const headerToken = request.headers.get('x-monitor-token');
++  if (headerToken) return headerToken.trim();
++  try {
++    return new URL(request.url).searchParams.get('token') || '';
++  } catch {
++    return '';
++  }
++}
+ 
+ export async function onRequestGet(context) {
+   const { env, request } = context;
+   const url = new URL(request.url);
+   const shouldCheck = url.searchParams.get('check') === '1';
+ 
++  // ---- 鉴权 ----
++  const expected = env.MONITOR_TOKEN || '';
++  if (!expected) {
++    console.error(JSON.stringify({ route: '/api/monitor', stage: 'AUTH', code: 'MONITOR_TOKEN_NOT_CONFIGURED' }));
++    return json({ success: false, error: 'Monitor endpoint not configured' }, 503);
++  }
++  const provided = extractMonitorToken(request);
++  if (!provided || !timingSafeEqual(provided, expected)) {
++    return json({ success: false, error: 'Unauthorized' }, 401);
++  }
++
++  if (!env.LEADS_DB) {
++    return json({ success: false, error: 'Database not configured' }, 500);
++  }
++
+   try {
+     const { results } = await env.LEADS_DB.prepare(
+       `SELECT COUNT(*) as count FROM leads WHERE created_at > datetime('now', '-48 hours') AND test_record = 0`
+@@ -15,49 +73,56 @@ export async function onRequestGet(context) {
+     const isPreview = env.PREVIEW_MODE === 'true';
+ 
+     let alertSent = false;
++    let alertSuppressed = false;
++    let nextAlertAt = null;
+ 
+-    // Auto-alert: if 0 leads in 48h and not preview, send WeCom notification
++    // Auto-alert: 0 leads in 48h, production only, and at most once per 6h.
+     if (shouldCheck && count === 0 && !isPreview && env.WECHAT_WORK_WEBHOOK_URL) {
+-      try {
+-        await fetch(env.WECHAT_WORK_WEBHOOK_URL, {
+-          method: 'POST',
+-          headers: { 'Content-Type': 'application/json' },
+-          body: JSON.stringify({
+-            msgtype: 'text',
+-            text: {
+-              content: `⚠️ 询盘监控告警\n\n过去 48 小时没有收到新的客户询盘！\n\n可能原因：\n1. Turnstile 验证组件加载失败\n2. 表单提交出错\n3. 后端服务异常\n\n请尽快检查 https://zhongsai-steelstructure.com/zh/contact/ 表单是否正常。`
+-            },
+-          }),
+-        });
+-        alertSent = true;
+-      } catch (e) {
+-        console.error('WeCom alert failed:', e);
++      const claim = await claimOnce(env, ALERT_CLAIM_NAME, MONITOR_ALERT_MIN_INTERVAL);
++      if (!claim.claimed) {
++        alertSuppressed = true;
++        nextAlertAt = claim.nextAtMs ? new Date(claim.nextAtMs).toISOString() : null;
++      } else {
++        try {
++          await fetch(env.WECHAT_WORK_WEBHOOK_URL, {
++            method: 'POST',
++            headers: { 'Content-Type': 'application/json' },
++            body: JSON.stringify({
++              msgtype: 'text',
++              text: {
++                content: `⚠️ 询盘监控告警\n\n过去 48 小时没有收到新的客户询盘！\n\n可能原因：\n1. Turnstile 验证组件加载失败\n2. 表单提交出错\n3. 后端服务异常\n\n请尽快检查 https://zhongsai-steelstructure.com/zh/contact/ 表单是否正常。`,
++              },
++            }),
++          });
++          alertSent = true;
++        } catch (e) {
++          console.error('WeCom alert failed:', e);
++        }
+       }
+     }
+ 
+-    return new Response(
+-      JSON.stringify({
+-        success: true,
+-        leads_last_48h: count,
+-        alert_triggered: shouldCheck,
+-        alert_sent: alertSent,
+-        is_preview: isPreview,
+-        timestamp: new Date().toISOString(),
+-      }),
+-      {
+-        headers: { 'Content-Type': 'application/json' },
+-      }
+-    );
++    // 顺带清理：限流行保留 24 小时、登录锁定保留 24 小时
++    try {
++      const nowSec = Math.floor(Date.now() / 1000);
++      await env.LEADS_DB.batch([
++        env.LEADS_DB.prepare('DELETE FROM rate_limits WHERE updated_at < ?').bind(nowSec - 86400),
++        env.LEADS_DB.prepare('DELETE FROM login_attempts WHERE updated_at < ?').bind(nowSec - 86400),
++      ]);
++    } catch (cleanupErr) {
++      console.error(JSON.stringify({ route: '/api/monitor', stage: 'CLEANUP', error: cleanupErr.message }));
++    }
++
++    return json({
++      success: true,
++      leads_last_48h: count,
++      alert_triggered: shouldCheck,
++      alert_sent: alertSent,
++      alert_suppressed: alertSuppressed,
++      next_alert_at: nextAlertAt,
++      is_preview: isPreview,
++      timestamp: new Date().toISOString(),
++    });
+   } catch (err) {
+-    return new Response(
+-      JSON.stringify({
+-        success: false,
+-        error: err.message,
+-      }),
+-      {
+-        status: 500,
+-        headers: { 'Content-Type': 'application/json' },
+-      }
+-    );
++    return json({ success: false, error: err.message }, 500);
+   }
+ }
+diff --git a/functions/api/project-inquiry.js b/functions/api/project-inquiry.js
+index 9b9bca1..56cfe0b 100644
+--- a/functions/api/project-inquiry.js
++++ b/functions/api/project-inquiry.js
+@@ -1,17 +1,21 @@
+-﻿/**
++/**
+  * ZhongSai V2 - Project Inquiry API
+  * Cloudflare Pages Function: POST /api/project-inquiry
+  *
+  * Flow: Turnstile verify -> Server validation -> D1 lead persist -> R2 file persist -> Optional webhook
+  */
+ 
++import { hitRateLimit, intEnv, INQUIRY_LIMIT_MAX, INQUIRY_LIMIT_WINDOW } from '../lib/ratelimit.js';
++import { validateTurnstileResult, parseExpectedHostnames, EXPECTED_ACTION } from '../lib/turnstile-guard.js';
++import { getSigningSecret, signFileKey, buildSignedFileUrl, DEFAULT_TTL_SECONDS } from '../lib/url-sign.js';
++
+ const ALLOWED_EXTENSIONS = ['pdf', 'dwg', 'dxf', 'jpg', 'jpeg', 'png', 'xls', 'xlsx'];
+ const ALLOWED_MIME_PREFIXES = ['application/pdf', 'image/', 'application/vnd.ms-excel', 'application/vnd.openxmlformats-officedocument.spreadsheetml'];
+ const MAX_FILE_SIZE = 25 * 1024 * 1024; // 25MB per file
+ const MAX_TOTAL_SIZE = 75 * 1024 * 1024; // 75MB total
+ const MAX_TEXT_LENGTH = 5000;
+ 
+-function jsonResponse(data, status = 200) {
++function jsonResponse(data, status = 200, extraHeaders = {}) {
+   return new Response(JSON.stringify(data), {
+     status,
+     headers: {
+@@ -21,6 +25,7 @@ function jsonResponse(data, status = 200) {
+       'Referrer-Policy': 'strict-origin-when-cross-origin',
+       'X-Frame-Options': 'DENY',
+       'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
++      ...extraHeaders,
+     },
+   });
+ }
+@@ -62,9 +67,13 @@ async function verifyTurnstile(token, secret, remoteIp) {
+       body: formData,
+     });
+     const result = await response.json();
+-    return { success: result.success === true, error: result.success ? null : (result['error-codes'] || ['verification_failed']).join(',') };
++    return {
++      success: result.success === true,
++      result,
++      error: result.success ? null : (result['error-codes'] || ['verification_failed']).join(','),
++    };
+   } catch (err) {
+-    return { success: false, error: 'TURNSTILE_VERIFY_ERROR' };
++    return { success: false, result: null, error: 'TURNSTILE_VERIFY_ERROR' };
+   }
+ }
+ 
+@@ -138,6 +147,24 @@ export async function onRequestPost(context) {
+       return jsonResponse({ success: true, lead_id: 'filtered', message: 'Received' }, 200);
+     }
+ 
++    // Rate limit (per client IP, D1-backed so it survives isolate rotation).
++    // Runs before Turnstile: a flood must not be able to burn siteverify quota
++    // or R2 writes. Fails open only when D1 itself is unavailable (logged).
++    const remoteIp = request.headers.get('cf-connecting-ip') || 'unknown';
++    const rateLimit = await hitRateLimit(env, `inquiry:ip:${remoteIp}`, {
++      max: intEnv(env, 'INQUIRY_RATE_LIMIT_MAX', INQUIRY_LIMIT_MAX),
++      windowSeconds: intEnv(env, 'INQUIRY_RATE_LIMIT_WINDOW', INQUIRY_LIMIT_WINDOW),
++    });
++    if (!rateLimit.allowed) {
++      return jsonResponse({
++        success: false,
++        code: 'RATE_LIMITED',
++        message: fields.language === 'zh'
++          ? '提交过于频繁，请稍后再试。'
++          : 'Too many submissions from this network. Please try again later.',
++      }, 429, { 'Retry-After': String(rateLimit.retryAfter || 60) });
++    }
++
+     // Turnstile verification
+     const turnstileToken = fields['cf-turnstile-response'] || fields.turnstile_token || fields.token;
+     if (!turnstileToken) {
+@@ -145,7 +172,6 @@ export async function onRequestPost(context) {
+     }
+ 
+     const turnstileSecret = env.TURNSTILE_SECRET_KEY;
+-    const remoteIp = request.headers.get('cf-connecting-ip') || '';
+     const turnstileResult = await verifyTurnstile(turnstileToken, turnstileSecret, remoteIp);
+ 
+     if (!turnstileResult.success) {
+@@ -156,6 +182,32 @@ export async function onRequestPost(context) {
+       }, 400);
+     }
+ 
++    // Bind the token to this site and this form: success alone is not enough,
++    // because anyone can render the same sitekey on their own host and replay
++    // the resulting token here.
++    const turnstileGuard = validateTurnstileResult(turnstileResult.result, {
++      expectedHostnames: parseExpectedHostnames(env.TURNSTILE_EXPECTED_HOSTNAMES),
++      expectedAction: typeof env.TURNSTILE_REQUIRED_ACTION === 'string'
++        ? env.TURNSTILE_REQUIRED_ACTION
++        : EXPECTED_ACTION,
++      allowPreviewHosts: env.PREVIEW_MODE === 'true',
++      allowEmptyAction: env.TURNSTILE_ALLOW_EMPTY_ACTION === 'true',
++    });
++    if (!turnstileGuard.ok) {
++      console.error(JSON.stringify({
++        requestId,
++        stage: 'TURNSTILE_GUARD',
++        code: turnstileGuard.code,
++        hostname: turnstileResult.result?.hostname || '',
++        action: turnstileResult.result?.action || '',
++      }));
++      return jsonResponse({
++        success: false,
++        code: 'TURNSTILE_FAILED',
++        message: fields.language === 'zh' ? '验证失败，请重新提交。' : 'Verification failed. Please try again.',
++      }, 400);
++    }
++
+     // Server-side validation
+     const { errors, hasDrawings } = validateLead(fields);
+     if (Object.keys(errors).length > 0) {
+@@ -301,22 +353,36 @@ export async function onRequestPost(context) {
+       console.error(JSON.stringify({requestId, stage: 'STATUS_UPDATE', error: statusErr.message}));
+     }
+ 
+-    // Generate download URLs for saved files using /api/lead-file endpoint
++    // Generate time-limited signed download URLs for saved files.
++    // The URL carries key + exp + HMAC signature; /api/lead-file refuses
++    // anything without a valid signature (or an admin session). A bare key
++    // is no longer a credential.
+     const filesWithDownloadUrls = [];
+-    if (savedFiles.length > 0) {
+-      for (const f of savedFiles) {
+-        try {
+-          // Use our own API endpoint for download (validates file exists in DB)
+-          const downloadUrl = `https://zhongsai-steelstructure.com/api/lead-file?key=${encodeURIComponent(f.fileKey)}`;
+-          console.log("Download URL generated:", downloadUrl);
+-          filesWithDownloadUrls.push({ ...f, download_url: downloadUrl });
+-        } catch (urlErr) {
+-          console.error("Download URL generation error:", urlErr.message);
++    const signingSecret = getSigningSecret(env);
++    const ttlSeconds = intEnv(env, 'LEAD_FILE_URL_TTL_SECONDS', DEFAULT_TTL_SECONDS);
++    const siteOrigin = new URL(request.url).origin;
++    if (!signingSecret && savedFiles.length > 0) {
++      console.error(JSON.stringify({
++        requestId,
++        stage: 'DOWNLOAD_URL',
++        code: 'SIGNING_NOT_CONFIGURED',
++        note: 'LEAD_FILE_SIGNING_SECRET / ADMIN_SESSION_SECRET / JWT_SECRET all missing',
++      }));
++    }
++    for (const f of savedFiles) {
++      try {
++        if (!signingSecret) {
+           filesWithDownloadUrls.push({ ...f, download_url: null });
++          continue;
+         }
++        const { exp, sig } = await signFileKey(f.fileKey, signingSecret, ttlSeconds);
++        const downloadUrl = buildSignedFileUrl(siteOrigin, f.fileKey, exp, sig);
++        console.log("Signed download URL generated:", f.fileKey, "expires:", exp);
++        filesWithDownloadUrls.push({ ...f, download_url: downloadUrl });
++      } catch (urlErr) {
++        console.error("Download URL generation error:", urlErr.message);
++        filesWithDownloadUrls.push({ ...f, download_url: null });
+       }
+-    } else {
+-      filesWithDownloadUrls.push(...savedFiles.map(f => ({ ...f, download_url: null })));
+     }
+ 
+     // Return success immediately; send webhook + WeCom asynchronously
+diff --git a/functions/lib/auth.js b/functions/lib/auth.js
+index 628798d..05697ac 100644
+--- a/functions/lib/auth.js
++++ b/functions/lib/auth.js
+@@ -1,13 +1,22 @@
+ // 认证工具函数 - 单密码登录
+ // 使用Web Crypto API: HMAC SHA256 JWT for session signing
+ 
++import {
++  checkLoginLock as checkLoginLockD1,
++  recordLoginFailure as recordLoginFailureD1,
++  clearLoginFailures as clearLoginFailuresD1,
++  LOGIN_MAX_FAILURES,
++  LOGIN_LOCK_SECONDS,
++} from './ratelimit.js';
++
+ const SESSION_COOKIE = 'zs_admin_session';
+ const SESSION_DURATION = 24 * 60 * 60 * 1000; // 24小时
+ 
+-// 登录失败限速（内存计数）
+-const loginAttempts = new Map();
+-const MAX_ATTEMPTS = 10;
+-const LOCK_DURATION = 15 * 60 * 1000; // 15分钟锁定
++// 登录失败限速改为 D1 持久计数（见 lib/ratelimit.js）。
++// 原先的模块级 `new Map()` 在 Cloudflare Pages Functions 下每个 isolate 一份，
++// 多 isolate / 进程重启后计数归零，实际等于没有限速。
++const MAX_ATTEMPTS = LOGIN_MAX_FAILURES;
++const LOCK_DURATION = LOGIN_LOCK_SECONDS * 1000; // 15分钟锁定
+ const RATE_LIMIT_DELAY = 500; // 密码错误后延迟500ms
+ 
+ /**
+@@ -162,45 +171,42 @@ export function clearSessionCookie(response) {
+ }
+ 
+ /**
+- * 登录失败限速检查
++ * 登录失败限速检查（D1 持久计数，跨 isolate 有效）
++ * @param {object} env
++ * @param {string} ip
++ * @returns {Promise<{allowed:boolean, retryAfter:number}>}
+  */
+-export function checkLoginLimit(ip) {
+-  const now = Date.now();
+-  const attempt = loginAttempts.get(ip);
+-  
+-  if (attempt && attempt.lockedUntil > now) {
+-    return { allowed: false, retryAfter: Math.ceil((attempt.lockedUntil - now) / 1000) };
+-  }
+-  
+-  if (attempt && attempt.lockedUntil <= now) {
+-    loginAttempts.delete(ip);
+-  }
+-  
+-  return { allowed: true };
++export async function checkLoginLimit(env, ip) {
++  const result = await checkLoginLockD1(env, ip);
++  return {
++    allowed: result.allowed,
++    retryAfter: result.retryAfter,
++    degraded: Boolean(result.degraded),
++  };
+ }
+ 
+ /**
+- * 记录登录失败
++ * 记录登录失败（D1 持久计数）
++ * @param {object} env
++ * @param {string} ip
++ * @returns {Promise<{failures:number, lockedUntil:number}>}
+  */
+-export function recordLoginFailure(ip) {
+-  const now = Date.now();
+-  const attempt = loginAttempts.get(ip) || { count: 0, lockedUntil: 0 };
+-  attempt.count++;
+-  
+-  if (attempt.count >= MAX_ATTEMPTS) {
+-    attempt.lockedUntil = now + LOCK_DURATION;
+-    attempt.count = 0;
+-  }
+-  
+-  loginAttempts.set(ip, attempt);
+-  return attempt;
++export async function recordLoginFailure(env, ip) {
++  const result = await recordLoginFailureD1(env, ip, { maxFailures: MAX_ATTEMPTS });
++  return {
++    failures: result.failures,
++    lockedUntil: result.lockedUntil,
++  };
+ }
+ 
+ /**
+  * 清除登录失败记录
++ * @param {object} env
++ * @param {string} ip
++ * @returns {Promise<void>}
+  */
+-export function clearLoginFailure(ip) {
+-  loginAttempts.delete(ip);
++export async function clearLoginFailure(env, ip) {
++  await clearLoginFailuresD1(env, ip);
+ }
+ 
+ /**
+diff --git a/functions/lib/github.js b/functions/lib/github.js
+index d5fdc92..c0147e9 100644
+--- a/functions/lib/github.js
++++ b/functions/lib/github.js
+@@ -69,6 +69,26 @@ function encodeBase64(str) {
+   return btoa(binary);
+ }
+ 
++/**
++ * 把 GitHub Contents API 返回的 base64 内容解码为 UTF-8 文本。
++ *
++ * 原实现用 `atob()` 直接把 base64 转成「Latin-1 字符串」，任何非 ASCII 字符
++ * （中文标题、正文、emoji）都会变成乱码；管理员在后台保存时又会把这份乱码
++ * 通过 createOrUpdateFile 写回 main，等于把生产内容逐步损坏。
++ * 这里先还原成字节，再用 TextDecoder 按 UTF-8 解码。
++ *
++ * @param {string} base64 GitHub 返回的 content（含换行）
++ * @returns {string}
++ */
++export function decodeBase64Utf8(base64) {
++  if (typeof base64 !== 'string' || base64.length === 0) return '';
++  const clean = base64.replace(/\s+/g, '');
++  const binary = atob(clean);
++  const bytes = new Uint8Array(binary.length);
++  for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
++  return new TextDecoder('utf-8').decode(bytes);
++}
++
+ /**
+  * 获取文件内容
+  */
+@@ -85,7 +105,7 @@ export async function getFileContent(token, path, branch = BRANCH) {
+   }
+   
+   const data = await response.json();
+-  const content = atob(data.content.replace(/\n/g, ''));
++  const content = decodeBase64Utf8(data.content);
+   return {
+     content: content,
+     sha: data.sha,
+diff --git a/functions/lib/ratelimit.js b/functions/lib/ratelimit.js
+new file mode 100644
+index 0000000..8cb6129
+--- /dev/null
++++ b/functions/lib/ratelimit.js
+@@ -0,0 +1,236 @@
++// 持久化限流 / 锁定 / 告警冷却（基于 D1，跨 isolate 有效）
++//
++// 背景：
++//   1) project-inquiry.js 完全无限速，单个 IP 可无限次提交/触发 Turnstile 校验与
++//      R2 上传、D1 插入。
++//   2) auth.js 的登录限流是模块级 `new Map()`，Pages Functions 每个 isolate 一份
++//      内存，水平扩展后同一 IP 命中不同 isolate 即绕过；进程重启也会清零。
++//   3) monitor.js 任何人都能触发企业微信告警，且无间隔控制。
++//
++// 方案：全部落 D1（本项目已有 LEADS_DB 绑定，不引入 KV / 不引入内存 Map）。
++//       计数用「窗口 + UPSERT」，锁定用 login_attempts 表，告警冷却用
++//       monitor_state 表做一次性抢占（claim）。
++// 有效期：询盘 5 次 / 10 分钟；登录 15 分钟内失败 10 次 → 锁 15 分钟；
++//         告警最短间隔 6 小时。均可用 env 覆盖（见下方常量注释）。
++// 失败行为：D1 不可用时一律 fail-open + 结构化日志 RATE_LIMIT_DEGRADED。
++//         理由：接口同时承担「收线索」和「管理员登录」，限流组件故障不应演变成
++//         业务不可用；真正的兜底仍是 Turnstile + 常数时间口令比较 + 500ms 延迟。
++//         该取舍在交付文档中明确列出，可改为 fail-closed（返回 503）。
++//
++// 表结构见 migrations/0004_add_security_state.sql。
++
++export const INQUIRY_LIMIT_MAX = 5;
++export const INQUIRY_LIMIT_WINDOW = 600; // 10 分钟
++
++export const LOGIN_MAX_FAILURES = 10;
++export const LOGIN_WINDOW = 900; // 15 分钟统计窗口
++export const LOGIN_LOCK_SECONDS = 900; // 锁定 15 分钟
++
++export const MONITOR_ALERT_MIN_INTERVAL = 6 * 3600; // 告警最短间隔 6 小时
++
++/**
++ * 读取整型环境变量，非法或缺失时回落默认值。
++ * @param {object} env
++ * @param {string} name
++ * @param {number} fallback
++ * @returns {number}
++ */
++export function intEnv(env, name, fallback) {
++  const raw = env && env[name];
++  const num = Number(raw);
++  return Number.isInteger(num) && num > 0 ? num : fallback;
++}
++
++function nowSecondsDefault() {
++  return Math.floor(Date.now() / 1000);
++}
++
++/**
++ * 命中一次限流计数。
++ * @param {object} env
++ * @param {string} bucket 计数桶，如 `inquiry:ip:1.2.3.4`
++ * @param {{max?:number, windowSeconds?:number, nowSeconds?:number}} [options]
++ * @returns {Promise<{allowed:boolean, hits:number, limit:number, retryAfter:number, degraded?:boolean}>}
++ */
++export async function hitRateLimit(env, bucket, options = {}) {
++  const max = options.max || INQUIRY_LIMIT_MAX;
++  const windowSeconds = options.windowSeconds || INQUIRY_LIMIT_WINDOW;
++  const now = options.nowSeconds || nowSecondsDefault();
++
++  if (!env || !env.LEADS_DB) {
++    console.error(JSON.stringify({ stage: 'RATE_LIMIT', code: 'RATE_LIMIT_DEGRADED', reason: 'NO_D1' }));
++    return { allowed: true, hits: 0, limit: max, retryAfter: 0, degraded: true };
++  }
++
++  const cutoff = now - windowSeconds;
++
++  try {
++    const upsert = env.LEADS_DB.prepare(`
++      INSERT INTO rate_limits (bucket, window_start, hits, updated_at)
++      VALUES (?, ?, 1, ?)
++      ON CONFLICT(bucket) DO UPDATE SET
++        hits = CASE WHEN rate_limits.window_start <= ? THEN 1 ELSE rate_limits.hits + 1 END,
++        window_start = CASE WHEN rate_limits.window_start <= ? THEN ? ELSE rate_limits.window_start END,
++        updated_at = ?
++    `).bind(bucket, now, now, cutoff, cutoff, now, now);
++
++    const select = env.LEADS_DB.prepare(
++      'SELECT hits, window_start FROM rate_limits WHERE bucket = ?'
++    ).bind(bucket);
++
++    const results = await env.LEADS_DB.batch([upsert, select]);
++    const row = results[1] && results[1].results && results[1].results[0];
++    const hits = row ? Number(row.hits) : 0;
++    const windowStart = row ? Number(row.window_start) : now;
++    const retryAfter = Math.max(0, windowStart + windowSeconds - now);
++
++    return { allowed: hits <= max, hits, limit: max, retryAfter: hits > max ? retryAfter : 0 };
++  } catch (err) {
++    console.error(JSON.stringify({ stage: 'RATE_LIMIT', code: 'RATE_LIMIT_DEGRADED', error: err.message }));
++    return { allowed: true, hits: 0, limit: max, retryAfter: 0, degraded: true };
++  }
++}
++
++/**
++ * 检查登录锁定状态。
++ * @param {object} env
++ * @param {string} ip
++ * @param {number} [nowSeconds]
++ * @returns {Promise<{allowed:boolean, retryAfter:number, failures:number, degraded?:boolean}>}
++ */
++export async function checkLoginLock(env, ip, nowSeconds) {
++  const now = nowSeconds || nowSecondsDefault();
++
++  if (!env || !env.LEADS_DB) {
++    console.error(JSON.stringify({ stage: 'LOGIN_RATE_LIMIT', code: 'LOGIN_LIMIT_DEGRADED', reason: 'NO_D1' }));
++    return { allowed: true, retryAfter: 0, failures: 0, degraded: true };
++  }
++
++  try {
++    const row = await env.LEADS_DB.prepare(
++      'SELECT failures, window_start, locked_until FROM login_attempts WHERE ip = ?'
++    ).bind(ip).first();
++
++    if (!row) return { allowed: true, retryAfter: 0, failures: 0 };
++
++    const lockedUntil = Number(row.locked_until) || 0;
++    if (lockedUntil > now) {
++      return { allowed: false, retryAfter: lockedUntil - now, failures: Number(row.failures) || 0 };
++    }
++    return { allowed: true, retryAfter: 0, failures: Number(row.failures) || 0 };
++  } catch (err) {
++    console.error(JSON.stringify({ stage: 'LOGIN_RATE_LIMIT', code: 'LOGIN_LIMIT_DEGRADED', error: err.message }));
++    return { allowed: true, retryAfter: 0, failures: 0, degraded: true };
++  }
++}
++
++/**
++ * 记录一次登录失败，必要时上锁。
++ * @param {object} env
++ * @param {string} ip
++ * @param {{maxFailures?:number, windowSeconds?:number, lockSeconds?:number, nowSeconds?:number}} [options]
++ * @returns {Promise<{failures:number, lockedUntil:number, degraded?:boolean}>}
++ */
++export async function recordLoginFailure(env, ip, options = {}) {
++  const maxFailures = options.maxFailures || LOGIN_MAX_FAILURES;
++  const windowSeconds = options.windowSeconds || LOGIN_WINDOW;
++  const lockSeconds = options.lockSeconds || LOGIN_LOCK_SECONDS;
++  const now = options.nowSeconds || nowSecondsDefault();
++
++  if (!env || !env.LEADS_DB) {
++    return { failures: 0, lockedUntil: 0, degraded: true };
++  }
++
++  const cutoff = now - windowSeconds;
++  const lockUntil = now + lockSeconds;
++
++  try {
++    const upsert = env.LEADS_DB.prepare(`
++      INSERT INTO login_attempts (ip, failures, window_start, locked_until, updated_at)
++      VALUES (?, 1, ?, 0, ?)
++      ON CONFLICT(ip) DO UPDATE SET
++        failures = CASE WHEN login_attempts.window_start <= ? THEN 1 ELSE login_attempts.failures + 1 END,
++        window_start = CASE WHEN login_attempts.window_start <= ? THEN ? ELSE login_attempts.window_start END,
++        updated_at = ?
++    `).bind(ip, now, now, cutoff, cutoff, now, now);
++
++    // 达到阈值即上锁并把计数清零（锁定期内由 checkLoginLock 拦截）
++    const lock = env.LEADS_DB.prepare(`
++      UPDATE login_attempts
++         SET locked_until = ?, failures = 0, updated_at = ?
++       WHERE ip = ? AND failures >= ? AND locked_until <= ?
++    `).bind(lockUntil, now, ip, maxFailures, now);
++
++    const select = env.LEADS_DB.prepare(
++      'SELECT failures, locked_until FROM login_attempts WHERE ip = ?'
++    ).bind(ip);
++
++    const results = await env.LEADS_DB.batch([upsert, lock, select]);
++    const row = results[2] && results[2].results && results[2].results[0];
++    return {
++      failures: row ? Number(row.failures) || 0 : 0,
++      lockedUntil: row ? Number(row.locked_until) || 0 : 0,
++    };
++  } catch (err) {
++    console.error(JSON.stringify({ stage: 'LOGIN_RATE_LIMIT', code: 'LOGIN_LIMIT_DEGRADED', error: err.message }));
++    return { failures: 0, lockedUntil: 0, degraded: true };
++  }
++}
++
++/**
++ * 登录成功后清除失败计数。
++ * @param {object} env
++ * @param {string} ip
++ * @returns {Promise<void>}
++ */
++export async function clearLoginFailures(env, ip) {
++  if (!env || !env.LEADS_DB) return;
++  try {
++    await env.LEADS_DB.prepare('DELETE FROM login_attempts WHERE ip = ?').bind(ip).run();
++  } catch (err) {
++    console.error(JSON.stringify({ stage: 'LOGIN_RATE_LIMIT', code: 'CLEAR_FAILED', error: err.message }));
++  }
++}
++
++/**
++ * 在 minIntervalSeconds 内只允许成功抢占一次（用于告警冷却）。
++ * @param {object} env
++ * @param {string} name 抢占名称
++ * @param {number} [minIntervalSeconds]
++ * @param {number} [nowMs] 便于测试注入
++ * @returns {Promise<{claimed:boolean, nextAtMs:number, degraded?:boolean}>}
++ */
++export async function claimOnce(env, name, minIntervalSeconds = MONITOR_ALERT_MIN_INTERVAL, nowMs) {
++  const now = Number.isFinite(nowMs) ? nowMs : Date.now();
++
++  if (!env || !env.LEADS_DB) {
++    // 没有 D1 时无法做冷却；仍允许触发，避免告警彻底哑掉（会在日志里留痕）
++    console.error(JSON.stringify({ stage: 'MONITOR_CLAIM', code: 'CLAIM_DEGRADED', reason: 'NO_D1' }));
++    return { claimed: true, nextAtMs: now, degraded: true };
++  }
++
++  const earliest = now - minIntervalSeconds * 1000;
++
++  try {
++    const claim = env.LEADS_DB.prepare(`
++      INSERT INTO monitor_state (name, value, updated_at)
++      VALUES (?, 'alert', ?)
++      ON CONFLICT(name) DO UPDATE SET
++        value = excluded.value,
++        updated_at = excluded.updated_at
++      WHERE monitor_state.updated_at <= ?
++    `).bind(name, now, earliest);
++
++    const select = env.LEADS_DB.prepare(
++      'SELECT updated_at FROM monitor_state WHERE name = ?'
++    ).bind(name);
++
++    const results = await env.LEADS_DB.batch([claim, select]);
++    const row = results[1] && results[1].results && results[1].results[0];
++    const updatedAt = row ? Number(row.updated_at) || 0 : 0;
++    return { claimed: updatedAt === now, nextAtMs: updatedAt + minIntervalSeconds * 1000 };
++  } catch (err) {
++    console.error(JSON.stringify({ stage: 'MONITOR_CLAIM', code: 'CLAIM_DEGRADED', error: err.message }));
++    return { claimed: true, nextAtMs: now, degraded: true };
++  }
++}
+diff --git a/functions/lib/secure-compare.js b/functions/lib/secure-compare.js
+new file mode 100644
+index 0000000..5a7022a
+--- /dev/null
++++ b/functions/lib/secure-compare.js
+@@ -0,0 +1,23 @@
++// 恒定时间字符串比较
++// 用途：比较 HMAC 签名、监控 token 等不应通过响应耗时泄露前缀信息的值。
++// 纯函数，无外部依赖，便于在 Node 测试中直接引入。
++
++/**
++ * 恒定时间比较两个字符串（UTF-8 字节级）。
++ * 长度不同时仍遍历较短一方等长次数，避免用提前返回泄露长度差异。
++ * @param {string} a
++ * @param {string} b
++ * @returns {boolean}
++ */
++export function timingSafeEqual(a, b) {
++  if (typeof a !== 'string' || typeof b !== 'string') return false;
++  const enc = new TextEncoder();
++  const ba = enc.encode(a);
++  const bb = enc.encode(b);
++  let diff = ba.length ^ bb.length;
++  const len = Math.min(ba.length, bb.length);
++  for (let i = 0; i < len; i++) {
++    diff |= ba[i] ^ bb[i];
++  }
++  return diff === 0;
++}
+diff --git a/functions/lib/turnstile-guard.js b/functions/lib/turnstile-guard.js
+new file mode 100644
+index 0000000..c65f055
+--- /dev/null
++++ b/functions/lib/turnstile-guard.js
+@@ -0,0 +1,90 @@
++// Turnstile 服务端校验加固
++//
++// 背景：原先只判断 siteverify 返回的 success，不校验 hostname 与 action。
++// 后果：攻击者可以在自己的站点上渲染同 sitekey 的 Turnstile，拿到合法 token
++// 后重放到本站接口；也无法区分「本项目表单」与同 sitekey 的其他用途。
++//
++// 方案：在 success 之外，再校验 hostname 白名单与 action 标记。
++// 存储：无。纯校验，不落库。
++// 失败行为：返回 ok:false + code，调用方统一对外返回「验证失败」，
++//           code 只写进服务端日志，避免告诉攻击者卡在哪一条。
++//
++// action 说明：Turnstile 只有在 widget 渲染时传了 action 选项才会在
++// siteverify 结果里回传 action。本分支同时给 TurnstileWidget.astro 传
++// action: 'project_inquiry'，两端必须一起发布（Pages 前后端同一次部署即原子）。
++// 灰度窗口：env.TURNSTILE_ALLOW_EMPTY_ACTION === 'true' 时，action 为空放行，
++//          仅用于发布瞬间仍持有旧 HTML 缓存的会话；稳定后必须移除该变量。
++
++export const EXPECTED_ACTION = 'project_inquiry';
++
++export const DEFAULT_EXPECTED_HOSTNAMES = [
++  'zhongsai-steelstructure.com',
++  'www.zhongsai-steelstructure.com',
++];
++
++/**
++ * 解析 env.TURNSTILE_EXPECTED_HOSTNAMES（逗号分隔），为空则用默认值。
++ * @param {string|undefined} raw
++ * @returns {string[]}
++ */
++export function parseExpectedHostnames(raw) {
++  if (!raw || typeof raw !== 'string') return DEFAULT_EXPECTED_HOSTNAMES.slice();
++  const list = raw
++    .split(',')
++    .map((s) => s.trim().toLowerCase())
++    .filter(Boolean);
++  return list.length > 0 ? list : DEFAULT_EXPECTED_HOSTNAMES.slice();
++}
++
++function normalizeHost(host) {
++  return String(host || '').trim().toLowerCase().replace(/^\.+/, '');
++}
++
++/**
++ * 校验 siteverify 结果。
++ * @param {object} result siteverify JSON
++ * @param {object} options
++ * @param {string[]} options.expectedHostnames
++ * @param {string} [options.expectedAction] 传空字符串表示不校验 action
++ * @param {boolean} [options.allowPreviewHosts] 预览环境允许 *.pages.dev
++ * @param {boolean} [options.allowEmptyAction] 灰度：action 为空时放行
++ * @returns {{ok:boolean, code:string}}
++ */
++export function validateTurnstileResult(result, options = {}) {
++  const {
++    expectedHostnames = DEFAULT_EXPECTED_HOSTNAMES,
++    expectedAction = EXPECTED_ACTION,
++    allowPreviewHosts = false,
++    allowEmptyAction = false,
++  } = options;
++
++  if (!result || result.success !== true) {
++    return { ok: false, code: 'SUCCESS_FALSE' };
++  }
++
++  const host = normalizeHost(result.hostname);
++  if (!host) {
++    return { ok: false, code: 'MISSING_HOSTNAME' };
++  }
++
++  const allowed = (Array.isArray(expectedHostnames) ? expectedHostnames : [])
++    .map(normalizeHost)
++    .filter(Boolean);
++  const hostAllowed =
++    allowed.includes(host) || (allowPreviewHosts && host.endsWith('.pages.dev'));
++  if (!hostAllowed) {
++    return { ok: false, code: 'HOSTNAME_NOT_ALLOWED' };
++  }
++
++  if (expectedAction) {
++    const action = typeof result.action === 'string' ? result.action : '';
++    if (!action) {
++      return allowEmptyAction ? { ok: true, code: 'OK_ACTION_EMPTY_GRACE' } : { ok: false, code: 'MISSING_ACTION' };
++    }
++    if (action !== expectedAction) {
++      return { ok: false, code: 'ACTION_MISMATCH' };
++    }
++  }
++
++  return { ok: true, code: 'OK' };
++}
+diff --git a/functions/lib/upload-guard.js b/functions/lib/upload-guard.js
+new file mode 100644
+index 0000000..b5397a3
+--- /dev/null
++++ b/functions/lib/upload-guard.js
+@@ -0,0 +1,198 @@
++// 后台图片上传校验（JSON 与 multipart 共用一条校验路径）
++//
++// 背景：admin/upload.js 的 JSON 分支原先直接信任前端传来的 filename，
++// 只做 `data:image/...;base64,` 前缀剥离，然后从 filename 取扩展名写进仓库。
++// 后果：1) 无体积上限；2) 扩展名不受白名单约束，可写入 .html / .js / .svg
++//       等可被浏览器解析的类型（GitHub Pages / 站点目录下即存储型 XSS 或
++//       钓鱼落地页）；3) 声明类型与真实字节不符。
++//
++// 方案：不信任任何客户端字段。按字节嗅探真实类型 → 用嗅探结果决定落盘扩展名
++// → 再核对文件名扩展名属于同一类型族 → 最后校验体积。
++// 存储：无。
++// 失败行为：返回 ok:false + code，调用方返回 400，不写仓库。
++//
++// 纯函数，无 IO，便于 Node 单测。
++
++export const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5MB，与前端提示一致
++
++// base64 体积上限：4 字符表示 3 字节，留 4 字符余量吸收填充与换行
++export const MAX_BASE64_CHARS = Math.ceil(MAX_IMAGE_BYTES / 3) * 4 + 4;
++
++// 允许的扩展名 → 归一的规范扩展名
++const EXT_FAMILY = {
++  jpg: 'jpg',
++  jpeg: 'jpg',
++  png: 'png',
++  webp: 'webp',
++  gif: 'gif',
++};
++
++// 真实类型 → 规范扩展名（落盘扩展名只由这里决定）
++const MIME_TO_EXT = {
++  'image/jpeg': 'jpg',
++  'image/png': 'png',
++  'image/webp': 'webp',
++  'image/gif': 'gif',
++};
++
++export const ALLOWED_EXTENSIONS = Object.keys(EXT_FAMILY);
++export const ALLOWED_MIME_TYPES = Object.keys(MIME_TO_EXT);
++
++/**
++ * 去掉 data URL 前缀，返回纯 base64。
++ * @param {string} input
++ * @returns {string}
++ */
++export function stripDataUrlPrefix(input) {
++  if (typeof input !== 'string') return '';
++  return input.replace(/^data:[^,]*;base64,/i, '').trim();
++}
++
++/**
++ * 校验 base64 字符集与长度，并返回解码后的前 N 字节（用于嗅探）。
++ * @param {string} base64
++ * @param {number} [prefixBytes]
++ * @returns {{ok:boolean, code?:string, bytes?:Uint8Array, size?:number}}
++ */
++export function inspectBase64(base64, prefixBytes = 16) {
++  if (typeof base64 !== 'string' || base64.length === 0) {
++    return { ok: false, code: 'BASE64_EMPTY' };
++  }
++  if (base64.length > MAX_BASE64_CHARS) {
++    return { ok: false, code: 'TOO_LARGE' };
++  }
++  // 只允许标准 base64 字符（允许结尾 =，忽略换行/空格）
++  const compact = base64.replace(/[\r\n\t ]/g, '');
++  if (!/^[A-Za-z0-9+/]*={0,2}$/.test(compact) || compact.length % 4 !== 0) {
++    return { ok: false, code: 'BASE64_INVALID' };
++  }
++
++  const size = base64DecodedSize(compact);
++  if (size <= 0) return { ok: false, code: 'BASE64_EMPTY' };
++  if (size > MAX_IMAGE_BYTES) return { ok: false, code: 'TOO_LARGE' };
++
++  const head = compact.slice(0, Math.ceil(prefixBytes / 3) * 4);
++  let binary;
++  try {
++    binary = atob(head);
++  } catch {
++    return { ok: false, code: 'BASE64_INVALID' };
++  }
++  const bytes = new Uint8Array(binary.length);
++  for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
++
++  return { ok: true, bytes, size };
++}
++
++/**
++ * 由规范 base64 计算解码后字节数。
++ * @param {string} compact
++ * @returns {number}
++ */
++export function base64DecodedSize(compact) {
++  const len = compact.length;
++  if (len === 0) return 0;
++  let padding = 0;
++  if (compact.endsWith('==')) padding = 2;
++  else if (compact.endsWith('=')) padding = 1;
++  return Math.floor((len * 3) / 4) - padding;
++}
++
++/**
++ * 按魔数嗅探图片类型。
++ * @param {Uint8Array} bytes
++ * @returns {'image/jpeg'|'image/png'|'image/gif'|'image/webp'|null}
++ */
++export function sniffImageType(bytes) {
++  if (!bytes || bytes.length < 12) return null;
++
++  // JPEG: FF D8 FF
++  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return 'image/jpeg';
++
++  // PNG: 89 50 4E 47 0D 0A 1A 0A
++  if (
++    bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47 &&
++    bytes[4] === 0x0d && bytes[5] === 0x0a && bytes[6] === 0x1a && bytes[7] === 0x0a
++  ) {
++    return 'image/png';
++  }
++
++  // GIF: 47 49 46 38 ("GIF8")
++  if (bytes[0] === 0x47 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x38) {
++    return 'image/gif';
++  }
++
++  // WebP: "RIFF" .... "WEBP"
++  if (
++    bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46 &&
++    bytes[8] === 0x57 && bytes[9] === 0x45 && bytes[10] === 0x42 && bytes[11] === 0x50
++  ) {
++    return 'image/webp';
++  }
++
++  return null;
++}
++
++/**
++ * 取文件名扩展名（小写，不含点）。
++ * @param {string} filename
++ * @returns {string}
++ */
++export function extensionOf(filename) {
++  const name = String(filename || '').trim();
++  const base = name.split(/[\\/]/).pop() || '';
++  const idx = base.lastIndexOf('.');
++  if (idx <= 0 || idx === base.length - 1) return '';
++  return base.slice(idx + 1).toLowerCase();
++}
++
++/**
++ * 校验 base64 图片（JSON 分支用）。
++ * @param {{filename:string, base64:string}} input
++ * @returns {{ok:boolean, code?:string, ext?:string, mime?:string, size?:number}}
++ */
++export function validateBase64Image({ filename, base64 } = {}) {
++  const ext = extensionOf(filename);
++  if (!ext) return { ok: false, code: 'MISSING_EXTENSION' };
++  if (!EXT_FAMILY[ext]) return { ok: false, code: 'EXTENSION_NOT_ALLOWED' };
++
++  const inspected = inspectBase64(stripDataUrlPrefix(base64));
++  if (!inspected.ok) return { ok: false, code: inspected.code };
++
++  const mime = sniffImageType(inspected.bytes);
++  if (!mime) return { ok: false, code: 'TYPE_NOT_RECOGNIZED' };
++
++  if (EXT_FAMILY[ext] !== MIME_TO_EXT[mime]) {
++    return { ok: false, code: 'TYPE_MISMATCH' };
++  }
++
++  return { ok: true, ext: MIME_TO_EXT[mime], mime, size: inspected.size };
++}
++
++/**
++ * 校验二进制图片（multipart 分支用：字节已由框架解出）。
++ * @param {{filename:string, declaredMime?:string, bytes:Uint8Array}} input
++ * @returns {{ok:boolean, code?:string, ext?:string, mime?:string, size?:number}}
++ */
++export function validateBinaryImage({ filename, declaredMime, bytes } = {}) {
++  const ext = extensionOf(filename);
++  if (!ext) return { ok: false, code: 'MISSING_EXTENSION' };
++  if (!EXT_FAMILY[ext]) return { ok: false, code: 'EXTENSION_NOT_ALLOWED' };
++
++  if (!bytes || bytes.length === 0) return { ok: false, code: 'EMPTY_FILE' };
++  if (bytes.length > MAX_IMAGE_BYTES) return { ok: false, code: 'TOO_LARGE' };
++
++  const mime = sniffImageType(bytes);
++  if (!mime) return { ok: false, code: 'TYPE_NOT_RECOGNIZED' };
++
++  if (EXT_FAMILY[ext] !== MIME_TO_EXT[mime]) {
++    return { ok: false, code: 'TYPE_MISMATCH' };
++  }
++
++  // 声明类型（若有）也必须与真实类型一致，防止 MIME 混淆
++  if (declaredMime && declaredMime !== mime) {
++    return { ok: false, code: 'DECLARED_MIME_MISMATCH' };
++  }
++
++  return { ok: true, ext: MIME_TO_EXT[mime], mime, size: bytes.length };
++}
+diff --git a/functions/lib/url-sign.js b/functions/lib/url-sign.js
+new file mode 100644
+index 0000000..a08b390
+--- /dev/null
++++ b/functions/lib/url-sign.js
+@@ -0,0 +1,96 @@
++// 带时效的附件下载签名（HMAC-SHA256）
++//
++// 背景：/api/lead-file?key=xxx 原先只凭 key 就能下载客户图纸（PGM）。key 被
++// 写进企业微信通知后会转发、留存、出现在日志里，等价于长期有效的口令。
++// 方案：把「key + 过期时间 + 签名」绑定在一起，签名用只在服务端存在的密钥
++// 计算，链接因此不可猜测、不可延期、可过期。
++//
++// 存储：不落库。签名是自校验的，服务端只需同一个密钥（env）即可验证，
++// 无需为每条链接写记录。
++// 有效期：默认 7 天（env.LEAD_FILE_URL_TTL_SECONDS 可调），够销售在企微里
++// 点开，且远短于图纸的商业有效期。
++// 失败行为：密钥缺失 → 不生成链接（不再退化成明文 key 链接）；
++//           验签失败/过期/参数缺失 → 403，不返回任何文件元信息。
++//
++// 纯函数（WebCrypto），无外部依赖，便于在 Node 测试中直接引入。
++
++import { timingSafeEqual } from './secure-compare.js';
++
++export const DEFAULT_TTL_SECONDS = 7 * 24 * 60 * 60; // 7 天
++
++/**
++ * 取签名密钥。优先专用密钥，其次复用管理员会话密钥，最后 JWT 密钥。
++ * @param {object} env Cloudflare 环境变量
++ * @returns {string} 空字符串表示未配置
++ */
++export function getSigningSecret(env) {
++  if (!env) return '';
++  return env.LEAD_FILE_SIGNING_SECRET || env.ADMIN_SESSION_SECRET || env.JWT_SECRET || '';
++}
++
++function toBase64Url(bytes) {
++  let binary = '';
++  for (const b of bytes) binary += String.fromCharCode(b);
++  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
++}
++
++function signaturePayload(fileKey, expSeconds) {
++  // 域分隔前缀，避免同一密钥下的签名跨用途复用
++  return `lead-file\n${fileKey}\n${expSeconds}`;
++}
++
++async function hmacB64Url(secret, message) {
++  const enc = new TextEncoder();
++  const key = await crypto.subtle.importKey(
++    'raw',
++    enc.encode(secret),
++    { name: 'HMAC', hash: 'SHA-256' },
++    false,
++    ['sign']
++  );
++  const sig = await crypto.subtle.sign('HMAC', key, enc.encode(message));
++  return toBase64Url(new Uint8Array(sig));
++}
++
++/**
++ * 为附件 key 生成一组签名参数。
++ * @param {string} fileKey R2 对象 key，也是 lead_files.file_key
++ * @param {string} secret 服务端密钥
++ * @param {number} [ttlSeconds]
++ * @param {number} [nowSeconds] 便于测试注入时间
++ * @returns {Promise<{exp:number, sig:string}>}
++ */
++export async function signFileKey(fileKey, secret, ttlSeconds = DEFAULT_TTL_SECONDS, nowSeconds) {
++  if (!secret) throw new Error('signing secret is not configured');
++  const now = Number.isFinite(nowSeconds) ? nowSeconds : Math.floor(Date.now() / 1000);
++  const ttl = Number.isFinite(ttlSeconds) && ttlSeconds > 0 ? Math.floor(ttlSeconds) : DEFAULT_TTL_SECONDS;
++  const exp = now + ttl;
++  const sig = await hmacB64Url(secret, signaturePayload(fileKey, exp));
++  return { exp, sig };
++}
++
++/**
++ * 验证签名参数。
++ * @returns {Promise<{ok:boolean, code?:string}>}
++ */
++export async function verifyFileSignature({ fileKey, exp, sig, secret, nowSeconds }) {
++  if (!secret) return { ok: false, code: 'SIGNING_NOT_CONFIGURED' };
++  if (!fileKey || !sig) return { ok: false, code: 'MISSING_SIGNATURE' };
++  const expNum = Number(exp);
++  if (!Number.isInteger(expNum) || expNum <= 0) return { ok: false, code: 'INVALID_EXPIRY' };
++  const now = Number.isFinite(nowSeconds) ? nowSeconds : Math.floor(Date.now() / 1000);
++  if (expNum < now) return { ok: false, code: 'EXPIRED' };
++  const expected = await hmacB64Url(secret, signaturePayload(fileKey, expNum));
++  if (!timingSafeEqual(expected, String(sig))) return { ok: false, code: 'BAD_SIGNATURE' };
++  return { ok: true };
++}
++
++/**
++ * 拼出完整下载链接。
++ * @param {string} baseUrl 站点源，如 https://zhongsai-steelstructure.com
++ */
++export function buildSignedFileUrl(baseUrl, fileKey, exp, sig) {
++  const origin = String(baseUrl || '').replace(/\/+$/, '');
++  const params = new URLSearchParams({ key: fileKey, exp: String(exp), sig: String(sig) });
++  return `${origin}/api/lead-file?${params.toString()}`;
++}
+diff --git a/migrations/0004_add_security_state.sql b/migrations/0004_add_security_state.sql
+new file mode 100644
+index 0000000..667245e
+--- /dev/null
++++ b/migrations/0004_add_security_state.sql
+@@ -0,0 +1,34 @@
++-- 0004: 安全状态表（限流 / 登录锁定 / 告警冷却）
++--
++-- 背景：登录限流原先存在进程内 Map，多 isolate 下无效；询盘接口无限速；
++-- 监控告警可被任意人触发且无冷却。Cloudflare Pages Functions 没有全局单例，
++-- 计数器必须落持久化存储。本项目只有 D1 绑定（LEADS_DB），因此全部用 D1。
++--
++-- 三张表都只存「短期状态」，不含任何客户个人信息：
++--   rate_limits    通用窗口计数（询盘按 IP 计数）
++--   login_attempts 管理员登录失败计数与锁定
++--   monitor_state  告警冷却的一次性抢占记录
++--
++-- 保留策略：由 /api/monitor 的清理语句删除过期行（见该文件 CLEANUP 段），
++-- 不依赖定时任务。
++
++CREATE TABLE IF NOT EXISTS rate_limits (
++  bucket TEXT PRIMARY KEY,
++  window_start INTEGER NOT NULL,
++  hits INTEGER NOT NULL DEFAULT 0,
++  updated_at INTEGER NOT NULL
++);
++
++CREATE TABLE IF NOT EXISTS login_attempts (
++  ip TEXT PRIMARY KEY,
++  failures INTEGER NOT NULL DEFAULT 0,
++  window_start INTEGER NOT NULL,
++  locked_until INTEGER NOT NULL DEFAULT 0,
++  updated_at INTEGER NOT NULL
++);
++
++CREATE TABLE IF NOT EXISTS monitor_state (
++  name TEXT PRIMARY KEY,
++  value TEXT,
++  updated_at INTEGER NOT NULL
++);
+diff --git a/src/components/QuoteForm.astro b/src/components/QuoteForm.astro
+index 028bfcd..cb3c9bb 100644
+--- a/src/components/QuoteForm.astro
++++ b/src/components/QuoteForm.astro
+@@ -715,13 +715,23 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
+           if (!countrySelect.contains(e.target)) closeDropdown();
+         });
+ 
+-        // Auto-select visitor's country from Cloudflare edge detection
+-        const visitorCountry = window.__VISITOR_COUNTRY__ || '';
+-        if (visitorCountry) {
+-          const matched = COUNTRIES_DATA.find(c => c.iso2 === visitorCountry);
++        // Auto-select visitor's country from Cloudflare edge detection.
++        // 正式环境不再由 _middleware.js 注入 window.__VISITOR_COUNTRY__（那会让 HTML
++        // 变成动态响应、丢掉边缘缓存），改为按需请求 /api/geo；预览环境若仍有注入则直接复用。
++        const applyVisitorCountry = (iso2) => {
++          if (!iso2) return;
++          const matched = COUNTRIES_DATA.find(c => c.iso2 === iso2);
+           if (matched) {
+             selectCountry(matched);
+           }
++        };
++        if (window.__VISITOR_COUNTRY__) {
++          applyVisitorCountry(window.__VISITOR_COUNTRY__);
++        } else {
++          fetch('/api/geo', { credentials: 'omit' })
++            .then((res) => (res.ok ? res.json() : null))
++            .then((data) => { if (data && data.country) applyVisitorCountry(data.country); })
++            .catch(() => { /* 定位失败不打扰用户，保持默认国家 */ });
+         }
+       }
+ 
+diff --git a/src/components/TurnstileWidget.astro b/src/components/TurnstileWidget.astro
+index 6bcf0f5..198d2d8 100644
+--- a/src/components/TurnstileWidget.astro
++++ b/src/components/TurnstileWidget.astro
+@@ -39,6 +39,10 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
+       try {
+         const widgetId = window.turnstile.render(widget, {
+           sitekey,
++          // 与服务端 verifyTurnstile 校验的 action 必须一致（functions/lib/turnstile-guard.js）。
++          // 不传 action 时 siteverify 结果里没有 action，服务端无法区分「本站表单」与
++          // 「同一 sitekey 被第三方站点渲染后重放」。
++          action: 'project_inquiry',
+           theme: 'light',
+           // Visible Managed/Non-Interactive widget. Valid size values are
+           // normal/flexible/compact; 'invisible' is a widget mode (dashboard),
+diff --git a/tests/security-hardening.test.mjs b/tests/security-hardening.test.mjs
+new file mode 100644
+index 0000000..ab063e4
+--- /dev/null
++++ b/tests/security-hardening.test.mjs
+@@ -0,0 +1,241 @@
++// 安全加固回归测试
++// 覆盖：签名链接、上传校验、Turnstile 绑定、GitHub UTF-8 解码、限流降级契约、下载响应头。
++// SQL 层面的窗口/锁定语义由 scripts 验证（D1 即 SQLite），见交付文档。
++
++import test from 'node:test';
++import assert from 'node:assert/strict';
++
++import {
++  signFileKey,
++  verifyFileSignature,
++  buildSignedFileUrl,
++  getSigningSecret,
++  DEFAULT_TTL_SECONDS,
++} from '../functions/lib/url-sign.js';
++import {
++  validateBase64Image,
++  validateBinaryImage,
++  sniffImageType,
++  extensionOf,
++  inspectBase64,
++  MAX_IMAGE_BYTES,
++} from '../functions/lib/upload-guard.js';
++import {
++  validateTurnstileResult,
++  parseExpectedHostnames,
++  EXPECTED_ACTION,
++} from '../functions/lib/turnstile-guard.js';
++import { decodeBase64Utf8 } from '../functions/lib/github.js';
++import { hitRateLimit, checkLoginLock, intEnv } from '../functions/lib/ratelimit.js';
++import { contentDisposition } from '../functions/api/lead-file.js';
++import { extractMonitorToken } from '../functions/api/monitor.js';
++
++const b64 = (bytes) => Buffer.from(bytes).toString('base64');
++const PNG_HEAD = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 0x0d, 0x49, 0x48, 0x44, 0x52];
++const JPEG_HEAD = [0xff, 0xd8, 0xff, 0xe0, 0, 0x10, 0x4a, 0x46, 0x49, 0x46, 0, 1, 1, 0];
++
++test('签名链接：正常验签通过', async () => {
++  const secret = 'test-secret';
++  const now = 1_800_000_000;
++  const { exp, sig } = await signFileKey('lead-1/123-a.pdf', secret, 3600, now);
++  const result = await verifyFileSignature({ fileKey: 'lead-1/123-a.pdf', exp, sig, secret, nowSeconds: now + 60 });
++  assert.equal(result.ok, true);
++  assert.equal(result.code, undefined);
++  assert.equal(exp, now + 3600);
++});
++
++test('签名链接：换 key / 改过期 / 改签名 均拒绝', async () => {
++  const secret = 'test-secret';
++  const now = 1_800_000_000;
++  const { exp, sig } = await signFileKey('lead-1/a.pdf', secret, 3600, now);
++  const wrongKey = await verifyFileSignature({ fileKey: 'lead-1/b.pdf', exp, sig, secret, nowSeconds: now });
++  assert.equal(wrongKey.code, 'BAD_SIGNATURE');
++  const wrongExp = await verifyFileSignature({ fileKey: 'lead-1/a.pdf', exp: exp + 86400, sig, secret, nowSeconds: now });
++  assert.equal(wrongExp.code, 'BAD_SIGNATURE');
++  const expired = await verifyFileSignature({ fileKey: 'lead-1/a.pdf', exp, sig, secret, nowSeconds: exp + 1 });
++  assert.equal(expired.code, 'EXPIRED');
++  const wrongSecret = await verifyFileSignature({ fileKey: 'lead-1/a.pdf', exp, sig, secret: 'other', nowSeconds: now });
++  assert.equal(wrongSecret.code, 'BAD_SIGNATURE');
++  const noSecret = await verifyFileSignature({ fileKey: 'lead-1/a.pdf', exp, sig, secret: '', nowSeconds: now });
++  assert.equal(noSecret.code, 'SIGNING_NOT_CONFIGURED');
++});
++
++test('签名链接：拼装 URL 使用查询参数且默认 7 天', () => {
++  const url = buildSignedFileUrl('https://zhongsai-steelstructure.com/', 'k/1.pdf', 1800003600, 'abc-_');
++  assert.equal(url, 'https://zhongsai-steelstructure.com/api/lead-file?key=k%2F1.pdf&exp=1800003600&sig=abc-_');
++  assert.equal(DEFAULT_TTL_SECONDS, 7 * 24 * 3600);
++});
++
++test('签名链接：密钥优先顺序', () => {
++  assert.equal(getSigningSecret({ LEAD_FILE_SIGNING_SECRET: 'a', ADMIN_SESSION_SECRET: 'b' }), 'a');
++  assert.equal(getSigningSecret({ ADMIN_SESSION_SECRET: 'b' }), 'b');
++  assert.equal(getSigningSecret({}), '');
++});
++
++test('上传：合法 PNG 通过并按嗅探结果归一扩展名', () => {
++  const result = validateBase64Image({
++    filename: 'cover.PNG',
++    base64: `data:image/png;base64,${b64(PNG_HEAD)}`,
++  });
++  assert.equal(result.ok, true);
++  assert.equal(result.ext, 'png');
++  assert.equal(result.mime, 'image/png');
++});
++
++test('上传：jpeg 内容 + .jpeg 扩展名归一为 jpg', () => {
++  const result = validateBase64Image({ filename: 'a.jpeg', base64: b64(JPEG_HEAD) });
++  assert.equal(result.ok, true);
++  assert.equal(result.ext, 'jpg');
++});
++
++test('上传：可执行/可解析扩展名被拒', () => {
++  for (const name of ['x.html', 'x.js', 'x.svg', 'x.php', 'x.sh', 'noext']) {
++    const result = validateBase64Image({ filename: name, base64: b64(PNG_HEAD) });
++    assert.equal(result.ok, false, name);
++    assert.ok(['EXTENSION_NOT_ALLOWED', 'MISSING_EXTENSION'].includes(result.code), `${name} -> ${result.code}`);
++  }
++});
++
++test('上传：扩展名与真实字节不符被拒', () => {
++  const result = validateBase64Image({ filename: 'x.png', base64: b64(JPEG_HEAD) });
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'TYPE_MISMATCH');
++});
++
++test('上传：multipart 声明 MIME 与字节不符被拒', () => {
++  const result = validateBinaryImage({
++    filename: 'x.png',
++    declaredMime: 'image/jpeg',
++    bytes: new Uint8Array(PNG_HEAD),
++  });
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'DECLARED_MIME_MISMATCH');
++});
++
++test('上传：超过 5MB 的 base64 在解码前被拒', () => {
++  const huge = 'A'.repeat(Math.ceil(MAX_IMAGE_BYTES / 3) * 4 + 8);
++  const result = inspectBase64(huge);
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'TOO_LARGE');
++});
++
++test('上传：非法 base64 被拒', () => {
++  const result = inspectBase64('!!!!not-base64!!!!');
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'BASE64_INVALID');
++});
++
++test('上传：魔数嗅探识别四种类型', () => {
++  assert.equal(sniffImageType(new Uint8Array(PNG_HEAD)), 'image/png');
++  assert.equal(sniffImageType(new Uint8Array(JPEG_HEAD)), 'image/jpeg');
++  assert.equal(sniffImageType(new Uint8Array([0x47, 0x49, 0x46, 0x38, 0x39, 0x61, 0, 0, 0, 0, 0, 0])), 'image/gif');
++  assert.equal(
++    sniffImageType(new Uint8Array([0x52, 0x49, 0x46, 0x46, 0, 0, 0, 0, 0x57, 0x45, 0x42, 0x50])),
++    'image/webp'
++  );
++  assert.equal(sniffImageType(new Uint8Array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])), null);
++});
++
++test('上传：扩展名解析大小写与路径', () => {
++  assert.equal(extensionOf('C:\\tmp\\A.JPEG'), 'jpeg');
++  assert.equal(extensionOf('../../x.html'), 'html');
++  assert.equal(extensionOf('noext'), '');
++});
++
++test('Turnstile：合法 hostname + action 通过', () => {
++  const result = validateTurnstileResult(
++    { success: true, hostname: 'zhongsai-steelstructure.com', action: EXPECTED_ACTION },
++    { expectedHostnames: parseExpectedHostnames('zhongsai-steelstructure.com, www.zhongsai-steelstructure.com') }
++  );
++  assert.equal(result.ok, true);
++});
++
++test('Turnstile：第三方 hostname 被拒', () => {
++  const result = validateTurnstileResult(
++    { success: true, hostname: 'evil.example', action: EXPECTED_ACTION },
++    {}
++  );
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'HOSTNAME_NOT_ALLOWED');
++});
++
++test('Turnstile：缺 action / action 不符 被拒', () => {
++  const noAction = validateTurnstileResult({ success: true, hostname: 'zhongsai-steelstructure.com' }, {});
++  assert.equal(noAction.code, 'MISSING_ACTION');
++  const wrongAction = validateTurnstileResult(
++    { success: true, hostname: 'zhongsai-steelstructure.com', action: 'other_form' },
++    {}
++  );
++  assert.equal(wrongAction.code, 'ACTION_MISMATCH');
++  const grace = validateTurnstileResult(
++    { success: true, hostname: 'zhongsai-steelstructure.com' },
++    { allowEmptyAction: true }
++  );
++  assert.equal(grace.ok, true);
++  assert.equal(grace.code, 'OK_ACTION_EMPTY_GRACE');
++});
++
++test('Turnstile：success=false 直接失败，不泄露细节', () => {
++  const result = validateTurnstileResult({ success: false, hostname: 'zhongsai-steelstructure.com', action: EXPECTED_ACTION }, {});
++  assert.equal(result.ok, false);
++  assert.equal(result.code, 'SUCCESS_FALSE');
++});
++
++test('Turnstile：预览环境放行 *.pages.dev，正式环境不放行', () => {
++  const preview = validateTurnstileResult(
++    { success: true, hostname: 'abc123.zhongsai-website-v2.pages.dev', action: EXPECTED_ACTION },
++    { allowPreviewHosts: true }
++  );
++  assert.equal(preview.ok, true);
++  const prod = validateTurnstileResult(
++    { success: true, hostname: 'abc123.zhongsai-website-v2.pages.dev', action: EXPECTED_ACTION },
++    { allowPreviewHosts: false }
++  );
++  assert.equal(prod.code, 'HOSTNAME_NOT_ALLOWED');
++});
++
++test('GitHub：UTF-8 解码保留中文（回归 Latin-1 乱码）', () => {
++  const original = '---\ntitle: 钢结构厂房造价指南\n---\n\n中文正文，含标点：、（）。\n';
++  const encoded = Buffer.from(original, 'utf8').toString('base64').replace(/(.{60})/g, '$1\n');
++  assert.equal(decodeBase64Utf8(encoded), original);
++  // 反证：原先的 atob 直接输出会产生乱码（不是原文）
++  assert.notEqual(Buffer.from(atob(encoded.replace(/\s+/g, '')), 'binary').toString('binary'), original);
++});
++
++test('限流：无 D1 时降级放行并标记 degraded', async () => {
++  const result = await hitRateLimit({}, 'inquiry:ip:1.2.3.4');
++  assert.equal(result.allowed, true);
++  assert.equal(result.degraded, true);
++  const lock = await checkLoginLock({}, '1.2.3.4');
++  assert.equal(lock.allowed, true);
++  assert.equal(lock.degraded, true);
++});
++
++test('限流：env 覆盖值解析只接受正整数', () => {
++  assert.equal(intEnv({ INQUIRY_RATE_LIMIT_MAX: '9' }, 'INQUIRY_RATE_LIMIT_MAX', 5), 9);
++  assert.equal(intEnv({ INQUIRY_RATE_LIMIT_MAX: '0' }, 'INQUIRY_RATE_LIMIT_MAX', 5), 5);
++  assert.equal(intEnv({ INQUIRY_RATE_LIMIT_MAX: 'abc' }, 'INQUIRY_RATE_LIMIT_MAX', 5), 5);
++  assert.equal(intEnv({}, 'INQUIRY_RATE_LIMIT_MAX', 5), 5);
++});
++
++test('下载：Content-Disposition 兼顾 ASCII 与 UTF-8 文件名', () => {
++  const header = contentDisposition('车间图纸 1.pdf');
++  assert.match(header, /^attachment; filename="[^"]*"; filename\*=UTF-8''/);
++  assert.match(header, /filename\*=UTF-8''%E8%BD%A6/);
++  assert.ok(!header.includes('\r') && !header.includes('\n'));
++});
++
++test('监控：令牌可从 Bearer / X-Monitor-Token / query 提取', () => {
++  const real = new Request('https://example.com/api/monitor?token=qwerty', {
++    headers: { authorization: 'Bearer abc123', 'x-monitor-token': 'zzz' },
++  });
++  assert.equal(extractMonitorToken(real), 'abc123');
++
++  const realHeader = new Request('https://example.com/api/monitor', {
++    headers: { 'x-monitor-token': 'zzz' },
++  });
++  assert.equal(extractMonitorToken(realHeader), 'zzz');
++
++  const realQuery = new Request('https://example.com/api/monitor?token=qwerty');
++  assert.equal(extractMonitorToken(realQuery), 'qwerty');
++});
+diff --git a/tools/ci/check-syntax.mjs b/tools/ci/check-syntax.mjs
+new file mode 100644
+index 0000000..f7c6e94
+--- /dev/null
++++ b/tools/ci/check-syntax.mjs
+@@ -0,0 +1,155 @@
++#!/usr/bin/env node
++/**
++ * CI 门禁：语法检查 + 变更集卫生检查
++ *
++ * 用法：node tools/ci/check-syntax.mjs [--base <git-ref>]
++ *
++ * 检查项（任一失败 → 退出码 1，CI 阻断）：
++ *   1. 语法：functions/ tools/ tests/ 下所有 .js/.mjs 逐个 `node --check`。
++ *      （Astro 组件不在此列，由 `astro build` 覆盖。）
++ *   2. 新增文件体积 > 5MB（历史上 373MB 的 public/ 资源被误提交/误裁剪过）。
++ *   3. docs/leads-sheet/ 下新增或修改的 CSV 出现数据行（防止真实客户询盘再次入库）。
++ *   4. 新增行里出现硬编码密钥特征（webhook secret / API key / 私钥 / .env）。
++ *
++ * 说明：密钥扫描只扫「本次变更新增的行」，不扫全量历史——仓库历史里已有一处
++ * 硬编码 WEBHOOK_SECRET（tools/lead-integration/google-apps-script.js），
++ * 它要按交付文档的轮换方案处理，不能让 CI 永久红灯。
++ */
++
++import { spawnSync } from 'node:child_process';
++import { readFileSync, statSync, readdirSync } from 'node:fs';
++import path from 'node:path';
++
++const ROOT = process.cwd();
++const SYNTAX_DIRS = ['functions', 'tools', 'tests'];
++const MAX_NEW_FILE_BYTES = 5 * 1024 * 1024;
++const PII_CSV_DIR = 'docs/leads-sheet/';
++
++const SECRET_PATTERNS = [
++  { name: 'hardcoded webhook secret', re: /\b(?:WEBHOOK_SECRET|LEAD_WEBHOOK_SECRET|MONITOR_TOKEN)\s*[:=]\s*['"][^'"]{6,}['"]/ },
++  { name: 'AWS access key', re: /\bAKIA[0-9A-Z]{16}\b/ },
++  { name: 'private key block', re: /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/ },
++  { name: 'generic api key assignment', re: /\b(?:api[_-]?key|access[_-]?token|secret[_-]?key)\s*[:=]\s*['"][A-Za-z0-9_\-\.]{16,}['"]/i },
++];
++
++function fail(msg) {
++  console.error(`FAIL ${msg}`);
++  return false;
++}
++
++function walk(dir, out = []) {
++  let entries;
++  try {
++    entries = readdirSync(path.join(ROOT, dir), { withFileTypes: true });
++  } catch {
++    return out;
++  }
++  for (const entry of entries) {
++    const rel = path.posix.join(dir, entry.name);
++    if (entry.isDirectory()) {
++      if (entry.name === 'node_modules' || entry.name.startsWith('.')) continue;
++      walk(rel, out);
++    } else if (entry.isFile() && /\.(js|mjs)$/.test(entry.name)) {
++      out.push(rel);
++    }
++  }
++  return out;
++}
++
++function checkSyntax() {
++  let ok = true;
++  for (const dir of SYNTAX_DIRS) {
++    for (const file of walk(dir)) {
++      const res = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
++      if (res.status !== 0) {
++        console.error((res.stderr || '').trim());
++        ok = fail(`syntax: ${file}`);
++      }
++    }
++  }
++  if (ok) console.log('OK   syntax sweep');
++  return ok;
++}
++
++function git(args) {
++  const res = spawnSync('git', args, { encoding: 'utf8' });
++  if (res.status !== 0) return null;
++  return res.stdout;
++}
++
++function resolveDiff(base) {
++  if (!base) return null;
++  if (/^0{40,}$/.test(base)) return null; // 新分支首次 push，没有可比基线
++  return git(['diff', '--name-status', `${base}...HEAD`]);
++}
++
++function checkHygiene(base) {
++  let ok = true;
++  const diff = resolveDiff(base);
++
++  if (diff === null) {
++    console.log('SKIP diff hygiene (no usable base ref)');
++  } else {
++    for (const line of diff.split('\n').filter(Boolean)) {
++      const [status, ...rest] = line.split('\t');
++      const file = rest.join('\t');
++
++      if (status === 'A' || status === 'M') {
++        try {
++          const size = statSync(path.join(ROOT, file)).size;
++          if (status === 'A' && size > MAX_NEW_FILE_BYTES) {
++            ok = fail(`hygiene: newly added file exceeds 5MB (${size} bytes): ${file}`);
++          }
++        } catch { /* 文件已删除，跳过 */ }
++      }
++
++      if ((status === 'A' || status === 'M') && file.startsWith(PII_CSV_DIR) && file.endsWith('.csv')) {
++        try {
++          const text = readFileSync(path.join(ROOT, file), 'utf8');
++          const dataRows = text.split(/\r?\n/).filter((l) => l.trim().length > 0).slice(1);
++          if (dataRows.length > 0 && (text.includes('@') || /\+?\d{7,}/.test(text))) {
++            ok = fail(`hygiene: leads CSV with customer data must not be committed: ${file} (${dataRows.length} data rows)`);
++          }
++        } catch { /* ignore */ }
++      }
++
++      if (status === 'A' && (path.basename(file) === '.env' || /^\.env\.[^e]/.test(path.basename(file)))) {
++        ok = fail(`hygiene: env file must not be committed: ${file}`);
++      }
++    }
++
++    const addedLines = git(['diff', '--unified=0', `${base}...HEAD`]) || '';
++    let currentFile = '';
++    for (const line of addedLines.split('\n')) {
++      if (line.startsWith('+++ b/')) {
++        currentFile = line.slice(6);
++        continue;
++      }
++      if (!line.startsWith('+') || line.startsWith('+++')) continue;
++      const content = line.slice(1);
++      for (const { name, re } of SECRET_PATTERNS) {
++        if (re.test(content)) {
++          ok = fail(`hygiene: possible hardcoded secret (${name}) in ${currentFile}`);
++        }
++      }
++    }
++  }
++
++  if (ok) console.log('OK   diff hygiene');
++  return ok;
++}
++
++function main() {
++  const baseIdx = process.argv.indexOf('--base');
++  const base = baseIdx > -1 ? process.argv[baseIdx + 1] : '';
++
++  const results = [checkSyntax(), checkHygiene(base)];
++  if (results.every(Boolean)) {
++    console.log('CI GATE PASSED');
++    process.exit(0);
++  }
++  console.error('CI GATE FAILED');
++  process.exit(1);
++}
++
++main();
+diff --git a/wrangler.toml b/wrangler.toml
+index cf39a53..d0a8eb9 100644
+--- a/wrangler.toml
++++ b/wrangler.toml
+@@ -1,4 +1,4 @@
+-﻿name = "zhongsai-website-v2"
++name = "zhongsai-website-v2"
+ compatibility_date = "2024-09-01"
+ pages_build_output_dir = "dist"
+ 
+@@ -26,6 +26,24 @@ pages_build_output_dir = "dist"
+ #   PUBLIC_GA_MEASUREMENT_ID - Google Analytics 4 measurement ID (public)
+ #   LEAD_WEBHOOK_URL - (optional) CRM webhook URL
+ #   LEAD_WEBHOOK_SECRET - (optional) webhook signing secret
++#
++# Security hardening (see fix/security-hardening branch):
++#   LEAD_FILE_SIGNING_SECRET - HMAC key for /api/lead-file signed URLs.
++#       Falls back to ADMIN_SESSION_SECRET, then JWT_SECRET. If none is set,
++#       no download link is generated (never a bare ?key= link).
++#   LEAD_FILE_URL_TTL_SECONDS - signed download link lifetime (default 604800 = 7d)
++#   MONITOR_TOKEN - required by /api/monitor; endpoint returns 503 when unset.
++#       Send as `Authorization: Bearer <token>` or `X-Monitor-Token`.
++#   TURNSTILE_EXPECTED_HOSTNAMES - comma list, default
++#       "zhongsai-steelstructure.com,www.zhongsai-steelstructure.com"
++#   TURNSTILE_REQUIRED_ACTION - expected Turnstile action (default project_inquiry;
++#       set to empty only to disable the check)
++#   TURNSTILE_ALLOW_EMPTY_ACTION - "true" only as a short deploy grace window
++#   INQUIRY_RATE_LIMIT_MAX / INQUIRY_RATE_LIMIT_WINDOW - default 5 per 600s per IP
++#
++# Run migrations/0004_add_security_state.sql before deploying this branch:
++#   wrangler d1 execute zhongsai-leads --file=./migrations/0004_add_security_state.sql
++#   (and the preview database for the Preview environment)
+ # ============================================================
+ 
+ [[d1_databases]]
+-- 
+2.34.1
+
