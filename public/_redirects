@@ -27,8 +27,8 @@
 # D. Old solutions
 /solutions/commercial.html /en/commercial-public-steel-buildings/ 301
 /steel-building-solutions/*.html /en/solutions/ 301
-/zh/steel-building-solutions/*.html /zh/solutions/ 301
 /zh/steel-building-solutions/blog/index.html /zh/resources/ 301
+/zh/steel-building-solutions/*.html /zh/solutions/ 301
 # E. Old services
 # F. Old projects
 /projects/vietnam-logistics-center.html /en/projects/ 301
