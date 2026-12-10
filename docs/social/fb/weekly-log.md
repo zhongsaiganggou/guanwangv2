@@ -27,3 +27,4 @@
 | 2026-12-07 | 存量优化 | 门式刚架与桁架体系对比：补责任边界表、6 条 FAQ、5 个 GEO 问答、4 条内链 + 能力页、translationKey 配对修复与固定跨度/吨位参数软化 | https://zhongsai-steelstructure.com/zh/blog/portal-frame-vs-truss-steel-building/ |
 | 2026-12-08 | 存量优化 | 钢结构焊接质量控制：补责任边界表、5 个 GEO 问答、5 条内链 + 制造质量能力页、translationKey 配对修复、封面字段与元数据补全，软化焊工复评周期表述 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-welding-quality-control-guide/ |
 | 2026-12-09 | 存量优化 | 钢结构厂房檐高与净高规划：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、Related Resources、ZH 元数据补全，既有 4 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-eave-height-clear-height-planning/ |
+| 2026-12-10 | 存量优化 | 钢结构基础设计指南：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、相关阅读列表，软化固定公差表述，既有 3 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-foundation-design-guide/ |
