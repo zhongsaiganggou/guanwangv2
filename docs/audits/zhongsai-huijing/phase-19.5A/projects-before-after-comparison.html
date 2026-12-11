@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects Before / After Comparison · PHASE 19.5-A</title>
+<style>
+  :root{
+    --hj:#8a5a2b; --zs:#1f5d8a; --new:#0f7a4d; --ink:#1c2430; --line:#d7dde5; --bg:#f4f6f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  header{padding:28px 24px;background:#0f1d2e;color:#fff}
+  header h1{margin:0 0 6px;font-size:22px}
+  header p{margin:0;opacity:.82;font-size:13px}
+  .wrap{max-width:1180px;margin:0 auto;padding:24px}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-bottom:20px}
+  .tag{padding:3px 10px;border-radius:20px;color:#fff;font-weight:600}
+  .tag.hj{background:var(--hj)} .tag.zs{background:var(--zs)} .tag.new{background:var(--new)}
+  .row{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:18px}
+  .row h2{font-size:16px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .panel{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px}
+  .panel.hj{border-top:4px solid var(--hj)}
+  .panel.zs{border-top:4px solid var(--zs)}
+  .panel h3{margin:0 0 8px;font-size:13px}
+  .wire{border:1.5px dashed #9aa7b5;border-radius:8px;padding:14px;text-align:center;color:#6b7787;font-size:12px;background:#fafbfc;margin-bottom:8px}
+  .wire .block{display:block;height:14px;border-radius:4px;background:#e3e8ee;margin:6px 0}
+  .wire .block.wide{height:40px;background:#d3dbe4}
+  .proposed{margin-top:14px;border:1.5px solid var(--new);border-radius:10px;padding:12px;background:#f1faf5}
+  .proposed .badge{display:inline-block;background:var(--new);color:#fff;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-bottom:8px;letter-spacing:.5px}
+  .proposed .wire{border-color:var(--new);background:#fff}
+  .note{font-size:12px;color:#55606e}
+  ul{margin:6px 0 0;padding-left:18px;font-size:12.5px}
+  .missing{color:#b4232a;font-weight:700}
+  .ok{color:var(--new);font-weight:700}
+  footer{padding:18px 24px;font-size:12px;color:#6b7787;text-align:center}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>工程案例页 Before / After 对照 · PHASE 19.5-A</h1>
+  <p>左：汇景现状（仅逆向展示逻辑，不复制样式/素材） · 右：中赛现状 · 下：建议布局（未开发部分标 PROPOSED DESIGN）。虚线框为线框示意，可替换为真实页面截图。</p>
+</header>
+<div class="wrap">
+  <div class="legend">
+    <span class="tag hj">汇景 Huijing</span>
+    <span class="tag zs">中赛 ZhongSai 现状</span>
+    <span class="tag new">PROPOSED 新增/改造</span>
+  </div>
+
+  <div class="row">
+    <h2>01 Hero 首屏</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block wide"></span><span class="block" style="width:60%"></span></div>
+        <div class="note">大主图带遮罩，无量化数据条。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block wide"></span><span class="block" style="width:70%"></span></div>
+        <div class="note ok">含项目名/地点/分类，结构更清晰，保留。</div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN</span>
+      <div class="note">保留现有 Hero；吨位标签仅在 Confirmed/Company Record 时显示，移动端文字单列。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>02–03 概述与参数</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block"></span><span class="block"></span><span class="block" style="width:80%"></span></div>
+        <div class="note">参数埋在富文本，无独立表格、无证据标注。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block wide" style="height:26px"></span><span class="block"></span><span class="block"></span></div>
+        <div class="note ok">Specifications 侧栏 "Confirmed Project Data"，明显更优，保留。</div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN</span>
+      <div class="note">每行参数加证据等级（Confirmed / Company Record / Pending）；无证据字段留 "—"，禁止据图推断。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>04 参与范围 ZhongSai Scope</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block" style="width:50%"></span></div>
+        <div class="note">承制范围模糊，易被默认总包。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block wide" style="height:22px"></span></div>
+        <div class="note ok">Scope Banner + 主栏界定职责，合规，保留。</div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN</span>
+      <div class="note">联合承制项目写"制造与供应"，不写独立总包；海外区分出口供应与现场安装。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>05 Engineering Highlights <span class="missing">（中赛现状缺失）</span></h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block" style="width:60%"></span></div>
+        <div class="note">无独立亮点段，偶有工艺句。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="missing">当前仅 capabilities 标签，无难点/应对叙事</span></div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN · 新增</span>
+      <div class="wire">
+        <span class="block wide" style="height:20px"></span>
+        <span class="block" style="width:85%"></span>
+        <span class="block" style="width:70%"></span>
+      </div>
+      <div class="note">3–5 张亮点卡：Challenge → Approach → Outcome；参数与 03 一致，移动端纵向堆叠。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>06 图集 Gallery</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block wide" style="height:34px"></span><span class="block" style="width:40%"></span></div>
+        <div class="note">主图 + 缩略图横排，点击切换。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block wide" style="height:26px"></span><span class="block"></span></div>
+        <div class="note ok">按 rendering/site/component 分组，更专业，保留。</div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN</span>
+      <div class="note">移动端增加缩略图快速切换；封面与段落图不重复；含 Logo 图按版权清单处理。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>07–08 相关能力与相关项目</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block" style="width:70%"></span></div>
+        <div class="note">底部"更多案例"4 卡（同类推荐）。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block"></span><span class="missing">缺 Related Projects，仅能力链接</span></div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN · 新增 08</span>
+      <div class="wire">
+        <span class="block wide" style="height:18px"></span>
+        <span class="block" style="width:90%"></span>
+      </div>
+      <div class="note">3–4 个同类/同地区 ProjectCard，只链真实页面；移动端横向滑动或 2 列。</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <h2>09 RFQ CTA 转化</h2>
+    <div class="grid2">
+      <div class="panel hj"><h3>汇景</h3>
+        <div class="wire"><span class="block" style="width:55%"></span><span class="block wide" style="height:24px"></span></div>
+        <div class="note">在线留言入口密集，内嵌表单。</div>
+      </div>
+      <div class="panel zs"><h3>中赛</h3>
+        <div class="wire"><span class="block wide" style="height:24px"></span><span class="block" style="width:75%"></span></div>
+        <div class="note ok">QuoteForm 字段更全 + WhatsApp 备用入口。</div>
+      </div>
+    </div>
+    <div class="proposed"><span class="badge">PROPOSED DESIGN</span>
+      <div class="note">文案承诺与表单实际能力一致（文件控件未上线前不写"立即上传"）；不改微信必填与 CRM 字段映射。</div>
+    </div>
+  </div>
+</div>
+<footer>PHASE 19.5-A · READ-ONLY RESEARCH & DESIGN · 本页不修改任何官网源码、不部署、不提交 Git</footer>
+</body>
+</html>

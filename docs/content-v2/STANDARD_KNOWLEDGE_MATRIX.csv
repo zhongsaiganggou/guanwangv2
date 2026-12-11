@@ -1,0 +1,13 @@
+standard_code,publishing_body,scope_summary,applicable_regions,zhongsai_capability_vs_certification,certification_status,official_source,last_verified,content_page_status,related_solutions,action,notes
+AISC 360,American Institute of Steel Construction,钢结构建筑设计规范(容许应力与LRFD),美国及采用美标项目,可按AISC要求配合制造/深化,NOT CERTIFIED(可按标准制造),aisc.org,2026-11-28,planned,/en/components/ /en/projects/,create-knowledge-page,不得宣称AISC认证
+ASTM A36/A572/A992,ASTM International,结构钢材材质与试验标准,美国/全球美标项目,可按ASTM材质采购加工,NOT CERTIFIED(材料标准非企业认证),astm.org,2026-11-28,partial,/en/components/fabricated-steel-beams-columns/,create-page,GSC有astm a572 grade 50 supplier philippines需求
+AWS D1.1,American Welding Society,钢结构焊接规范,美国/全球美标项目,可按AWS D1.1工艺焊接,NOT CERTIFIED(焊工资格待核实),aws.org,2026-11-28,planned,/en/manufacturing-quality/,create-page,焊工资格与企业认证分开表述
+EN 1090,CEN,钢结构与铝结构CE符合性,欧盟/阿尔巴尼亚等,可按EN 1090要求制造,CE PENDING VERIFICATION,en-standard.eu,2026-11-28,planned,/en/steel-warehouse/,verify-then-publish,证书未核实前不写CE标志
+Eurocode 3 (EN 1993),CEN,欧洲钢结构设计规范,欧盟,可配合欧标设计深化,NOT CERTIFIED(设计规范),eurocodes.jrc.ec.europa.eu,2026-11-28,planned,/en/engineering-design/,create-page,
+GB 50017,中国住建部,钢结构设计标准,中国,可按GB设计制造,COMPLIANT(国标项目经验),mohurd.gov.cn,2026-11-28,partial,/en/steel-workshop/,create-page,
+GB 50205,中国住建部,钢结构工程施工质量验收标准,中国,可按GB验收制造,COMPLIANT(国标),mohurd.gov.cn,2026-11-28,planned,/en/manufacturing-quality/,create-page,
+AS/NZS 5131,Standards Australia/NZ,钢结构施工,澳大利亚/新西兰,可按要求配合,NOT CERTIFIED,standards.gov.au,2026-11-28,planned,/en/engineering-design/,create-page,
+ISO 1461,ISO,钢铁热浸镀锌层,全球,可按ISO1461镀锌要求,NOT CERTIFIED(工艺标准),iso.org,2026-11-28,planned,/en/components/steel-purlins/,create-page,
+ISO 12944,ISO,钢结构防腐涂料保护,全球,可按ISO12944涂装体系,NOT CERTIFIED(工艺标准),iso.org,2026-11-28,planned,/en/manufacturing-quality/,create-page,环氧富锌底漆等关联
+ISO 3834,ISO,焊接质量要求,全球,可按ISO3834焊接质量体系,PENDING VERIFICATION,iso.org,2026-11-28,planned,/en/manufacturing-quality/,verify-then-publish,证书待核实
+CIDB,Construction Industry Development Board Malaysia,马来西亚建筑业发展局注册与规范,马来西亚,可配合CIDB项目要求,PENDING VERIFICATION,cidb.gov.my,2026-11-28,planned,/en/markets/malaysia/,create-page+verify,用户指定必做主题；核实注册状态

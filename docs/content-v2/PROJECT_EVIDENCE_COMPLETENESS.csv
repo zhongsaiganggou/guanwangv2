@@ -1,0 +1,20 @@
+slug,country,building_use,has_real_photo,has_video,has_tonnage,has_span_dimensions,has_material_grade,has_client_authorization,filled_of_19,completeness_pct,grade,priority_to_enrich,notes
+singapore-airport-t2-connect,Singapore,airport connector,yes,no,partial(约4600待核),no,yes(S355),no,6,32,C,high,唯一含实拍+材质；CHS/吨位/授权待核；Preview
+singapore-j102-mrt-station,Singapore,MRT station,render only,no,no,no,no,no,4,21,D,high,效果图非真实证据
+singapore-j107-mrt-station,Singapore,MRT station,no,no,no,no,no,no,3,16,D,medium,
+singapore-sats-bup-centre,Singapore,air logistics,no,no,no,no,no,no,3,16,D,medium,
+singapore-mcc-innocentre,Singapore,innovation centre,no,no,no,no,no,no,4,21,D,medium,GSC有品牌词pos6.6
+macau-londoner,Macau,integrated resort,no,no,no,no,no,no,3,16,D,medium,
+macau-city-of-dreams-phase2,Macau,integrated resort,no,no,no,no,no,no,3,16,D,medium,
+cnpc-cracking-furnace,China,petrochemical,no,no,no,no,no,no,4,21,D,low,
+cnpc-liquid-furnace,China,petrochemical,no,no,no,no,no,no,3,16,D,low,
+cnooc-pr6-pipe-rack,China,pipe rack,no,no,no,no,no,no,3,16,D,low,
+shantou-luxshare-electronics-center,China,electronics plant,no,no,no,no,no,no,3,16,D,medium,
+dongguan-huarun-center,China,commercial centre,no,no,no,no,no,no,3,16,D,low,
+guangzhou-high-end-equipment-base,China,equipment base,no,no,no,no,no,no,3,16,D,low,
+futian-bonded-zone-customs,China,customs facility,no,no,no,no,no,no,3,16,D,low,
+qianhai-dreamfactory,China,innovation park,no,no,no,no,no,no,3,16,D,low,
+luohu-mixc-skybridge,China,skybridge,no,no,no,no,no,no,3,16,D,low,
+xiegang-aviation-manufacturing,China,aviation plant,no,no,no,no,no,no,3,16,D,low,
+yixian-biotech-manufacturing,China,biotech plant,no,no,no,no,no,no,3,16,D,low,
+zhanjiang-logistics-port,China,logistics port,no,no,no,no,no,no,3,16,D,low,

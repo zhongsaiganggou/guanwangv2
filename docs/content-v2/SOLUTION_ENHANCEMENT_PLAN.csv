@@ -1,0 +1,11 @@
+solution,existing_url,business_value,evidence_strength,current_gaps,selected_for_pilot,planned_enhancements,parameter_disclaimer,CTA_A,CTA_B,priority
+工业厂房 Industrial steel workshop,/en/steel-workshop/,high,medium(有应用页+成本博客),缺选型条件/参数表/FAQ/询价清单,YES,适用客户/结构形式/设计输入/选型/荷载/材质围护/防腐/报价因素/标准/案例/FAQ/CTA,参考参数非固定承诺,提交国家用途尺寸获取初步报价,提交图纸BOQ获取项目报价,P1
+钢结构仓库 Steel warehouse,/en/steel-warehouse/,high,medium,缺柱距/檐高/荷载/装卸条件与FAQ,YES,同上+装卸月台/堆载/通风采光,参考参数,同上,同上,P1
+钢结构平台/夹层 Steel platform/mezzanine,/en/special-custom-steel-structures/,high,medium(有平台博客),缺平台荷载等级/连接/振动与选型,YES,荷载等级/柱网/楼面/振动/连接/安全,参考参数,同上,同上,P1
+物流中心 Logistics centre,/en/steel-warehouse/(关联),high,medium,缺ASRS/自动化对接,NO,后续批次,参考参数,同上,同上,P2
+数据中心 Data centre,new via blog data-center,medium,low,缺专用页,NO,后续,参考参数,同上,同上,P2
+冷库 Cold storage,blog cold-storage,medium,low,缺专用页,NO,后续,参考参数,同上,同上,P2
+农业建筑 Agricultural,/en/agricultural-steel-buildings/,medium,medium,缺环境/通风参数,NO,后续,参考参数,同上,同上,P2
+食品加工厂 Food processing,blog food-processing,medium,low,缺卫生/防腐要求,NO,后续,参考参数,同上,同上,P2
+大跨度建筑 Long-span,/en/transportation-infrastructure-steel/,medium,medium,缺跨度/桁架方案,NO,后续,参考参数,同上,同上,P2
+商业公共建筑 Commercial,/en/commercial-public-steel-buildings/,medium,medium,缺多层/公建参数,NO,后续,参考参数,同上,同上,P2

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>汇景 → 中赛 页面图文对照 · PHASE 19.4-C</title>
+<style>
+  :root{
+    --ink:#1a2330; --sub:#5b6675; --line:#e3e8ef; --bg:#f5f7fa; --card:#fff;
+    --brand:#1f6feb; --accent:#f5a623; --ok:#1a7f4b; --pending:#8a6d1f;
+    --hj:#7a5cbf; --zs:#1f6feb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1280px;margin:0 auto;padding:28px 20px 64px}
+  header h1{font-size:24px;margin-bottom:6px}
+  header p{color:var(--sub);font-size:14px;max-width:820px}
+  .meta{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-size:12px;padding:3px 10px;border-radius:999px;background:#eef2f7;color:var(--sub)}
+  .tag.done{background:#e6f4ec;color:var(--ok)}
+  .tag.design{background:#fdf3e0;color:var(--pending)}
+  .filters{margin:22px 0 18px;display:flex;flex-wrap:wrap;gap:8px}
+  .filters button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;border-radius:8px;font-size:14px;cursor:pointer}
+  .filters button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .grid{display:grid;grid-template-columns:1fr;gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(20,40,70,.06)}
+  .card-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .card-head h2{font-size:17px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  @media(max-width:820px){.cols{grid-template-columns:1fr}}
+  .col{padding:18px 20px}
+  .col.hj{border-right:1px solid var(--line)}
+  @media(max-width:820px){.col.hj{border-right:0;border-bottom:1px solid var(--line)}}
+  .col-title{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin-bottom:12px}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .dot.hj{background:var(--hj)} .dot.zs{background:var(--zs)}
+  .shot{width:100%;border:1px solid var(--line);border-radius:10px;background:#fafbfc;display:block}
+  .placeholder{border:1.5px dashed var(--line);border-radius:10px;padding:26px 18px;text-align:center;color:var(--sub);font-size:13px;background:#fafbfc}
+  .placeholder strong{color:var(--pending)}
+  .fields{margin-top:14px;display:grid;gap:9px;font-size:13px}
+  .field{display:grid;grid-template-columns:118px 1fr;gap:10px}
+  .field .k{color:var(--sub);font-weight:600}
+  .field .v{color:var(--ink)}
+  .field .v.muted{color:var(--sub)}
+  .url{font-size:12px;word-break:break-all;color:var(--brand)}
+  .legend{margin-top:14px;font-size:12px;color:var(--sub)}
+  .badge{font-size:11px;padding:2px 8px;border-radius:6px}
+  .badge.done{background:#e6f4ec;color:var(--ok)}
+  .badge.design{background:#fdf3e0;color:var(--pending)}
+  footer{margin-top:34px;color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>汇景官网 → 中赛官网 · 页面图文上下文对照（PHASE 19.4-C）</h1>
+    <p>左栏为汇景原站模块截图与原文案，右栏为中赛改造后模块截图与新文案。已改造页面标注 <span class="badge done">已改造</span>；本轮仅输出方案、未改源码的页面标注 <span class="badge design">设计建议</span>，不使用虚假完成截图。汇景素材（HJ-*）均 NOT-AUTHORIZED，仅作结构参照，不进入中赛公开页面。</p>
+    <div class="meta">
+      <span class="tag">仓库 D:\zhongsai-website-v2</span>
+      <span class="tag">基线 HEAD 1f2899e</span>
+      <span class="tag done">Manufacturing 样板已落地 Preview</span>
+      <span class="tag design">Home / About / Projects 为设计建议</span>
+    </div>
+  </header>
+
+  <div class="filters" id="filters">
+    <button data-cat="all" class="active">全部</button>
+    <button data-cat="home">Home</button>
+    <button data-cat="about">About</button>
+    <button data-cat="manufacturing">Manufacturing</button>
+    <button data-cat="projects">Projects</button>
+  </div>
+
+  <div class="grid" id="grid">
+
+    <!-- ============ MANUFACTURING · 已改造 ============ -->
+    <section class="card" data-cat="manufacturing">
+      <div class="card-head">
+        <h2>Manufacturing · 工序卡与车间图文对应</h2>
+        <span class="badge done">已改造 · EN/ZH 两页</span>
+      </div>
+      <div class="cols">
+        <div class="col hj">
+          <div class="col-title"><span class="dot hj"></span>汇景原站（车间设备页）</div>
+          <img class="shot" src="shots/zh-device-hero.png" alt="汇景车间设备页网格">
+          <div class="fields">
+            <div class="field"><span class="k">来源 URL</span><span class="v url">https://www.gdhuijing.cn/（车间设备 / 生产车间网格）</span></div>
+            <div class="field"><span class="k">Asset_ID</span><span class="v muted">HJ-EQUIPMENT-002 / 010 / 026 / 029（NOT-AUTHORIZED）</span></div>
+            <div class="field"><span class="k">汇景原文案</span><span class="v">图注泛称“生产车间 / Production workshop”；无工序分组、无设备型号与工艺说明。</span></div>
+            <div class="field"><span class="k">原模块目的</span><span class="v">用多场景车间网格直观展示加工场地与装备数量，营造“产能充足”印象；画面仅能确认是钢构车间场景。</span></div>
+          </div>
+        </div>
+        <div class="col zs">
+          <div class="col-title"><span class="dot zs"></span>中赛改造后（Preview）</div>
+          <img class="shot" src="shots/c-en-mfg-1440-steps.png" alt="中赛 Manufacturing 工序卡">
+          <div class="fields">
+            <div class="field"><span class="k">对应 Asset_ID</span><span class="v">ZS-MFG-03~07 / 09 / 10（自有实拍）</span></div>
+            <div class="field"><span class="k">中赛新文案</span><span class="v">EN：01 Material Preparation · 02 Cutting &amp; Drilling · 03 Fit-up &amp; Welding · 04 Dimensional Inspection / Trial Assembly · 05 Surface Treatment · 06 Marking, Packing &amp; Delivery Preparation。ZH：材料准备 / 切割钻孔 / 组立与焊接 / 尺寸检验（必要时试拼）/ 表面处理 / 编号包装与交付准备。</span></div>
+            <div class="field"><span class="k">改造后价值</span><span class="v">六步工序图文一一对应，按加工阶段分组；每张图配与画面一致的中性说明，不写设备型号、精度与检测方法；工序卡末尾衔接证据画廊与询盘 CTA。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" data-cat="manufacturing">
+      <div class="card-head">
+        <h2>Manufacturing · 真实制造证据画廊（3 → 4 图）</h2>
+        <span class="badge done">已改造 · EN/ZH 两页</span>
+      </div>
+      <div class="cols">
+        <div class="col hj">
+          <div class="col-title"><span class="dot hj"></span>汇景原站（车间 / 案例网格）</div>
+          <img class="shot" src="shots/en-device.png" alt="汇景英文车间设备页">
+          <div class="fields">
+            <div class="field"><span class="k">来源 URL</span><span class="v url">https://en.gdhuijing.cn/（Production workshop 网格，机器翻译镜像）</span></div>
+            <div class="field"><span class="k">Asset_ID</span><span class="v muted">HJ-PLANT / HJ-WAREHOUSE 等候选（NOT-AUTHORIZED）</span></div>
+            <div class="field"><span class="k">汇景原文案</span><span class="v">多图网格无分组说明；英文图注泛称 Production workshop，术语生硬。</span></div>
+            <div class="field"><span class="k">原模块目的</span><span class="v">以车间 / 成品 / 装柜多图建立制造与交付实力印象；图注未区分阶段。</span></div>
+          </div>
+        </div>
+        <div class="col zs">
+          <div class="col-title"><span class="dot zs"></span>中赛改造后（Preview）</div>
+          <img class="shot" src="shots/c-en-mfg-1440-evidence.png" alt="中赛四图证据画廊">
+          <div class="fields">
+            <div class="field"><span class="k">对应 Asset_ID</span><span class="v">ZS-HOME-04 车间全景 · ZS-ABOUT-01 钢梁加工 · ZS-MFG-12 成品构件 · ZS-HOME-05 出口装柜</span></div>
+            <div class="field"><span class="k">中赛新文案</span><span class="v">EN：Workshop panorama · Steel beam fabrication · Surface treated components · Container loading for export。ZH：车间全景 · 钢梁构件工厂加工 · 表面处理成品构件 · 出口装柜准备。</span></div>
+            <div class="field"><span class="k">改造后价值</span><span class="v">形成“全景—加工—成品—装柜”四阶段真实证据链；桌面 4 列、平板 2 列、手机单列；图注为可核实阶段名，不重复图库、不堆泛称图。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOME · 设计建议 ============ -->
+    <section class="card" data-cat="home">
+      <div class="card-head">
+        <h2>Home · Hero 与项目证据流</h2>
+        <span class="badge design">设计建议 · 本轮未改造源码</span>
+      </div>
+      <div class="cols">
+        <div class="col hj">
+          <div class="col-title"><span class="dot hj"></span>汇景原站（中文首页）</div>
+          <img class="shot" src="shots/zh-home-hero.png" alt="汇景中文首页 Hero">
+          <div class="fields">
+            <div class="field"><span class="k">来源 URL</span><span class="v url">https://www.gdhuijing.cn/（Hero 轮播 + 右侧案例小图）</span></div>
+            <div class="field"><span class="k">Asset_ID</span><span class="v muted">HJ-FACTORY-001~003（NOT-AUTHORIZED）</span></div>
+            <div class="field"><span class="k">汇景原文案</span><span class="v">轮播主图配标题“结构一体化解决方案”；案例卡配面积 / 跨度 / 长度 / 高度 / 吨位参数段；能力卡写人数、面积、产能。</span></div>
+            <div class="field"><span class="k">原模块目的</span><span class="v">首屏 3 秒建立实体制造场地印象，案例小图同步给出建成成果佐证；以量化参数表达项目规模与加工能力。</span></div>
+          </div>
+        </div>
+        <div class="col zs">
+          <div class="col-title"><span class="dot zs"></span>中赛建议（未落地）</div>
+          <div class="placeholder"><strong>设计建议</strong>：本轮未改造 Home，无改造后截图。<br>保留现有自有厂房全景 Hero 与双 CTA；证据流 A 类项目保留已核实参数，B 类降级为“制造协调与供货”职责口径；流程链以四阶段定性条目替代人数 / 面积 / 产能数字；不照搬汇景口号与客户名。</div>
+          <div class="fields">
+            <div class="field"><span class="k">建议对应素材</span><span class="v muted">ZS-HOME-01 等自有轨道（待 23 号文档批次落地时复核）</span></div>
+            <div class="field"><span class="k">建议新文案</span><span class="v">EN：Fabrication coordination &amp; supply；ZH：制造协调与供货（B 类待核实）。流程链：Detailing → Fabrication &amp; QC → Packing &amp; Export → Installation guidance。</span></div>
+            <div class="field"><span class="k">预期价值</span><span class="v">首屏即给出图纸提交 / 初步评估两条询盘路径；项目证据按设计—制造—交付顺序呈现，避免未核实规模数字。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT · 设计建议 ============ -->
+    <section class="card" data-cat="about">
+      <div class="card-head">
+        <h2>About · 公司定位与客户背书</h2>
+        <span class="badge design">设计建议 · 本轮未改造源码</span>
+      </div>
+      <div class="cols">
+        <div class="col hj">
+          <div class="col-title"><span class="dot hj"></span>汇景原站（公司简介）</div>
+          <img class="shot" src="shots/zh-about-hero.png" alt="汇景 About 页">
+          <div class="fields">
+            <div class="field"><span class="k">来源 URL</span><span class="v url">https://www.gdhuijing.cn/（公司简介 + 组织架构 + 客户 Logo 墙）</span></div>
+            <div class="field"><span class="k">Asset_ID</span><span class="v muted">HJ-FACTORY-003 等（NOT-AUTHORIZED）；客户 Logo 未授权</span></div>
+            <div class="field"><span class="k">汇景原文案</span><span class="v">长段自述“一厂轻钢 / 二厂重钢桥梁”，并写 6 万㎡·12 万吨·近 600 人（与首页 6 万吨·近 300 人自相矛盾）；底部 8 个客户 Logo 墙。</span></div>
+            <div class="field"><span class="k">原模块目的</span><span class="v">以沿革分工说明产品覆盖范围，以内部架构、专利证书与知名客户做信任背书。</span></div>
+          </div>
+        </div>
+        <div class="col zs">
+          <div class="col-title"><span class="dot zs"></span>中赛建议（未落地）</div>
+          <div class="placeholder"><strong>设计建议</strong>：本轮未改造 About，无改造后截图。<br>定位段按“设计协调—制造质检—包装出口—安装指导”职责口径表述，不写自有工厂 / 全资 / 隶属与未核实规模；客户名 / Logo 在 EV-CL-01/02 授权前不出现；证书墙保留持有人 / 有效期 / 免责注，待 EV-QL-01 原件核验后补全。</div>
+          <div class="fields">
+            <div class="field"><span class="k">建议新文案</span><span class="v">EN：ZhongSai coordinates fabrication, stage QC, packing and export supply through production resources in Guangdong; each facility is its own legal entity. ZH：中赛通过广东生产协作资源协调制造、分阶段质检、包装与出口供货；各基地为独立法人主体。</span></div>
+            <div class="field"><span class="k">预期价值</span><span class="v">公司身份与合作体系（非同一法人）表述清晰；背书内容审慎可核，避免权属与规模风险。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS · 设计建议 ============ -->
+    <section class="card" data-cat="projects">
+      <div class="card-head">
+        <h2>Projects · 案例列表与详情页</h2>
+        <span class="badge design">设计建议 · 本轮只出方案，未改源码</span>
+      </div>
+      <div class="cols">
+        <div class="col hj">
+          <div class="col-title"><span class="dot hj"></span>汇景原站（案例列表 / 详情）</div>
+          <img class="shot" src="shots/zh-cases-list.png" alt="汇景案例中心列表">
+          <div class="fields">
+            <div class="field"><span class="k">来源 URL</span><span class="v url">https://www.gdhuijing.cn/（案例中心左分类 + 右卡片；案例详情 143）</span></div>
+            <div class="field"><span class="k">Asset_ID</span><span class="v muted">HJ-PLANT / HJ-WAREHOUSE / HJ-COMMERCIAL / HJ-BRIDGE（NOT-AUTHORIZED）</span></div>
+            <div class="field"><span class="k">汇景原文案</span><span class="v">卡片配面积 / 跨度 / 长度 / 高度 / 用钢量参数段；详情页左大图 + 缩略图集，右栏写“80–120mm 钢板一级全熔透”等技术叙述。</span></div>
+            <div class="field"><span class="k">原模块目的</span><span class="v">以分类覆盖度暗示业务广度，以量化参数与工艺细节表达项目规模与加工难度。</span></div>
+          </div>
+        </div>
+        <div class="col zs">
+          <div class="col-title"><span class="dot zs"></span>中赛建议（未落地）</div>
+          <div class="placeholder"><strong>设计建议</strong>：本轮未改造 Projects 与详情页，无改造后截图。<br>项目卡 A 类保留已核实参数；B 类只写制造协调与供货，不标规模与独立总包；详情页技术细节仅写已核实项，未核验前不写板厚 / 熔透等级 / 精度数值；同名项目凭单证区分，不混并。</div>
+          <div class="fields">
+            <div class="field"><span class="k">建议新文案</span><span class="v">EN：ZhongSai scope: detailing, fabrication &amp; export supply (verified scope only). ZH：中赛职责：深化、制造与出口供货（仅已核实范围）。</span></div>
+            <div class="field"><span class="k">预期价值</span><span class="v">项目参与职责分级可核；详情页 CTA 承接表单询盘；避免把关联基地 / 合作方工程表述为同一法人独立交付。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    证据分级：FACT 已有事实依据 / SOURCE 来源站公开自称 / INFERENCE 分析推断 / PENDING 待确认；SOURCE 与 INFERENCE 不升级为 FACT。<br>
+    对照数据来源：`19-汇景原站图片与页面上下文映射.csv`、`20-汇景页面布局与内容逻辑分析.md`、`21-中赛现有页面逐项复刻改造矩阵.csv`；中赛 Preview：https://preview.zhongsai-website-v2.pages.dev
+  </footer>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll('#filters button');
+  const cards = document.querySelectorAll('#grid .card');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      cards.forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

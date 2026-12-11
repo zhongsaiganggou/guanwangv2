@@ -1,0 +1,13 @@
+rank,standard,search_demand_evidence,target_market,business_value,existing_coverage,cannibalization_risk,resource_reliability,pilot_selection,planned_form,notes
+1,ASTM A36/A572/A992,GSC真实词"astm a572 grade 50 supplier philippines" pos7.7,Philippines/North America/global,high(材质采购高频),steel-grades-explained+mill-test-certificate(应用文,无标准权威页),low,high(astm.org官方),PILOT-1,新建标准权威页(中英),真实搜索需求最强且无专页
+2,AWS D1.1,GSC焊接/bolted相关查询;制造质检核心,global/US-standard markets,high,welding-quality-control+bolted-connections(应用文),low,high(aws.org),PILOT-2,新建标准权威页(中英),明确为焊接规范非企业认证
+3,CIDB Malaysia(COA合规),用户战略强制+马来核心市场,Malaysia,high,cidb-coa-imported+cidb-registration+ibs-score(3篇),medium(需差异化),high(cidb.gov.my),PILOT-3,建资源枢纽/总览页聚合现有3篇,做导航总览不重复细节,避免蚕食
+4,AISC 360,foundation/design类GSC词,US/global,high,design-codes-comparison(部分),medium,high(aisc.org),batch2,标准页,与设计规范对比页区分
+5,ISO 1461,采购镀锌高频(暂无GSC强证据),global,medium,surface-treatment-coating(相关无专页),low,high(iso.org),batch2,标准页,热浸镀锌专门页
+6,ISO 12944,防腐涂装采购,global,medium,corrosion-protection-coating(应用文),low,high(iso.org),batch2,标准页,
+7,EN 1090,EU合规,EU/Albania,medium,design-codes-comparison,medium,high,batch2,标准页,认证PENDING不宣称
+8,Eurocode 3,EU设计,EU,medium,无专页,low,high,batch2,标准页,
+9,ISO 3834,焊接质量,global,medium,welding-quality-control,medium,high,batch3,标准页,证书待核
+10,GB 50017,中国国标,China,medium,无专页,low,high,batch3,标准页,
+11,GB 50205,施工验收,China,medium,无专页,low,high,batch3,标准页,
+12,AS/NZS 5131,澳新,ANZ,low(当前市场弱),无专页,low,high,batch3,标准页,

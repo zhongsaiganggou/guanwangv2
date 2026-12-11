@@ -1,0 +1,13 @@
+cluster_id,theme,posts_in_cluster,overlap_risk,differentiation_status,recommendation,action
+D01,CIDB/马来西亚合规,cidb-coa-imported; cidb-contractor-registration; ibs-score,medium,角度不同(COA/注册/IBS评分),保留并互链；新枢纽页聚合,建枢纽不重复
+D02,安装/吊装,installation-guide; erection-marks; erection-mistakes; temporary-bracing; common-mistakes; crane-selection,medium,各有侧重(流程/标记/错误/支撑/选型),核对首段避免雷同,补内链+差异化H1
+D03,成本/报价,how-to-cost; import-cost; quotation-reading; quotation-validity; theoretical-vs-actual-weight,medium,成本构成/进口成本/读报价/有效期,明确各自意图,保留
+D04,焊接/连接,welding-quality-control; bolted-vs-site-welding; bolt-installation; anchor-bolt-installation; NDT,low,焊接管理/栓焊对比/螺栓/无损,保留,内链
+D05,防腐/涂装/表面,corrosion-protection-coating; surface-treatment; fire-protection-coating; steel-building-maintenance,medium,防腐/表面处理/防火/维护,检查涂装术语一致,保留+互链
+D06,基础/锚栓,foundation-design; equipment-foundations; anchor-bolt-design; anchor-bolt-installation,medium,建筑基础/设备基础/锚栓设计/安装,区分设计与施工,保留
+D07,结构形式对比,portal-vs-truss; box-beam-vs-portal; steel-vs-concrete; multi-storey-frame,low,对比对象不同,保留,内链
+D08,扩建/改造,extension; extension-joints; relocatable; add-crane-retrofit; mezzanine-existing,medium,扩建/伸缩缝/搬迁/加装行车/夹层,核对意图,保留
+D09,围护/楼面板,roof-wall-cladding; purlin-types; purlin-selection; steel-deck; insulation-condensation,low,系统/檩条/选型/楼承板/保温,保留,内链
+D10,进口/贸易文件,export-documents; packing-list; hs-code; cargo-insurance; payment-terms; demurrage; shipping-container-vs-breakbulk,low,单证/装柜/编码/保险/付款/滞港/运输方式,保留,内链
+D11,质检/验收,pre-shipment-inspection; site-acceptance-punch-list; mill-test-certificate; fabrication-tolerances; factory-audit,low,检验/验收/MTC/公差/审厂,保留,内链
+D12,特殊建筑(行业专项),hangar; cold-storage; data-center; poultry; palm-oil; cement; biomass; waste-to-energy; textile; food; petrol; ev; cleanroom; school; labour-camp; auto-showroom; aircraft; mining; silo; pipe-rack; conveyor,low,各行业独立,保留,作为长尾矩阵

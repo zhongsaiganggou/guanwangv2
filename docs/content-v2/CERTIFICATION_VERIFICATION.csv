@@ -1,0 +1,10 @@
+item,item_type,holder,certificate_no,category,scope,valid_from,valid_to,status,evidence,public_allowed,action
+ISO 9001,management_system_certification,PENDING,PENDING,quality management,applicable entity & sites pending,PENDING,PENDING,PENDING,无证书原件,false,要求提供证书后核实持有人/编号/范围/有效期
+CIDB Malaysia,government_registration,PENDING,PENDING,contractor registration grade pending,Malaysia construction projects,PENDING,PENDING,PENDING,无CIDB官方记录,false,在cidb.gov.my核实注册类别/编号/有效期
+EN 1090,ce_certification,PENDING,PENDING,execution class pending,EU structural steel/aluminium,PENDING,PENDING,PENDING,无证明材料,false,未取得前禁止CE标志与认证宣称
+CSA CWB,welding_certification,PENDING,PENDING,welding certification pending,Canadian welding compliance,PENDING,PENDING,PENDING,无证明材料,false,未核实前禁止宣称
+ISO 3834,welding_quality_certification,PENDING,PENDING,welding quality requirements pending,workshop welding quality,PENDING,PENDING,PENDING,无证书原件,false,核实后再发布
+AWS D1.1,welding_code_standard,NOT APPLICABLE,NOT APPLICABLE,structural welding code,technical standard not a company certification,NOT APPLICABLE,NOT APPLICABLE,NOT A CERTIFICATION,标准官方文件,true(可介绍标准),作为焊接规范介绍，不得当企业认证
+AISC 360,design_standard,NOT APPLICABLE,NOT APPLICABLE,steel design code,technical standard,NOT APPLICABLE,NOT APPLICABLE,NOT A CERTIFICATION,标准官方文件,true,标准知识介绍
+ASTM A36/A572/A992,material_standard,NOT APPLICABLE,NOT APPLICABLE,structural steel material,material specification,NOT APPLICABLE,NOT APPLICABLE,NOT A CERTIFICATION,标准官方文件,true,材料标准非企业认证
+FORM E,preferential_certificate_of_origin,per-shipment,per shipment,trade document,origin declaration for tariff preference,per shipment,per shipment,TRADE DOC NOT CERTIFICATION,出口单证,true(按批次),作为贸易文件说明，不得当企业体系认证

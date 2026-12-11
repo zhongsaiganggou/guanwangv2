@@ -1,0 +1,225 @@
+{
+  "schema_version": "2.0-phase2",
+  "last_updated": "2026-11-28",
+  "purpose": "全站统一企业事实源（首页/关于/案例/文章/Schema/多语言/自动发文）。每项含中英表述、来源、证明、核验状态、公开许可与涉及页面。",
+  "status_legend": {
+    "VERIFIED": "已有可靠证明材料",
+    "OWNER_CONFIRMED": "公司负责人确认，缺独立第三方证明",
+    "PENDING": "等待证明材料",
+    "CONFLICT": "存在信息冲突",
+    "PROHIBITED": "禁止对外使用"
+  },
+  "facts": [
+    {
+      "field": "brand_name",
+      "zh": "中赛钢构",
+      "en": "ZhongSai Steel Structure",
+      "source": "公司品牌资料",
+      "evidence": "官网LOGO与全站统一品牌",
+      "status": "VERIFIED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["home", "about", "footer", "all"]
+    },
+    {
+      "field": "shenzhen_import_export_entity",
+      "zh": "深圳进出口公司主体（全称待营业执照核实）",
+      "en": "Shenzhen import/export entity (full legal name pending business licence)",
+      "source": "待营业执照",
+      "evidence": "PENDING",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "contact", "footer"]
+    },
+    {
+      "field": "positioning",
+      "zh": "中国钢结构制造与出口项目供应商",
+      "en": "China-based steel structure manufacturer and export project supplier",
+      "source": "公司实际业务",
+      "evidence": "业务范围与项目记录",
+      "status": "VERIFIED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["home", "about", "capabilities"]
+    },
+    {
+      "field": "manufacturing_bases",
+      "zh": "东莞、惠州制造基地",
+      "en": "Manufacturing bases in Dongguan and Huizhou",
+      "source": "公司负责人确认",
+      "evidence": "OWNER_CONFIRMED（基地产权/租赁文件待补）",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "manufacturing-quality"]
+    },
+    {
+      "field": "site_area",
+      "zh": "约10万平方米制造基地",
+      "en": "Approx. 100,000 m2 manufacturing base",
+      "source": "公司营销口径",
+      "evidence": "PENDING（缺场地面积证明）",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "home"]
+    },
+    {
+      "field": "annual_capacity",
+      "zh": "年产能约10万吨",
+      "en": "Annual capacity approx. 100,000 t",
+      "source": "公司营销口径",
+      "evidence": "PENDING（缺产能核算证明）",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "home"]
+    },
+    {
+      "field": "headcount",
+      "zh": "300+生产工人",
+      "en": "300+ production workers",
+      "source": "公司营销口径",
+      "evidence": "PENDING（用工/社保证明待补）",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "home"]
+    },
+    {
+      "field": "steel_industry_experience",
+      "zh": "20年以上团队钢结构供应经验",
+      "en": "20+ years of team experience in steel structure supply",
+      "source": "公司负责人确认",
+      "evidence": "OWNER_CONFIRMED",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "home"]
+    },
+    {
+      "field": "export_experience",
+      "zh": "15年出口经验",
+      "en": "15 years of export experience",
+      "source": "公司负责人确认",
+      "evidence": "OWNER_CONFIRMED",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "export-delivery"]
+    },
+    {
+      "field": "countries_served",
+      "zh": "全球60多个国家供应经验",
+      "en": "Supplied to 60+ countries worldwide",
+      "source": "公司营销口径+GSC国家分布",
+      "evidence": "OWNER_CONFIRMED（GSC覆盖多国，具体国家清单待补）",
+      "status": "OWNER_CONFIRMED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "markets", "home"]
+    },
+    {
+      "field": "export_data_2025",
+      "zh": "2025年出口业务数据",
+      "en": "2025 export business data",
+      "source": "待公司财务/海关数据",
+      "evidence": "PENDING",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": []
+    },
+    {
+      "field": "iso_9001",
+      "zh": "ISO 9001 质量管理体系（证书待核）",
+      "en": "ISO 9001 quality management system (certificate pending verification)",
+      "source": "待证书原件",
+      "evidence": "PENDING（持有人/编号/范围/有效期待核）",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": ["about", "manufacturing-quality"]
+    },
+    {
+      "field": "cidb_malaysia",
+      "zh": "马来西亚CIDB相关注册（状态待核）",
+      "en": "Malaysia CIDB related registration (status pending)",
+      "source": "待CIDB官方记录/证书",
+      "evidence": "PENDING（注册类别/编号/有效期待核）",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": ["markets/malaysia"]
+    },
+    {
+      "field": "en_1090",
+      "zh": "EN 1090（未取得证明，不得宣称已认证）",
+      "en": "EN 1090 (no evidence held; must not claim certification)",
+      "source": "无证明材料",
+      "evidence": "PENDING",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": []
+    },
+    {
+      "field": "csa_cwb",
+      "zh": "CSA CWB（未取得证明，不得宣称已认证）",
+      "en": "CSA CWB (no evidence held; must not claim certification)",
+      "source": "无证明材料",
+      "evidence": "PENDING",
+      "status": "PENDING",
+      "public_allowed": false,
+      "last_verified": "2026-11-28",
+      "pages": []
+    },
+    {
+      "field": "service_scope",
+      "zh": "方案支持、设计深化、生产制造、质量检验、配套供应、包装装柜、出口服务、海外安装技术指导",
+      "en": "Solution support, design & detailing, fabrication, QC inspection, supply, packing & loading, export services, overseas installation technical guidance",
+      "source": "公司实际业务",
+      "evidence": "VERIFIED",
+      "status": "VERIFIED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["capabilities", "home", "about"]
+    },
+    {
+      "field": "not_local_contractor",
+      "zh": "不直接承担海外当地施工或EPC总承包",
+      "en": "Does not undertake overseas local construction or EPC general contracting",
+      "source": "责任边界硬规则",
+      "evidence": "VERIFIED",
+      "status": "VERIFIED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["all"]
+    },
+    {
+      "field": "whatsapp_numbers",
+      "zh": "两个WhatsApp号码按访客轮播（见信息冲突表）",
+      "en": "Two WhatsApp numbers rotated per visitor (see conflicts sheet)",
+      "source": "源码 FloatingButtons/Footer/MobileCTA",
+      "evidence": "VERIFIED（配置真实；统一口径待负责人确认）",
+      "status": "CONFLICT",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["footer", "contact", "markets", "floating", "mobile-cta"]
+    },
+    {
+      "field": "email_addresses",
+      "zh": "企业域名邮箱（iris@、tangshuyu@ 轮播）",
+      "en": "Company-domain mailboxes (iris@, tangshuyu@ rotated)",
+      "source": "源码 FloatingButtons/Footer",
+      "evidence": "VERIFIED",
+      "status": "VERIFIED",
+      "public_allowed": true,
+      "last_verified": "2026-11-28",
+      "pages": ["footer", "contact", "floating"]
+    }
+  ],
+  "prohibited_terms": ["own factory/自有工厂", "world-class/leading/No.1/best/cheap", "年销1.3亿", "每㎡单价承诺", "正文微信导流", "个人 Gmail"],
+  "notes": "AWS D1.1 为焊接规范、FORM E 为优惠原产地证明，均不属于企业认证，不得作为认证展示。"
+}

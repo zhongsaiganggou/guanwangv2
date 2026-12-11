@@ -1,0 +1,34 @@
+keyword,language,intent,target_url,gsc_clicks,gsc_impressions,gsc_position,cannibalization_risk,content_status,action,notes
+steel frame building foundations,en,informational,/en/blog/steel-structure-foundation-design-guide/,0,80,42.2,low,exists,optimize+CTA,高曝光低点击机会词；GSC排名靠后需提升
+what foundations are used for steel framed buildings,en,informational,/en/blog/steel-structure-foundation-design-guide/,0,13,56.9,low,exists,optimize,同一承载页；问句型AEO
+steel construction foundation,en,informational,/en/blog/steel-structure-foundation-design-guide/,0,19,67.3,medium,exists,consolidate,归并到同一基础页避免分散
+structural steel foundations,en,informational,/en/blog/steel-structure-foundation-design-guide/,0,9,63.1,medium,exists,consolidate,同主题变体不另建页
+structural detailing services,en,commercial,/en/services/structural-steel-detailing/,0,51,49.7,low,exists,optimize,明确商业需求；详图服务页
+steel frame warehouse cost,en,commercial,/en/blog/steel-warehouse-cost-complete-guide/,0,20,88.8,low,exists,optimize,成本类高商业意图
+steel structure workshop price,en,commercial,/en/blog/steel-workshop-cost-factory-building-price/,0,7,48.7,low,exists,optimize,价格词
+prefabricated building and structural steel manufacturing plant cost,en,commercial,/en/blog/prefab-steel-factory-building-cost-guide/,0,7,66.1,medium,exists,optimize,长尾成本词
+sandwich steel wall panel hong kong,en,commercial,/en/components/roof-wall-cladding-systems/,0,34,70.6,low,exists,optimize+localize,香港市场围护需求
+installation of steel structure,en,informational,/en/blog/steel-structure-installation-process-guide/,0,16,77.2,low,exists,optimize,安装类
+structural steel installation,en,informational,/en/blog/steel-structure-installation-process-guide/,0,10,70.7,medium,exists,consolidate,同安装主题
+steel structure installation procedure,en,informational,/en/blog/steel-structure-installation-process-guide/,0,8,73.6,medium,exists,consolidate,流程型
+china steel manufacturing guide,en,commercial,/en/blog/how-to-choose-steel-structure-supplier/,0,9,76.1,low,exists,optimize,供应商选择
+astm a572 grade 50 supplier philippines,en,commercial,/en/components/fabricated-steel-beams-columns/,0,6,7.7,low,partial,create-target-content,材质+地区词；排名好(7.7)需补内容承接
+mcc innocentre,en,brand,/en/projects/singapore-mcc-innocentre/,0,7,6.6,low,exists,keep,品牌词排名好
+t2c project,en,brand,/en/projects/singapore-airport-t2-connect/,1,10,3.5,low,preview,approve-for-production,最新GSC有点击；排名3.5
+temporary bracing,en,informational,/en/blog/steel-structure-temporary-bracing-guide/,1,18,4.9,low,exists,keep,排名好且有点击
+open top container,en,commercial,/en/blog/steel-structure-container-loading-guide/,1,1,9,low,exists,keep,集装箱主题
+中国钢结构出口厂家排名,zh,commercial,/zh/,0,11,3.6,low,exists,keep,中文排名好
+general manager dongguan whatsapp +86,en,other,/en/contact/,0,44,88.5,low,exists,monitor,异常/导航型词；不专门优化
+steel structure supplier,en,commercial,/en/products/,0,UNAVAILABLE,UNAVAILABLE,medium,exists,map,核心商业词归products
+steel structure manufacturer china,en,commercial,/en/,0,UNAVAILABLE,UNAVAILABLE,medium,exists,map,首页承接
+prefab steel buildings,en,commercial,/en/solutions/,0,UNAVAILABLE,UNAVAILABLE,high,exists,map,宽泛词；注意与各application页蚕食
+steel structure malaysia,en,commercial,/en/markets/malaysia/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance+CIDB,核心市场；植入CIDB
+steel structure indonesia,en,commercial,/en/markets/indonesia/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance,
+steel structure uae,en,commercial,/en/markets/uae/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance,90曝光待转化
+steel structure saudi arabia,en,commercial,/en/markets/saudi-arabia/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance,
+steel structure thailand,en,commercial,/en/markets/thailand/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance,
+steel structure tanzania,en,commercial,/en/markets/tanzania/,0,UNAVAILABLE,UNAVAILABLE,low,exists,enhance,
+changi airport steel structure,en,commercial,/en/projects/singapore-airport-t2-connect/,0,UNAVAILABLE,UNAVAILABLE,low,preview,approve,机场案例词
+shear studs welding,en,informational,/en/projects/singapore-airport-t2-connect/,0,UNAVAILABLE,UNAVAILABLE,low,preview,approve,工程亮点承接
+s355 steel,en,informational,/en/projects/singapore-airport-t2-connect/,0,UNAVAILABLE,UNAVAILABLE,low,partial,enhance,材质词
+universal beam UB914,en,informational,/en/projects/singapore-airport-t2-connect/,0,UNAVAILABLE,UNAVAILABLE,low,preview,approve,规格词

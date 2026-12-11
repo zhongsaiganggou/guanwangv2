@@ -1,0 +1,17 @@
+﻿Module_ID,页面,模块名称,现有 Asset 路径,建议替换/补充候选,来源轨道,证据状态,授权状态,是否允许进入开发,备注
+M19-A,/en/manufacturing-quality/ /zh/manufacturing-quality/,Hero 背景,/images/manufacturing/real/factory-overview-9819.jpg,ZS-MFG-01,①INTERNAL,EXISTING,INTERNAL,YES,Hero 文案保持中性协作口径
+M19-B,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-图纸深化,/images/engineering/design-office/design-office-drafting-chain.webp,ZS-MFG-02,①INTERNAL,EXISTING,INTERNAL,YES,工序首环
+M19-C,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-材料堆场,/images/company/factory-yard-gantry-crane.jpg,ZS-MFG-03,①INTERNAL,EXISTING,INTERNAL,YES,牌号/库存以采购为准
+M19-D,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-切割下料,/images/manufacturing/real/cutting-prep-9809.jpg,ZS-MFG-04,①INTERNAL,EXISTING,INTERNAL,YES,—
+M19-E,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-组立,/images/manufacturing/real/assembly-welding-9821.jpg,ZS-MFG-05,①INTERNAL,EXISTING,INTERNAL,YES,—
+M19-F,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-焊接,/images/manufacturing/real/welding-9820.jpg,ZS-MFG-06,①INTERNAL,EXISTING,INTERNAL,YES,与首页同源
+M19-G,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-质检,/images/manufacturing/real/qc-inspection.jpg,ZS-MFG-07,①INTERNAL,EXISTING,INTERNAL,YES,标准/持有人以原件为准
+M19-H,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-喷砂,/images/manufacturing/real/shot-blasting.jpg,ZS-MFG-08,①INTERNAL,EXISTING,INTERNAL,YES,—
+M19-I,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-涂装,/images/manufacturing/real/painting.jpg,ZS-MFG-09,①INTERNAL,EXISTING,INTERNAL,YES,涂层按项目规范
+M19-J,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-编号,/images/manufacturing/real/component-marking.jpg,ZS-MFG-10,①INTERNAL,EXISTING,INTERNAL,YES,—
+M19-K,/en/manufacturing-quality/ /zh/manufacturing-quality/,工序链-包装装柜,/images/container-loading.jpg,ZS-MFG-11,①INTERNAL,EXISTING,INTERNAL,YES,车牌/标识遮除
+M19-L,/en/manufacturing-quality/ /zh/manufacturing-quality/,证据画廊,/images/components/finished-coated-components.jpg,ZS-MFG-12,①INTERNAL,EXISTING,INTERNAL,YES,画廊三图位另两席留待自有素材补充
+M19-M,/en/ /zh/,首页制造证据流,/images/manufacturing/real/welding-9820.jpg,ZS-HOME-02,①INTERNAL,EXISTING,INTERNAL,YES,复用 M19-F
+M19-N,/en/about/ /zh/about/,生产网络配图,/images/company/factory-steel-beam-fabrication.jpg,ZS-ABOUT-01,①INTERNAL,EXISTING,INTERNAL,YES,禁用权属主张措辞
+M19-O,/en/projects/ /zh/projects/,A 类海外案例,/images/projects/overseas/singapore-airport-t2-connect.jpg,ZS-PRJ-01~07,①INTERNAL,EXISTING; 授权待核,INTERNAL/CONDITIONAL,CONDITIONAL,客户名/照片授权逐案确认
+M19-P,/en/projects/ /zh/projects/,B 类国内/关联基地,/images/projects/cnpc-sixth-construction-liquid-furnace-construction-site.jpg,ZS-PRJ-08~15,①INTERNAL,PENDING,CONDITIONAL/NOT-AUTHORIZED,CONDITIONAL,证据齐备前保守口径，不上参数

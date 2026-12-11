@@ -1,0 +1,20 @@
+slug,evidence_status,confirmed_fields,cr_fields,pending_or_locked_fields,client_authorization,action,next_check
+singapore-airport-t2-connect,LOCKED_PREVIEW,材质牌号 S355(据现有材料明细),项目存在/公司实拍图(来源公司PPT第16页),4600t统计口径(构件总重或供货范围重量);209 Kingpost构件数量依据;CHS规格(CHS50×50 vs CHS950×50);中赛供货范围合同边界;竣工/验收状态;项目视频;客户及项目名称公开权限,UNAVAILABLE(待客户书面授权),保持Preview不转Production;缺证字段不得转正;实拍授权与竣工记录补齐前不扩大宣传,材料明细表/出货磅单/构件清单/合同供货范围/竣工验收记录/客户授权书
+singapore-j102-mrt-station,LOCKED,无,效果图(render,非现场证据),全部工程参数;客户名;吨位;材质;授权,UNAVAILABLE,效果图不得冒充现场图;参数与授权待补,真实图纸/加工单/实拍/授权
+singapore-j107-mrt-station,LOCKED,无,无,全部工程参数;客户名;授权,UNAVAILABLE,仅占位;不填充虚构数据,业务记录/图纸/授权
+singapore-sats-bup-centre,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+singapore-mcc-innocentre,LOCKED,无,无,全部工程参数;授权(GSC有品牌词pos6.6),UNAVAILABLE,仅占位;品牌词表现待GSC复核,业务记录/授权
+macau-londoner,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+macau-city-of-dreams-phase2,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+cnpc-cracking-furnace,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+cnpc-liquid-furnace,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+cnooc-pr6-pipe-rack,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+shantou-luxshare-electronics-center,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+dongguan-huarun-center,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+guangzhou-high-end-equipment-base,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+futian-bonded-zone-customs,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+qianhai-dreamfactory,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+luohu-mixc-skybridge,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+xiegang-aviation-manufacturing,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+yixian-biotech-manufacturing,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权
+zhanjiang-logistics-port,LOCKED,无,无,全部工程参数;授权,UNAVAILABLE,仅占位,业务记录/授权

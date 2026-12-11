@@ -1,0 +1,6 @@
+conflict_id,item,variant_a,variant_b,locations,config_source,history,impact,status,action
+C01,WhatsApp号码,+86 131 1327 0408 (wa.me/8613113270408),+86 131 9200 7378 (wa.me/8613192007378),A号:Footer/MobileCTA/contact/全部markets/thank-you(20文件)；B号:仅FloatingButtons轮播数组,源码硬编码；FloatingButtons按localStorage在两号间轮换,历史SOP统一为A号(任务#122)；后用户社媒偏好B号；悬浮组件改为双号轮播,两号对应不同业务员，轮播属线索分配；但页脚/联系页固定A号、悬浮轮换，口径未统一可能造成客户对接不一致,CONFLICT(待负责人确认),不擅自替换/删除；请负责人确认官网统一对外号码或保留轮播机制
+C02,联系邮箱,zb@zhongsai-steelstructure.com(通用),iris@ 与 tangshuyu@(悬浮轮播),zb@:Footer；iris/tangshuyu:FloatingButtons轮播数组,源码硬编码,通用邮箱与业务员邮箱并存,客户可能进入不同收件入口；目前分工明确风险较低,NO BLOCK(记录),确认是否保留三邮箱分工
+C03,制造基地产权表述,可称东莞/惠州制造基地,禁止own factory/全资拥有表述,about/manufacturing等,合规硬规则,内部实际与对外营销口径存在差异,若宣称全资拥有工厂将构成不实陈述,PROHIBITED(已锁禁用词),统一使用"制造基地/manufacturing base"，不写产权
+C04,企业规模口径,对外:10万㎡/10万吨/300+工人,内部实际团队规模(不公开),about/home,营销口径缺独立佐证,数字未经证明,若被要求佐证可能无法提供,OWNER_CONFIRMED(待补证),要求提供场地/产能/用工证明，未补前不扩大数字
+C05,当地施工承包商表述,中赛=制造出口供应商+安装技术指导,禁止宣称海外当地施工/EPC总承包,全站,责任边界硬规则,业务实际为指导非承包,误述将带来合同与资质风险,PROHIBITED(已锁定),统一安装技术指导口径
