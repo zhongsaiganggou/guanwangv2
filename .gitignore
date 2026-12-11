@@ -64,10 +64,5 @@ docs/link-building/accounts.md
 # Link-building private tickets / edit keys (never commit)
 docs/link-building/.*
 
-# GA4/GSC read-only connector: track scripts, ignore local secrets, snapshots & logs
-!tools/google-growth-data/**/*.py
-!tools/google-growth-data/**/*.bat
-tools/google-growth-data/credentials/
-tools/google-growth-data/config.local.json
-tools/google-growth-data/reports/snapshots/
-tools/google-growth-data/reports/*.log
+# GA4/GSC read-only connector: local only (credentials + generated reports); never push
+tools/google-growth-data/
