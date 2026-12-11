@@ -339,13 +339,19 @@ const singaporeProjects = projects.filter(p => p.slug.startsWith('singapore-'));
   margin-bottom: 32px;
 }
 .faq-list {
-  max-width: 800px;
+  max-width: 1080px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.faq-list .faq-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 .faq-item {
   background: #fff;
   padding: 24px;
   border-radius: 8px;
-  margin-bottom: 16px;
+  margin-bottom: 0;
 }
 .faq-item h3 {
   font-size: 1.05rem;
@@ -392,6 +398,17 @@ const singaporeProjects = projects.filter(p => p.slug.startsWith('singapore-'));
   }
   .import-steps {
     grid-template-columns: repeat(3, 1fr);
+  }
+  .faq-list {
+    max-width: 800px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .faq-list .faq-item {
+    margin-bottom: 16px;
+  }
+  .faq-list .faq-item:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 @media (max-width: 768px) {

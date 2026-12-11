@@ -150,14 +150,29 @@ const faqs = [
       margin-bottom: 24px;
     }
     .tx-faq-list {
-      max-width: 720px;
+      max-width: 1080px;
       margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
     }
     .tx-faq-item {
       border: 1px solid #e5e5e5;
       border-radius: 8px;
-      margin-bottom: 10px;
+      margin-bottom: 0;
       overflow: hidden;
+    }
+    .tx-faq-item:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+    @media (max-width: 1024px) {
+      .tx-faq-list {
+        grid-template-columns: 1fr;
+        gap: 0;
+        max-width: 720px;
+      }
+      .tx-faq-item { margin-bottom: 10px; }
+      .tx-faq-item:last-child:nth-child(odd) { grid-column: auto; }
     }
     .tx-faq-item summary {
       padding: 14px 18px;

@@ -463,13 +463,19 @@ const stats = [
       line-height: 1.6;
     }
     .faq-list {
-      max-width: 800px;
+      max-width: 1080px;
       margin: 40px auto 0;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .faq-list .faq-item:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
     }
     .faq-item {
       border: 1px solid #e5e5e5;
       border-radius: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 0;
       overflow: hidden;
     }
     .faq-item summary {
@@ -515,6 +521,17 @@ const stats = [
       .price-table td {
         padding: 10px 12px;
         font-size: 0.88rem;
+      }
+      .faq-list {
+        max-width: 800px;
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .faq-list .faq-item {
+        margin-bottom: 12px;
+      }
+      .faq-list .faq-item:last-child:nth-child(odd) {
+        grid-column: auto;
       }
     }
   </style>

@@ -121,7 +121,14 @@ const footerCols = lang === 'zh' ? [
         <div class="footer-entity">
           <p><strong>{lang === 'zh' ? '法定公司：' : 'Legal Entity:'}</strong>{lang === 'zh' ? '深圳市中赛钢结构进出口有限公司' : 'Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd.'}</p>
           <p><strong>{lang === 'zh' ? '地址：' : 'Location:'}</strong>{lang === 'zh' ? '中国广东省深圳市前海深港合作区南山街道恰海大道1167号海运中心主塔楼1310号-080A' : 'Room 1310-080A, Main Tower, Shipping Center, No. 1167 Qiahai Avenue, Nanshan Sub-district, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China'}</p>
-          <p><strong>Email:</strong> <a href="mailto:zb@zhongsai-steelstructure.com">zb@zhongsai-steelstructure.com</a></p>
+          <p class="footer-email-row">
+            <strong>Email:</strong>
+            <a href="mailto:zb@zhongsai-steelstructure.com" class="footer-email-link">zb@zhongsai-steelstructure.com</a>
+            <button type="button" class="email-copy-btn" data-email-copy data-email="zb@zhongsai-steelstructure.com" data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>{lang === 'zh' ? '复制' : 'Copy'}</span>
+            </button>
+          </p>
           <p><strong>WhatsApp:</strong> <a href={lang === 'zh' ? 'https://wa.me/8613113270408?text=您好中赛钢构，我有一个钢结构项目，想沟通项目需求。' : 'https://wa.me/8613113270408?text=Hi%20ZhongSai%2C%20I%20have%20a%20steel%20structure%20project%20and%20would%20like%20to%20discuss%20the%20requirements.'} target="_blank" rel="noopener" data-ga-event="contact_phone_click">+86 131 1327 0408</a></p>
         </div>
         <div class="footer-social">
@@ -151,7 +158,48 @@ const footerCols = lang === 'zh' ? [
   </div>
 </footer>
 
+<script>
+  import '../scripts/email-copy.js';
+</script>
+
 <style>
+.footer-email-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.footer-email-link {
+  word-break: break-all;
+}
+.email-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.85);
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 7px;
+  cursor: pointer;
+  min-height: 30px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.email-copy-btn:hover {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-color: rgba(255,255,255,0.32);
+}
+.email-copy-btn:focus-visible {
+  outline: 2px solid rgba(255,255,255,0.55);
+  outline-offset: 2px;
+}
+.email-copy-btn svg {
+  display: block;
+}
 .footer-entity {
   margin-top: 16px;
   font-size: 0.8rem;

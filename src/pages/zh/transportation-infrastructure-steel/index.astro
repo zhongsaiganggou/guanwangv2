@@ -765,11 +765,17 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/transportation-infrast
   background: #eff6ff;
 }
 .faq-container {
-  max-width: 900px;
+  max-width: 1080px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.faq-container .faq-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 .faq-item {
-  margin-bottom: 12px;
+  margin-bottom: 0;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
   background: #fff;
@@ -808,6 +814,19 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/transportation-infrast
 }
 .faq-content p {
   margin: 0;
+}
+@media (max-width: 1024px) {
+  .faq-container {
+    max-width: 900px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .faq-container .faq-item {
+    margin-bottom: 12px;
+  }
+  .faq-container .faq-item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
 }
 @media (max-width: 768px) {
   .param-table th, .param-table td {

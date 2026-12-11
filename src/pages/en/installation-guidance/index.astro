@@ -621,9 +621,9 @@ const faqs = [
           <p>Common questions about steel structure installation guidance, technical support and project scope.</p>
         </div>
       </div>
-      <div style="max-width: 900px; margin: 40px auto 0; display: flex; flex-direction: column; gap: 12px;">
+      <div class="faq-list" style="max-width: 1080px; margin: 40px auto 0;">
         {faqs.map((item, i) => (
-          <details key={i} style="background: white; border-radius: 12px; border: 1px solid #e2e8f0; overflow: hidden;" class={`reveal reveal-delay-${(i % 4) + 1}`}>
+          <details key={i} style="background: white; border-radius: 12px; border: 1px solid #e2e8f0; overflow: hidden;" class={`faq-item reveal reveal-delay-${(i % 4) + 1}`}>
             <summary style="padding: 20px 24px; cursor: pointer; font-size: 16px; font-weight: 600; color: #0f172a; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
               <span>{item.q}</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" style="flex-shrink: 0;"><path d="M19 9l-7 7-7-7"/></svg>

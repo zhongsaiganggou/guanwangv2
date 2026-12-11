@@ -32,13 +32,18 @@ const t = lang === 'zh'
     <img src="/images/wecom-logo.png" alt="" width="28" height="28" aria-hidden="true" />
     <span class="float-label">{t.wecom}</span>
   </a>
-  <a href={emailUrl} class="float-btn float-email" aria-label="通过 Email 联系中赛钢构" title={t.email}>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
-      <rect x="2" y="4" width="20" height="16" rx="2"/>
-      <path d="m22 7-10 6L2 7"/>
-    </svg>
-    <span class="float-label">{t.email}</span>
-  </a>
+  <div class="float-email-wrap">
+    <button type="button" class="float-email-copy" data-email-copy data-email={emailAddresses[0]} data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+    </button>
+    <a href={emailUrl} class="float-btn float-email" aria-label={lang === 'zh' ? '通过 Email 联系中赛钢构' : 'Contact ZhongSai by Email'} title={t.email}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-10 6L2 7"/>
+      </svg>
+      <span class="float-label">{t.email}</span>
+    </a>
+  </div>
   <a href={kfUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-kf" aria-label="在线客服 / WeChat Customer Service" title={t.support}>
     <img src="/images/cs-agent.png" alt="" width="48" height="48" aria-hidden="true" />
     <span class="float-label">{t.support}</span>
@@ -46,9 +51,10 @@ const t = lang === 'zh'
 </div>
 
 <script is:inline define:vars={{ waNumbers, emailAddresses, waTextEncoded, emailSubjectEncoded }}>
-  (function () {
-    var WA_KEY = 'zs_wa_rotate';
-    var EMAIL_KEY = 'zs_email_rotate';
+  // 注意：Astro 的 define:vars 已用函数作用域包裹本脚本，无需再手写 IIFE，
+  // 否则结尾会出现双重闭合，外层 })(); 漏到 <script> 外成为可见文本。
+  var WA_KEY = 'zs_wa_rotate';
+  var EMAIL_KEY = 'zs_email_rotate';
 
     function getCount(key) {
       try { return parseInt(localStorage.getItem(key) || '0', 10) || 0; }
@@ -62,11 +68,14 @@ const t = lang === 'zh'
 
     var waLink = document.querySelector('.float-whatsapp');
     var emailLink = document.querySelector('.float-email');
+    var emailCopyBtn = document.querySelector('.float-email-copy');
 
     // Reflect the next destination before any click (also covers right-click / copy link).
     function sync() {
       if (waLink) waLink.setAttribute('href', waHref(waNumbers[getCount(WA_KEY) % 2]));
-      if (emailLink) emailLink.setAttribute('href', mailHref(emailAddresses[getCount(EMAIL_KEY) % 2]));
+      var emailAddr = emailAddresses[getCount(EMAIL_KEY) % 2];
+      if (emailLink) emailLink.setAttribute('href', mailHref(emailAddr));
+      if (emailCopyBtn) emailCopyBtn.setAttribute('data-email', emailAddr);
     }
     sync();
 
@@ -80,10 +89,44 @@ const t = lang === 'zh'
       emailLink.setAttribute('href', mailHref(emailAddresses[i]));
       setCount(EMAIL_KEY, getCount(EMAIL_KEY) + 1);
     });
-  })();
+</script>
+
+<script>
+  import '../scripts/email-copy.js';
 </script>
 
 <style>
+.float-email-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.float-email-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #1f4e79;
+  background: #ffffff;
+  border: 1px solid rgba(31,78,121,.25);
+  box-shadow: 0 3px 10px rgba(0,0,0,.18);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.float-email-copy:hover {
+  transform: scale(1.08);
+  background: #eef4fb;
+  border-color: rgba(31,78,121,.5);
+}
+.float-email-copy:active {
+  transform: scale(0.95);
+}
+.float-email-copy:focus-visible {
+  outline: 2px solid rgba(31,78,121,.55);
+  outline-offset: 2px;
+}
 .floating-social {
   position: fixed;
   right: 16px;
@@ -227,6 +270,13 @@ const t = lang === 'zh'
   .float-whatsapp,
   .float-wecom {
     display: none;
+  }
+  .float-email-wrap {
+    gap: 6px;
+  }
+  .float-email-copy {
+    width: 30px;
+    height: 30px;
   }
 }
 </style>

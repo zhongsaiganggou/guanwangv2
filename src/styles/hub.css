@@ -379,9 +379,19 @@
   font-size: 15px;
 }
 
-.faq-list {
-  max-width: 760px;
+.faq-list,
+.faq-container {
+  max-width: 1080px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.faq-list .faq-item:last-child:nth-child(odd),
+.faq-container .faq-item:last-child:nth-child(odd),
+.faq-list > details:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 /* Quote CTA Section */
@@ -434,6 +444,22 @@
   }
   .component-item-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .faq-list,
+  .faq-container {
+    max-width: 800px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .faq-list .faq-item,
+  .faq-container .faq-item,
+  .faq-list > details {
+    margin-bottom: 10px;
+  }
+  .faq-list .faq-item:last-child:nth-child(odd),
+  .faq-container .faq-item:last-child:nth-child(odd),
+  .faq-list > details:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 
@@ -726,14 +752,14 @@
 
 /* About FAQ */
 .faq-list {
-  max-width: 800px;
+  max-width: 1080px;
   margin: 0 auto;
 }
 .faq-item {
   background: #fff;
   border: 1px solid rgba(0,0,0,0.06);
   border-radius: 2px;
-  margin-bottom: 10px;
+  margin-bottom: 0;
   overflow: hidden;
 }
 .faq-item summary {

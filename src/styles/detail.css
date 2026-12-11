@@ -686,15 +686,22 @@
 
 /* ---------- FAQ (复用hub风格) ---------- */
 .detail-faq {
-  max-width: 800px;
+  max-width: 1080px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.detail-faq .faq-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 .faq-item {
   background: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 2px;
-  margin-bottom: 12px;
+  margin-bottom: 0;
   overflow: hidden;
 }
 
@@ -816,6 +823,17 @@
   }
   .related-links {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .detail-faq {
+    max-width: 800px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .detail-faq .faq-item {
+    margin-bottom: 12px;
+  }
+  .detail-faq .faq-item:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 

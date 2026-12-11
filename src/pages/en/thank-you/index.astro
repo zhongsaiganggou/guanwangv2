@@ -41,15 +41,20 @@ const description = 'Your steel structure project inquiry has been received. Zho
                 <b>+86 131 1327 0408</b>
               </span>
             </a>
-            <a href="mailto:zb@zhongsai-steelstructure.com" class="contact-method">
-              <span class="method-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-              </span>
-              <span class="method-text">
-                <small>EMAIL</small>
-                <b>zb@zhongsai-steelstructure.com</b>
-              </span>
-            </a>
+            <div class="contact-method contact-method-email">
+              <a href="mailto:zb@zhongsai-steelstructure.com" class="contact-method-main">
+                <span class="method-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <span class="method-text">
+                  <small>EMAIL</small>
+                  <b>zb@zhongsai-steelstructure.com</b>
+                </span>
+              </a>
+              <button type="button" class="email-copy-icon" data-email-copy data-email="zb@zhongsai-steelstructure.com" data-cta-label="Copy email" aria-label="Copy email address">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
           </div>
           <p class="wechat-note">WeChat is our primary contact channel. Add us and send your project drawings and requirements directly.</p>
         </div>
@@ -63,7 +68,52 @@ const description = 'Your steel structure project inquiry has been received. Zho
   </section>
 </BaseLayout>
 
+<script>
+  import '../../../scripts/email-copy.js';
+</script>
+
 <style>
+.contact-method-email {
+  padding: 10px 12px;
+  gap: 8px;
+}
+.contact-method-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+.contact-method-main .method-text {
+  min-width: 0;
+}
+.contact-method-main .method-text b {
+  word-break: break-all;
+}
+.email-copy-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--primary, #0a3d62);
+  background: rgba(10,61,98,.08);
+  border: 1px solid rgba(10,61,98,.2);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.email-copy-icon:hover {
+  background: rgba(10,61,98,.16);
+  border-color: rgba(10,61,98,.4);
+}
+.email-copy-icon:focus-visible {
+  outline: 2px solid rgba(10,61,98,.5);
+  outline-offset: 2px;
+}
 .thank-you-section {
   padding: 80px 0;
   background: var(--bg-light, #f8f9fa);

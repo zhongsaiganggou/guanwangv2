@@ -464,14 +464,38 @@ main {
 
 /* FAQ */
 .faq-list {
-  max-width: 800px;
+  max-width: 1080px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
 }
 
 .faq-item {
   border: 1px solid var(--color-gray-200, #e5e7eb);
   border-radius: 4px;
-  margin-bottom: 12px;
+  margin-bottom: 0;
   overflow: hidden;
+}
+
+.faq-list .faq-item:last-child:nth-child(odd),
+.faq-list > details:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1024px) {
+  .faq-list {
+    max-width: 800px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .faq-list .faq-item,
+  .faq-list > details {
+    margin-bottom: 12px;
+  }
+  .faq-list .faq-item:last-child:nth-child(odd),
+  .faq-list > details:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
 }
 
 .faq-question {

@@ -77,13 +77,19 @@ const supportItems = [
             <b>+86 131 1327 0408</b>
           </div>
         </a>
-        <a href="mailto:zb@zhongsai-steelstructure.com" class="contact-card">
-          <div class="contact-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
-          <div class="contact-card-info">
-            <small>EMAIL</small>
-            <b>zb@zhongsai-steelstructure.com</b>
-          </div>
-        </a>
+        <div class="contact-card contact-card-email">
+          <a href="mailto:zb@zhongsai-steelstructure.com" class="contact-card-main">
+            <div class="contact-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+            <div class="contact-card-info">
+              <small>EMAIL</small>
+              <b>zb@zhongsai-steelstructure.com</b>
+            </div>
+          </a>
+          <button type="button" class="email-copy-btn" data-email-copy data-email="zb@zhongsai-steelstructure.com" data-cta-label="Copy email" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy</span>
+          </button>
+        </div>
         <a href="#quote-form" class="contact-card contact-card-primary">
           <div class="contact-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
           <div class="contact-card-info">
@@ -92,6 +98,7 @@ const supportItems = [
           </div>
         </a>
       </div>
+      <p class="email-hint">Click the email to write directly, or tap “Copy” and paste the address into your mailbox.</p>
     </div>
   </section>
 
@@ -195,7 +202,63 @@ const supportItems = [
   </section>
 </BaseLayout>
 
+<script>
+  import '../../../scripts/email-copy.js';
+</script>
+
 <style>
+.contact-card-email {
+  padding: 14px 16px;
+  gap: 12px;
+}
+.contact-card-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 auto;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+.contact-card-main .contact-card-info {
+  min-width: 0;
+}
+.contact-card-main .contact-card-info b {
+  word-break: break-all;
+}
+.email-copy-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  min-height: 38px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary, #0a3d62);
+  background: rgba(10,61,98,.06);
+  border: 1px solid rgba(10,61,98,.25);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.email-copy-btn:hover {
+  background: rgba(10,61,98,.12);
+  border-color: rgba(10,61,98,.45);
+}
+.email-copy-btn:focus-visible {
+  outline: 2px solid rgba(10,61,98,.5);
+  outline-offset: 2px;
+}
+.email-copy-btn svg {
+  display: block;
+}
+.email-hint {
+  margin: 14px 0 0;
+  font-size: 0.85rem;
+  color: rgba(0,0,0,.55);
+  text-align: center;
+}
 .contact-hero {
   padding: 60px 0 40px;
   background: var(--bg-light, #f8f9fa);
@@ -337,6 +400,13 @@ const supportItems = [
 @media (max-width: 480px) {
   .support-grid {
     grid-template-columns: 1fr;
+  }
+  .contact-card-email {
+    flex-wrap: wrap;
+  }
+  .contact-card-email .email-copy-btn {
+    width: 100%;
+    justify-content: center;
   }
 }
 

@@ -426,7 +426,8 @@ const whatsapp = 'https://wa.me/8613113270408?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
   .uae-table td:last-child { color: #475569; line-height: 1.6; }
   .uae-table tr:last-child td { border-bottom: none; }
 
-  .uae-faq details { background: #fff; border: 1px solid #e5e7eb; border-radius: 2px; margin-bottom: 10px; }
+  .uae-faq details { background: #fff; border: 1px solid #e5e7eb; border-radius: 2px; margin-bottom: 0; }
+  .uae-faq details:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .uae-faq summary {
     list-style: none; cursor: pointer; padding: 16px 20px;
     font-weight: 600; font-size: 15px; color: #0f172a;
@@ -437,6 +438,10 @@ const whatsapp = 'https://wa.me/8613113270408?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
   .uae-faq details[open] summary::after { content: '\2212'; }
   .uae-faq details p { padding: 0 20px 16px; font-size: 14px; line-height: 1.75; color: #475569; margin: 0; }
 
+  @media (max-width: 1024px) {
+    .uae-faq details { margin-bottom: 10px; }
+    .uae-faq details:last-child:nth-child(odd) { grid-column: auto; }
+  }
   @media (max-width: 768px) {
     .uae-cap-item { grid-template-columns: 44px 1fr; gap: 14px; padding: 18px 0; }
     .uae-app-grid { grid-template-columns: 1fr; gap: 0; }
