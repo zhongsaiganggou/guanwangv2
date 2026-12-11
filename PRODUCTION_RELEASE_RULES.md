@@ -125,3 +125,17 @@ Astro 仅构建 `src/pages`、`src/content` 与 `public/` 静态资源、`functi
 
 干净源码构建引用的是真实存在的原始图：`03-commercial-public.jpg`、`detail-spiral-staircase.jpg`、`06-custom-engineering.jpg`、`app-special-custom.jpg`。
 **下一次经授权的干净生产部署会自然修复这两个 404 图位并与源码对齐**，无需也不应再手改 dist。
+
+---
+
+## 8. 项目目录与临时工作区管理（2026-12-09）
+
+本节是本地目录治理规则，不改变生产发布流程，也不授权修改正式网站、GitHub main、Cloudflare Production、D1/R2、CRM、GA4、自动发文或 Windows 定时任务。
+
+- **正式主仓**：`D:\zhongsai-website-v2`，位置固定，不再复制新的完整站点目录。
+- **临时 Worktree 根**：`D:\zhongsai-worktrees`。只有并行开发、大规模改造或明确隔离需求才创建 Worktree；普通任务优先用 Git 分支。
+- **历史归档**：`D:\zhongsai-archive`。按开发阶段和日期保存审计、发布报告、SEO/GEO 分析、UI 设计、验收截图、录屏、工程证据、独有素材、未提交源码和补丁；归档不得成为新的完整网站副本，不重复保存 Git 已安全保存的相同源码。
+- **登记**：每个临时 Worktree 必须写入 `D:\zhongsai-worktrees\REGISTRY.md`，登记任务编号、创建日期、负责人、Git 分支、基线 Commit、开发状态、是否已合并、是否已发布、回收条件。
+- **回收**：任务完成即做回收检查；先用完整文件、补丁和必要 Git 信息保存独有成果，再用 SHA-256 和可读取性/恢复验证核对。禁止 `git worktree remove --force`、`git reset --hard`、`git clean -fd`、强制递归删除未核实目录、删除任何 Git 分支。无法安全移除时保留并报告。
+- **敏感数据**：凭证、Token、Cookie、真实客户资料和数据库导出单独安全处理，不进入普通归档，也不上传 GitHub。
+- **现有例外**：C11 活跃线暂保留在 `D:\zhongsai-phase23c11`，不移动；其 3 个独有提交 `fb730c1`、`48d7c53`、`3dca640` 受保护。C11 完成正式发布验收后再检查并回收 C11 与 `D:\zhongsai-c11-clean`。
