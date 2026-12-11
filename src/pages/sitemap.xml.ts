@@ -46,6 +46,7 @@ export const GET: APIRoute = async () => {
     language: post.data.language,
     translationKey: post.data.translationKey,
     lastmod: post.data.updatedAt || post.data.publishedAt || new Date().toISOString().slice(0, 10),
+    coverImage: post.data.coverImage || null,
   }));
   
   // 4. 按translationKey分组，识别双语对应
@@ -95,6 +96,10 @@ export const GET: APIRoute = async () => {
     .map((url) => {
       const loc = `${SITE_URL}${url.path}`;
       const lines = ['  <url>', `    <loc>${escapeXml(loc)}</loc>`];
+      // 图片站点地图扩展（2026-12-11 SEO 差距清单 P2）：博客封面进入 Google 图片搜索
+      if (url.coverImage) {
+        lines.push(`    <image:image><image:loc>${escapeXml(`${SITE_URL}${url.coverImage}`)}</image:loc></image:image>`);
+      }
       
       // 只有存在双语对应时才添加hreflang
       if (url.translationKey && translationGroups.has(url.translationKey)) {
@@ -123,7 +128,8 @@ export const GET: APIRoute = async () => {
   
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${fixedUrlsXml}
 ${cmsUrlsXml}
 </urlset>`;

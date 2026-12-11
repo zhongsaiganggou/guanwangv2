@@ -1,5 +1,6 @@
 ﻿---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import ArticleJsonLd from '../../../../components/ArticleJsonLd.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
 
 const title = 'How to Choose a Steel Structure Supplier: Buyer Guide';
@@ -7,6 +8,7 @@ const description = 'A practical guide for overseas buyers on how to evaluate an
 const lang = 'en';
 ---
 
+<ArticleJsonLd title={title} description={description} lang={lang} slug="how-to-choose-steel-structure-supplier" />
 <BaseLayout title={title} description={description} lang={lang} singleLanguage={true}>
   <section class="article-hero">
     <div class="container">

@@ -1,0 +1,39 @@
+---
+// ArticleJsonLd.astro - 静态博客文章（直接使用 BaseLayout 的页面）的 BlogPosting 结构化数据
+// 2026-12-11 SEO 差距清单 P1：与 LegacyArticleLayout 内的同款标记保持字段一致
+interface Props {
+  title: string;
+  description: string;
+  lang: 'zh' | 'en';
+  slug: string;
+  category?: string;
+}
+
+const { title, description, lang, slug, category } = Astro.props;
+const SITE = 'https://zhongsai-steelstructure.com';
+const canonical = `${SITE}/${lang}/blog/${slug}/`;
+const displayTitle = title.replace(/\s*\|\s*ZhongSai\s*$/i, '').replace(/\s*\|\s*中赛钢构\s*$/, '').trim();
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  headline: displayTitle,
+  description,
+  image: [`${SITE}/images/og-default.jpg`],
+  author: {
+    '@type': 'Organization',
+    name: 'ZhongSai Steel Structure',
+    url: `${SITE}/${lang}/about/`,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'ZhongSai Steel Structure',
+    logo: { '@type': 'ImageObject', url: `${SITE}/images/logo-official-transparent-cropped.png` },
+  },
+  articleSection: category || 'Article',
+  inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+  url: canonical,
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />

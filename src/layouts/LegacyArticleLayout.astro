@@ -26,9 +26,36 @@ const isEN = lang === 'en';
 // H1 display title: remove "| ZhongSai" suffix (browser <title> keeps full brand suffix)
 const displayTitle = title.replace(/\s*\|\s*ZhongSai\s*$/i, '').trim();
 const resourcesUrl = isEN ? '/en/resources/' : '/zh/resources/';
+
+// BlogPosting 结构化数据（2026-12-11 SEO 差距清单 P1 补齐）
+const SITE = 'https://zhongsai-steelstructure.com';
+const pathname = Astro.url.pathname;
+const canonical = `${SITE}${pathname.endsWith('/') ? pathname : pathname + '/'}`;
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  headline: displayTitle,
+  description,
+  image: [`${SITE}/images/og-default.jpg`],
+  author: {
+    '@type': 'Organization',
+    name: 'ZhongSai Steel Structure',
+    url: `${SITE}/${lang}/about/`,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'ZhongSai Steel Structure',
+    logo: { '@type': 'ImageObject', url: `${SITE}/images/logo-official-transparent-cropped.png` },
+  },
+  articleSection: category,
+  inLanguage: isEN ? 'en' : 'zh-CN',
+  url: canonical,
+};
 const resourcesLabel = isEN ? 'Resources' : '技术资源';
 ---
 
+<script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
 <BaseLayout title={title} description={description} lang={lang} singleLanguage={!bilingual}>
   <article class="legacy-article">
     <!-- Breadcrumb: Home > Resources > Article -->

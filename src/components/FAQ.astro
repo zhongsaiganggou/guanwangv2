@@ -12,6 +12,17 @@ interface Props {
 }
 
 const { items, idPrefix = 'faq', lang = 'zh' } = Astro.props;
+
+// FAQPage 结构化数据：与可见问答内容同源输出，供 Google 富摘要抽取
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+};
 ---
 
 <div class="faq-list" id={`${idPrefix}-list`}>
@@ -39,6 +50,8 @@ const { items, idPrefix = 'faq', lang = 'zh' } = Astro.props;
     );
   })}
 </div>
+
+{items.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
 
 <script>
   // FAQ展开/收起逻辑（纯JS，无依赖，不复制旧站代码）

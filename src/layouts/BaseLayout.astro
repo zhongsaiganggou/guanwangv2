@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
 import SiteContactD from '../components/SiteContactD.astro';
-import { buildOrganizationJsonLd, buildBreadcrumbJsonLd } from '../data/seo-structure';
+import { buildOrganizationJsonLd, buildBreadcrumbJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import '../styles/global.css';
 import '../styles/site-d.css';
 import '../styles/motion-c9.css';
@@ -27,6 +27,7 @@ const effectiveNoindex = noindex || isPreview;
 const isHome = currentPath === `/${lang}/` || currentPath === `/${lang}`;
 const orgLd = !noindex ? buildOrganizationJsonLd() : null;
 const crumbLd = !isHome && !noindex ? buildBreadcrumbJsonLd(currentPath) : null;
+const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
 ---
 
 <!DOCTYPE html>
@@ -37,6 +38,7 @@ const crumbLd = !isHome && !noindex ? buildBreadcrumbJsonLd(currentPath) : null;
   <Analytics />
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+  {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
   <script is:inline src="/scripts/motion-c9.js" defer></script>
 </head>
 <body class="site-d" data-phase="23-c">

@@ -617,6 +617,20 @@ export function buildOrganizationJsonLd() {
   };
 }
 
+// ---- WebSite 实体：仅首页输出，支撑 Google 搜索结果中的网站名称展示 ----
+export function buildWebSiteJsonLd(lang: 'zh' | 'en' = 'en') {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: 'ZhongSai Steel Structure',
+    alternateName: '中赛钢构',
+    url: `${SITE_URL}/`,
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+  };
+}
+
 // ---- Sitemap：仅包含可上线的正式内容页（排除占位页 / test / 根重定向） ----
 const SITEMAP_SECTIONS = [
   '', // 首页
