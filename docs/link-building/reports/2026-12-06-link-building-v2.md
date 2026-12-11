@@ -373,7 +373,7 @@
 - `BACKLINK_PUBLISHING_SOP.md` 已升级为 V2。
 - `backlink-register.md` 已追加 V2 评分与处置段。
 - `directory-targets.md` 已加入 V2 说明并修正企业邮箱口径。
-- `company-profile-pack.md` 已移除 `factory-direct / own factory / no trading middlemen` 等冲突表述。
+- `company-profile-pack.md` 已移除 `factory-direct / manufacturing bases / no trading middlemen` 等冲突表述。
 
 ---
 

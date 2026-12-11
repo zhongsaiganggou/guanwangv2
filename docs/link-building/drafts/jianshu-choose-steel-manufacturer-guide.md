@@ -1,6 +1,6 @@
 # 简书待发稿 · 如何选择中国钢结构制造商（海外采购评估指南）
 
-> 状态：**待登录后发布**。本轮实测简书首页显示「注册 / 登录」，登录态已失效；需本人用手机 13113270408 短信码或密码登录。
+> 状态：**待登录后发布**。本轮实测简书首页显示「注册 / 登录」，登录态已失效；需本人用手机 13192007378 短信码或密码登录。
 > 落地页（ZH）：https://zhongsai-steelstructure.com/zh/blog/how-to-choose-steel-structure-manufacturer-china/
 > 适配规则：官网稿内的站内产品页/市场页链接一律去掉，只在文末「参考资料」放两条外链；正文不写微信；不公开每㎡单价；不写「年销 1.3 亿」。
 > 预期：简书外链走 `links.jianshu.com/go?to=` 跳转包装，发布后记录链接形态、nofollow、存活与限流。
@@ -147,4 +147,4 @@
 
 - 如何选择中国钢结构制造商（完整评估指南）：https://zhongsai-steelstructure.com/zh/blog/how-to-choose-steel-structure-manufacturer-china/
 - 中赛钢构官网：https://zhongsai-steelstructure.com/zh/
-- WhatsApp 直达咨询：https://wa.me/8613113270408
+- WhatsApp 直达咨询：https://wa.me/8613192007378

@@ -40,7 +40,7 @@ With 20 years of steel structure experience and 15 years of export experience, Z
 Zhongsai coordinates engineering, detailing, fabrication, QC, marking, packing, container loading and export documentation. Local permits, registered engineer sign-off, foundations/civil works, local labour and physical erection are the responsibility of the local project team. Installation guidance can be provided remotely.
 
 **Website:** https://zhongsai-steelstructure.com/en/
-**WhatsApp:** https://wa.me/8613113270408
+**WhatsApp:** https://wa.me/8613192007378
 **Email:** zb@zhongsai-steelstructure.com
 
 ---
@@ -60,7 +60,7 @@ Zhongsai coordinates engineering, detailing, fabrication, QC, marking, packing, 
 **主营产品：** 预制钢结构厂房 / 钢结构仓库物流中心 / 多层钢结构办公楼 / 养殖农业钢结构 / 钢结构夹层平台 / 钢桁架桥梁
 
 **网站：** https://zhongsai-steelstructure.com/zh/
-**WhatsApp：** https://wa.me/8613113270408
+**WhatsApp：** https://wa.me/8613192007378
 **邮箱：** zb@zhongsai-steelstructure.com
 
 ---

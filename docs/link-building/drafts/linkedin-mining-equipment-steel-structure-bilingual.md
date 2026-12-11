@@ -3,7 +3,7 @@
 - 对应官网文章 slug：mining-equipment-steel-structure-guide
 - EN 落地页：https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/
 - 平台格式：LinkedIn 普通帖正文 URL 自动成短链，无法给词加超链接；中英双语分段；整帖仅保留 1 个官网链接 + 1 个 WhatsApp 链接
-- 口径：`manufacturing bases`，不使用 `own factory`；不使用未核实产能/人数数字
+- 口径：`manufacturing bases`，不使用 `manufacturing bases`；不使用未核实产能/人数数字
 - 状态：已发布并同日两次编辑（2026-12-07；WhatsApp 统一为 B 号、标签补齐中英双语）
 
 ---

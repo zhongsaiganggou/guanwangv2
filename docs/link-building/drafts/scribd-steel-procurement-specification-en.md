@@ -91,7 +91,7 @@ Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. is a China-based sup
 
 - Website: https://zhongsai-steelstructure.com
 - EN guide: https://zhongsai-steelstructure.com/en/blog/steel-building-procurement-specification-guide/
-- WhatsApp: https://wa.me/8613113270408
+- WhatsApp: https://wa.me/8613192007378
 - Email: zb@zhongsai-steelstructure.com
 - Address: Yuanzhou Town, Boluo County, Huizhou, Guangdong, China 516100
 

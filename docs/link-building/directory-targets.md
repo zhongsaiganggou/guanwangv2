@@ -64,7 +64,7 @@
 
 - 平台：Yellow Pages UAE（https://www.yellowpages-uae.com/pages/list-your-business）
 - 状态：⏳ **已提交成功**，页面回「Thank you for your interest in listing your business」，等人工审核上线；2026-12-08 回读 `/uae/zhongsai` 25s 超时、curl 90s 0 bytes，本轮无法确认，上次 2026-12-06 仍只有路由 slug 回显和 Timpex 结果、无我方条目
-- 提交内容：公司名、业务（钢结构制作：预制仓库/车间/屋架/管廊）、地址 Yuanzhou Town, Boluo County / Huizhou / China、官网 https://zhongsai-steelstructure.com、电话 +86 8613113270408
+- 提交内容：公司名、业务（钢结构制作：预制仓库/车间/屋架/管廊）、地址 Yuanzhou Town, Boluo County / Huizhou / China、官网 https://zhongsai-steelstructure.com、电话 +86 8613192007378
 - 备注：免费、无需邮箱验证、接受境外地址（Country 为自由文本）；审核后需回查条目页 URL；不能把 `/uae/zhongsai` 路由页当作已上线条目
 
 ### 墨西哥 / 巴西 / 南非 / 加纳 / 埃塞俄比亚 / 阿尔巴尼亚
@@ -115,7 +115,7 @@
 - 公司名：`Zhongsai Steel Structure Co., Ltd.`
 - 地址：`Yuanzhou Town, Boluo County, Huizhou, Guangdong, China`
 - 官网：`https://zhongsai-steelstructure.com`
-- 电话/WhatsApp：`+86 131 1327 0408`（https://wa.me/8613113270408）
+- 电话/WhatsApp：`+86 131 9200 7378`（https://wa.me/8613192007378）
 - 邮箱：`zb@zhongsai-steelstructure.com`
 - 简介：`company-profile-pack.md` 里的 EN 长描述
 - 分类：Fabricated Structural Metal Manufacturing；备选 Construction → Structural Steel Contractors

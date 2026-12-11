@@ -24,7 +24,7 @@ Full comparison (quality, inspection, speed, cost and when to use each):
 https://zhongsai-steelstructure.com/en/blog/bolted-connections-vs-site-welding/
 
 Questions on your own frame? Send the drawings and we can explain how it will be bolted and what your local crew needs to prepare:
-https://wa.me/8613113270408
+https://wa.me/8613192007378
 
 —
 

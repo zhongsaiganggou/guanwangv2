@@ -54,7 +54,7 @@ Website: https://zhongsai-steelstructure.com
 
 - [ ] 无虚构客户/项目/面积/吨位/价格/节省比例；工程参数未给固定全球值。
 - [ ] 品牌事实仅用 20 年 / 15 年 / 年产 10 万吨（如需）/ 300+ 人（如需）/ CE EN 1090 / CSA CWB / CIDB / 40+ 国家。
-- [ ] 未出现 own factory / world-class / leading / No.1 / best / cheap；未写微信、个人 Gmail、单价。
+- [ ] 未出现 manufacturing bases / large-scale / leading / No.1 / best / cheap；未写微信、个人 Gmail、单价。
 - [ ] 仅 1 个上下文链接（作者简介），符合对方上限。
 - [ ] 选题与官网现有文章角度不同（官网无"远程质量管控/ITP 综合指南"专文），不构成重复首发冲突。
 - [ ] 已确认接受"发布后版权归对方"条款。

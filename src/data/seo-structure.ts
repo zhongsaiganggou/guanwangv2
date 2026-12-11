@@ -605,7 +605,7 @@ export function buildOrganizationJsonLd() {
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/images/logo-official-transparent-cropped.png`,
     description:
-      'A China-based steel structure manufacturer and exporter with its own factory in Guangdong, providing detailing support, fabrication, structural steel component supply, packing, container loading, export coordination and overseas installation technical guidance.',
+      'A China-based steel structure manufacturer and exporter with its manufacturing bases in Guangdong, providing detailing support, fabrication, structural steel component supply, packing, container loading, export coordination and overseas installation technical guidance.',
     email: 'zb@zhongsai-steelstructure.com',
     telephone: '+86 131 9200 7378',
     sameAs: [

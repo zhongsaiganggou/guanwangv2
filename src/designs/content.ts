@@ -21,7 +21,7 @@ export const brand = {
     countries: 'Global',
   },
   email: 'zb@zhongsai-steelstructure.com',
-  whatsapp: 'https://wa.me/8613113270408',
+  whatsapp: 'https://wa.me/8613192007378',
   bases: {
     en: 'Dongguan and Huizhou manufacturing bases, Guangdong, China',
     zh: '中国广东东莞、惠州制造基地',

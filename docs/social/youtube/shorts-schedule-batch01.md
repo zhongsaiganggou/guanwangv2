@@ -33,7 +33,7 @@
 
 - 公司英文名 `Zhongsai Steel Structure Co., Ltd.`；品牌「中赛钢构」。
 - 可用事实：20 年制造、15 年出口、年产 10 万吨、300+ 工人、CE EN 1090 / CSA CWB / CIDB、销往 40+ 国家。
-- **禁止**「年销 1.3 亿」；**禁止**公开每㎡单价；正文不写微信；联系方式统一 WhatsApp 直达 `https://wa.me/8613113270408`。
+- **禁止**「年销 1.3 亿」；**禁止**公开每㎡单价；正文不写微信；联系方式统一 WhatsApp 直达 `https://wa.me/8613192007378`。
 - 标题、文案、话题标签一律中英双语；落地页优先 EN 站 `https://zhongsai-steelstructure.com/en/`。
 
 ### 生产注意
@@ -68,72 +68,72 @@
 
 #### Day 1 · 工厂全面介绍（共 · 通用）
 - 标题：`Inside Our Steel Structure Factory | 走进中赛钢构工厂 | ZhongSai`
-- 文案：20 years in steel fabrication, 15 years exporting, 100,000 tons annual capacity, 300+ workers; CE EN 1090 / CSA CWB / CIDB certified, projects delivered to 40+ countries. WhatsApp: https://wa.me/8613113270408
+- 文案：20 years in steel fabrication, 15 years exporting, 100,000 tons annual capacity, 300+ workers; CE EN 1090 / CSA CWB / CIDB certified, projects delivered to 40+ countries. WhatsApp: https://wa.me/8613192007378
 - 标签：`#SteelStructure #SteelFactory #SteelFabrication #钢结构工厂 #源头工厂 #钢结构出口`
 
 #### Day 2 · 万平大型生产车间（总 · 通用）
 - 标题：`Large-Scale Workshop for Bulk Steel Projects | 万平生产车间承接大型项目 | ZhongSai`
-- 文案：From dozens of tons to tens of thousands of tons, one modern workshop controls precision and delivery. Send your drawings or requirements for a review. WhatsApp: https://wa.me/8613113270408
+- 文案：From dozens of tons to tens of thousands of tons, one modern workshop controls precision and delivery. Send your drawings or requirements for a review. WhatsApp: https://wa.me/8613192007378
 - 标签：`#SteelWorkshop #SteelContractor #PrefabSteel #钢结构厂房 #工程总包 #钢结构出口`
 
 #### Day 3 · 马来西亚 40 天交付（共 · 马来西亚）
 - 标题：`Malaysia Project Delivered in About 40 Days | 马来西亚项目约40天交付 | ZhongSai`
-- 文案：Steel workshop / warehouse project delivered to Malaysia on a tight schedule. CIDB-supported delivery, export documents prepared. WhatsApp: https://wa.me/8613113270408
+- 文案：Steel workshop / warehouse project delivered to Malaysia on a tight schedule. CIDB-supported delivery, export documents prepared. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Malaysia #SteelWarehouse #SteelBuilding #马来西亚 #钢结构厂房 #CIDB`
 
 #### Day 4 · 印尼设计到加工（共 · 印尼）
 - 标题：`From Design to Fabrication — Indonesia Project | 印尼项目从设计到加工 | ZhongSai`
-- 文案：Design, detailing, fabrication and packing for an Indonesia steel project. Adapted to local climate and usage requirements. WhatsApp: https://wa.me/8613113270408
+- 文案：Design, detailing, fabrication and packing for an Indonesia steel project. Adapted to local climate and usage requirements. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Indonesia #SteelStructure #SteelFabrication #印尼 #钢结构厂房 #出口钢构`
 
 #### Day 5 · CIDB 合规交付卸柜（总 · 马来西亚）
 - 标题：`CIDB-Compliant Delivery to Malaysia | CIDB认证合规交付卸柜 | ZhongSai`
-- 文案：Malaysia-bound steel components unloaded after CIDB-compliant delivery. For contractors and importers needing documentation-ready supply. WhatsApp: https://wa.me/8613113270408
+- 文案：Malaysia-bound steel components unloaded after CIDB-compliant delivery. For contractors and importers needing documentation-ready supply. WhatsApp: https://wa.me/8613192007378
 - 标签：`#CIDB #Malaysia #SteelImport #马来西亚 #合规交付 #钢结构进口`
 
 #### Day 6 · 泰国 26 条货柜 5 天发完（共 · 泰国）
 - 标题：`26 Containers Shipped to Thailand in 5 Days | 泰国26条货柜5天发完 | ZhongSai`
-- 文案：Volume and dispatch efficiency on the Thailand project — 26 containers completed and shipped within 5 days. WhatsApp: https://wa.me/8613113270408
+- 文案：Volume and dispatch efficiency on the Thailand project — 26 containers completed and shipped within 5 days. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Thailand #SteelExport #ContainerLoading #泰国 #钢结构出口 #装柜`
 
 #### Day 7 · 肯尼亚厂房（共 · 肯尼亚）
 - 标题：`Steel Structure Workshop for Kenya | 肯尼亚钢结构厂房 | ZhongSai`
-- 文案：Steel workshop components prepared for a Kenya project. Export-grade packing and corrosion protection before shipment. WhatsApp: https://wa.me/8613113270408
+- 文案：Steel workshop components prepared for a Kenya project. Export-grade packing and corrosion protection before shipment. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Kenya #Africa #SteelWorkshop #肯尼亚 #非洲 #钢结构厂房`
 
 #### Day 8 · 埃塞俄比亚厂房（共 · 埃塞俄比亚）
 - 标题：`Steel Building Project in Ethiopia | 埃塞俄比亚钢结构厂房 | ZhongSai`
-- 文案：Steel structure building delivered to Ethiopia, part of our Africa project track record. WhatsApp: https://wa.me/8613113270408
+- 文案：Steel structure building delivered to Ethiopia, part of our Africa project track record. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Ethiopia #EastAfrica #SteelBuilding #埃塞俄比亚 #非洲 #钢结构`
 
 #### Day 9 · 智利两层超市 330 吨（共 · 智利 · 720×1280）
 - 标题：`330-Ton Two-Storey Supermarket Steel Frame, Chile | 智利两层超市330吨钢构 | ZhongSai`
-- 文案：Two-storey supermarket steel frame, 330 tons, Chile. Loading plan optimized to cut freight (14 containers planned to 13). WhatsApp: https://wa.me/8613113270408
+- 文案：Two-storey supermarket steel frame, 330 tons, Chile. Loading plan optimized to cut freight (14 containers planned to 13). WhatsApp: https://wa.me/8613192007378
 - 标签：`#Chile #Supermarket #SteelFrame #智利 #钢结构超市 #海运装柜`
 
 #### Day 10 · 厄瓜多尔 6 层公寓（共 · 厄瓜多尔）
 - 标题：`6-Storey Steel Residential Apartment, Ecuador | 厄瓜多尔6层钢结构住宅公寓 | ZhongSai`
-- 文案：Multi-storey residential steel frame for Ecuador — beyond single-storey workshops and warehouses. WhatsApp: https://wa.me/8613113270408
+- 文案：Multi-storey residential steel frame for Ecuador — beyond single-storey workshops and warehouses. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Ecuador #MultiStorey #SteelApartment #厄瓜多尔 #多层钢结构 #住宅公寓`
 
 #### Day 11 · 沙特六栋厂房准时交付（共 · 沙特）
 - 标题：`Six Factories Delivered On Time in Saudi Arabia | 沙特六栋厂房准时交付 | ZhongSai`
-- 文案：Six steel factories shipped to Saudi Arabia on schedule, repeat order from the customer. WhatsApp: https://wa.me/8613113270408
+- 文案：Six steel factories shipped to Saudi Arabia on schedule, repeat order from the customer. WhatsApp: https://wa.me/8613192007378
 - 标签：`#SaudiArabia #SteelFactory #OnTimeDelivery #沙特 #钢结构厂房 #准时交付`
 
 #### Day 12 · 业主直采源头工厂（个 · 通用）
 - 标题：`Buy Direct From the Source Factory, Not a Middleman | 不找总包，直接对接源头工厂 | ZhongSai`
-- 文案：For property owners building a workshop or warehouse: deal directly with the steel structure source factory. Drawings optional; one-stop from design to packing. WhatsApp: https://wa.me/8613113270408
+- 文案：For property owners building a workshop or warehouse: deal directly with the steel structure source factory. Drawings optional; one-stop from design to packing. WhatsApp: https://wa.me/8613192007378
 - 标签：`#SteelBuildingOwner #SourceFactory #DirectSupply #业主自建 #源头工厂 #钢结构`
 
 #### Day 13 · Q355B 按当地规范验算（总 · 通用 · 720×1280）
 - 标题：`Q355B Steel Checked Against Local Codes | Q355B国标钢按当地规范验算 | ZhongSai`
-- 文案：Q355B sections reviewed and checked against destination local codes before fabrication. For contractors who need structural calculations to match site conditions. WhatsApp: https://wa.me/8613113270408
+- 文案：Q355B sections reviewed and checked against destination local codes before fabrication. For contractors who need structural calculations to match site conditions. WhatsApp: https://wa.me/8613192007378
 - 标签：`#Q355B #SteelDesign #StructuralEngineering #钢材 #结构设计 #钢结构规范`
 
 #### Day 14 · 出口级防腐（共 · 通用）
 - 标题：`Export-Grade Corrosion Protection | 防腐按出口级标准验收放行 | ZhongSai`
-- 文案：Corrosion protection follows export-grade standards; components pass inspection before release. Galvanizing and coating options by project climate. WhatsApp: https://wa.me/8613113270408
+- 文案：Corrosion protection follows export-grade standards; components pass inspection before release. Galvanizing and coating options by project climate. WhatsApp: https://wa.me/8613192007378
 - 标签：`#AntiCorrosion #GalvanizedSteel #SteelProtection #防腐 #镀锌 #出口钢结构`
 
 ## 四、第二批备用候选池（按地区，序号对应清单）
@@ -153,7 +153,7 @@
 - 解锁前：只发 Shorts，不依赖社区帖。
 - 解锁后节奏：每 2–3 天 1 条社区帖，作为 Shorts 与官网文章的辅助引流。
 - 形态轮换：项目现场图、投票（如「下一条想看哪个国家案例」）、知识问答、最新 Shorts 预告。
-- 文案：中英双语；挂最新 Shorts 链接 + EN 落地页 `https://zhongsai-steelstructure.com/en/` + WhatsApp `https://wa.me/8613113270408`；不堆外链。
+- 文案：中英双语；挂最新 Shorts 链接 + EN 落地页 `https://zhongsai-steelstructure.com/en/` + WhatsApp `https://wa.me/8613192007378`；不堆外链。
 - 回访：每条 Shorts 记录观看、完播、点赞、订阅转化与 GA4 引荐来源；社区帖仅看辅助点击，不按 SEO 权重渠道考核。
 
 ## 六、待办
