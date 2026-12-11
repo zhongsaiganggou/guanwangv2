@@ -9,7 +9,7 @@ import Analytics from '../components/Analytics.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SiteContactD from '../components/SiteContactD.astro';
-import { buildOrganizationJsonLd } from '../data/seo-structure';
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import { brand, certs, solutions, nav, t } from './content';
 
 interface Props { lang: 'en' | 'zh'; path: string; noindex?: boolean; }
@@ -19,6 +19,8 @@ const href = (en: string, zh: string) => (lang === 'zh' ? zh : en);
 const altLangHref = c ? '/en/' : '/zh/';
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const orgLd = buildOrganizationJsonLd();
+// WebSite 实体：仅双语首页输出（/en/ /zh/），设计预览页不输出
+const websiteLd = (path === '/en/' || path === '/zh/') && !noindex ? buildWebSiteJsonLd(lang) : null;
 
 const copy = c
   ? {
@@ -238,6 +240,7 @@ const dSrcset = (name, widths, ext) => widths.map((w) => `${dImage(name, w, ext)
   />
   <Analytics />
   <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />
+  {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
   <link rel="icon" href="/images/logo-official-transparent.png" />
 </head>
 <body class:list={['site-d', 'dD', c ? 'is-zh' : 'is-en']} data-phase="23-c">
