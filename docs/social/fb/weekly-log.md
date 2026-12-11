@@ -28,3 +28,4 @@
 | 2026-12-08 | 存量优化 | 钢结构焊接质量控制：补责任边界表、5 个 GEO 问答、5 条内链 + 制造质量能力页、translationKey 配对修复、封面字段与元数据补全，软化焊工复评周期表述 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-welding-quality-control-guide/ |
 | 2026-12-09 | 存量优化 | 钢结构厂房檐高与净高规划：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、Related Resources、ZH 元数据补全，既有 4 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-eave-height-clear-height-planning/ |
 | 2026-12-10 | 存量优化 | 钢结构基础设计指南：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、相关阅读列表，软化固定公差表述，既有 3 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-foundation-design-guide/ |
+| 2026-12-11 | 存量优化 | C 型檩条与 Z 型檩条选型：正文 791→2499 词重建，新增跨度条件决策表、檩条荷载表阅读表、6 类选型错例、9 条询价清单、6 个 GEO 问答、9 条内链与相关资料块，ZH 同构；既有 5 图重新归位，未新增图片 | https://zhongsai-steelstructure.com/zh/blog/purlin-selection-c-vs-z/ |
