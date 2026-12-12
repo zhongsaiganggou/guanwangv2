@@ -155,6 +155,8 @@ const EXACT = new Map([
   ['/zh/products/materials/terms/', '/zh/terms/'],
   ['/zh/products/materials/coating-system/', '/zh/manufacturing-quality/'],
   ['/zh/steel-building-solutions/blog/index/', '/zh/resources/'],
+  // Directory form of the same legacy zh blog (mirrors _redirects L30 intent).
+  ['/zh/steel-building-solutions/blog/', '/zh/resources/'],
   ['/zh/projects/privacy/', '/zh/privacy/'],
   ['/zh/projects/terms/', '/zh/terms/'],
   ['/zh/projects/contact/', '/zh/contact/'],
@@ -209,10 +211,16 @@ const PATTERNS = [
   [/^\/zh\/solutions\/agriculture/i, '/zh/agricultural-steel-buildings/'],
   // Services
   [/^\/en\/services\//, '/en/services/structural-steel-detailing/'],
-  // Legacy steel-building-solutions
-  [/steel-building-solutions\/agriculture/i, '/en/agricultural-steel-buildings/'],
-  [/steel-building-solutions\/energy/i, '/en/steel-mining-factory/'],
-  [/steel-building-solutions\//, '/en/solutions/'],
+  // Legacy steel-building-solutions — anchored + language-aware.
+  // The former unanchored /steel-building-solutions\// regex swept /zh/ paths to
+  // /en/solutions/ and ran BEFORE the static _redirects, defeating the zh exact
+  // rule (blog -> /zh/resources/) and the zh solutions wildcard.
+  [/^\/(en\/)?steel-building-solutions\/agriculture/i, '/en/agricultural-steel-buildings/'],
+  [/^\/zh\/steel-building-solutions\/agriculture/i, '/zh/agricultural-steel-buildings/'],
+  [/^\/(en\/)?steel-building-solutions\/energy/i, '/en/steel-mining-factory/'],
+  [/^\/zh\/steel-building-solutions\/energy/i, '/zh/steel-mining-factory/'],
+  [/^\/(en\/)?steel-building-solutions\//, '/en/solutions/'],
+  [/^\/zh\/steel-building-solutions\//, '/zh/solutions/'],
   // Top-level legacy steel-* (real steel-workshop/warehouse/mining/supermarket are
   // directory routes already returned via ROUTES)
   [/^\/en\/steel-/, '/en/solutions/'],
