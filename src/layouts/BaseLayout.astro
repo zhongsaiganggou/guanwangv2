@@ -21,6 +21,7 @@ interface Props {
 const { title, description, lang, noindex = false, singleLanguage = false } = Astro.props;
 const currentPath = Astro.url.pathname;
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
 const effectiveNoindex = noindex || isPreview;
 
 // 首页/内容页都输出 Organization 实体（语言无关，每页至多 1 个）；正式内容页另输出 BreadcrumbList；占位页不输出
@@ -35,6 +36,8 @@ const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
 <head>
   <SEOHead title={title} description={description} lang={lang} noindex={effectiveNoindex} singleLanguage={singleLanguage} />
   <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
+  <script is:inline set:html={gtmInit}></script>
+  {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
   <Analytics />
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
@@ -42,6 +45,7 @@ const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
   <script is:inline src="/scripts/motion-c9.js" defer></script>
 </head>
 <body class="site-d" data-phase="23-c">
+  {!isPreview && (<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTPL3HPN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>)}
   <a class="skip-link" href="#main">{lang === 'zh' ? '跳到主要内容' : 'Skip to main content'}</a>
   <Header lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
   <main id="main">

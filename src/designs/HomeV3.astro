@@ -7,7 +7,7 @@
 import '../styles/home-v3-tokens.css';
 import '../styles/home-v3.css';
 import SEOHead from '../components/SEOHead.astro';
-import { buildOrganizationJsonLd } from '../data/seo-structure';
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 
 interface Props { lang: 'en' | 'zh'; }
 const { lang } = Astro.props;
@@ -19,6 +19,7 @@ const altLangHref = c ? '/en/' : '/zh/';
 const quoteHref = u('steel-structure-quote/');
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const orgLd = buildOrganizationJsonLd();
+const websiteLd = buildWebSiteJsonLd(lang);
 const year = new Date().getFullYear();
 const title = c
   ? '中赛钢构｜钢结构设计、深化、制造与出口交付'
@@ -389,6 +390,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
+  {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
 </head>
 <body>
   
