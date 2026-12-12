@@ -29,3 +29,4 @@
 | 2026-12-09 | 存量优化 | 钢结构厂房檐高与净高规划：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、Related Resources、ZH 元数据补全，既有 4 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-eave-height-clear-height-planning/ |
 | 2026-12-10 | 存量优化 | 钢结构基础设计指南：5 个 GEO 问答、6 条博客内链 + 工程设计能力页、相关阅读列表，软化固定公差表述，既有 3 图保留 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-foundation-design-guide/ |
 | 2026-12-11 | 存量优化 | C 型檩条与 Z 型檩条选型：正文 791→2499 词重建，新增跨度条件决策表、檩条荷载表阅读表、6 类选型错例、9 条询价清单、6 个 GEO 问答、9 条内链与相关资料块，ZH 同构；既有 5 图重新归位，未新增图片 | https://zhongsai-steelstructure.com/zh/blog/purlin-selection-c-vs-z/ |
+| 2026-12-12 | 存量优化 | 钢结构吊装吊车选择：正文 828→2267 词重建，新增四数字决策表、吊装重量构成表、载荷表六步读法、六类吊车对比表、吊装方法与编号包装对照表、7 步顺序、现场清单、6 类失手点、6 个 GEO 问答、5 条博客内链 + 安装指导能力页；既有 5 图重新归位，未新增图片 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-erection-crane-selection/ |
