@@ -15,10 +15,8 @@ export const brand = {
   facts: {
     yearsSteel: 20,
     yearsExport: 15,
-    baseM2: '100,000',
-    capacityT: '100,000',
-    workforce: '300+',
-    countries: 'Global',
+    bases: '2',
+    countries: '40+',
   },
   email: 'zb@zhongsai-steelstructure.com',
   whatsapp: 'https://wa.me/8613192007378',

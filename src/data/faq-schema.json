@@ -1,0 +1,798 @@
+{
+  "/en/about/": [
+    {
+      "question": "Is ZhongSai a steel structure manufacturer or trading company?",
+      "answer": "ZhongSai combines manufacturing and export. The contracting and export entity shown on this website is Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd., which holds import/export qualification. Core steel components are fabricated at our manufacturing bases in Guangdong, which operates under its own company name. ZhongSai is not a pure trader that subcontracts entire orders to third-party mills."
+    },
+    {
+      "question": "Why is the company name on the website different from the factory name?",
+      "answer": "The website uses the export entity's name, Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd., which handles contracting, export, documentation and project coordination. Fabrication is carried out at our manufacturing bases in Guangdong, which operates under its own company name. These are different roles in the same delivery chain, not an indication that the order is subcontracted."
+    },
+    {
+      "question": "Where are ZhongSai's manufacturing bases?",
+      "answer": "ZhongSai steel components are fabricated at our manufacturing bases in Guangdong, with coordinated capacity in Dongguan and Huizhou. Production is scheduled by project scope, drawing approval and delivery milestones."
+    },
+    {
+      "question": "Does ZhongSai have its own design team?",
+      "answer": "ZhongSai has a structural design and detailing team for design coordination, connection detailing, fabrication drawings and manufacturing/transport/assembly interface coordination. Design responsibility is determined by project contract and local regulations."
+    },
+    {
+      "question": "Who manages overseas project delivery and export?",
+      "answer": "The project delivery team coordinates production schedules, component marking, packing plans, container loading, export documentation and shipping. Our delivery capability is steel structure project delivery coordination, not international freight forwarding."
+    },
+    {
+      "question": "Which countries does ZhongSai export to?",
+      "answer": "ZhongSai steel structure projects serve international projects across Southeast Asia, the Middle East, Africa and South America, including Singapore, Malaysia, Indonesia, Saudi Arabia, Nigeria and Brazil."
+    },
+    {
+      "question": "Can customers visit the factory?",
+      "answer": "Qualified project clients can arrange visits to ZhongSai's manufacturing bases and coordinated production facilities in Guangdong for manufacturing capability and quality control verification. Please contact our project team in advance to schedule a visit."
+    },
+    {
+      "question": "Which certification documents can ZhongSai provide?",
+      "answer": "ZhongSai's manufacturing bases are covered by EU CE (EN 1090 EXC1–EXC3), ISO 3834-2 welding quality and Malaysia CIDB IBS certification documentation. Certificate holders, scope and project applicability are confirmed against the certificate documents before quotation."
+    },
+    {
+      "question": "Does ZhongSai provide local construction and installation?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export delivery and installation technical guidance. Local civil works, physical construction and on-site erection are normally handled by the client or local contractors. On-site technical personnel can be arranged for specific projects subject to contract scope."
+    }
+  ],
+  "/en/agricultural-steel-buildings/": [
+    {
+      "question": "Can steel buildings be used for poultry and livestock farms?",
+      "answer": "Yes. Steel structures are widely used for poultry houses, cattle barns, pig farms and other livestock facilities. Steel portal frames provide large-span, column-free interiors ideal for animal housing and equipment layout. With appropriate ventilation, insulation and corrosion-resistant surface treatment, steel buildings provide durable, cost-effective and fast-to-erect solutions for agricultural applications."
+    },
+    {
+      "question": "How do you handle ventilation in livestock buildings?",
+      "answer": "Ventilation is handled through structural provisions in the steel building design, including ridge vents, eave openings, side wall inlets, exhaust fan openings and appropriate roof slopes. The specific ventilation strategy (natural, mechanical, tunnel or mixed) is determined based on animal type, building size, local climate and operational requirements. ZhongSai provides the structural framing and enclosure provisions for ventilation systems; mechanical ventilation equipment (fans, controllers) is supplied by specialized equipment manufacturers."
+    },
+    {
+      "question": "Can insulation be added for hot or cold climates?",
+      "answer": "Yes. Insulation can be added to roof and wall systems based on climate and thermal requirements. Options include sandwich panels (PU, rock wool, EPS) with various insulation thicknesses, or fiberglass insulation under metal sheets. The appropriate insulation type and thickness are determined based on local temperature range, animal type, ventilation strategy and energy efficiency goals. Specific thermal performance values are determined per project requirements."
+    },
+    {
+      "question": "What surface treatment is suitable for humid or corrosive farm environments?",
+      "answer": "For humid and corrosive livestock environments (with moisture, ammonia and cleaning chemicals), suitable surface treatments include multi-coat paint systems, hot-dip galvanizing (for components fitting galvanizing bath dimensions), and project-specific coating systems. The appropriate protection system is determined based on project environment category, animal type, cleaning practices, client specification and design service life. Hot-dip galvanizing is often preferred for highly corrosive livestock environments. No fixed corrosion lifespan guarantees are provided without project-specific engineering analysis."
+    },
+    {
+      "question": "Can you design large-span livestock buildings?",
+      "answer": "Yes. Steel portal frame structures can be designed for large-span livestock buildings with minimal interior columns, maximizing usable space for animal housing, feeding equipment and operational flow. Specific spans are determined based on animal type, equipment layout, building dimensions, load requirements and applicable design codes. We provide structural design detailing support and fabrication per approved project drawings."
+    },
+    {
+      "question": "What information is required for quotation?",
+      "answer": "For agricultural building quotation, please provide: project country/city, animal type (poultry, cattle, pig, etc.), building dimensions (length, width, eave height), required capacity or usage, ventilation requirements (natural, mechanical, tunnel), insulation requirements, roof/wall preferences, surface treatment requirements, available drawings or sketches, local design code if specified, delivery port, and project schedule. Preliminary quotation is possible with basic parameters, but accurate pricing requires complete specifications and drawings."
+    },
+    {
+      "question": "Do you provide local installation?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export supply and technical installation guidance. Local civil works and construction are normally handled by local contractors. We can provide installation drawings, component identification systems, bolt tightening specifications and remote technical support to assist your local installation team. On-site technical guidance can be arranged based on project requirements. Unless a specific written agreement states otherwise, we do not act as a local general contractor or EPC contractor for on-site construction."
+    }
+  ],
+  "/en/commercial-public-steel-buildings/": [
+    {
+      "question": "Can ZhongSai build multi-story commercial buildings?",
+      "answer": "Yes. ZhongSai can fabricate multi-story steel frame structures for offices, hotels, commercial complexes and other multi-story buildings based on project drawings and specifications. Specific floor counts, loads and structural systems are determined by project design."
+    },
+    {
+      "question": "Can you do long-span exhibition halls and sports facilities?",
+      "answer": "Yes. ZhongSai can fabricate long-span trusses, portal frames and spatial steel structures for exhibition halls, stadiums, airports and other column-free applications. Specific spans and structural forms are determined by project design and load requirements."
+    },
+    {
+      "question": "How are fire protection requirements handled?",
+      "answer": "Fire resistance ratings are determined by building type, height and local fire codes. ZhongSai can apply intumescent coatings, fire boards or other fire protection systems per project requirements. Specific solutions need to be confirmed during the project design phase."
+    },
+    {
+      "question": "Can curtain wall support structures be supplied together?",
+      "answer": "Yes. ZhongSai can fabricate curtain wall support frames and connection structures based on architectural drawings, supplied together with the main steel structure. Specific curtain wall systems and connections are determined by architectural design and facade subcontractor requirements."
+    },
+    {
+      "question": "Can I get a quote without complete drawings?",
+      "answer": "We can provide an initial assessment based on project country, building type, intended use, dimensions and known requirements. A complete quote requires architectural drawings, structural drawings and technical specifications. ZhongSai can provide design coordination suggestions at the early project stage."
+    },
+    {
+      "question": "Does ZhongSai provide local construction?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export supply and installation technical guidance. Local civil works, physical construction and on-site erection are normally handled by the client or local contractors. On-site technical personnel can be arranged for specific projects subject to contract scope."
+    }
+  ],
+  "/en/components/fabricated-steel-beams-columns/": [
+    {
+      "question": "Can ZhongSai fabricate steel beams and columns according to project drawings?",
+      "answer": "Yes. ZhongSai fabricates steel beams and columns based on client-provided structural drawings and approved shop drawings. We can also coordinate detailing support to develop fabrication drawings based on confirmed structural design. Fabrication proceeds only after approved drawings and confirmed technical specifications."
+    },
+    {
+      "question": "Can you support shop drawing and detailing for beam and column projects?",
+      "answer": "Yes. ZhongSai can provide shop drawing and detailing coordination support for beam and column projects, including member detailing, connection design coordination and fabrication drawing development. Structural design responsibility is determined by project contract, approved drawings and applicable professional requirements."
+    },
+    {
+      "question": "How are long beams and tall columns handled for shipping?",
+      "answer": "Long beams and tall columns are segmented based on container dimensions, road transport limits and site assembly requirements. Segmentation is designed to minimize site connections while ensuring transport feasibility. Splice connections are pre-designed with bolted connections for accurate site assembly. Detailed packing lists and assembly drawings are provided."
+    },
+    {
+      "question": "Which surface treatments can be used for beams and columns?",
+      "answer": "Available surface treatments include multi-coat painting systems (epoxy primer, intermediate and finish coats), hot-dip galvanizing for members suitable for galvanizing bath dimensions, and project-specific coating systems for corrosive environments. Specific system selection is determined by project environment, corrosion category, client specifications and design life requirements."
+    },
+    {
+      "question": "Can beam and column connections be trial assembled before shipment?",
+      "answer": "Yes. Trial assembly can be performed for complex connections where required by project specification, verifying fit-up, connection alignment and geometry accuracy before shipment. Trial assembly scope and requirements are determined by project specifications and complexity of the connection design."
+    },
+    {
+      "question": "How are crane loads handled in column and beam design?",
+      "answer": "Crane loads are handled through specialized crane columns with bracket supports and crane beams designed for the specific crane system. Crane capacity, span, duty class and impact factors are considered in the structural design. Crane beam and column connections are detailed per crane system requirements. All crane-related design is based on project structural drawings and specifications."
+    },
+    {
+      "question": "Do you provide local installation for beam and column structures?",
+      "answer": "ZhongSai provides detailing, fabrication, export supply and technical installation guidance for steel beam and column structures. Local civil works and on-site construction are normally handled by local contractors. ZhongSai can provide installation drawings, assembly instructions and remote technical guidance to support site erection, per project requirements."
+    }
+  ],
+  "/en/components/roof-wall-cladding-systems/": [
+    {
+      "question": "Can roof and wall cladding systems be supplied with the steel structure?",
+      "answer": "Yes. ZhongSai can coordinate roof and wall cladding materials as part of the steel structure supply package per project requirements, including coordination of primary steel structure, secondary structure and cladding systems. Specific supply scope is determined per project drawings and technical requirements."
+    },
+    {
+      "question": "What information is required for a cladding quotation?",
+      "answer": "Ideally, you should provide project country, building type, architectural drawings, roof/wall technical requirements, insulation requirements, panel/material specifications (if available) and quantity/area (if available). If documentation is incomplete, you can first submit available materials, and ZhongSai will further confirm what is needed for quotation."
+    },
+    {
+      "question": "Are insulated sandwich panels available?",
+      "answer": "Insulated sandwich panels or cladding systems with insulation layers can be coordinated based on project use environment and insulation requirements. Specific panel types, core materials, thicknesses and insulation performance are determined per project drawings and technical requirements. The cladding supply scope is confirmed according to project requirements and may include roof panels, wall panels, insulated panels and supporting materials."
+    },
+    {
+      "question": "Can the cladding system be coordinated with doors, windows and structural openings?",
+      "answer": "Yes. Wall cladding systems can be coordinated with door/window openings, facade divisions and structural openings. Specific construction methods are determined per project drawings and technical requirements. ZhongSai provides cladding material supply and technical coordination. Local construction and erection are performed by the customer or local construction team."
+    }
+  ],
+  "/en/components/steel-trusses/": [
+    {
+      "question": "Can ZhongSai fabricate steel trusses according to project drawings?",
+      "answer": "Yes. ZhongSai fabricates steel trusses based on client-provided structural drawings and approved shop drawings. We can also coordinate detailing support to develop fabrication drawings based on confirmed structural design. Fabrication proceeds only after approved drawings and confirmed technical specifications."
+    },
+    {
+      "question": "Can you support shop drawing and detailing for truss projects?",
+      "answer": "Yes. ZhongSai can provide shop drawing and detailing coordination support for truss projects, including member detailing, connection design coordination and fabrication drawing development. Structural design responsibility is determined by project contract, approved drawings and applicable professional requirements."
+    },
+    {
+      "question": "How are large truss members segmented for shipping?",
+      "answer": "Large truss members are segmented based on container dimensions, road transport limits and site assembly requirements. Segmentation is designed to minimize site connections while ensuring transport feasibility. Splice connections are pre-designed with bolted connections for accurate site assembly. Detailed packing lists and assembly drawings are provided."
+    },
+    {
+      "question": "Which surface treatments can be used for steel trusses?",
+      "answer": "Available surface treatments include multi-coat painting systems (epoxy primer, intermediate and finish coats), hot-dip galvanizing for members suitable for galvanizing bath dimensions, and project-specific coating systems for corrosive environments. Specific system selection is determined by project environment, corrosion category, client specifications and design life requirements."
+    },
+    {
+      "question": "Can truss components be trial assembled before shipment?",
+      "answer": "Yes. Trial assembly can be performed for complex trusses where required by project specification, verifying fit-up, connection alignment and geometry accuracy before shipment. Trial assembly scope and requirements are determined by project specifications and complexity of the truss structure."
+    },
+    {
+      "question": "How are structural interfaces coordinated with the building system?",
+      "answer": "Structural interfaces are coordinated through review of architectural and structural drawings, including truss support points, column connections, bracing interfaces, roof system support and lateral load transfer paths. Connection details are developed based on project structural design, with responsibility scope defined by project contract and approved drawings."
+    },
+    {
+      "question": "Do you provide local installation for truss structures?",
+      "answer": "ZhongSai provides detailing, fabrication, export supply and technical installation guidance for steel truss structures. Local civil works and on-site construction are normally handled by local contractors. ZhongSai can provide installation drawings, assembly instructions and remote technical guidance to support site erection, per project requirements."
+    }
+  ],
+  "/en/contact/": [
+    {
+      "question": "Is ZhongSai a manufacturer or trading company?",
+      "answer": "ZhongSai combines manufacturing and export. The contracting and export entity shown on this website is Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd., which holds import/export qualification. Core steel components are fabricated at our manufacturing bases in Guangdong, which operates under its own company name. Detailing and project delivery are handled by the ZhongSai team, and we are not a pure trader that subcontracts entire orders."
+    },
+    {
+      "question": "Can I request a quote without drawings?",
+      "answer": "Yes. Please provide the project country, building type, intended use, available dimensions (length/width/height) and other known requirements. ZhongSai can conduct an initial project assessment based on basic information, with detailed materials supplemented during follow-up communication."
+    },
+    {
+      "question": "How long does it take to get a quote?",
+      "answer": "For projects with complete drawings and BOQ, we typically provide an initial quote within 1-3 business days. For projects with only basic parameters, structural scheme confirmation is required first, and the timeline depends on project complexity."
+    },
+    {
+      "question": "Can I visit the factory?",
+      "answer": "Qualified project clients can schedule visits to ZhongSai's Guangdong production bases for manufacturing capability and quality control verification. Please contact our project team in advance to arrange a visit."
+    },
+    {
+      "question": "Does ZhongSai provide local construction and installation?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export supply and installation technical guidance. Local civil works, physical construction and on-site erection are normally handled by the client or local contractors. On-site technical personnel can be arranged for specific projects subject to contract scope."
+    },
+    {
+      "question": "What is the fastest way to contact ZhongSai?",
+      "answer": "WeChat is ZhongSai's primary contact channel — add us and send drawings and project requirements directly. You can also reach us via WhatsApp (+86 131 9200 7378) or email (zb@zhongsai-steelstructure.com)."
+    }
+  ],
+  "/en/export-delivery/shipments/": [
+    {
+      "question": "How does ZhongSai prepare structural steel for export?",
+      "answer": "ZhongSai coordinates component marking, packing, bundling, container loading and export documentation. Each component receives a project-specific ID, is grouped by installation sequence, surface-protected, and loaded according to a loading plan that optimizes space, weight distribution and unloading order."
+    },
+    {
+      "question": "How are steel components marked before shipment?",
+      "answer": "Every structural steel component receives a label that corresponds to its shop drawing number, erection sequence and the packing list. This allows the receiving team to identify and locate each member on site without ambiguity."
+    },
+    {
+      "question": "How are structural steel components loaded into containers?",
+      "answer": "Loading is planned before components leave the fabrication shop. Heavy members are placed first and secured; lighter pieces and bundled small parts fill remaining space. The sequence supports logical unloading and erection at the destination site."
+    },
+    {
+      "question": "Why does loading sequence matter?",
+      "answer": "A well-planned loading sequence reduces unloading time, prevents component damage, and supports the erection order on site. Members needed first are placed where they can be unloaded first, avoiding re-handling."
+    },
+    {
+      "question": "What information affects packing and container planning?",
+      "answer": "Dimensions of the largest and heaviest members, total steel tonnage, number of containers, destination port, and the site erection sequence all affect how components are packed and loaded."
+    }
+  ],
+  "/en/products/custom-engineering/": [
+    {
+      "question": "Can ZhongSai fabricate structural steel from customer drawings?",
+      "answer": "Yes. ZhongSai fabricates steel components based on customer-provided structural drawings, shop drawings and technical specifications. Specific materials, dimensions, welding requirements and surface treatment are determined per project drawings and technical requirements. Fabrication can be arranged after drawing review."
+    },
+    {
+      "question": "What drawings are required for a fabrication quotation?",
+      "answer": "Ideally, you should provide structural drawings, shop drawings, Bill of Quantities (BOQ), project technical specifications and project country. If documentation is incomplete, you can first submit available materials, and ZhongSai will further confirm what is needed for fabrication and quotation. PDF drawings, BOQ or other available project documents can be submitted for initial review. Additional drawings, specifications or technical information may be required before the final fabrication scope and quotation are confirmed."
+    },
+    {
+      "question": "Can ZhongSai supply only fabricated steel components?",
+      "answer": "Yes. ZhongSai can supply steel beams, columns, trusses, bracing and custom steel components separately based on project drawings, or together with roof and wall cladding systems. The supply scope is determined per project requirements. ZhongSai provides manufacturing, export supply and overseas installation technical guidance. Local construction and erection are performed by the customer or local construction team."
+    },
+    {
+      "question": "Can fabricated steel be packed and prepared for export?",
+      "answer": "Yes. Components may be marked and numbered based on shop drawings and project requirements. Packing is organized by component type, container loading sequence and export transport requirements, supporting container loading. ZhongSai provides export documentation support and logistics coordination, but does not act as a customs broker or freight forwarder."
+    }
+  ],
+  "/en/projects/singapore/": [
+    {
+      "question": "Can ZhongSai fabricate according to Singapore standards?",
+      "answer": "Yes. ZhongSai has experience with EN, BS and project-specific specifications commonly used in Singapore construction projects. We can review project specifications and adjust fabrication processes accordingly."
+    },
+    {
+      "question": "What is the typical lead time for Singapore projects?",
+      "answer": "Lead time depends on project scope, complexity and quantity. Typical fabrication lead time is 4-8 weeks after drawing approval. Sea freight to Singapore takes approximately 5-7 days."
+    },
+    {
+      "question": "Can you provide third-party inspection?",
+      "answer": "Third-party inspection can be coordinated based on project requirements. We can work with designated inspection agencies for material certification, dimensional inspection and welding quality verification."
+    },
+    {
+      "question": "Do you provide installation services in Singapore?",
+      "answer": "ZhongSai provides installation technical guidance, including installation drawings, sequence guidance and remote technical support. We do not typically provide local construction labor, but can coordinate with local contractors as required."
+    },
+    {
+      "question": "What documents are provided for export to Singapore?",
+      "answer": "Standard export documents include commercial invoice, packing list, bill of lading, certificate of origin, material certificates and inspection records. Additional documents can be provided based on project requirements."
+    }
+  ],
+  "/en/services/structural-steel-detailing/": [
+    {
+      "question": "What is the difference between structural design and steel detailing?",
+      "answer": "Structural design determines the structural system, member sizes, loads and design criteria for a building or structure. Steel detailing translates the confirmed structural design information into detailed fabrication drawings, including member details, connection details, dimensions and marking information that the fabrication team can use to manufacture and prepare steel components."
+    },
+    {
+      "question": "Can I send existing PDF or CAD drawings for review?",
+      "answer": "Yes. You can submit available PDF drawings, CAD files, structural drawings, specifications and existing shop drawings for initial review. ZhongSai can assess the available information and confirm what additional data may be required for detailing and fabrication."
+    },
+    {
+      "question": "Can shop drawings be coordinated with ZhongSai fabrication?",
+      "answer": "Yes. ZhongSai can coordinate shop drawing information with its own fabrication, manufacturing, marking and packing requirements. This helps coordinate fabrication, component identification and export preparation for overseas projects."
+    },
+    {
+      "question": "What information is required before fabrication drawings are finalized?",
+      "answer": "Fabrication drawings are finalized based on confirmed structural drawings, project specifications, connection requirements, material requirements and agreed project scope. If some information is not yet available, ZhongSai can review the existing documents and identify what additional information may be required before fabrication drawings are completed."
+    }
+  ],
+  "/en/steel-mining-factory/": [
+    {
+      "question": "Can ZhongSai fabricate steel structures based on client-issued drawings?",
+      "answer": "Yes. ZhongSai fabricates steel structures based on client-issued structural drawings, fabrication drawings and project specifications. We review drawings for fabrication feasibility, provide detailing support where required, and manufacture components per approved technical documentation. Complete drawings with load information, connection details and material specifications are required for accurate fabrication."
+    },
+    {
+      "question": "Can you support mining conveyor and equipment platform projects?",
+      "answer": "Yes. ZhongSai has experience fabricating steel structures for conveyor galleries, transfer stations, equipment support platforms, pipe racks and industrial process buildings. We fabricate structural steel components per project drawings, including complex connections, multi-level platforms and support framing. We do not manufacture conveyor equipment itself, but provide the structural steel support systems."
+    },
+    {
+      "question": "How do you handle heavy equipment and dynamic loads?",
+      "answer": "Heavy equipment and dynamic loads are handled through structural design per project drawings and applicable codes. We fabricate components per approved structural calculations that account for concentrated equipment loads, dynamic loads, vibration, crane loads and other project-specific loading conditions. Reinforced connections, heavier member sections and appropriate bracing are incorporated per design requirements. All load handling is based on client-provided structural design and engineering analysis."
+    },
+    {
+      "question": "What surface treatment is suitable for corrosive environments?",
+      "answer": "Surface treatment for corrosive industrial environments is selected based on project environment category, client specification and applicable standards. Options include multi-coat paint systems, hot-dip galvanizing (for components fitting galvanizing bath dimensions), and project-specific coating systems for highly corrosive conditions. The appropriate system is determined by the project's corrosion category, design service life and client requirements. We do not provide fixed corrosion lifespan guarantees without project-specific engineering analysis."
+    },
+    {
+      "question": "Which design standards can you work with?",
+      "answer": "ZhongSai can fabricate according to various design standards based on project requirements, including Chinese standards (GB), American standards (AISC), European standards (EN), British standards (BS), and other project-specified codes. The applicable standard is confirmed based on project location, client requirements and local authority regulations. Fabrication is performed per approved project drawings that reference the applicable design code."
+    },
+    {
+      "question": "How are oversized steel components shipped?",
+      "answer": "Oversized steel components are shipped through modular fabrication planning. Where components exceed standard container dimensions, we work with project logistics requirements to determine appropriate shipping methods, which may include project-specific breakbulk shipping, oversized container configurations or modular section fabrication for on-site assembly. Component marking, packing lists and export documentation support are provided. The specific shipping method is determined per project size, component dimensions and logistics constraints."
+    },
+    {
+      "question": "Do you provide overseas installation?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export supply and technical installation guidance. Local civil works and construction are normally handled by local contractors. We can provide installation drawings, component identification systems, bolt tightening specifications and remote technical support to assist your local installation team. On-site technical guidance can be arranged based on project requirements. Unless a specific written agreement states otherwise, we do not act as a local general contractor or EPC contractor for on-site construction."
+    }
+  ],
+  "/en/steel-warehouse/": [
+    {
+      "question": "What information do you need to quote a steel warehouse?",
+      "answer": "For an accurate quotation, please provide: project country/city, building dimensions (length, width, eave height), intended storage use, racking system if applicable, crane requirements, roof/wall system, insulation requirements, available drawings, and local design code if specified. If you have complete drawings or BOQ, the quotation will be more accurate."
+    },
+    {
+      "question": "Can the warehouse be designed for pallet racking?",
+      "answer": "Yes. ZhongSai can design the warehouse layout around pallet racking systems, including selective racking, double-deep racking, VNA (very narrow aisle) systems and drive-in racking. Column grid spacing is coordinated with racking module dimensions and aisle widths to maximize storage density. Specific racking configuration requires project drawings and storage requirements."
+    },
+    {
+      "question": "Can the building include an overhead crane?",
+      "answer": "Yes. Steel warehouses can be designed with overhead crane systems. You need to provide crane capacity, span, duty class, operating range and rail top height. Crane requirements directly influence column design, foundation reactions and overall steel tonnage, and should be confirmed at the proposal stage — adding cranes later is not recommended."
+    },
+    {
+      "question": "Can you design according to local codes?",
+      "answer": "ZhongSai can fabricate according to various design standards based on project requirements, including Chinese standards (GB), American standards (AISC), European standards (EN), British standards (BS), and other project-specified codes. The applicable standard should be confirmed based on project location, client requirements and local authority regulations. Final structural design should be confirmed by qualified engineers per applicable local regulations."
+    },
+    {
+      "question": "Can insulation be added?",
+      "answer": "Yes. Insulation can be added to roof and wall systems based on storage environment requirements. Options include sandwich panels (PU, rock wool, EPS), fiberglass insulation under metal sheets, and specialized insulation for cold storage applications. Insulation type and thickness are determined based on thermal requirements, local climate and project specifications."
+    },
+    {
+      "question": "How is the steel warehouse shipped overseas?",
+      "answer": "Steel components are marked, packed and loaded into shipping containers for ocean freight. Packing is organized by component type and container loading requirements to maximize container utilization and prevent shipping damage. We provide export documentation support and can coordinate logistics. The number of containers required depends on building size, component dimensions and packing configuration."
+    },
+    {
+      "question": "Do you provide local construction?",
+      "answer": "ZhongSai provides design/detailing, fabrication, export supply and technical installation guidance. Local civil works and construction are normally handled by local contractors. We can provide installation drawings, component identification systems, bolt tightening specifications and remote technical support to assist your local team. On-site technical guidance can be arranged based on project requirements. We do not act as a local general contractor or EPC contractor unless a specific written agreement states otherwise."
+    },
+    {
+      "question": "Can I start without complete drawings?",
+      "answer": "Yes. You can first provide storage use, basic dimensions, racking requirements and loading needs. ZhongSai can conduct initial needs assessment and confirm what is needed for proposal and quotation. However, accurate pricing requires complete drawings and technical specifications."
+    }
+  ],
+  "/en/steel-workshop/": [
+    {
+      "question": "Can ZhongSai design a steel workshop from my architectural drawings?",
+      "answer": "Yes. ZhongSai can provide structural detailing and fabrication drawing support based on your architectural drawings or basic project parameters. Our engineering team reviews project requirements, equipment layout and local design codes to prepare shop drawings for fabrication. Final structural design should be confirmed by qualified engineers per applicable local regulations."
+    },
+    {
+      "question": "Can the workshop include an overhead crane?",
+      "answer": "Yes. Steel workshops can be designed with overhead crane systems. You need to provide crane capacity, quantity, operating range, rail top height and duty cycle. Crane requirements directly influence column design, foundation reactions and overall steel tonnage, and should be confirmed at the proposal stage — adding cranes later is not recommended."
+    },
+    {
+      "question": "What information is required for quotation?",
+      "answer": "For an accurate quotation, please provide: project country/city, building dimensions (length, width, eave height), crane requirements, intended use, roof and wall requirements, available drawings, and local design code if specified. If you have complete drawings or BOQ, the quotation will be more accurate. Basic dimensions alone cannot provide an accurate quote."
+    },
+    {
+      "question": "Which design standards can be used?",
+      "answer": "ZhongSai can fabricate according to various design standards based on project requirements, including Chinese standards (GB), American standards (AISC), European standards (EN), British standards (BS), and other project-specified codes. The applicable standard should be confirmed based on project location, client requirements and local authority regulations."
+    },
+    {
+      "question": "Do you provide local construction?",
+      "answer": "ZhongSai manufactures and exports steel structures and provides technical installation guidance. Local civil works, foundation construction and on-site erection are normally handled by local contractors or the customer's construction team. We can provide installation drawings, technical support and remote guidance to assist your local team. We do not act as a local general contractor or EPC contractor unless a specific written agreement states otherwise."
+    },
+    {
+      "question": "How are steel workshop components shipped overseas?",
+      "answer": "Steel components are marked, packed and loaded into shipping containers for ocean freight. Packing is organized by component type and container loading requirements to maximize container utilization and prevent shipping damage. We provide export documentation support and can coordinate logistics. The number of containers required depends on building size and component dimensions."
+    },
+    {
+      "question": "Do you provide installation support?",
+      "answer": "Yes. ZhongSai provides overseas installation technical guidance, including erection drawings, component identification systems, bolt tightening specifications and remote technical support. On-site technical guidance can be arranged based on project requirements. Local erection labor and construction are provided by the customer or local construction team."
+    },
+    {
+      "question": "Can I start without complete drawings?",
+      "answer": "Yes. You can first provide project use, basic dimensions, equipment layout and crane requirements. ZhongSai can conduct initial needs assessment and confirm what is needed for proposal and quotation. However, accurate pricing requires complete drawings and technical specifications."
+    }
+  ],
+  "/en/transportation-infrastructure-steel/": [
+    {
+      "question": "Can ZhongSai fabricate pedestrian bridge steel structures?",
+      "answer": "Yes. ZhongSai fabricates steel pedestrian bridges, walkways and footbridges per confirmed structural drawings. This includes bridge girders, deck support structures, railing supports and connection components. Specific span configurations, load requirements and vibration control criteria are determined per project design and applicable standards. ZhongSai provides fabrication, export supply and technical installation guidance; local civil works and construction are normally handled by local contractors."
+    },
+    {
+      "question": "Can large steel structures be segmented for container shipping?",
+      "answer": "Yes. For export projects, ZhongSai coordinates component segmentation design to accommodate container shipping dimensions or project-specific transport limitations. This includes designing field bolted connections, splice plates and alignment features for site assembly. Each component is marked with unique identification matching assembly drawings, and detailed packing lists are organized by container for efficient unloading and site erection."
+    },
+    {
+      "question": "Can you work with complex architectural geometry?",
+      "answer": "Yes. ZhongSai has experience fabricating complex, curved and irregular steel structures for infrastructure projects. This includes 3D modeling coordination, precision CNC cutting, dimensional verification and trial assembly where required by project specification. Complex connection details and geometrically demanding components are fabricated with close engineering coordination to ensure proper fit-up during site assembly."
+    },
+    {
+      "question": "What corrosion protection systems are available?",
+      "answer": "ZhongSai can apply various corrosion protection systems per project specifications, including multi-coat painting systems, hot-dip galvanizing and duplex (galvanized plus painted) systems where specified. The appropriate system is selected based on project exposure category, environmental conditions and design service life requirements. Specific coating systems, thicknesses and expected performance are determined per client specifications and applicable standards. ZhongSai does not guarantee fixed corrosion-free service life without confirmed coating system specification and maintenance program."
+    },
+    {
+      "question": "Can you perform trial assembly before shipment?",
+      "answer": "Yes. Trial assembly can be performed for complex structures where required by project specification or client request. This includes pre-assembling critical connection interfaces, verifying dimensional fit-up and documenting assembly sequence. Trial assembly helps identify any fabrication issues before shipment, reducing site assembly risks. The scope and extent of trial assembly are determined per project requirements and may affect production timeline and cost."
+    },
+    {
+      "question": "Which design standards can you work with?",
+      "answer": "ZhongSai can fabricate steel structures per various design standards based on project country, client specifications and applicable local building codes. This includes Chinese standards (GB), European standards (EN), American standards (AISC/AWS/ASTM) and other project-specified standards. Material grades, welding procedures, inspection requirements and fabrication tolerances are followed per the specified standard. ZhongSai works from confirmed engineering drawings and specifications provided by the project engineer."
+    },
+    {
+      "question": "Do you provide local construction?",
+      "answer": "ZhongSai provides structural detailing, steel fabrication, export supply and technical installation guidance for overseas projects. Local civil works, foundation construction, on-site erection labor and general construction are normally handled by local contractors. ZhongSai can provide installation drawings, assembly guidance, technical support and remote troubleshooting to assist the local construction team. For specific projects where ZhongSai has agreed to provide on-site technical supervision, this scope is confirmed separately per project agreement."
+    }
+  ],
+  "/zh/about/": [
+    {
+      "question": "中赛是钢结构制造商还是贸易公司？",
+      "answer": "中赛同时具备制造与出口能力。网站所示的签约与出口主体为深圳市中赛钢结构进出口有限公司，具备进出口资质；核心钢结构构件由我们在广东的制造基地制造，工厂使用独立企业名称。中赛不是把整单转包给第三方工厂的纯贸易商。"
+    },
+    {
+      "question": "为什么网站上的公司名称和工厂名称不同？",
+      "answer": "网站使用出口主体名称：深圳市中赛钢结构进出口有限公司，负责签约、出口、单证与项目协调；生产由我们在广东的制造基地完成，工厂使用独立企业名称。两者是同一项目交付链中的不同角色，不代表订单被转包。"
+    },
+    {
+      "question": "中赛的工厂在哪里？",
+      "answer": "中赛钢结构构件在广东制造基地制造，并由东莞、惠州协作产能补充。生产按项目范围、图纸确认和交付节点排产。"
+    },
+    {
+      "question": "中赛有自己的设计团队吗？",
+      "answer": "中赛设有结构设计与深化团队，负责结构设计协调、节点深化、加工图处理和制造/运输/安装接口协调。具体设计责任根据项目合同和当地法规确定。"
+    },
+    {
+      "question": "谁负责海外项目的交付和出口？",
+      "answer": "项目交付团队负责生产进度协调、构件编号、包装方案、装柜规划、出口单证支持和发运协调。中赛的交付能力是钢结构项目交付协调，不是国际货代业务。"
+    },
+    {
+      "question": "中赛出口到哪些国家？",
+      "answer": "中赛钢结构项目面向全球市场提供钢结构制造与出口交付服务，覆盖东南亚、中东、非洲、南美等国际项目市场，包括新加坡、马来西亚、印度尼西亚、沙特、尼日利亚、巴西等。"
+    },
+    {
+      "question": "客户可以参观工厂吗？",
+      "answer": "符合条件的项目客户可以预约参观中赛广东制造基地及协作生产基地，进行制造能力和质量控制核验。请提前联系项目团队安排工厂访问。"
+    },
+    {
+      "question": "中赛可以提供哪些认证文件？",
+      "answer": "中赛制造基地具备欧盟CE（EN 1090 EXC1–EXC3）、ISO 3834-2焊接质量及马来西亚CIDB IBS相关认证文件。证书持有人、覆盖范围与项目适用性以证书文件为准，报价前可按项目提供核对。"
+    },
+    {
+      "question": "中赛提供当地施工和安装吗？",
+      "answer": "中赛提供设计深化、制造加工、出口交付和安装技术指导。当地土建、实际施工和现场安装通常由客户或当地施工团队负责。特定项目可根据合同范围安排技术人员现场支持。"
+    }
+  ],
+  "/zh/agricultural-steel-buildings/": [
+    {
+      "question": "钢结构可以用于家禽和畜牧养殖场吗？",
+      "answer": "可以。钢结构广泛用于家禽舍、牛舍、养猪场和其他畜牧设施。钢门式刚架提供大跨度、无柱内部空间，非常适合动物养殖和设备布局。通过适当的通风、保温和耐腐蚀表面处理，钢结构为农业应用提供耐久、高性价比和快速安装的解决方案。"
+    },
+    {
+      "question": "畜牧建筑的通风如何处理？",
+      "answer": "通风通过钢结构建筑设计中的结构预留来处理，包括屋脊通风口、檐口开口、侧墙进风口、排风扇开口和适当屋面坡度。具体通风策略（自然、机械、纵向或混合）根据动物类型、建筑尺寸、当地气候和运营要求确定。中赛钢构提供通风系统的结构框架和围护预留；机械通风设备（风机、控制器）由专业设备制造商供应。"
+    },
+    {
+      "question": "炎热或寒冷气候可以增加保温吗？",
+      "answer": "可以。屋面和墙面系统可根据气候和保温要求增加保温。选项包括夹芯板（聚氨酯、岩棉、EPS），各种保温厚度，或金属板下玻璃棉保温。适当的保温类型和厚度根据当地温度范围、动物类型、通风策略和节能目标确定。具体热工性能值按项目要求确定。"
+    },
+    {
+      "question": "潮湿或腐蚀农场环境适合什么表面处理？",
+      "answer": "对于潮湿和腐蚀的畜牧环境（含湿气、氨气和清洁化学品），适合的表面处理包括多层涂装系统、热浸镀锌（适用于镀锌槽尺寸的构件）和项目定制涂层系统。适当的防护系统根据项目环境类别、动物类型、清洁方式、客户规格和设计使用年限确定。热浸镀锌通常优先用于高腐蚀畜牧环境。未经项目特定工程分析，不提供固定防腐寿命保证。"
+    },
+    {
+      "question": "可以设计大跨度畜牧建筑吗？",
+      "answer": "可以。钢门式刚架结构可设计为大跨度畜牧建筑，最小化内部立柱，最大化动物养殖、喂料设备和运营流程的可用空间。具体跨度根据动物类型、设备布局、建筑尺寸、荷载要求和适用设计规范确定。我们提供结构设计深化支持，并按经审批的项目图纸制造。"
+    },
+    {
+      "question": "报价需要提供什么信息？",
+      "answer": "农业建筑报价请提供：项目所在国家/城市、动物类型（家禽、牛、猪等）、建筑尺寸（长度、宽度、檐高）、所需容量或用途、通风要求（自然、机械、纵向）、保温要求、屋面墙面偏好、表面处理要求、已有图纸或草图、当地设计规范（如有指定）、交付港口和项目进度。基本参数可进行初步报价，但准确报价需要完整规格和图纸。"
+    },
+    {
+      "question": "提供当地安装服务吗？",
+      "answer": "中赛钢构提供设计/深化、制造、出口供货和安装技术指导。当地土建施工和安装通常由当地承包商完成。我们可提供安装图纸、构件标识系统、螺栓紧固规格和远程技术支持，协助您的当地安装团队。可根据项目需求安排现场技术指导。除非有明确的书面协议，我们不作为当地总包或EPC承包商进行现场施工。"
+    }
+  ],
+  "/zh/commercial-public-steel-buildings/": [
+    {
+      "question": "中赛可以做多层商业建筑吗？",
+      "answer": "可以。中赛可根据项目图纸和技术要求制造多层钢框架结构，支持写字楼、酒店、商业综合体等多层建筑。具体层数、荷载和结构体系根据项目设计确定。"
+    },
+    {
+      "question": "大跨度展厅和体育场馆可以做吗？",
+      "answer": "可以。中赛可制造大跨度桁架、门式框架和空间钢结构，支持展厅、体育馆、机场等大跨度无柱空间。具体跨度和结构形式根据项目设计和荷载要求确定。"
+    },
+    {
+      "question": "商业建筑的耐火要求如何处理？",
+      "answer": "耐火等级和防火要求根据建筑类型、高度和当地消防规范确定。中赛可根据项目要求采用防火涂料、防火板等耐火保护方案，具体方案需在项目设计阶段确认。"
+    },
+    {
+      "question": "幕墙支撑结构可以一起供应吗？",
+      "answer": "可以。中赛可根据建筑图纸制造幕墙支撑框架和连接结构，与主体钢结构一起供应。具体幕墙系统和节点根据建筑设计和幕墙分包要求确定。"
+    },
+    {
+      "question": "没有完整图纸可以报价吗？",
+      "answer": "可以先提供项目国家、建筑类型、用途、尺寸和已知要求进行初步评估。完整报价需要建筑图、结构图和技术规格书。中赛可在项目初期提供设计配合建议。"
+    },
+    {
+      "question": "中赛提供当地施工吗？",
+      "answer": "中赛提供设计深化、制造加工、出口供应和安装技术指导。当地土建、实际施工和现场安装通常由客户或当地施工团队负责。特定项目可根据合同范围安排技术人员现场支持。"
+    }
+  ],
+  "/zh/components/fabricated-steel-beams-columns/": [
+    {
+      "question": "中赛钢构可以根据客户提供的图纸加工钢梁和钢柱吗？",
+      "answer": "可以。中赛钢构根据客户提供的结构图纸、深化图和技术规格书组织钢梁、钢柱及定制构件加工。具体材料、尺寸、焊接要求和表面处理按项目图纸与技术要求确定。图纸审核通过后可安排制造。"
+    },
+    {
+      "question": "获取钢梁钢柱报价需要提供哪些图纸？",
+      "answer": "理想情况下需要提供结构图纸、深化图（Shop Drawings）、工程量清单（BOQ）、项目技术规格书和项目所在国家。资料不完整时可先提交现有资料，中赛钢构将进一步确认制造与报价所需信息。客户可先提交PDF图纸、BOQ或现有项目资料进行初步审核。"
+    },
+    {
+      "question": "可以加工定制异形钢构件吗？",
+      "answer": "可以。中赛钢构可根据项目图纸加工定制异形钢构件，包括设备平台构件、支撑、节点板及其他非标准构件。具体加工范围和技术要求按项目图纸确认。"
+    },
+    {
+      "question": "加工好的钢梁钢柱可以包装并准备出口吗？",
+      "answer": "可以。构件可根据深化图和项目要求进行标识与编号，按构件类型、装柜顺序和出口运输要求组织包装，支持集装箱装柜。中赛钢构提供出口单证支持和物流协调，但不作为报关行或货运代理。当地施工和安装由客户或当地施工团队完成。"
+    }
+  ],
+  "/zh/components/roof-wall-cladding-systems/": [
+    {
+      "question": "屋面和墙面围护系统可以与钢结构一起供应吗？",
+      "answer": "可以。中赛钢构可根据项目要求协调屋面墙面围护材料作为钢结构供应包的一部分，包括主钢结构、次结构和围护系统的协调供应。具体供应范围按项目图纸和技术要求确定。"
+    },
+    {
+      "question": "获取围护系统报价需要提供哪些信息？",
+      "answer": "理想情况下需要提供项目所在国家、建筑类型、建筑图纸、屋面/墙面技术要求、保温要求、板型/材料规格（如有）和数量/面积（如有）。资料不完整时可先提交现有资料，中赛钢构将进一步确认报价所需信息。"
+    },
+    {
+      "question": "保温夹芯板可以供应吗？",
+      "answer": "可以根据项目使用环境和保温要求协调供应保温夹芯板或带保温层的围护系统。具体板型、芯材、厚度和保温性能按项目图纸与技术要求确定。围护系统供应范围根据项目要求确认，可包括屋面板、墙面板、保温夹芯板及相关配套材料。"
+    },
+    {
+      "question": "围护系统可以与门窗、开洞和结构洞口协调吗？",
+      "answer": "可以。墙面围护系统可与门窗开洞、立面分格和结构洞口协调配合，具体构造方式按项目图纸和技术要求确定。中赛钢构提供围护材料供应和技术协调，当地施工和安装由客户或当地施工团队完成。"
+    }
+  ],
+  "/zh/components/steel-trusses/": [
+    {
+      "question": "中赛钢构可以根据项目图纸制造钢桁架吗？",
+      "answer": "可以。中赛钢构根据客户提供的结构图纸和批准的加工图制造钢桁架，也可以协调深化支持，基于确认的结构设计开发制造图纸。仅在批准图纸和确认技术规范后进行制造。"
+    },
+    {
+      "question": "可以支持桁架项目的加工图和深化吗？",
+      "answer": "可以。中赛钢构可以为桁架项目提供加工图和深化协调支持，包括构件深化、连接设计协调和制造图纸开发。结构设计责任由项目合同、批准图纸和适用的专业要求确定。"
+    },
+    {
+      "question": "大型桁架构件如何分段运输？",
+      "answer": "大型桁架构件根据集装箱尺寸、公路运输限制和现场装配要求分段。分段设计旨在减少现场连接同时确保运输可行，拼接连接预先设计为螺栓连接，便于现场装配。提供详细装箱单和装配图。"
+    },
+    {
+      "question": "钢桁架可以使用哪些表面处理？",
+      "answer": "可用的表面处理包括多道涂装体系（底漆、中间漆、面漆）、适用于镀锌浴尺寸构件的热浸镀锌，以及用于腐蚀环境的项目定制涂层体系。具体体系选择由项目环境、腐蚀类别、客户规范和设计寿命要求确定。"
+    },
+    {
+      "question": "桁架构件发货前可以试拼装吗？",
+      "answer": "可以。按项目规范要求，复杂桁架可以进行试拼装，发货前验证配合、连接对齐和几何精度。试拼装范围和要求由项目规范和桁架结构的复杂性确定。"
+    },
+    {
+      "question": "是否提供桁架结构的海外安装？",
+      "answer": "中赛提供安装图纸、构件编号和必要的安装技术指导；当地吊装、施工和现场劳务通常由当地合作方或客户施工团队负责。"
+    }
+  ],
+  "/zh/contact/": [
+    {
+      "question": "中赛是制造商还是贸易公司？",
+      "answer": "中赛同时具备制造与出口能力。网站所示的签约与出口主体为深圳市中赛钢结构进出口有限公司，具备进出口资质；核心钢结构构件由我们在广东的制造基地制造，工厂使用独立企业名称。设计深化与项目交付由中赛团队协同完成，中赛不是把整单转包的纯贸易商。"
+    },
+    {
+      "question": "没有图纸可以询价吗？",
+      "answer": "可以。请提供项目国家、建筑类型、用途、已有尺寸（长/宽/高）和其他已知要求。中赛可根据基础信息进行初步项目评估，后续在沟通中补充详细资料。"
+    },
+    {
+      "question": "报价需要多长时间？",
+      "answer": "有完整图纸和BOQ的项目，通常在1-3个工作日内给出初步报价。仅有基础参数的项目，需要先进行结构方案确认，时间根据项目复杂度而定。"
+    },
+    {
+      "question": "可以参观工厂吗？",
+      "answer": "符合条件的项目客户可以预约参观中赛广东生产基地，进行制造能力和质量控制核验。请提前联系项目团队安排工厂访问。"
+    },
+    {
+      "question": "中赛提供当地施工和安装吗？",
+      "answer": "中赛提供设计深化、制造加工、出口供应和安装技术指导。当地土建、实际施工和现场安装通常由客户或当地施工团队负责。特定项目可根据合同范围安排技术人员现场支持。"
+    },
+    {
+      "question": "如何联系中赛最快？",
+      "answer": "微信是中赛的核心联系方式，添加后可直接发送图纸和项目需求。也可以通过WhatsApp（+86 131 9200 7378）或邮箱（zb@zhongsai-steelstructure.com）联系。"
+    }
+  ],
+  "/zh/export-delivery/shipments/": [
+    {
+      "question": "中赛如何为出口准备钢结构？",
+      "answer": "中赛协调构件编号、打包、捆扎、集装箱装柜和出口文件。每个构件标注项目专属编号，按安装顺序分组，做好表面防护，并按照优化空间、重量分布和卸货顺序的装柜方案装载。"
+    },
+    {
+      "question": "钢构件发货前如何编号？",
+      "answer": "每个结构钢构件标注与加工图编号、安装顺序和装箱单对应的标签。使收货方在现场可以无歧义地识别和定位每个构件。"
+    },
+    {
+      "question": "钢结构构件如何装入集装箱？",
+      "answer": "装柜方案在构件出厂前制定。重型构件先装入并加固，较轻构件和捆扎小件填充剩余空间。装载顺序支持目的地现场的逻辑卸货和安装。"
+    },
+    {
+      "question": "装柜顺序为什么重要？",
+      "answer": "合理的装柜顺序减少卸货时间、防止构件损坏，并支持现场安装顺序。最先需要的构件放在最先卸下的位置，避免二次倒运。"
+    },
+    {
+      "question": "哪些信息影响打包和装柜计划？",
+      "answer": "最大和最重构件的尺寸、总用钢量、集装箱数量、目的港和现场安装顺序都会影响构件的打包和装载方式。"
+    }
+  ],
+  "/zh/products/custom-engineering/": [
+    {
+      "question": "中赛钢构可以根据客户提供的图纸加工钢结构吗？",
+      "answer": "可以。中赛钢构根据客户提供的结构图纸、深化图和技术规格书组织钢构件加工。具体材料、尺寸、焊接要求和表面处理按项目图纸与技术要求确定。图纸审核通过后可安排制造。"
+    },
+    {
+      "question": "获取按图加工报价需要提供哪些图纸？",
+      "answer": "理想情况下需要提供结构图纸、深化图（Shop Drawings）、工程量清单（BOQ）、项目技术规格书和项目所在国家。资料不完整时可先提交现有资料，中赛钢构将进一步确认制造与报价所需信息。客户可先提交PDF图纸、BOQ或现有项目资料进行初步审核，最终加工范围和报价确认前可能还需要补充相关图纸、技术规格或项目要求。"
+    },
+    {
+      "question": "可以只采购加工好的钢结构构件吗？",
+      "answer": "可以。中赛钢构可根据项目图纸单独供应钢梁、钢柱、桁架、支撑及定制钢构件，也可同时供应屋面墙面围护系统。具体供应范围按项目需求确定。中赛钢构提供制造、出口供应和海外安装技术指导，当地施工由客户或当地施工团队完成。"
+    },
+    {
+      "question": "加工好的钢构件可以包装并准备出口吗？",
+      "answer": "可以。构件可根据深化图和项目要求进行标识与编号，按构件类型、装柜顺序和出口运输要求组织包装，支持集装箱装柜。中赛钢构提供出口单证支持和物流协调，但不作为报关行或货运代理。"
+    }
+  ],
+  "/zh/projects/singapore/": [
+    {
+      "question": "中赛能按新加坡标准制造吗？",
+      "answer": "可以。中赛有新加坡建筑项目常用的EN、BS及项目特定规范的经验。我们可以评审项目规范并相应调整制造工艺。"
+    },
+    {
+      "question": "新加坡项目典型交付周期是多久？",
+      "answer": "交付周期取决于项目范围、复杂度和数量。图纸确认后典型制造周期为4-8周。海运至新加坡约5-7天。"
+    },
+    {
+      "question": "可以提供第三方检验吗？",
+      "answer": "可根据项目要求协调第三方检验。我们可与指定检验机构合作，进行材料认证、尺寸检验和焊接质量验证。"
+    },
+    {
+      "question": "在新加坡提供安装服务吗？",
+      "answer": "中赛提供安装技术指导，包括安装图纸、顺序指导和远程技术支持。我们通常不提供当地施工劳务，但可根据需要与当地承包商协调。"
+    },
+    {
+      "question": "出口到新加坡提供哪些文件？",
+      "answer": "标准出口文件包括商业发票、装箱单、提单、原产地证、材料证书和检验记录。可根据项目要求提供额外文件。"
+    }
+  ],
+  "/zh/services/structural-steel-detailing/": [
+    {
+      "question": "结构设计和钢结构深化设计有什么区别？",
+      "answer": "结构设计确定建筑或结构的结构体系、构件尺寸、荷载和设计标准。钢结构深化设计将已确认的结构设计信息转化为详细的制造加工图纸，包括构件详图、连接节点详图、尺寸和编号信息，制造团队可以依据这些图纸进行钢构件的制造和准备。"
+    },
+    {
+      "question": "可以提交现有的PDF或CAD图纸进行审核吗？",
+      "answer": "可以。您可以提交现有的PDF图纸、CAD文件、结构图、技术规格和现有加工图进行初步审核。中赛钢构可以评估现有信息，并确认深化设计和制造可能需要补充的其他数据。"
+    },
+    {
+      "question": "加工图可以与中赛的制造进行协调吗？",
+      "answer": "可以。中赛钢构可以将加工图信息与自身的制造、生产、编号和包装要求进行协调。这有助于协调制造加工、构件识别和海外项目的出口准备。"
+    },
+    {
+      "question": "制造图纸完成前需要哪些信息？",
+      "answer": "制造图纸基于确认的结构图、项目技术规格、连接要求、材料要求和约定的项目范围完成。如果某些信息尚未提供，中赛钢构可以审核现有文件，并识别制造图纸完成前可能需要补充的其他信息。"
+    }
+  ],
+  "/zh/steel-mining-factory/": [
+    {
+      "question": "中赛钢构可以根据客户提供的图纸制造钢结构吗？",
+      "answer": "可以。中赛钢构根据客户提供的结构图纸、加工图和项目规格制造钢结构。我们审核图纸的制造可行性，在需要时提供深化设计支持，并按经审批的技术文件制造构件。准确制造需要包含荷载信息、连接节点详图和材料规格的完整图纸。"
+    },
+    {
+      "question": "可以承接矿业输送机和设备平台项目吗？",
+      "answer": "可以。中赛钢构有制造输送廊道、转运站、设备支撑平台、管廊和工业工艺建筑钢结构的经验。我们按项目图纸制造钢结构构件，包括复杂连接、多层平台和支撑框架。我们不制造输送机设备本身，但提供钢结构支撑系统。"
+    },
+    {
+      "question": "如何处理重型设备和动力荷载？",
+      "answer": "重型设备和动力荷载通过按项目图纸和适用规范的结构设计来处理。我们按经审批的结构计算制造构件，这些计算考虑了设备集中荷载、动力荷载、振动、吊车荷载和其他项目特定荷载条件。加固连接、加重构件截面和适当支撑按设计要求纳入。所有荷载处理均基于客户提供的结构设计和工程分析。"
+    },
+    {
+      "question": "腐蚀环境适合什么表面处理？",
+      "answer": "腐蚀工业环境的表面处理根据项目环境类别、客户规格和适用标准选择。选项包括多层涂装系统、热浸镀锌（适用于镀锌槽尺寸的构件），以及针对高腐蚀条件的项目定制涂层系统。适当的系统由项目的腐蚀类别、设计使用年限和客户要求确定。未经项目特定工程分析，我们不提供固定防腐寿命保证。"
+    },
+    {
+      "question": "可以按哪些设计标准制造？",
+      "answer": "中赛钢构可根据项目要求按多种设计标准制造，包括中国标准（GB）、美国标准（AISC）、欧洲标准（EN）、英国标准（BS）及其他项目指定规范。适用标准根据项目所在地、客户要求和当地主管部门规定确认。制造按引用适用设计规范的经审批项目图纸执行。"
+    },
+    {
+      "question": "超大型钢构件如何运输？",
+      "answer": "超大型钢构件通过模块化制造规划运输。当构件超过标准集装箱尺寸时，我们根据项目物流要求确定适当的运输方式，可能包括项目特定散货运输、超尺寸集装箱配置或模块化分段制造以便现场组装。提供构件标识、装箱清单和出口单证支持。具体运输方式按项目尺寸、构件尺寸和物流限制确定。"
+    },
+    {
+      "question": "提供海外安装服务吗？",
+      "answer": "中赛钢构提供设计/深化、制造、出口供货和安装技术指导。当地土建施工和安装通常由当地承包商完成。我们可提供安装图纸、构件标识系统、螺栓紧固规格和远程技术支持，协助您的当地安装团队。可根据项目需求安排现场技术指导。除非有明确的书面协议，我们不作为当地总包或EPC承包商进行现场施工。"
+    }
+  ],
+  "/zh/steel-warehouse/": [
+    {
+      "question": "获取钢结构仓库报价需要提供什么信息？",
+      "answer": "为获得准确报价，请提供：项目所在国家/城市、建筑尺寸（长度、宽度、檐口高度）、仓储用途、货架系统（如适用）、行车需求、屋面墙面要求、保温隔热要求、已有图纸，以及当地设计规范（如有指定）。如果您有完整图纸或BOQ，报价会更准确。"
+    },
+    {
+      "question": "仓库可以按托盘货架设计吗？",
+      "answer": "可以。中赛钢构可围绕托盘货架系统设计仓库布局，包括选择性货架、双深度货架、VNA（超窄通道）系统和驶入式货架。柱网间距与货架模块尺寸和通道宽度协调，以最大化存储密度。具体货架配置需要项目图纸和存储要求。"
+    },
+    {
+      "question": "仓库可以配备行车吗？",
+      "answer": "可以。钢结构仓库可设计配备桥式吊车系统。您需要提供行车吨位、跨度、工作级别、运行范围和轨顶高度等信息。行车需求直接影响柱子设计、基础反力和整体用钢量，需在方案阶段确认，不建议后期追加。"
+    },
+    {
+      "question": "可以按当地规范设计吗？",
+      "answer": "中赛钢构可根据项目要求按多种设计标准进行制作，包括中国标准（GB）、美国标准（AISC）、欧洲标准（EN）、英国标准（BS）及其他项目指定规范。适用标准应根据项目所在地、客户要求和当地主管部门规定确认。最终结构设计应由具备资质的工程师根据适用的当地法规确认。"
+    },
+    {
+      "question": "可以增加保温隔热吗？",
+      "answer": "可以。可根据存储环境要求在屋面和墙面系统增加保温隔热。选项包括夹芯板（聚氨酯、岩棉、EPS）、金属板下玻璃棉保温，以及冷库专用保温系统。保温类型和厚度根据保温要求、当地气候和项目规格确定。"
+    },
+    {
+      "question": "钢结构仓库如何出口运输？",
+      "answer": "钢结构构件经过标识、包装后装入海运集装箱进行远洋运输。包装按构件类型和装柜要求组织，以最大化集装箱利用率并防止运输损坏。我们提供出口单证支持并可协调物流。所需集装箱数量取决于建筑尺寸、构件尺寸和包装配置。"
+    },
+    {
+      "question": "你们提供当地施工吗？",
+      "answer": "中赛钢构提供设计/深化、制造、出口供货和安装技术指导。当地土建施工和安装通常由当地承包商完成。我们可提供安装图纸、构件标识系统、螺栓紧固规格和远程技术支持，协助您的当地团队。可根据项目需求安排现场技术指导。除非有明确的书面协议，我们不作为当地总包或EPC承包商。"
+    },
+    {
+      "question": "没有完整图纸可以开始吗？",
+      "answer": "可以先提供仓储用途、基本尺寸、货架需求和装卸要求，中赛钢构可进行初步需求评估并确认方案与报价所需资料。但准确报价需要基于完整图纸和技术规格书。"
+    }
+  ],
+  "/zh/steel-workshop/": [
+    {
+      "question": "可以根据我的建筑图纸设计钢结构厂房吗？",
+      "answer": "可以。中赛钢构可根据您的建筑图纸或基本项目参数提供结构深化和加工图编制支持。我们的工程团队会审核项目需求、设备布局和当地设计规范，编制用于制作的深化图。最终结构设计应由具备资质的工程师根据适用的当地法规确认。"
+    },
+    {
+      "question": "厂房可以配备行车吗？",
+      "answer": "可以。钢结构厂房可设计配备桥式吊车系统。您需要提供行车吨位、数量、运行范围、轨顶高度和工作制等信息。行车需求直接影响柱子设计、基础反力和整体用钢量，需在方案阶段确认，不建议后期追加。"
+    },
+    {
+      "question": "获取报价需要提供什么信息？",
+      "answer": "为获得准确报价，请提供：项目所在国家/城市、建筑尺寸（长度、宽度、檐口高度）、行车需求、厂房用途、屋面墙面要求、已有图纸，以及当地设计规范（如有指定）。如果您有完整图纸或BOQ，报价会更准确。仅凭基本尺寸无法给出准确报价。"
+    },
+    {
+      "question": "可以采用哪些设计标准？",
+      "answer": "中赛钢构可根据项目要求按多种设计标准进行制作，包括中国标准（GB）、美国标准（AISC）、欧洲标准（EN）、英国标准（BS）及其他项目指定规范。适用标准应根据项目所在地、客户要求和当地主管部门规定确认。"
+    },
+    {
+      "question": "你们提供当地施工吗？",
+      "answer": "中赛钢构制造和出口钢结构，并提供安装技术指导。当地土建施工、基础施工和现场安装通常由当地承包商或客户的施工团队完成。我们可提供安装图纸、技术支持和远程指导，协助您的当地团队。除非有明确的书面协议，我们不作为当地总包或EPC承包商。"
+    },
+    {
+      "question": "钢结构厂房构件如何出口运输？",
+      "answer": "钢结构构件经过标识、包装后装入海运集装箱进行远洋运输。包装按构件类型和装柜要求组织，以最大化集装箱利用率并防止运输损坏。我们提供出口单证支持并可协调物流。所需集装箱数量取决于建筑尺寸和构件尺寸。"
+    },
+    {
+      "question": "提供安装支持吗？",
+      "answer": "是的。中赛钢构提供海外安装技术指导，包括安装图纸、构件标识系统、螺栓紧固规格和远程技术支持。可根据项目需求安排现场技术指导。当地安装人工和施工由客户或当地施工团队提供。"
+    },
+    {
+      "question": "没有完整图纸可以开始吗？",
+      "answer": "可以先提供项目用途、基本尺寸、设备布置和行车需求，中赛钢构可进行初步需求评估并确认方案与报价所需资料。但准确报价需要基于完整图纸和技术规格书。"
+    }
+  ],
+  "/zh/transportation-infrastructure-steel/": [
+    {
+      "question": "中赛钢构可以制造人行天桥钢结构吗？",
+      "answer": "可以。中赛钢构按确认的结构图纸制造钢结构人行天桥、走道和步行桥。这包括桥梁主梁、桥面支撑结构、栏杆支撑和连接构件。具体跨度配置、荷载要求和振动控制标准根据项目设计和适用标准确定。中赛钢构提供制造、出口供货和安装技术指导；当地土建和施工通常由当地承包商负责。"
+    },
+    {
+      "question": "大型钢结构可以分段进行集装箱运输吗？",
+      "answer": "可以。对于出口项目，中赛钢构协调构件分段设计以适应集装箱运输尺寸或项目特定运输限制。这包括设计现场螺栓连接、拼接板和对齐特征用于现场组装。每个构件标记与装配图匹配的唯一标识，并按集装箱组织详细装箱清单，用于高效卸货和现场安装。"
+    },
+    {
+      "question": "可以处理复杂的建筑几何形状吗？",
+      "answer": "可以。中赛钢构有为基础设施项目制造复杂、曲线和不规则钢结构的经验。这包括3D建模协调、精密数控切割、尺寸验证和按项目规范要求的试拼装。复杂连接细节和几何要求高的构件在密切的工程协调下制造，以确保现场组装时的正确配合。"
+    },
+    {
+      "question": "有哪些防腐保护体系可选？",
+      "answer": "中赛钢构可按项目规范应用各种防腐保护体系，包括多道涂装体系、热浸镀锌和指定的复合（镀锌加涂装）体系。适当的体系根据项目暴露类别、环境条件和设计使用年限要求选择。具体涂层体系、厚度和预期性能根据客户规范和适用标准确定。未经确认的涂层体系规范和维护计划，中赛钢构不保证固定的无腐蚀使用年限。"
+    },
+    {
+      "question": "发货前可以进行试拼装吗？",
+      "answer": "可以。对于按项目规范或客户要求需要试拼装的复杂结构，可以进行试拼装。这包括预组装关键连接接口、验证尺寸配合和记录组装顺序。试拼装有助于在发货前发现任何制造问题，降低现场组装风险。试拼装的范围和程度根据项目要求确定，可能影响生产时间和成本。"
+    },
+    {
+      "question": "可以按哪些设计标准制造？",
+      "answer": "中赛钢构可根据项目所在国家、客户规范和适用当地建筑规范，按各种设计标准制造钢结构。这包括中国标准（GB）、欧洲标准（EN）、美国标准（AISC/AWS/ASTM）和其他项目指定标准。材料牌号、焊接工艺、检验要求和制造公差按指定标准遵循。中赛钢构按项目工程师提供的确认工程图纸和规范工作。"
+    },
+    {
+      "question": "提供当地施工吗？",
+      "answer": "中赛钢构为海外项目提供结构深化、钢结构制造、出口供货和安装技术指导。当地土建、基础施工、现场安装人工和一般施工通常由当地承包商负责。中赛钢构可提供安装图纸、组装指导、技术支持和远程故障排除，以协助当地施工团队。对于中赛钢构已同意提供现场技术监督的特定项目，该范围按项目协议单独确认。"
+    }
+  ]
+}

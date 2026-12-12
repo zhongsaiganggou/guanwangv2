@@ -7,6 +7,7 @@ export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => {
     return data.language === 'zh' && data.status === 'published';
   });
+  const allPosts = await getCollection('blog', ({ data }) => data.status === 'published');
   return posts.map((post) => {
     const slug = post.id.replace(/^zh\//, '').replace(/\.md$/, '');
     const sameCategory = posts.filter((p) => p.id !== post.id && p.data.category === post.data.category);
@@ -17,14 +18,22 @@ export async function getStaticPaths() {
       category: p.data.category || '文章',
       excerpt: p.data.excerpt || '',
     }));
+    const hasDynamicTranslation = Boolean(
+      post.data.translationKey &&
+      allPosts.some(
+        (p) => p.data.language === 'en' && p.data.translationKey === post.data.translationKey
+      )
+    );
+    // EN counterpart for this ZH article is a static legacy page with a different slug.
+    const hasTranslation = hasDynamicTranslation || slug === 'steel-warehouse-cost-guide';
     return {
       params: { slug: slug },
-      props: { post, related },
+      props: { post, related, hasTranslation },
     };
   });
 }
 
-const { post, related } = Astro.props;
+const { post, related, hasTranslation } = Astro.props;
 const { Content } = await post.render();
 
 // PHASE 18 / S1：响应式封面 + 预留空间（CLS）。
@@ -107,6 +116,10 @@ const articleJsonLd = {
   description={metaDescription}
   canonical={canonical}
   lang="zh"
+  singleLanguage={!hasTranslation}
+  ogType="article"
+  articlePublishedTime={post.data.publishedAt}
+  articleModifiedTime={post.data.updatedAt || post.data.publishedAt}
 >
   <div class="article-page" role="main">
     <div class="container">

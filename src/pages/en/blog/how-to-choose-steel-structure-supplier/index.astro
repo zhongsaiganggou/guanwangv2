@@ -1,4 +1,4 @@
-﻿---
+---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import ArticleJsonLd from '../../../../components/ArticleJsonLd.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
@@ -9,7 +9,7 @@ const lang = 'en';
 ---
 
 <ArticleJsonLd title={title} description={description} lang={lang} slug="how-to-choose-steel-structure-supplier" />
-<BaseLayout title={title} description={description} lang={lang} singleLanguage={true}>
+<BaseLayout title={title} description={description} lang={lang} singleLanguage={true} ogType="article">
   <section class="article-hero">
     <div class="container">
       <Breadcrumb lang={lang} items={[

@@ -1,5 +1,7 @@
 ---
 // MobileNav.astro V3
+import { alternateLanguagePath } from '../data/language-pairs';
+
 interface Props {
   lang: 'zh' | 'en';
   currentPath: string;
@@ -52,7 +54,7 @@ const simpleItems = lang === 'zh' ? [
 ];
 
 const otherLang = lang === 'zh' ? 'en' : 'zh';
-const otherLangPath = currentPath.replace(`/${lang}/`, `/${otherLang}/`);
+const otherLangPath = alternateLanguagePath(currentPath, lang);
 ---
 
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" aria-hidden="true" inert>

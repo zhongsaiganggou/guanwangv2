@@ -6,6 +6,7 @@ import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
 import SiteContactD from '../components/SiteContactD.astro';
 import { buildOrganizationJsonLd, buildBreadcrumbJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
+import faqSchema from '../data/faq-schema.json';
 import '../styles/global.css';
 import '../styles/site-d.css';
 import '../styles/motion-c9.css';
@@ -14,11 +15,31 @@ interface Props {
   title: string;
   description: string;
   lang: 'zh' | 'en';
+  canonical?: string;
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
+  ogType?: 'website' | 'article';
+  articlePublishedTime?: string;
+  articleModifiedTime?: string;
   noindex?: boolean;
   singleLanguage?: boolean;
 }
 
-const { title, description, lang, noindex = false, singleLanguage = false } = Astro.props;
+const {
+  title,
+  description,
+  lang,
+  canonical,
+  ogImage,
+  ogImageWidth,
+  ogImageHeight,
+  ogType = 'website',
+  articlePublishedTime,
+  articleModifiedTime,
+  noindex = false,
+  singleLanguage = false,
+} = Astro.props;
 const currentPath = Astro.url.pathname;
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
@@ -29,12 +50,38 @@ const isHome = currentPath === `/${lang}/` || currentPath === `/${lang}`;
 const orgLd = !noindex ? buildOrganizationJsonLd() : null;
 const crumbLd = !isHome && !noindex ? buildBreadcrumbJsonLd(currentPath) : null;
 const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
+const normalizedPath = currentPath.endsWith('/') ? currentPath : currentPath + '/';
+const pageFaq = (faqSchema as Record<string, Array<{ question: string; answer: string }>>)[normalizedPath];
+const faqLd = !effectiveNoindex && pageFaq?.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: pageFaq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+      })),
+    }
+  : null;
 ---
 
 <!DOCTYPE html>
 <html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
 <head>
-  <SEOHead title={title} description={description} lang={lang} noindex={effectiveNoindex} singleLanguage={singleLanguage} />
+  <SEOHead
+    title={title}
+    description={description}
+    lang={lang}
+    canonical={canonical}
+    ogImage={ogImage}
+    ogImageWidth={ogImageWidth}
+    ogImageHeight={ogImageHeight}
+    ogType={ogType}
+    articlePublishedTime={articlePublishedTime}
+    articleModifiedTime={articleModifiedTime}
+    noindex={effectiveNoindex}
+    singleLanguage={singleLanguage}
+  />
   <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
@@ -42,6 +89,7 @@ const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
   {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
+  {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
   <script is:inline src="/scripts/motion-c9.js" defer></script>
 </head>
 <body class="site-d" data-phase="23-c">

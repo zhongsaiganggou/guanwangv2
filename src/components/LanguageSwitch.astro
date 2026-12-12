@@ -1,5 +1,7 @@
 ---
 // LanguageSwitch.astro - 语言切换组件（支持同页面中英文对应；单语言页面不显示）
+import { alternateLanguagePath } from '../data/language-pairs';
+
 interface Props {
   lang: 'zh' | 'en';
   currentPath: string;
@@ -8,7 +10,7 @@ interface Props {
 
 const { lang, currentPath, singleLanguage = false } = Astro.props;
 const otherLang = lang === 'zh' ? 'en' : 'zh';
-const otherLangPath = currentPath.replace(`/${lang}/`, `/${otherLang}/`);
+const otherLangPath = alternateLanguagePath(currentPath, lang);
 const label = lang === 'zh' ? 'English' : '中文';
 ---
 

@@ -104,7 +104,7 @@ For the full cross-border delivery process, see [export delivery](/en/export-del
 
 ## How Zhongsai Supports Your Project
 
-Zhongsai has 20 years of steel structure manufacturing experience and 15 years of export track record, with production resources in Dongguan and Huizhou, annual output of 100,000 tons and 300+ workers. Certification documents for CE EN 1090, ISO 3834-2 and Malaysia CIDB IBS are available for project verification. We provide itemized quotations based on project scope, loads and destination-country requirements, with an engineer replying within 24 working hours; we do not promise the lowest price, but make the supply scope, material grades and delivery milestones clear.
+Zhongsai has 20 years of steel structure manufacturing experience and 15 years of export track record, with production resources in Dongguan and Huizhou, project-based production scheduling across two manufacturing bases. Certification documents for CE EN 1090, ISO 3834-2 and Malaysia CIDB IBS are available for project verification. We provide itemized quotations based on project scope, loads and destination-country requirements, with an engineer replying within 24 working hours; we do not promise the lowest price, but make the supply scope, material grades and delivery milestones clear.
 
 ## FAQ
 

@@ -11,6 +11,8 @@ interface Props {
   lang?: 'zh' | 'en';
   relatedLinks?: { href: string; label: string; desc: string }[];
   bilingual?: boolean;
+  datePublished?: string;
+  dateModified?: string;
 }
 
 const {
@@ -20,6 +22,8 @@ const {
   lang = 'en',
   relatedLinks = [],
   bilingual = false,
+  datePublished,
+  dateModified,
 } = Astro.props;
 
 const isEN = lang === 'en';
@@ -51,12 +55,14 @@ const articleJsonLd = {
   articleSection: category,
   inLanguage: isEN ? 'en' : 'zh-CN',
   url: canonical,
+  datePublished,
+  dateModified,
 };
 const resourcesLabel = isEN ? 'Resources' : '技术资源';
 ---
 
 <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
-<BaseLayout title={title} description={description} lang={lang} singleLanguage={!bilingual}>
+<BaseLayout title={title} description={description} lang={lang} singleLanguage={!bilingual} ogType="article">
   <article class="legacy-article">
     <!-- Breadcrumb: Home > Resources > Article -->
     <nav class="breadcrumb" aria-label="Breadcrumb">

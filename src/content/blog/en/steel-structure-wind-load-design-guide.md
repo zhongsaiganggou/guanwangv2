@@ -80,7 +80,7 @@ Long-span structures require attention to:
 
 ### Local Codes vs. Chinese Codes
 
-In ZhongSai's overseas projects, common situations include a client who already holds a preliminary design from a local design institute, local code wind methods that differ from Chinese code, and typhoon- or cyclone-prone regions that need additional consideration. The main code systems and their scope are compared in the [design codes comparison guide](/en/blog/steel-structure-design-codes-comparison-guide/).
+In ZhongSai's overseas projects, common situations include a client who already holds a preliminary design from a local design institute, local code wind methods that differ from Chinese code, and typhoon- or cyclone-prone regions that need additional consideration. The main code systems and their scope are compared in the [design codes comparison guide](/en/blog/steel-structure-design-codes-comparison/).
 
 **Practice**: ZhongSai's engineering team reviews and recalculates wind loads according to the project's applicable local code. Where the client provides wind load data, that data is used directly.
 

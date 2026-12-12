@@ -7,6 +7,7 @@ export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => {
     return data.language === 'en' && data.status === 'published';
   });
+  const allPosts = await getCollection('blog', ({ data }) => data.status === 'published');
   return posts.map((post) => {
     // 从post.id中提取slug，格式为 en/slug.md 或 zh/slug.md
     const slug = post.id.replace(/^en\//, '').replace(/\.md$/, '');
@@ -18,14 +19,20 @@ export async function getStaticPaths() {
       category: p.data.category || 'Article',
       excerpt: p.data.excerpt || '',
     }));
+    const hasTranslation = Boolean(
+      post.data.translationKey &&
+      allPosts.some(
+        (p) => p.data.language === 'zh' && p.data.translationKey === post.data.translationKey
+      )
+    );
     return {
       params: { slug: slug },
-      props: { post, related },
+      props: { post, related, hasTranslation },
     };
   });
 }
 
-const { post, related } = Astro.props;
+const { post, related, hasTranslation } = Astro.props;
 const { Content } = await post.render();
 
 // PHASE 18 / S1: responsive cover variants + reserved space (CLS).
@@ -109,6 +116,10 @@ const articleJsonLd = {
   description={metaDescription}
   canonical={canonical}
   lang="en"
+  singleLanguage={!hasTranslation}
+  ogType="article"
+  articlePublishedTime={post.data.publishedAt}
+  articleModifiedTime={post.data.updatedAt || post.data.publishedAt}
 >
   <div class="article-page" role="main">
     <div class="container">

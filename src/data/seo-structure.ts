@@ -664,7 +664,6 @@ const SITEMAP_SECTIONS = [
   'faq',
   'solutions',
   'steel-structure-quote',
-  'steel-supermarket-mall',
   'services/structural-steel-detailing',
 ];
 

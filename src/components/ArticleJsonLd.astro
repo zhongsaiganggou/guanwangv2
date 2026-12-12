@@ -7,19 +7,22 @@ interface Props {
   lang: 'zh' | 'en';
   slug: string;
   category?: string;
+  datePublished?: string;
+  dateModified?: string;
+  image?: string;
 }
 
-const { title, description, lang, slug, category } = Astro.props;
+const { title, description, lang, slug, category, datePublished, dateModified, image } = Astro.props;
 const SITE = 'https://zhongsai-steelstructure.com';
 const canonical = `${SITE}/${lang}/blog/${slug}/`;
 const displayTitle = title.replace(/\s*\|\s*ZhongSai\s*$/i, '').replace(/\s*\|\s*中赛钢构\s*$/, '').trim();
-const articleJsonLd = {
+const articleJsonLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
   headline: displayTitle,
   description,
-  image: [`${SITE}/images/og-default.jpg`],
+  image: [image || `${SITE}/images/og-default.jpg`],
   author: {
     '@type': 'Organization',
     name: 'ZhongSai Steel Structure',
@@ -34,6 +37,8 @@ const articleJsonLd = {
   inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
   url: canonical,
 };
+if (datePublished) articleJsonLd.datePublished = datePublished;
+if (dateModified) articleJsonLd.dateModified = dateModified;
 ---
 
 <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />

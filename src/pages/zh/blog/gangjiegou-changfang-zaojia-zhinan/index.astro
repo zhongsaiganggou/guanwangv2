@@ -27,33 +27,7 @@ const relatedLinks = [
     desc: '构件编号、打包、装柜与出口发运的协调流程。',
   },
 ];
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: '钢结构厂房造价影响因素完整指南',
-  description,
-  datePublished: '2026-09-01',
-  dateModified: '2026-10-06',
-  inLanguage: 'zh-CN',
-  mainEntityOfPage: {
-    '@type': 'WebPage',
-    '@id': 'https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/',
-  },
-  author: {
-    '@type': 'Organization',
-    name: 'ZhongSai Steel Structure',
-    url: 'https://zhongsai-steelstructure.com',
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: 'ZhongSai Steel Structure',
-    url: 'https://zhongsai-steelstructure.com',
-  },
-};
 ---
-
-<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
 <LegacyArticleLayout
   title={title}
@@ -61,6 +35,8 @@ const jsonLd = {
   category={category}
   lang="zh"
   relatedLinks={relatedLinks}
+  datePublished="2026-09-01"
+  dateModified="2026-10-06"
 >
   <!-- Direct Answer / GEO Answer Block -->
   <div class="answer-block">

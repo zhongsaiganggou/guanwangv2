@@ -35,8 +35,8 @@ const copy = c
       heroCaption: '制造基地航拍 · 广东',
       stat1: '年钢结构经验',
       stat2: '年出口经验',
-      stat3: '制造基地面积',
-      stat4: '国际项目市场',
+      stat3: '制造基地',
+      stat4: '国家和地区',
       trustEyebrow: '我们控制什么',
       trustTitle: '钢构包的好坏，看证据。',
       trustLead: '不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。',
@@ -136,8 +136,8 @@ const copy = c
       heroCaption: 'Manufacturing base · Guangdong, China',
       stat1: 'years in steel structures',
       stat2: 'years exporting',
-      stat3: 'manufacturing base',
-      stat4: 'international project markets',
+      stat3: 'manufacturing bases',
+      stat4: 'countries & regions',
       trustEyebrow: 'What we control',
       trustTitle: 'A steel package is only as good as the evidence behind it.',
       trustLead: 'Not a catalogue of adjectives. Four functions that determine whether steel arrives fit for erection — and the records we keep for each.',
@@ -234,7 +234,7 @@ const dSrcset = (name, widths, ext) => widths.map((w) => `${dImage(name, w, ext)
 <head>
   <SEOHead
     title={c ? '中赛钢构｜钢结构设计、深化、制造与出口交付' : 'ZhongSai Steel Structure | Design, Fabrication & Export'}
-    description={c ? '中赛钢构是钢结构出口制造商，提供结构设计、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导。' : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects. 100,000 m² manufacturing base.'}
+    description={c ? '中赛钢构是钢结构出口制造商，提供结构设计、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导。' : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong.'}
     lang={lang}
     noindex={isPreview || noindex}
   />
@@ -274,7 +274,7 @@ const dSrcset = (name, widths, ext) => widths.map((w) => `${dImage(name, w, ext)
       <div class="d-wrap d-hero-stats" role="list">
         <div role="listitem"><b>{brand.facts.yearsSteel}</b><span>{copy.stat1}</span></div>
         <div role="listitem"><b>{brand.facts.yearsExport}</b><span>{copy.stat2}</span></div>
-        <div role="listitem"><b>{brand.facts.baseM2}<sup>m²</sup></b><span>{copy.stat3}</span></div>
+        <div role="listitem"><b>{brand.facts.bases}</b><span>{copy.stat3}</span></div>
         <div role="listitem"><b>{brand.facts.countries}</b><span>{copy.stat4}</span></div>
       </div>
     </section>
