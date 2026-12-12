@@ -11,6 +11,80 @@ const MAX_FILE_SIZE = 25 * 1024 * 1024; // 25MB per file
 const MAX_TOTAL_SIZE = 75 * 1024 * 1024; // 75MB total
 const MAX_TEXT_LENGTH = 5000;
 
+// Stable project-stage codes — single source of truth for the form value,
+// webhook payload, D1 column and Google Sheet column. Display labels live in
+// the UI only, so wording can change without splitting the data.
+const PROJECT_STAGE_CODES = [
+  'planning',            // 规划阶段 / Planning
+  'drawing_in_progress', // 图纸设计中 / Drawings in Progress
+  'ready_for_quote',     // 准备报价 / Ready for Quotation
+  'tendering',           // 招标中 / Tendering
+  'procurement',         // 采购阶段 / Procurement
+  'plan_idea',           // 有建厂想法（仅概念） / Plan idea (concept only)
+  'site_no_drawings',    // 有地没图纸 / Site only, no drawings
+  'design_needed',       // 想做图纸 / 需要设计支持 / Design needed
+  'installation',        // 准备安装 / Ready for installation
+];
+
+const PROJECT_STAGE_LABELS = {
+  planning: { zh: '规划阶段', en: 'Planning' },
+  drawing_in_progress: { zh: '图纸设计中', en: 'Drawings in Progress' },
+  ready_for_quote: { zh: '准备报价', en: 'Ready for Quotation' },
+  tendering: { zh: '招标中', en: 'Tendering' },
+  procurement: { zh: '采购阶段', en: 'Procurement' },
+  plan_idea: { zh: '有建厂想法（仅概念）', en: 'Plan idea (concept only)' },
+  site_no_drawings: { zh: '有地没图纸', en: 'Site only, no drawings' },
+  design_needed: { zh: '想做图纸 / 需要设计支持', en: 'Design needed (detailing support)' },
+  installation: { zh: '准备安装', en: 'Ready for installation' },
+};
+
+// Pre-0004 submissions and cached pages may still send the old display text;
+// map it forward so the column stays within the stable code set. Historical
+// rows are not rewritten.
+const PROJECT_STAGE_LEGACY = {
+  '规划阶段': 'planning',
+  'Planning': 'planning',
+  '前期了解/做预算': 'planning',
+  'Early research / budgeting': 'planning',
+  '图纸设计中': 'drawing_in_progress',
+  'Drawings in Progress': 'drawing_in_progress',
+  '准备报价': 'ready_for_quote',
+  'Ready for Quotation': 'ready_for_quote',
+  '已有图纸找报价': 'ready_for_quote',
+  'Have drawings, need quote': 'ready_for_quote',
+  '招标中': 'tendering',
+  'Tendering': 'tendering',
+  '采购阶段': 'procurement',
+  'Procurement': 'procurement',
+  '近期准备下单': 'procurement',
+  'Ready to order soon': 'procurement',
+  '有建厂想法（仅概念）': 'plan_idea',
+  'Plan idea (concept only)': 'plan_idea',
+  '先了解对比一下': 'plan_idea',
+  'Just comparing options': 'plan_idea',
+  '有地没图纸': 'site_no_drawings',
+  'Site only, no drawings': 'site_no_drawings',
+  '想做图纸 / 需要设计支持': 'design_needed',
+  'Design needed (detailing support)': 'design_needed',
+  '准备安装': 'installation',
+  'Ready for installation': 'installation',
+};
+
+function normalizeProjectStage(value) {
+  if (typeof value !== 'string') return '';
+  const raw = value.trim();
+  if (!raw) return '';
+  const lower = raw.toLowerCase();
+  if (PROJECT_STAGE_CODES.includes(lower)) return lower;
+  return PROJECT_STAGE_LEGACY[raw] || PROJECT_STAGE_LEGACY[lower] || '';
+}
+
+function projectStageLabel(code, lang) {
+  const entry = PROJECT_STAGE_LABELS[code];
+  if (!entry) return '';
+  return lang === 'zh' ? entry.zh : entry.en;
+}
+
 function jsonResponse(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
@@ -131,6 +205,9 @@ export async function onRequestPost(context) {
     fields.seismic_requirement = fields.seismic_requirement || fields.seismicRequirement || '';
     fields.crane_capacity = fields.crane_capacity || fields.craneCapacity || '';
     fields.equipment_load = fields.equipment_load || fields.equipmentLoad || '';
+    fields.project_stage = fields.project_stage || fields.projectStage || '';
+    fields.customer_type = fields.customer_type || fields.customerType || '';
+    fields.area_range = fields.area_range || fields.areaRange || '';
 
     // Honeypot check
     if (fields.website || fields.company_hp || fields.hp_field) {
@@ -205,6 +282,13 @@ export async function onRequestPost(context) {
     // Build dimensions string
     const dimensions = [fields.length, fields.width, fields.height].filter(Boolean).join('x') || '';
 
+    // Stage-based routing fields. project_stage is always stored as a stable
+    // code; unknown/new values fall back to empty instead of polluting the
+    // column with free text.
+    const projectStage = normalizeProjectStage(fields.project_stage);
+    const customerType = sanitizeText(fields.customer_type, 100);
+    const areaRange = sanitizeText(fields.area_range, 100);
+
     // Insert lead into D1
     try {
       await env.LEADS_DB.prepare(`
@@ -212,10 +296,11 @@ export async function onRequestPost(context) {
           id, language, source_page, form_path, has_drawings,
           name, project_country, calling_code, phone_whatsapp, wechat, email,
           project_type, intended_use, dimensions, crane_requirement, message,
+          customer_type, project_stage, area_range,
           utm_source, utm_medium, utm_campaign, utm_content, utm_term,
           gclid, gbraid, wbraid,
           referrer, landing_page, wind_load, snow_load, seismic_requirement, crane_capacity, equipment_load, turnstile_verified, submission_status, test_record
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `).bind(
         leadId,
         language,
@@ -233,6 +318,9 @@ export async function onRequestPost(context) {
         sanitizeText(dimensions, 50),
         sanitizeText(fields.crane_requirement, 50),
         sanitizeText(fields.message, 5000),
+        customerType,
+        projectStage,
+        areaRange,
         sanitizeText(fields.utm_source, 200),
         sanitizeText(fields.utm_medium, 200),
         sanitizeText(fields.utm_campaign, 200),
@@ -361,9 +449,9 @@ export async function onRequestPost(context) {
           intended_use: sanitizeText(fields.intended_use, 500),
           dimensions,
           crane_requirement: sanitizeText(fields.crane_requirement, 50),
-          customer_type: sanitizeText(fields.customerType || fields.customer_type, 100),
-          project_stage: sanitizeText(fields.projectStage || fields.project_stage, 100),
-          area_range: sanitizeText(fields.areaRange || fields.area_range, 100),
+          customer_type: customerType,
+          project_stage: projectStage,
+          area_range: areaRange,
           wind_load: sanitizeText(fields.wind_load, 100),
           snow_load: sanitizeText(fields.snow_load, 100),
           seismic_requirement: sanitizeText(fields.seismic_requirement, 100),
@@ -427,9 +515,13 @@ export async function onRequestPost(context) {
         const useInfo = sanitizeText(fields.intended_use, 100) || '';
         const dimsInfo = dimensions || '';
         const craneInfo = fields.crane_requirement ? sanitizeText(fields.crane_requirement, 30) : '';
-        const customerTypeInfo = sanitizeText(fields.customer_type, 60) || '';
-        const projectStageInfo = sanitizeText(fields.project_stage, 60) || '';
-        const areaRangeInfo = sanitizeText(fields.area_range, 60) || '';
+        // Notification stays human-readable but always carries the stable
+        // code first, so the WeCom text and the D1 / Sheet columns agree.
+        const customerTypeInfo = customerType;
+        const projectStageInfo = projectStage
+          ? projectStage + '（' + projectStageLabel(projectStage, 'zh') + '）'
+          : '';
+        const areaRangeInfo = areaRange;
         const msgPreview = fields.message ? sanitizeText(fields.message, 200) : '';
 
         // Advanced options

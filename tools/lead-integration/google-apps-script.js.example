@@ -1,25 +1,39 @@
 /**
- * ZhongSai Steel Structure - Lead Webhook Receiver
- * 部署为 Web App，接收 Cloudflare Pages Function 推送的询盘线索
- * 
+ * ZhongSai Steel Structure - Lead Webhook Receiver (TEMPLATE)
+ *
+ * 这是示例模板，仓库里不再保存任何真实密钥。
+ * 部署时请复制本文件内容到 Google Apps Script 中，并在「项目设置 → 脚本属性」
+ * 里配置下面两项，代码本身不存任何密钥：
+ *
+ *   WEBHOOK_SECRET  与 Cloudflare Pages 环境变量 LEAD_WEBHOOK_SECRET 完全一致
+ *                   （建议 32 位以上随机串，两处同时轮换）
+ *   SHEET_ID        接收线索的 Google Sheet ID（表格 URL 中 /d/ 之后那一段）
+ *
  * 部署步骤：
- * 1. 扩展程序 → Apps Script
- * 2. 粘贴此代码
- * 3. 部署 → 新建部署 → 类型选"Web应用"
- * 4. 访问权限选"任何人"
- * 5. 复制 Web App URL，配置到 Cloudflare 环境变量 LEAD_WEBHOOK_URL
+ * 1. 扩展程序 → Apps Script → 新建项目，粘贴本文件全部内容
+ * 2. 项目设置 → 脚本属性 → 添加 WEBHOOK_SECRET、SHEET_ID 两个属性
+ * 3. 部署 → 新建部署 → 类型选「Web 应用」，执行身份选「我」，访问权限选「任何人」
+ * 4. 复制 Web App URL，配置到 Cloudflare Pages 环境变量 LEAD_WEBHOOK_URL
+ * 5. 若 Cloudflare 侧轮换了密钥，本项目属性里的 WEBHOOK_SECRET 同步改掉再重新部署
  */
 
-// Webhook 密钥（与 Cloudflare 环境变量 LEAD_WEBHOOK_SECRET 一致）
-const WEBHOOK_SECRET = 'zhongsai-lead-2024-secure';
+// 共享密钥只从脚本属性读取，缺失时一律拒绝请求（fail closed）
+function getWebhookSecret_() {
+  const props = PropertiesService.getScriptProperties();
+  return (props.getProperty('WEBHOOK_SECRET') || '').trim();
+}
 
-// Google Sheet ID（从表格URL中获取）
-const SHEET_ID = '1S-3HgdXst85CfQltZyzy4pjU5Wa7jANkzFn4UtQvrQE';
+// Sheet ID 同样走脚本属性，避免仓库里明文出现表格地址
+function getSheetId_() {
+  const props = PropertiesService.getScriptProperties();
+  return (props.getProperty('SHEET_ID') || '').trim();
+}
 
-// Sheet 名称
-const SHEET_NAME = 'Sheet1';
+// Sheet 名称（留空则使用第一个工作表）
+const SHEET_NAME = '';
 
-// 列顺序（必须与 Google Sheet 表头一致）
+// 列顺序（必须与 Google Sheet 表头一致）。新增列只追加在末尾，
+// 不移动既有列，避免影响人工维护的跟进字段。
 const COLUMNS = [
   '线索ID',           // A
   '提交时间',         // B
@@ -53,13 +67,41 @@ const COLUMNS = [
   '跟进状态',         // AD
   '跟进备注',         // AE
   '最后跟进时间',     // AF
+  '项目阶段',         // AG 稳定 code，如 site_no_drawings
+  '客户类型',         // AH
+  '面积区间',         // AI
 ];
+
+/**
+ * 表头补齐：只写缺失的表头单元格，不改动已有列和人工维护的列。
+ */
+function ensureHeaders_(sheet) {
+  const lastCol = Math.max(sheet.getLastColumn(), COLUMNS.length);
+  const current = sheet.getRange(1, 1, 1, lastCol).getValues()[0];
+  let changed = false;
+  COLUMNS.forEach((name, i) => {
+    if (current[i] !== name) {
+      sheet.getRange(1, i + 1).setValue(name);
+      changed = true;
+    }
+  });
+  if (changed) {
+    sheet.getRange(1, 1, 1, COLUMNS.length).setFontWeight('bold').setBackground('#f0f0f0');
+  }
+}
 
 /**
  * Web App POST 入口
  */
 function doPost(e) {
   try {
+    const expected = getWebhookSecret_();
+    if (!expected) {
+      return ContentService
+        .createTextOutput(JSON.stringify({ success: false, error: 'WEBHOOK_SECRET not configured in script properties' }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
     // 验证 Webhook 密钥（兼容多种传递方式）
     let secret = '';
     if (e.parameter && e.parameter.secret) {
@@ -69,7 +111,7 @@ function doPost(e) {
     } else if (e.headers && e.headers['x-webhook-secret']) {
       secret = e.headers['x-webhook-secret'];
     }
-    if (secret !== WEBHOOK_SECRET) {
+    if (secret !== expected) {
       return ContentService
         .createTextOutput(JSON.stringify({ success: false, error: 'Invalid secret' }))
         .setMimeType(ContentService.MimeType.JSON);
@@ -120,22 +162,24 @@ function doPost(e) {
       '', // 跟进状态（人工维护）
       '', // 跟进备注（人工维护）
       '', // 最后跟进时间（人工维护）
+      data.project_stage || '', // 项目阶段：稳定 code，与 D1 leads.project_stage 同值
+      data.customer_type || '', // 客户类型
+      data.area_range || '',    // 面积区间
     ];
 
-    // 写入 Sheet（通过 Sheet ID 打开，使用第一个工作表）
-    const spreadsheet = SpreadsheetApp.openById(SHEET_ID);
-    const sheet = spreadsheet.getSheets()[0]; // 使用第一个工作表，兼容中英文名称
+    const sheetId = getSheetId_();
+    if (!sheetId) {
+      throw new Error('SHEET_ID not configured in script properties');
+    }
+
+    // 写入 Sheet（通过 Sheet ID 打开）
+    const spreadsheet = SpreadsheetApp.openById(sheetId);
+    const sheet = SHEET_NAME ? spreadsheet.getSheetByName(SHEET_NAME) : spreadsheet.getSheets()[0];
     if (!sheet) {
       throw new Error('No sheet found in spreadsheet');
     }
 
-    // 检查表头是否存在，不存在则创建
-    const headerRow = sheet.getRange(1, 1, 1, COLUMNS.length).getValues()[0];
-    if (!headerRow[0] || headerRow[0] !== COLUMNS[0]) {
-      sheet.getRange(1, 1, 1, COLUMNS.length).setValues([COLUMNS]);
-      sheet.getRange(1, 1, 1, COLUMNS.length).setFontWeight('bold');
-      sheet.getRange(1, 1, 1, COLUMNS.length).setBackground('#f0f0f0');
-    }
+    ensureHeaders_(sheet);
 
     // 追加新行
     sheet.appendRow(row);

@@ -31,3 +31,7 @@ UTM Term,utm_term,TEXT,NO,营销归因
 跟进状态,,TEXT,NO,Sheet人工维护
 跟进备注,,TEXT,NO,Sheet人工维护
 最后跟进时间,,DATETIME,NO,Sheet人工维护
+
+项目阶段,project_stage,TEXT,NO,稳定 code（planning/drawing_in_progress/ready_for_quote/tendering/procurement/plan_idea/site_no_drawings/design_needed/installation）
+客户类型,customer_type,TEXT,NO,表单所选身份（展示文案）
+面积区间,area_range,TEXT,NO,表单所选面积范围（展示文案）

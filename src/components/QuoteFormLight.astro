@@ -15,9 +15,22 @@ const { lang = 'zh', id = 'quote-form-light', showCountry = true, simplified = f
 const areaOptions = lang === 'zh'
   ? ['1000㎡以下', '1000-3000㎡', '3000-8000㎡', '8000-15000㎡', '15000-20000㎡', '20000㎡以上']
   : ['Under 1,000 sqm', '1,000–3,000 sqm', '3,000–8,000 sqm', '8,000–15,000 sqm', '15,000–20,000 sqm', '20,000+ sqm'];
+// 阶段提交值统一使用稳定 code（与 QuoteForm 同一套），展示文案仅用于界面。
+// 旧文案值到 code 的映射：前期了解/做预算→planning、已有图纸找报价→ready_for_quote、
+// 近期准备下单→procurement、先了解对比一下→plan_idea。
 const stageOptions = lang === 'zh'
-  ? ['前期了解/做预算', '已有图纸找报价', '近期准备下单', '先了解对比一下']
-  : ['Early research / budgeting', 'Have drawings, need quote', 'Ready to order soon', 'Just comparing options'];
+  ? [
+      { value: 'planning', label: '前期了解/做预算' },
+      { value: 'ready_for_quote', label: '已有图纸找报价' },
+      { value: 'procurement', label: '近期准备下单' },
+      { value: 'plan_idea', label: '先了解对比一下' },
+    ]
+  : [
+      { value: 'planning', label: 'Early research / budgeting' },
+      { value: 'ready_for_quote', label: 'Have drawings, need quote' },
+      { value: 'procurement', label: 'Ready to order soon' },
+      { value: 'plan_idea', label: 'Just comparing options' },
+    ];
 
 const texts = lang === 'zh' ? {
   title: '获取项目报价',
@@ -174,7 +187,7 @@ const COUNTRIES_ZH = [
     <select id={`${id}-stage`} name="project_stage">
       <option value="">{lang === 'zh' ? '请选择项目阶段' : 'Select project stage'}</option>
       {stageOptions.map(o => (
-        <option value={o}>{o}</option>
+        <option value={o.value}>{o.label}</option>
       ))}
     </select>
   </div>
