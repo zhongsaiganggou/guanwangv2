@@ -2,6 +2,8 @@
 // ZhongSai V2 - English Manufacturing & Quality Page (detail system rebuild)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
+import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
 
 const lang = 'en';
@@ -70,12 +72,15 @@ const mfgSteps = [
   }
 ];
 
-const evidenceGallery = [
-  { src: '/images/manufacturing/real/workshop-overview-wide-9815.jpg', alt: 'Wide interior view of the steel structure fabrication workshop', caption: 'Workshop panorama' },
-  { src: '/images/company/factory-steel-beam-fabrication.jpg', alt: 'Steel beam fabrication at ZhongSai production base', caption: 'Steel beam fabrication' },
-  { src: '/images/components/finished-coated-components.jpg', alt: 'Finished and coated steel structure components', caption: 'Surface treated components' },
-  { src: '/images/container-loading.jpg', alt: 'Steel structure components loaded into shipping container for export', caption: 'Container loading for export' }
-];
+const evidenceGroups = ['line', 'weld', 'component', 'machine', 'surface'].map((key) => ({
+  key,
+  title: workshopGroups[key].en,
+  items: workshopPhotosInGroup(key).map((photo) => ({
+    slug: photo.slug,
+    alt: photo.en.alt,
+    caption: photo.en.caption,
+  })),
+}));
 
 const qcStages = [
   { stage: 'Material Preparation', control: 'Grade confirmation, mill certificate verification, material identification and traceability' },
@@ -269,14 +274,28 @@ const relatedLinks = [
       <div class="section-heading reveal">
         <p class="section-index">Evidence</p>
         <h2>Real Manufacturing Evidence</h2>
-        <p>The photos below show fabrication stages, quality control and export preparation within our production workflow — real production photos, not AI-generated renders.</p>
+        <p>{workshopPhotos.length} real production photos from our fabrication shops, grouped by production line, fit-up and welding, component fabrication, CNC equipment and surface treatment — real photos, not AI-generated renders.</p>
       </div>
-      <div class="evidence-strip">
-        {evidenceGallery.map((item, i) => (
-          <figure class={`evidence-item reveal reveal-delay-${i + 1}`}>
-            <img src={item.src} alt={item.alt} loading="lazy" width="400" height="220">
-            <figcaption>{item.caption}</figcaption>
-          </figure>
+      <div class="evidence-groups">
+        {evidenceGroups.map((group) => (
+          <div class="evidence-group reveal">
+            <div class="evidence-group-head">
+              <h3>{group.title}</h3>
+              <span class="evidence-count">{group.items.length} photos</span>
+            </div>
+            <div class="evidence-strip">
+              {group.items.map((item) => (
+                <figure class="evidence-item">
+                  <WorkshopPhoto
+                    slug={item.slug}
+                    alt={item.alt}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  />
+                  <figcaption>{item.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
         ))}
       </div>
     </div>
@@ -713,6 +732,35 @@ const relatedLinks = [
   font-size: 0.83rem;
   line-height: 1.5;
 }
+/* Workshop photo evidence, grouped by production stage */
+.evidence-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  margin-top: 28px;
+}
+.evidence-group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.evidence-group-head h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #1e3a5f;
+}
+.evidence-count {
+  font-size: 12px;
+  color: #64748b;
+}
+.evidence-group .evidence-strip {
+  margin-top: 16px;
+}
+.workshop-photo { display: block; }
 .office-evidence {
   margin: 28px auto 0;
   background: #ffffff;

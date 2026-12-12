@@ -2,6 +2,7 @@
 // ZhongSai V2 - Chinese About Us Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import '../../../styles/hub.css';
 import '../../../styles/detail.css';
 
@@ -159,24 +160,45 @@ const certifications = [
         <p>以下为制造基地真实加工过程照片，覆盖从钢材下料到表面处理的主要工序。</p>
       </div>
       <div class="factory-main">
-        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="中赛钢构工厂生产车间全景" width="1320" height="420" loading="lazy">
+        <WorkshopPhoto
+          slug="workshop-long-bay"
+          profile="wide"
+          sizes="(max-width: 640px) 100vw, 1320px"
+          alt="制造车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长"
+        />
       </div>
       <div class="factory-grid">
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/cutting-prep-9809.jpg" alt="CNC数控切割与钢材准备" width="400" height="300" loading="lazy">
-          <figcaption>切割下料</figcaption>
+          <WorkshopPhoto
+            slug="workshop-production-line"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="车间纵向全景，绿色通道两侧成排摆放构件，多台行车覆盖作业区"
+          />
+          <figcaption>车间产线</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/welding-9820.jpg" alt="钢结构焊接加工" width="400" height="300" loading="lazy">
-          <figcaption>焊接</figcaption>
+          <WorkshopPhoto
+            slug="tubular-truss-welding"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="工人在胎架上焊接圆管桁架节点，构件架于临时支架上"
+          />
+          <figcaption>组立与焊接</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/assembly-welding-9821.jpg" alt="钢构件组立加工车间" width="400" height="300" loading="lazy">
-          <figcaption>组立加工</figcaption>
+          <WorkshopPhoto
+            slug="cnc-flame-cutting"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="龙门式数控切割机正在切割钢板，切割区可见火花与割缝"
+          />
+          <figcaption>数控切割</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/components/finished-coated-components.jpg" alt="成品涂层钢构件表面处理" width="400" height="300" loading="lazy">
-          <figcaption>表面处理与成品</figcaption>
+          <WorkshopPhoto
+            slug="shot-blasting-machine"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="车间内的抛丸清理设备，构件经辊道进入抛丸室进行表面处理"
+          />
+          <figcaption>抛丸与表面处理</figcaption>
         </figure>
       </div>
       <p class="factory-caption">生产由广东东莞、惠州制造基地协同完成，并按项目峰值调配协作产能。覆盖切割、组立、焊接、表面处理、质量检验、构件编号与包装装柜等出口交付关键环节。</p>
@@ -418,6 +440,10 @@ const certifications = [
   width: 100%;
   height: 420px;
   object-fit: cover;
+  display: block;
+}
+.factory-main picture,
+.factory-tile picture {
   display: block;
 }
 .factory-grid {

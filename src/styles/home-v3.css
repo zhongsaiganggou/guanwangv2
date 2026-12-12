@@ -627,6 +627,20 @@ html[lang="en"] .hero-lead { max-width: 56ch; }
 }
 .band-aerial .band-img { object-position: 50% 45%; }
 .band-steel .band-img { object-position: 62% 50%; }
+/* 带 <picture> 包裹层时，定位作用在包裹层上，img 铺满包裹层 */
+.band-picture {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: block;
+}
+.band-picture .band-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .band-scrim {
   position: absolute;
   inset: 0;
@@ -828,6 +842,12 @@ html[lang="en"] .hero-lead { max-width: 56ch; }
   height: 100%;
   object-fit: cover;
   transition: transform var(--zs-dur-3) var(--zs-ease-out);
+}
+/* <picture> 包裹层同样撑满 tile，否则 img 的 height:100% 无参照 */
+.tile picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .tile:hover img { transform: scale(1.04); }
 .tile-cap {

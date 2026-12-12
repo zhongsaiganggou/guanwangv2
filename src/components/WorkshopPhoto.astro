@@ -1,0 +1,46 @@
+---
+// src/components/WorkshopPhoto.astro
+// ------------------------------------------------------------------
+// 车间实拍图的响应式渲染：<picture> + AVIF/WebP 源集，JPEG 兜底。
+//
+// 这些图在页面上都不是首屏 LCP 元素，因此固定 loading="lazy"、
+// decoding="async"，不占用首屏带宽。首屏 hero 仍走 HeroBg / hero-manifest。
+//
+// 变体由 tools/optimize-workshop-images.mjs 在构建期生成，
+// 路径见 src/data/workshopPhotos.ts。
+// ------------------------------------------------------------------
+import { getWorkshopImage } from '../data/workshopPhotos';
+
+interface Props {
+  slug: string;
+  /** grid（默认，4:3 网格用）/ band / wide 等宽幅 profile，见 workshop-photos.json */
+  profile?: string;
+  /** 由调用方给出的实际显示宽度提示，决定浏览器选哪一档 */
+  sizes?: string;
+  alt: string;
+  /** 透传给内部 img 的额外 class */
+  imgClass?: string;
+  pictureClass?: string;
+}
+
+const { slug, profile = 'grid', sizes = '100vw', alt, imgClass, pictureClass } = Astro.props;
+const image = getWorkshopImage(slug, profile);
+const pictureCls = ['workshop-photo', pictureClass].filter(Boolean).join(' ');
+const imgCls = imgClass || undefined;
+---
+
+<picture class={pictureCls}>
+  <source srcset={image.avifSrcset} type="image/avif" sizes={sizes} />
+  <source srcset={image.webpSrcset} type="image/webp" sizes={sizes} />
+  <img
+    src={image.src}
+    srcset={image.jpgSrcset}
+    sizes={sizes}
+    width={image.width}
+    height={image.height}
+    alt={alt}
+    class={imgCls}
+    loading="lazy"
+    decoding="async"
+  />
+</picture>

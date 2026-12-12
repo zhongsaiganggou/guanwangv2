@@ -7,6 +7,7 @@
 import '../styles/home-v3-tokens.css';
 import '../styles/home-v3.css';
 import SEOHead from '../components/SEOHead.astro';
+import WorkshopPhoto from '../components/WorkshopPhoto.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 
 interface Props { lang: 'en' | 'zh'; }
@@ -496,10 +497,9 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
     <!-- S2 基地全景带 -->
     <section class="band band-aerial" id="base" data-screen-label="S2 基地全景带">
-      <img class="band-img" src="/images/home-v3/plant-aerial-1920.jpg"
-           srcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" sizes="100vw"
-           width="1920" height="820" loading="lazy" decoding="async"
-           alt={t['s2.caption']}>
+      <WorkshopPhoto slug="steel-yard-gantry-cranes" profile="band" sizes="100vw"
+                     imgClass="band-img" pictureClass="band-picture"
+                     alt={t['s2.caption']} />
       <div class="band-scrim" aria-hidden="true"></div>
       <div class="container band-inner">
         <div class="band-copy" data-reveal>
@@ -621,19 +621,19 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
           <p class="factory-head">{t['s5.flabel']}</p>
           <div class="factory-grid">
             <figure class="tile factory">
-              <img src="/images/home-v3/fct-1-floor.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f1']}>
+              <WorkshopPhoto slug="workshop-production-line" sizes="25vw" alt={t['s5.f1']} />
               <figcaption class="tile-cap">{t['s5.f1']}</figcaption>
             </figure>
             <figure class="tile factory">
-              <img src="/images/home-v3/fct-2-cutting.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f2']}>
+              <WorkshopPhoto slug="cnc-flame-cutting" sizes="25vw" alt={t['s5.f2']} />
               <figcaption class="tile-cap">{t['s5.f2']}</figcaption>
             </figure>
             <figure class="tile factory">
-              <img src="/images/home-v3/fct-3-assembly.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f3']}>
+              <WorkshopPhoto slug="long-girder-assembly" sizes="25vw" alt={t['s5.f3']} />
               <figcaption class="tile-cap">{t['s5.f3']}</figcaption>
             </figure>
             <figure class="tile factory">
-              <img src="/images/home-v3/fct-4-pipeweld.jpg" width="720" height="540" loading="lazy" decoding="async" alt={t['s5.f4']}>
+              <WorkshopPhoto slug="pipe-welding" sizes="25vw" alt={t['s5.f4']} />
               <figcaption class="tile-cap">{t['s5.f4']}</figcaption>
             </figure>
           </div>

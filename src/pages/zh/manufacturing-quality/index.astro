@@ -2,6 +2,8 @@
 // ZhongSai V2 - 中文 制造与质量控制页面（detail 体系重构版）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
+import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
 
 const lang = 'zh';
@@ -70,12 +72,15 @@ const mfgSteps = [
   }
 ];
 
-const evidenceGallery = [
-  { src: '/images/manufacturing/real/workshop-overview-wide-9815.jpg', alt: '钢结构制造车间内部宽幅全景', caption: '车间全景' },
-  { src: '/images/company/factory-steel-beam-fabrication.jpg', alt: '中赛生产基地钢梁构件加工', caption: '钢梁构件工厂加工' },
-  { src: '/images/components/finished-coated-components.jpg', alt: '成品表面处理后的钢结构构件', caption: '表面处理成品构件' },
-  { src: '/images/container-loading.jpg', alt: '钢结构构件装入出口集装箱', caption: '出口装柜准备' }
-];
+const evidenceGroups = ['line', 'weld', 'component', 'machine', 'surface'].map((key) => ({
+  key,
+  title: workshopGroups[key].zh,
+  items: workshopPhotosInGroup(key).map((photo) => ({
+    slug: photo.slug,
+    alt: photo.zh.alt,
+    caption: photo.zh.caption,
+  })),
+}));
 
 const qcStages = [
   { stage: '材料准备', control: '材质确认、质保书核验、材料标识追溯' },
@@ -269,14 +274,28 @@ const relatedLinks = [
       <div class="section-heading reveal">
         <p class="section-index">证据</p>
         <h2>真实制造证据</h2>
-        <p>以下为我方生产流程中的加工工序、质量控制与出口准备实拍，非AI生成效果图。</p>
+        <p>以下为我方生产流程实拍，共 {workshopPhotos.length} 张，按车间产线、组立焊接、构件加工、数控设备与表面处理分组，非 AI 生成效果图。</p>
       </div>
-      <div class="evidence-strip">
-        {evidenceGallery.map((item, i) => (
-          <figure class={`evidence-item reveal reveal-delay-${i + 1}`}>
-            <img src={item.src} alt={item.alt} loading="lazy" width="400" height="220">
-            <figcaption>{item.caption}</figcaption>
-          </figure>
+      <div class="evidence-groups">
+        {evidenceGroups.map((group) => (
+          <div class="evidence-group reveal">
+            <div class="evidence-group-head">
+              <h3>{group.title}</h3>
+              <span class="evidence-count">{group.items.length} 张</span>
+            </div>
+            <div class="evidence-strip">
+              {group.items.map((item) => (
+                <figure class="evidence-item">
+                  <WorkshopPhoto
+                    slug={item.slug}
+                    alt={item.alt}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  />
+                  <figcaption>{item.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
         ))}
       </div>
     </div>
@@ -713,6 +732,35 @@ const relatedLinks = [
   font-size: 0.83rem;
   line-height: 1.5;
 }
+/* 车间实拍证据：按工序分组的图片组 */
+.evidence-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  margin-top: 28px;
+}
+.evidence-group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.evidence-group-head h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #1e3a5f;
+}
+.evidence-count {
+  font-size: 12px;
+  color: #64748b;
+}
+.evidence-group .evidence-strip {
+  margin-top: 16px;
+}
+.workshop-photo { display: block; }
 .office-evidence {
   margin: 28px auto 0;
   background: #ffffff;

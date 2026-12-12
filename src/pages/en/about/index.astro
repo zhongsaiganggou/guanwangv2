@@ -2,6 +2,7 @@
 // ZhongSai V2 - English About Us Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import '../../../styles/hub.css';
 import '../../../styles/detail.css';
 
@@ -159,24 +160,45 @@ const certifications = [
         <p>Real photos from our manufacturing bases and production network, covering the main processes from steel preparation to surface treatment.</p>
       </div>
       <div class="factory-main">
-        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="ZhongSai steel structure factory production floor overview" width="1320" height="420" loading="lazy">
+        <WorkshopPhoto
+          slug="workshop-long-bay"
+          profile="wide"
+          sizes="(max-width: 640px) 100vw, 1320px"
+          alt="Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length"
+        />
       </div>
       <div class="factory-grid">
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/cutting-prep-9809.jpg" alt="CNC cutting and steel preparation" width="400" height="300" loading="lazy">
-          <figcaption>CNC Cutting</figcaption>
+          <WorkshopPhoto
+            slug="workshop-production-line"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="Lengthwise view of the production floor with components staged along a green aisle and overhead cranes"
+          />
+          <figcaption>Production floor</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/welding-9820.jpg" alt="Steel welding and fabrication" width="400" height="300" loading="lazy">
-          <figcaption>Welding</figcaption>
+          <WorkshopPhoto
+            slug="tubular-truss-welding"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="Workers welding tubular truss joints on temporary supports"
+          />
+          <figcaption>Fit-up &amp; welding</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/manufacturing/real/assembly-welding-9821.jpg" alt="Steel assembly and fabrication workshop" width="400" height="300" loading="lazy">
-          <figcaption>Assembly</figcaption>
+          <WorkshopPhoto
+            slug="cnc-flame-cutting"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="Gantry-type CNC cutting machine cutting steel plate with visible sparks and kerf lines"
+          />
+          <figcaption>CNC cutting</figcaption>
         </figure>
         <figure class="factory-tile">
-          <img src="/images/components/finished-coated-components.jpg" alt="Finished coated steel components and surface treatment" width="400" height="300" loading="lazy">
-          <figcaption>Surface Treatment</figcaption>
+          <WorkshopPhoto
+            slug="shot-blasting-machine"
+            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            alt="Shot-blasting equipment in the shop where components pass through the blast chamber on rollers"
+          />
+          <figcaption>Shot blasting &amp; surface treatment</figcaption>
         </figure>
       </div>
       <p class="factory-caption">Production is organized across our manufacturing bases in Dongguan and Huizhou, Guangdong, including coordinated capacity for project peaks. The scope covers cutting, assembly, welding, surface treatment, quality inspection, component marking and packing for export delivery.</p>
@@ -418,6 +440,10 @@ const certifications = [
   width: 100%;
   height: 420px;
   object-fit: cover;
+  display: block;
+}
+.factory-main picture,
+.factory-tile picture {
   display: block;
 }
 .factory-grid {
