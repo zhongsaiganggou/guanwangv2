@@ -338,4 +338,244 @@ const COUNTRIES_ZH = [
         if (existing && existing.value) return resolve(existing.value);
 
         let settled = false;
-        const done 
+        const done = (v) => { if (!settled) { settled = true; resolve(v); } };
+
+        // Hard timeout — never hang the submit button
+        setTimeout(() => done(''), 10000);
+
+        const widgetEl = form.querySelector('.cf-turnstile[data-widget-id]');
+        if (window.turnstile && widgetEl) {
+          try {
+            const wid = widgetEl.getAttribute('data-widget-id');
+            window.turnstile.execute(wid, {
+              callback: (token) => done(token),
+              'error-callback': () => done(''),
+              'expired-callback': () => done('')
+            });
+          } catch { done(''); }
+        } else {
+          done('');
+        }
+      });
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errorDiv.style.display = 'none';
+
+      // WeChat is the required contact channel (project communication runs on WeChat).
+      const wechatVal = form.querySelector('[name="wechat"]').value.trim();
+      if (!wechatVal) {
+        errorDiv.textContent = texts.requiredWeChat;
+        errorDiv.style.display = 'block';
+        errorDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = texts.submitting;
+
+      // Ensure Turnstile token (may pop challenge on first submit)
+      const turnstileToken = await getTurnstileToken();
+
+      const formData = new FormData(form);
+      const data = {};
+      formData.forEach((value, key) => { data[key] = value.toString(); });
+
+      data.language = lang;
+      if (turnstileToken) data['cf-turnstile-response'] = turnstileToken;
+
+      try {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 15000);
+        const response = await fetch('/api/project-inquiry', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+          signal: controller.signal,
+        });
+        clearTimeout(timeout);
+
+        const result = await response.json();
+
+        if (result.success) {
+          // Conversion reporting, aligned with the main QuoteForm:
+          // real leads fire GA4 generate_lead; QA/test records only fire qa_form_submit.
+          const leadId = result.lead_id;
+          if (leadId && leadId !== 'filtered') {
+            const isQa = result.test_record === true;
+            if (isQa) {
+              if (typeof window.trackEvent === 'function') {
+                window.trackEvent('qa_form_submit', {
+                  lead_id: leadId,
+                  language: lang,
+                  page_path: window.location.pathname,
+                });
+              }
+            } else if (typeof window.trackLeadConversion === 'function') {
+              const utmSource = form.querySelector('[name="utm_source"]')?.value || '';
+              const utmMedium = form.querySelector('[name="utm_medium"]')?.value || '';
+              const utmCampaign = form.querySelector('[name="utm_campaign"]')?.value || '';
+              window.trackLeadConversion({
+                lead_id: leadId,
+                language: lang,
+                form_variant: 'quote',
+                source_page: window.location.pathname,
+                utm_source: utmSource,
+                utm_medium: utmMedium,
+                utm_campaign: utmCampaign,
+                has_file: false,
+              });
+            }
+          }
+          form.style.display = 'none';
+          successDiv.style.display = 'block';
+          successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          errorDiv.textContent = result.message || texts.errorServer;
+          errorDiv.style.display = 'block';
+          submitBtn.disabled = false;
+          submitBtn.textContent = texts.submit;
+        }
+      } catch (err) {
+        errorDiv.textContent = (err && err.name === 'AbortError')
+          ? (lang === 'zh' ? '请求超时，请检查网络后重试。' : 'Request timed out. Please check your network and try again.')
+          : texts.errorNetwork;
+        errorDiv.style.display = 'block';
+        submitBtn.disabled = false;
+        submitBtn.textContent = texts.submit;
+      }
+    });
+  }
+</script>
+
+<style>
+  .quote-form-light {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  .form-title {
+    font-size: 1.5rem;
+    margin: 0 0 8px;
+    text-align: center;
+  }
+  .form-subtitle {
+    font-size: 0.95rem;
+    color: #666;
+    text-align: center;
+    margin: 0 0 24px;
+  }
+  .form-group {
+    margin-bottom: 16px;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #333;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+  .field-hint {
+    margin: 4px 0 0;
+    font-size: 0.78rem;
+    color: #64748b;
+  }
+  .form-error {
+    background: #fee;
+    color: #c00;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 16px 0;
+    font-size: 0.9rem;
+  }
+  .btn-submit {
+    width: 100%;
+    margin-top: 8px;
+  }
+  .form-privacy {
+    font-size: 0.8rem;
+    color: #999;
+    text-align: center;
+    margin: 16px 0 0;
+  }
+  .form-success {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    background: #fff;
+    border-radius: 12px;
+    text-align: center;
+  }
+  .success-icon {
+    width: 64px;
+    height: 64px;
+    background: #d4edda;
+    color: #28a745;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 16px;
+  }
+  @media (max-width: 768px) {
+    .quote-form-light {
+      padding: 24px 20px;
+    }
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+  .radio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+  }
+  .radio-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: #333;
+    margin: 0;
+  }
+  .radio-item:has(input:checked) {
+    border-color: #2563eb;
+    background: #eff6ff;
+  }
+  .radio-item input {
+    margin: 0;
+  }
+</style>
