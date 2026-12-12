@@ -65,7 +65,19 @@ const texts = lang === 'zh' ? {
   customerTypeOptions: ['请选择', '项目业主 / 投资方', '工程公司 / 承包商', '开发商', '采购 / 贸易公司', '其他'],
   projectStage: '项目阶段',
   panelIntroNoDrawings: '没有图纸也可以先沟通。填写地块尺寸、建设用途与目标投产时间，我们回复初步方案方向与所需资料清单。',
-  projectStageOptions: ['请选择', '规划阶段', '图纸设计中', '准备报价', '招标中', '采购阶段', '有建厂想法（仅概念）', '有地没图纸', '想做图纸 / 需要设计支持', '准备安装'],
+  // 展示文案与提交值分离：value 为稳定 code，文案变动不影响历史数据口径
+  projectStageOptions: [
+    { value: '', label: '请选择' },
+    { value: 'planning', label: '规划阶段' },
+    { value: 'drawing_in_progress', label: '图纸设计中' },
+    { value: 'ready_for_quote', label: '准备报价' },
+    { value: 'tendering', label: '招标中' },
+    { value: 'procurement', label: '采购阶段' },
+    { value: 'plan_idea', label: '有建厂想法（仅概念）' },
+    { value: 'site_no_drawings', label: '有地没图纸' },
+    { value: 'design_needed', label: '想做图纸 / 需要设计支持' },
+    { value: 'installation', label: '准备安装' },
+  ],
   advancedOptions: '高级选项（可选）',
   advancedHint: '如您了解以下信息，可帮助我们更快评审项目。不确定的选项可留空。',
   windLoad: '风荷载',
@@ -129,7 +141,19 @@ const texts = lang === 'zh' ? {
   customerTypeOptions: ['Please select', 'Project Owner / Investor', 'Engineering Company / Contractor', 'Developer', 'Procurement / Trading Company', 'Other'],
   projectStage: 'Project Stage',
   panelIntroNoDrawings: 'No drawings needed to start. Share site size, intended use and target date; we reply with a preliminary scheme direction and the document list we need.',
-  projectStageOptions: ['Please select', 'Planning', 'Drawings in Progress', 'Ready for Quotation', 'Tendering', 'Procurement', 'Plan idea (concept only)', 'Site only, no drawings', 'Design needed (detailing support)', 'Ready for installation'],
+  // Display labels only — submitted value is the stable code above.
+  projectStageOptions: [
+    { value: '', label: 'Please select' },
+    { value: 'planning', label: 'Planning' },
+    { value: 'drawing_in_progress', label: 'Drawings in Progress' },
+    { value: 'ready_for_quote', label: 'Ready for Quotation' },
+    { value: 'tendering', label: 'Tendering' },
+    { value: 'procurement', label: 'Procurement' },
+    { value: 'plan_idea', label: 'Plan idea (concept only)' },
+    { value: 'site_no_drawings', label: 'Site only, no drawings' },
+    { value: 'design_needed', label: 'Design needed (detailing support)' },
+    { value: 'installation', label: 'Ready for installation' },
+  ],
   advancedOptions: 'Advanced Options (Optional)',
   advancedHint: 'If you know the following, it helps us review your project faster. Leave blank if unsure.',
   windLoad: 'Wind Load',
@@ -249,7 +273,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
         <div class="form-field">
           <label for={`${id}-project-stage`}>{texts.projectStage}</label>
           <select id={`${id}-project-stage`} name="projectStage">
-            {texts.projectStageOptions.map((opt, i) => <option value={i === 0 ? '' : opt}>{opt}</option>)}
+            {texts.projectStageOptions.map(opt => <option value={opt.value}>{opt.label}</option>)}
           </select>
         </div>
       </div>
@@ -446,7 +470,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
         <div class="form-field">
           <label for={`${id}-project-stage`}>{texts.projectStage}</label>
           <select id={`${id}-project-stage`} name="projectStage">
-            {texts.projectStageOptions.map((opt, i) => <option value={i === 0 ? '' : opt}>{opt}</option>)}
+            {texts.projectStageOptions.map(opt => <option value={opt.value}>{opt.label}</option>)}
           </select>
         </div>
       </div>
