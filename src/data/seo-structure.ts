@@ -14,6 +14,10 @@ type Lang = 'zh' | 'en';
 
 // 静态内容页面包屑（文字必须与页面可见面包屑完全一致）
 const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
+  'project-planning': {
+    en: [{ name: 'Home', href: '/en/' }, { name: 'Project Planning' }],
+    zh: [{ name: '首页', href: '/zh/' }, { name: '项目前期方案' }],
+  },
   products: {
     en: [{ name: 'Home', href: '/en/' }, { name: 'Products' }],
     zh: [{ name: '首页', href: '/zh/' }, { name: '产品' }],
@@ -665,6 +669,8 @@ const SITEMAP_SECTIONS = [
   'solutions',
   'steel-structure-quote',
   'services/structural-steel-detailing',
+  // 2026-12-12 P1 获客改造：项目前期方案落地页（zh/en 各一条，由 SITEMAP_SECTIONS 双语循环生成）
+  'project-planning',
 ];
 
 // 仅英文的 Legacy Blog 页面（无对应中文版本）

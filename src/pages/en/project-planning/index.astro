@@ -1,0 +1,385 @@
+---
+// ZhongSai V2 - English Project Planning (pre-drawing stage landing page)
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import '../../../styles/detail.css';
+
+const lang = 'en';
+const title = 'Steel Structure Project Planning | Start Without Drawings';
+const description = 'No steel structure drawings yet? Share site size, intended use and target date. We help define a preliminary scheme direction, structural options and the document list. 20 years in steel structures, 15 years exporting, 40+ countries.';
+const canonical = 'https://zhongsai-steelstructure.com/en/project-planning/';
+
+const WA = 'https://wa.me/8613192007378?text=';
+
+const selfChecks = [
+  {
+    title: 'Idea only, no site',
+    desc: 'Start with intended use, capacity target and approximate scale. Use drives span, eave height and crane requirements, which in turn set the steel tonnage range.',
+    next: 'Next: write down the use, capacity and target start-up date, then assess the site conditions.',
+    href: '/en/steel-workshop/',
+    link: 'See how workshop steel structures are built',
+  },
+  {
+    title: 'Site secured, no drawings',
+    desc: 'From site size and intended use, define the layout direction, structural options and the basis for a steel tonnage estimate before detailing and pricing.',
+    next: 'Next: send site dimensions and use to get a preliminary scheme direction and the document list.',
+    href: '/en/contact/?path=nodrawings#quote-form',
+    link: 'Submit site details',
+  },
+  {
+    title: 'Ready for drawings',
+    desc: 'You have architectural or scheme drawings and need steel detailing, connection design, a material list and a technical review.',
+    next: 'Next: send the drawings you have to get detailing advice.',
+    href: '/en/engineering-design/',
+    link: 'See design and detailing capability',
+  },
+];
+
+const steps = [
+  { num: '01', title: 'Site and use', desc: 'Output: a basic conditions sheet covering site size, intended use, capacity target and target start-up date.' },
+  { num: '02', title: 'Layout and load conditions', desc: 'Output: grid and span recommendations, storeys and eave height, crane and equipment conditions, plus the design input list for wind and snow loads.' },
+  { num: '03', title: 'Structural options and tonnage basis', desc: 'Output: a structural direction and the basis for a steel tonnage estimate, enough to judge a budget range.' },
+  { num: '04', title: 'Detailing and material list', desc: 'Output: connection detailing coordination, member list and material list, aligned with fabrication and export shipping conditions.' },
+  { num: '05', title: 'Quote and procurement', desc: 'Output: a project quote based on the confirmed structural option and material list, moving into procurement and delivery planning.' },
+];
+
+const checklist = [
+  'Site size, or a plot plan / site sketch',
+  'Intended use and capacity target',
+  'Storeys, eave height, span (if known)',
+  'Crane requirement, capacity and duty class',
+  'Local wind, snow and seismic requirements (if known)',
+  'Target start-up date',
+  'Budget range (a range is enough)',
+  'Project country and destination port',
+];
+
+const scopes = {
+  ours: [
+    'Preliminary scheme direction',
+    'Structural options and tonnage estimate basis',
+    'Document list review',
+    'Detailing coordination and material list',
+    'Fabrication, QC, packing and container loading',
+    'Export delivery and documentation',
+    'Installation technical guidance',
+  ],
+  local: [
+    'Permits and statutory approvals',
+    'Local registered engineer stamping',
+    'Ground investigation and foundation design',
+    'Foundations and civil works',
+    'Local labour and erection',
+    'Authority submissions',
+  ],
+};
+
+const audiences = [
+  {
+    title: 'Owner / investor',
+    desc: 'Fix the use, scale and budget range first, then talk price. Clear early conditions make later quotes comparable.',
+    href: WA + encodeURIComponent('I am a project owner and would like to discuss steel structure project planning. Site size and intended use:'),
+    cta: 'Send site dimensions',
+  },
+  {
+    title: 'Engineering company / contractor',
+    desc: 'For a bid you need a scheme direction and a tonnage basis. Send the client requirement and project conditions; we reply with a usable technical basis.',
+    href: WA + encodeURIComponent('I am an engineering company/contractor and need a steel structure scheme direction and tonnage basis for a bid. Project details:'),
+    cta: 'Send bid requirement',
+  },
+  {
+    title: 'Procurement / trading company',
+    desc: 'You need to deliver a scheme to your client. Send the requirement and target delivery date; we prepare the document list for the project conditions.',
+    href: WA + encodeURIComponent('I am a procurement/trading company and need to deliver a steel structure scheme to my client. Requirement:'),
+    cta: 'Send project requirement',
+  },
+];
+---
+
+<BaseLayout title={title} description={description} lang={lang} canonical={canonical}>
+  <!-- 01 / Hero -->
+  <section class="detail-hero">
+    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-aerial-panorama.jpg');"></div>
+    <div class="detail-hero-overlay"></div>
+    <div class="detail-hero-content">
+      <span class="eyebrow">Planning stage · Start from the site and the use</span>
+      <h1>No drawings yet?<br>Start from the site and the use.</h1>
+      <p class="lead">20 years in steel structures, 15 years exporting, 40+ countries. Share site size, intended use and target date; we reply with a preliminary scheme direction and the document list, before any detailing is needed.</p>
+      <div class="detail-hero-actions">
+        <a href={WA + encodeURIComponent('Hello, I would like to discuss steel structure project planning. Site size and intended use:')} target="_blank" rel="noopener" class="btn btn-primary">Send site dimensions for a scheme proposal</a>
+        <a href="/en/contact/?path=nodrawings#quote-form" class="btn btn-outline">Submit requirements for the document list</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero facts strip -->
+  <section class="detail-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="hero-strip">
+        <span>20 years in steel structures</span>
+        <span>15 years exporting</span>
+        <span>40+ countries</span>
+        <span>CE EN 1090</span>
+        <span>CIDB</span>
+        <span>ISO 3834-2</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav class="detail-breadcrumb">
+    <div class="container">
+      <a href="/en/">Home</a>
+      <span class="sep">/</span>
+      <span class="current">Project Planning</span>
+    </div>
+  </nav>
+
+  <!-- 02 / Where are you now -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Stage check</p>
+        <h2>Where are you now?</h2>
+        <p>The same sentence — "we want a steel building" — can mean very different things depending on what is already in hand. Match your position first, then decide the next step.</p>
+      </div>
+      <div class="starter-grid">
+        {selfChecks.map((item, i) => (
+          <div class={`quote-info-card reveal reveal-delay-${(i % 3) + 1}`}>
+            <h4>{item.title}</h4>
+            <p>{item.desc}</p>
+            <p class="starter-next">{item.next}</p>
+            <a class="starter-link" href={item.href}>{item.link} →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / From site to a quotable scheme -->
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Work path</p>
+        <h2>From site to a quotable scheme</h2>
+        <p>Five steps, each with a defined output. Missing drawings is not the problem — not knowing what to send next is.</p>
+      </div>
+      <div class="eng-flow">
+        {steps.map((step, i) => (
+          <div class={`process-step reveal reveal-delay-${(i % 3) + 1}`}>
+            <div class="step-num">{step.num}</div>
+            <h4>{step.title}</h4>
+            <p>{step.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / What to provide -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Document list</p>
+        <h2>What you need to provide</h2>
+        <p>Send what you have; we will list what is missing. There is no need to wait for a complete set before starting the conversation.</p>
+      </div>
+      <div class="check-card reveal">
+        <ul class="check-list">
+          {checklist.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+      <p class="quote-note reveal">Site photos, site plan sketches or hand-drawn layouts work too. Dimensions do not need to be exact — a usable range is enough to start.</p>
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="/en/contact/?path=nodrawings#quote-form" class="btn btn-primary">Submit site details for a scheme proposal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 / Scope boundary -->
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Scope boundary</p>
+        <h2>How far we assist</h2>
+        <p>Scheme direction, detailing coordination and fabrication delivery are ours. Permits, stamping, ground investigation, civil works and approvals stay local. This line sits on the page, not in a disclaimer.</p>
+      </div>
+      <div class="boundary-grid">
+        <div class="reveal">
+          <h4>ZhongSai scope</h4>
+          <ul>
+            {scopes.ours.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h4>Local scope</h4>
+          <ul>
+            {scopes.local.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <p class="params-note reveal"><strong>Note:</strong> ZhongSai provides planning-stage scheme direction and document list review. We do not replace the local registered engineer's structural design or stamping responsibility. Responsibility allocation follows the project contract and local regulations.</p>
+    </div>
+  </section>
+
+  <!-- 06 / Three audiences -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">By role</p>
+        <h2>How three types of client use this page</h2>
+        <p>The role decides the next step. Pick the closest one and send the corresponding information.</p>
+      </div>
+      <div class="starter-grid">
+        {audiences.map((item, i) => (
+          <div class={`quote-info-card reveal reveal-delay-${(i % 3) + 1}`}>
+            <h4>{item.title}</h4>
+            <p>{item.desc}</p>
+            <a class="starter-link" href={item.href} target="_blank" rel="noopener">{item.cta} →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 / Evidence -->
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Credentials and projects</p>
+        <h2>Credentials and project record</h2>
+        <p>Planning capability rests on actual fabrication and export delivery. Certifications and project records can be checked online.</p>
+      </div>
+      <div class="cert-chips reveal">
+        <span class="cert-chip">CE EN 1090</span>
+        <span class="cert-chip">CIDB</span>
+        <span class="cert-chip">ISO 3834-2</span>
+      </div>
+      <div class="related-links related-3col">
+        <a href="/en/projects/" class="related-link-card reveal">
+          <h4>Project case studies</h4>
+          <p>Delivered projects by building type, with ZhongSai's supply scope.</p>
+          <span class="rl-arrow">View projects →</span>
+        </a>
+        <a href="/en/manufacturing-quality/" class="related-link-card reveal reveal-delay-1">
+          <h4>Manufacturing and QC</h4>
+          <p>Shop fabrication, welding and inspection, and the quality systems behind CE EN 1090 and ISO 3834-2.</p>
+          <span class="rl-arrow">View manufacturing →</span>
+        </a>
+        <a href="/en/engineering-design/" class="related-link-card reveal reveal-delay-2">
+          <h4>Design and detailing</h4>
+          <p>Detailing coordination, connections and technical review once preliminary drawings exist.</p>
+          <span class="rl-arrow">View detailing capability →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 / FAQ -->
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">FAQ</p>
+        <h2>Common questions</h2>
+        <p>Starting a project without drawings, the scope of preliminary work, and coordination with local engineers.</p>
+      </div>
+      <div class="detail-faq">
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">Can I get a quote without drawings?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">No formal quote at this stage. A formal quote needs a defined structural option and a member and material list. With only a site and a use, we can provide a preliminary scheme direction and the document list; pricing starts once those documents are in place.</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question" aria-expanded="false">Is the preliminary scheme charged?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">The preliminary scheme direction and the required document list are free of charge. For projects that proceed to contract, the design fee is deducted from the contract amount. The free scope covers the preliminary scheme direction and the document list only; detailing, drawing-related work and local registered engineer stamping are agreed per project contract.</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question" aria-expanded="false">How long does it take?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Timing depends on how complete the documents are. After receiving site size and use, we first reply with the document list; once that is complete we provide the preliminary scheme direction. Specific timing is confirmed against document completeness and project complexity — no fixed-day commitment.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">How are drawings and site data kept confidential?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Information is used only for project evaluation, scheme direction and technical coordination, managed under the existing commercial process. A non-disclosure agreement can be signed before sharing if the project requires it.</div></div>
+        </div>
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question" aria-expanded="false">Can you work with our local registered engineer?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, on coordination. We provide the scheme direction, detailing coordination and technical documents for the local registered engineer to review; stamping, permits and authority submissions stay local.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 / Closing CTA -->
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading reveal">
+        <p class="section-index">Start the conversation</p>
+        <h2>Send site dimensions for a scheme proposal</h2>
+        <p>One message with site size, intended use and target date is enough to start. Or submit the form and we will reply with the document list.</p>
+      </div>
+      <div class="end-cta reveal">
+        <a href={WA + encodeURIComponent('Hello, I would like to discuss steel structure project planning. Site size and intended use:')} target="_blank" rel="noopener" class="btn btn-primary">Send site dimensions for a scheme proposal</a>
+        <a href="/en/contact/?path=nodrawings#quote-form" class="btn btn-outline">Submit requirements for the document list</a>
+      </div>
+      <p class="end-mail reveal">Or email <a href="mailto:zb@zhongsai-steelstructure.com">zb@zhongsai-steelstructure.com</a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .starter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .quote-info-card h4 { margin: 0 0 12px; }
+  .quote-info-card p { margin: 0 0 12px; color: #475569; font-size: 14px; line-height: 1.7; }
+  .quote-info-card .starter-next { color: #0b1a28; font-size: 13.5px; }
+  .starter-link {
+    display: inline-block; font-size: 13.5px; font-weight: 600;
+    color: #0b1a28; text-decoration: none; border-bottom: 1px solid #c9a227;
+    padding-bottom: 2px;
+  }
+  .starter-link:hover { color: #8a6d12; }
+  .check-card {
+    background: #f8fafc; border: 1px solid #e2e8f0; padding: 28px 32px;
+  }
+  .check-list { margin: 0; padding-left: 20px; columns: 2; column-gap: 40px; }
+  .check-list li { break-inside: avoid; margin-bottom: 10px; font-size: 14px; line-height: 1.6; color: #334155; }
+  .boundary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .boundary-grid > div { padding: 28px 30px; background: #fff; border: 1px solid #e2e8f0; }
+  .boundary-grid > div:first-child { border-left: 4px solid #059669; }
+  .boundary-grid > div:last-child { border-left: 4px solid #b45309; }
+  .boundary-grid h4 { margin: 0 0 14px; font-size: 16px; }
+  .boundary-grid ul { margin: 0; padding-left: 20px; }
+  .boundary-grid li { font-size: 13.5px; line-height: 2; color: #334155; }
+  .cert-chips { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+  .cert-chip {
+    display: inline-block; padding: 8px 16px; font-size: 13px; font-weight: 600;
+    color: #0b1a28; background: #fff; border: 1px solid #d8d2c2; border-radius: 2px;
+  }
+  .related-3col { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .end-cta { display: flex; flex-wrap: wrap; gap: 16px; }
+  .end-mail { margin-top: 20px; font-size: 14px; color: #475569; }
+  .end-mail a { color: #0b1a28; }
+  @media (max-width: 900px) {
+    .starter-grid, .related-3col, .boundary-grid { grid-template-columns: 1fr; }
+    .check-list { columns: 1; }
+    .end-cta .btn { width: 100%; text-align: center; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+</script>

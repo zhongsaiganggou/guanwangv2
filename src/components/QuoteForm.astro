@@ -24,7 +24,7 @@ const texts = lang === 'zh' ? {
   wechatPlaceholder: '微信号',
   country: '项目所在国家',
   drawingUpload: '上传图纸 / BOQ',
-  drawingHint: '支持 PDF、DWG、DXF、JPG、PNG、XLS、XLSX，单文件最大25MB',
+  drawingHint: '支持 PDF、DWG、DXF、JPG、PNG、XLS、XLSX，单文件最大25MB。也可上传地块照片、总平面草图或手绘布局。',
   buildingType: '项目类型',
   buildingTypeOptions: ['请选择', '工业厂房与车间', '仓库与物流', '矿业与能源设施', '商业与公共建筑', '农业与特种设施', { value: '定制钢结构工程', label: '钢结构夹层 / 二层平台 / 特种钢结构' }, '其他'],
   length: '长度 (m)',
@@ -37,7 +37,7 @@ const texts = lang === 'zh' ? {
   message: '项目说明 / 特殊要求',
   messagePlaceholder: '请描述您的项目需求、特殊要求或问题',
   submitDrawings: '提交图纸，获取报价',
-  submitNoDrawings: '提交项目需求',
+  submitNoDrawings: '提交地块与需求，获取方案建议',
   submitting: '提交中...',
   successTitle: '项目需求已提交',
   successMsg: '感谢您的提交。中赛钢构将根据您提供的项目资料进行审核，并通过您填写的联系方式进行后续沟通。如需补充资料，工程团队会通过微信、WhatsApp 或邮件与您联系确认。',
@@ -64,7 +64,8 @@ const texts = lang === 'zh' ? {
   customerType: '您的身份',
   customerTypeOptions: ['请选择', '项目业主 / 投资方', '工程公司 / 承包商', '开发商', '采购 / 贸易公司', '其他'],
   projectStage: '项目阶段',
-  projectStageOptions: ['请选择', '规划阶段', '图纸设计中', '准备报价', '招标中', '采购阶段'],
+  panelIntroNoDrawings: '没有图纸也可以先沟通。填写地块尺寸、建设用途与目标投产时间，我们回复初步方案方向与所需资料清单。',
+  projectStageOptions: ['请选择', '规划阶段', '图纸设计中', '准备报价', '招标中', '采购阶段', '有建厂想法（仅概念）', '有地没图纸', '想做图纸 / 需要设计支持', '准备安装'],
   advancedOptions: '高级选项（可选）',
   advancedHint: '如您了解以下信息，可帮助我们更快评审项目。不确定的选项可留空。',
   windLoad: '风荷载',
@@ -87,7 +88,7 @@ const texts = lang === 'zh' ? {
   wechatPlaceholder: 'WeChat ID',
   country: 'Project Country',
   drawingUpload: 'Upload Drawings / BOQ',
-  drawingHint: 'PDF, DWG, DXF, JPG, PNG, XLS, XLSX — max 25MB per file',
+  drawingHint: 'PDF, DWG, DXF, JPG, PNG, XLS, XLSX — max 25MB per file. Also accepted: site photos, site plan sketches or hand-drawn layouts.',
   buildingType: 'Project Type',
   buildingTypeOptions: ['Please select', 'Industrial Factory & Workshop', 'Warehouse & Logistics', 'Mining & Energy', 'Commercial & Public', 'Agriculture & Special', { value: 'Custom Steel Structure', label: 'Mezzanines, Platforms & Special Structures' }, 'Other'],
   length: 'Length (m)',
@@ -100,7 +101,7 @@ const texts = lang === 'zh' ? {
   message: 'Project Description / Special Requirements',
   messagePlaceholder: 'Describe your project needs, special requirements or questions',
   submitDrawings: 'Submit Drawings for Quote',
-  submitNoDrawings: 'Submit Project Requirements',
+  submitNoDrawings: 'Submit site details for a scheme proposal',
   submitting: 'Submitting...',
   successTitle: 'Project inquiry received',
   successMsg: 'Thank you. ZhongSai will review the project information and follow up using the contact details you provided. We will reach out via WeChat, WhatsApp or email if any further details are needed.',
@@ -127,7 +128,8 @@ const texts = lang === 'zh' ? {
   customerType: 'I am a',
   customerTypeOptions: ['Please select', 'Project Owner / Investor', 'Engineering Company / Contractor', 'Developer', 'Procurement / Trading Company', 'Other'],
   projectStage: 'Project Stage',
-  projectStageOptions: ['Please select', 'Planning', 'Drawings in Progress', 'Ready for Quotation', 'Tendering', 'Procurement'],
+  panelIntroNoDrawings: 'No drawings needed to start. Share site size, intended use and target date; we reply with a preliminary scheme direction and the document list we need.',
+  projectStageOptions: ['Please select', 'Planning', 'Drawings in Progress', 'Ready for Quotation', 'Tendering', 'Procurement', 'Plan idea (concept only)', 'Site only, no drawings', 'Design needed (detailing support)', 'Ready for installation'],
   advancedOptions: 'Advanced Options (Optional)',
   advancedHint: 'If you know the following, it helps us review your project faster. Leave blank if unsure.',
   windLoad: 'Wind Load',
@@ -267,6 +269,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       </div>
 
       <div class="form-path-panel" data-panel="nodrawings">
+        <p class="panel-intro">{texts.panelIntroNoDrawings}</p>
         <div class="form-grid form-grid-3">
           <div class="form-field">
             <label for={`${id}-length`}>{texts.length}</label>
@@ -463,6 +466,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       </div>
 
       <div class="form-path-panel" data-panel="nodrawings">
+        <p class="panel-intro">{texts.panelIntroNoDrawings}</p>
         <div class="form-grid form-grid-3">
           <div class="form-field">
             <label for={`${id}-length`}>{texts.length}</label>
@@ -1229,6 +1233,13 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
   .form-upload .upload-text { font-size: 0.9rem; color: var(--color-gray-500); max-width: 100%; word-break: break-all; }
   .form-path-panel { display: none; flex-direction: column; gap: 16px; }
   .form-path-panel.active { display: flex; animation: panelFadeIn 0.3s ease; }
+  .panel-intro {
+    margin: 0; padding: 12px 14px; font-size: 0.88rem; line-height: 1.6;
+    color: var(--color-gray-700, #374151);
+    background: var(--color-gray-50, #f9fafb);
+    border-left: 3px solid var(--color-primary, #0b1a28);
+    border-radius: 4px;
+  }
   @keyframes panelFadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
   .btn-submit-full {
     width: 100%; padding: 16px 24px; font-size: 1rem; font-weight: 600;

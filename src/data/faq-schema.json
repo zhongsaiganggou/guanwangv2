@@ -237,6 +237,28 @@
       "answer": "Yes. Components may be marked and numbered based on shop drawings and project requirements. Packing is organized by component type, container loading sequence and export transport requirements, supporting container loading. ZhongSai provides export documentation support and logistics coordination, but does not act as a customs broker or freight forwarder."
     }
   ],
+  "/en/project-planning/": [
+    {
+      "question": "Can I get a quote without drawings?",
+      "answer": "No formal quote at this stage. A formal quote needs a defined structural option and a member and material list. With only a site and a use, we can provide a preliminary scheme direction and the document list; pricing starts once those documents are in place."
+    },
+    {
+      "question": "Is the preliminary scheme charged?",
+      "answer": "The preliminary scheme direction and the required document list are free of charge. For projects that proceed to contract, the design fee is deducted from the contract amount. The free scope covers the preliminary scheme direction and the document list only; detailing, drawing-related work and local registered engineer stamping are agreed per project contract."
+    },
+    {
+      "question": "How long does it take?",
+      "answer": "Timing depends on how complete the documents are. After receiving site size and use, we first reply with the document list; once that is complete we provide the preliminary scheme direction. Specific timing is confirmed against document completeness and project complexity — no fixed-day commitment."
+    },
+    {
+      "question": "How are drawings and site data kept confidential?",
+      "answer": "Information is used only for project evaluation, scheme direction and technical coordination, managed under the existing commercial process. A non-disclosure agreement can be signed before sharing if the project requires it."
+    },
+    {
+      "question": "Can you work with our local registered engineer?",
+      "answer": "Yes, on coordination. We provide the scheme direction, detailing coordination and technical documents for the local registered engineer to review; stamping, permits and authority submissions stay local."
+    }
+  ],
   "/en/projects/singapore/": [
     {
       "question": "Can ZhongSai fabricate according to Singapore standards?",
@@ -625,6 +647,28 @@
     {
       "question": "加工好的钢构件可以包装并准备出口吗？",
       "answer": "可以。构件可根据深化图和项目要求进行标识与编号，按构件类型、装柜顺序和出口运输要求组织包装，支持集装箱装柜。中赛钢构提供出口单证支持和物流协调，但不作为报关行或货运代理。"
+    }
+  ],
+  "/zh/project-planning/": [
+    {
+      "question": "没有图纸能不能报价？",
+      "answer": "不能出正式报价。正式报价需要明确的结构方案、构件与材料清单；在只有地块与用途的阶段，我们可以先给初步方案方向与所需资料清单，资料补齐后再进入报价。"
+    },
+    {
+      "question": "前期方案怎么收费？",
+      "answer": "初步方案方向与所需资料清单免费；后续签约项目的，设计费从合同费用中扣除。免费范围仅限初步方案方向建议与资料清单梳理，深化与图纸相关工作、当地注册工程师签章等按项目合同约定。"
+    },
+    {
+      "question": "从资料到方案方向大概要多久？",
+      "answer": "按资料完整度分档。收到地块尺寸与用途后，我们先回复所需资料清单；资料补齐后再给初步方案方向。具体时间按项目资料的完整程度与项目复杂度确认，不给固定天数承诺。"
+    },
+    {
+      "question": "图纸和地块资料怎么保密？",
+      "answer": "资料仅用于项目评估、方案方向与技术协调，按现有商务流程管理；如项目需要，可在沟通前签署保密协议。"
+    },
+    {
+      "question": "能否配合当地注册工程师？",
+      "answer": "可以配合。我们提供结构方案方向、深化协调与技术资料，供当地注册工程师审核；签章、许可与主管部门申报由当地负责。"
     }
   ],
   "/zh/projects/singapore/": [

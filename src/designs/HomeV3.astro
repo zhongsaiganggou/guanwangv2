@@ -57,6 +57,7 @@ const zhT = {
   "cta.quote": "获取项目报价",
   "hero.eyebrow": "广东 · 东莞 / 惠州 厂区 · 深圳出口",
   "hero.cta2": "查看代表项目",
+  "hero.sublink": "还没有图纸？从地块与用途开始 →",
   "rail.1": "年钢结构经验",
   "rail.2": "年出口经验",
   "rail.3": "制造基地",
@@ -174,9 +175,16 @@ const zhT = {
   "s8.lo3": "本地人工与现场吊装",
   "s8.lo4": "主管部门申报",
   "s9.label": "获取报价",
-  "s9.sub": "两种起点，都不要求完整图纸。",
+  "s9.sub": "三种起点，都不要求完整图纸。",
   "s9.start1": "已有图纸或工程量清单",
-  "s9.start2": "只有一个想法与场地",
+  "s9.start1.desc": "图纸或 BOQ 已在手上，直接进入技术评审与报价。",
+  "s9.start1.cta": "获取项目报价",
+  "s9.start2": "只有地块与建设用途",
+  "s9.start2.desc": "告诉我们地块尺寸、建设用途与目标投产时间，我们回复初步方案方向与所需资料清单。",
+  "s9.start2.cta": "发送地块尺寸，获取方案建议",
+  "s9.start3": "有初步建筑图纸",
+  "s9.start3.desc": "已有建筑图或方案图，需要钢结构深化、材料清单与技术评审。",
+  "s9.start3.cta": "发送图纸，获取深化建议",
   "s9.maillabel": "发送资料至",
   "s9.addr": "深圳市中赛钢结构进出口有限公司 · 中国广东省深圳市前海深港合作区南山街道恰海大道1167号海运中心主塔楼1310号-080A",
   "s9.cta": "发送资料",
@@ -235,7 +243,14 @@ const enT = {
   "s8.h2": "Six stages, six deliverables.",
   "s5.s1.t": "Cutting & drilling",
   "s5.t1cap": "Cutting & drilling",
-  "s9.start2": "Ideas and a site only",
+  "s9.start2": "A site and its intended use",
+  "s9.start2.desc": "Share site size, intended use and target date. We reply with a preliminary scheme direction and the list of documents we need.",
+  "s9.start2.cta": "Send site dimensions for a scheme proposal",
+  "s9.start3": "Preliminary architectural drawings",
+  "s9.start3.desc": "You have architectural or scheme drawings and need steel detailing, a material list and a technical review.",
+  "s9.start3.cta": "Send drawings for detailing advice",
+  "s9.start1.desc": "Drawings or BOQ already in hand — go straight to technical review and pricing.",
+  "s9.start1.cta": "Get a project quote",
   "s6.r1.img": "Cracking furnace main frame · project record visual",
   "s6.r1.steel": "approx. 6,000 t",
   "s8.zs": "ZhongSai scope",
@@ -316,6 +331,7 @@ const enT = {
   "s6.all": "All projects",
   "s5.h2": "From plate to container.",
   "hero.cta2": "View selected projects",
+  "hero.sublink": "No drawings yet? Start from the site and the use →",
   "s9.label": "Get a quote",
   "s3.steelVal": "approx. 4,600 t",
   "s5.s3.t": "Surface treatment",
@@ -354,7 +370,7 @@ const enT = {
   "s8.lo1": "Permits and registered engineer",
   "s5.s3.d": "Blasting, primer and dry-film thickness checks.",
   "s4.c2.d": "Cutting, drilling, assembly, welding and surface treatment across two manufacturing bases in Dongguan and Huizhou.",
-  "s9.sub": "Two starting points. Neither requires a complete drawing set.",
+  "s9.sub": "Three starting points. None requires a complete drawing set.",
   "s6.r2.length": "150 m",
   "s3.projVal": "Singapore Changi Airport T2 Connect",
   "s5.t2": "Assembly & welding",
@@ -471,6 +487,9 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
               <span>{t['hero.cta2']}</span><span class="arrow" aria-hidden="true">→</span>
             </a>
           </div>
+          <a class="hero-sublink hero-line" style="--d:320ms" href={u('project-planning/')} data-hero-sublink>
+            <span>{t['hero.sublink']}</span>
+          </a>
         </div>
       </div>
       <div class="data-rail">
@@ -876,8 +895,30 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
           <h2 class="h2" set:html={t['s9.h2']}></h2>
           <p class="cta-sub">{t['s9.sub']}</p>
           <div class="start-list">
-            <div class="start-item"><span class="n">01</span><span>{t['s9.start1']}</span></div>
-            <div class="start-item"><span class="n">02</span><span>{t['s9.start2']}</span></div>
+            <a class="start-item" href={quoteHref} data-cta-card="01">
+              <span class="n">01</span>
+              <span class="start-body">
+                <span class="start-title">{t['s9.start1']}</span>
+                <span class="start-desc">{t['s9.start1.desc']}</span>
+                <span class="start-cta">{t['s9.start1.cta']}<span class="arrow" aria-hidden="true">→</span></span>
+              </span>
+            </a>
+            <a class="start-item" href={u('project-planning/')} data-cta-card="02">
+              <span class="n">02</span>
+              <span class="start-body">
+                <span class="start-title">{t['s9.start2']}</span>
+                <span class="start-desc">{t['s9.start2.desc']}</span>
+                <span class="start-cta">{t['s9.start2.cta']}<span class="arrow" aria-hidden="true">→</span></span>
+              </span>
+            </a>
+            <a class="start-item" href={u('engineering-design/') + '#quote'} data-cta-card="03">
+              <span class="n">03</span>
+              <span class="start-body">
+                <span class="start-title">{t['s9.start3']}</span>
+                <span class="start-desc">{t['s9.start3.desc']}</span>
+                <span class="start-cta">{t['s9.start3.cta']}<span class="arrow" aria-hidden="true">→</span></span>
+              </span>
+            </a>
           </div>
         </div>
         <div class="cta-panel" data-reveal style="--reveal-delay:60ms">
