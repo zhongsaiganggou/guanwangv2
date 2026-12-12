@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - Steel Purlins Component Page (EN) with C/Z purlin sections
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import FAQ from '../../../../components/FAQ.astro';
 import '../../../../styles/hub.css';
@@ -32,7 +33,7 @@ const faqItems = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="hub-hero">
-    <div class="hub-hero-bg" style="background-image: url('/images/components/steel-purlins-hero.jpg')"></div>
+    <HeroBg src="/images/components/steel-purlins-hero.jpg" variant="hub" />
     <div class="hub-hero-overlay"></div>
     <div class="container hub-hero-content">
       <div class="hub-breadcrumb">

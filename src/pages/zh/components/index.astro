@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/hub.css';
 
@@ -11,7 +12,7 @@ const description = '按项目图纸加工制造钢结构构件与特殊钢结�
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="hub-hero">
-    <div class="hub-hero-bg" style="background-image: url('/images/manufacturing/real/assembly-welding-9821.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/assembly-welding-9821.jpg" variant="hub" />
     <div class="hub-hero-overlay"></div>
     <div class="container hub-hero-content">
       <div class="hub-breadcrumb">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import '../../../../styles/hub.css';
 
@@ -11,7 +12,7 @@ const description = 'Project-specific steel beams and columns for industrial bui
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="hub-hero">
-    <div class="hub-hero-bg" style="background-image: url('/images/components/finished-steel-beams-columns.jpg');"></div>
+    <HeroBg src="/images/components/finished-steel-beams-columns.jpg" variant="hub" />
     <div class="hub-hero-overlay"></div>
     <div class="container hub-hero-content">
       <div class="hub-breadcrumb">

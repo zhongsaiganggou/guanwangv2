@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "node tools/optimize-blog-covers.mjs && node tools/optimize-home-images.mjs && node tools/optimize-d-home-images.mjs && astro build && node tools/generate-routes.mjs",
+    "build": "node tools/optimize-hero-images.mjs && node tools/optimize-blog-covers.mjs && node tools/optimize-home-images.mjs && node tools/optimize-d-home-images.mjs && astro build && node tools/generate-routes.mjs",
     "preview": "astro preview",
     "astro": "astro",
   "test": "node --test tests/*.test.mjs",

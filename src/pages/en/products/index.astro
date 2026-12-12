@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - English Products Hub (Rebuilt: 7 Application Clusters + Custom Engineering)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import FAQ from '../../../components/FAQ.astro';
 import '../../../styles/hub.css';
@@ -120,7 +121,7 @@ const faqItems = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="hub-hero">
-    <div class="hub-hero-bg" style="background-image: url('/images/products/03-commercial-public.jpg')"></div>
+    <HeroBg src="/images/products/03-commercial-public.jpg" variant="hub" />
     <div class="hub-hero-overlay"></div>
     <div class="container hub-hero-content">
       <div class="hub-breadcrumb">
