@@ -179,7 +179,7 @@
       "height": 600,
       "profiles": {
         "grid": { "widths": [400, 800] },
-        "band": { "widths": [1100, 1600], "aspect": 2.82, "upscale": true }
+        "band": { "widths": [1100, 1600], "aspect": 2.82, "upscale": true, "position": "centre" }
       },
       "zh": { "alt": "厂区室外钢材堆场，型钢与钢板分区堆放，配两台黄色龙门吊", "caption": "室外钢材堆场与龙门吊" },
       "en": { "alt": "Outdoor steel yard with steel sections and plates in storage areas and two yellow gantry cranes", "caption": "Steel yard & gantry cranes" }
@@ -246,7 +246,7 @@
       "height": 600,
       "profiles": {
         "grid": { "widths": [400, 800] },
-        "wide": { "widths": [800, 1320], "aspect": 3.14, "upscale": true }
+        "wide": { "widths": [800, 1320], "aspect": 3.14, "upscale": true, "position": "south" }
       },
       "zh": { "alt": "车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长", "caption": "车间纵深全景" },
       "en": { "alt": "Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length", "caption": "Long workshop view" }

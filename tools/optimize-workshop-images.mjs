@@ -50,7 +50,10 @@ async function emit(input, outPath, width, spec, fmt) {
     // source photos are 800x600, so a 2.8:1 or 3.1:1 slot needs a centre
     // crop and an upscale. `position: attention` keeps the subject in frame.
     const height = Math.round(width / spec.aspect);
-    pipe = pipe.resize({ width, height, fit: 'cover', position: 'attention' });
+    // Crop anchor is declared per profile in the catalogue: 'attention' picks
+    // the busiest region and pulled the roof trusses into a 3:1 slot, so wide
+    // slots pin the anchor explicitly ('centre' / 'south').
+    pipe = pipe.resize({ width, height, fit: 'cover', position: spec.position || 'attention' });
   } else {
     pipe = pipe.resize({ width, withoutEnlargement: true });
   }
