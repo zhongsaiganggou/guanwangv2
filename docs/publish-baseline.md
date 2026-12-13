@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 380 | 2026-12-12 | 存量优化轮 `steel-structure-erection-crane-selection`；不新增 URL，页数 380、routes 379 与基线持平（上游 `/design/d/zh/` 页面维持） |
-| sitemap `<loc>` | 372 | 2026-12-12 | 存量轮持平，dangling 0 |
-| paired en/zh | 331 | 2026-12-12 | 存量轮持平；dangling 0 |
+| build 页数 | 382 | 2026-12-13 | 存量优化轮 `how-steel-structures-packed-loaded-export`；本地产出不新增 URL，routes 381 与当轮干净基线一致（上游新增 `/zh/project-planning/` 等 2 条路由，页数 380→382 属上游变化） |
+| sitemap `<loc>` | 372 | 2026-12-13 | 存量轮持平，dangling 0 |
+| paired en/zh | 333 | 2026-12-13 | 存量轮 +2 来自 `how-steel-structures-packed-loaded-export` 补 translationKey 的配对修复（非新增 URL）；dangling 0 |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-12 | 2026-12-12 | 存量优化 `steel-structure-erection-crane-selection`（正文 828→2267 词重建：四数字决策表、吊装重量构成表、载荷表六步读法、六类吊车对比表、吊装方法与编号包装对照表、7 步顺序、现场清单、6 类失手点、6 个 GEO 问答、5 条博客内链 + 安装指导能力页，ZH 同构；既有 5 图重新归位，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://e80df7ee.zhongsai-website-v2.pages.dev` | 2026-12-12 | 上轮 `9e3353ef`；起手 HEAD `9b83381`（上游带入 SEO schema / llms.txt / email-copy 等提交） |
-| 最近 commit | `de08cc0`（content: improve steel-structure-erection-crane-selection EN/ZH）+ baseline 回填提交 | 2026-12-12 | 存量轮：crane 两篇 md + weekly-log，无新增图片/路由 |
+| 最近活动 | 2026-12-13 | 2026-12-13 | 周日存量优化 `how-steel-structures-packed-loaded-export`（正文 900→2355 词重建，6 条 FAQ、5 个 GEO 问答、4 张表、7 条内链、责任边界表；替换 2 张段落配图为 4:3 新图，补 translationKey；FB 周汇总已出）；上次 2026-12-12 存量优化 `steel-structure-erection-crane-selection`（正文 828→2267 词重建：四数字决策表、吊装重量构成表、载荷表六步读法、六类吊车对比表、吊装方法与编号包装对照表、7 步顺序、现场清单、6 类失手点、6 个 GEO 问答、5 条博客内链 + 安装指导能力页，ZH 同构；既有 5 图重新归位，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://1e76ca77.zhongsai-website-v2.pages.dev` | 2026-12-13 | 上轮 `e80df7ee`；起手 HEAD `ee44828`（上游带入 `/zh/project-planning/`、lead 表单阶段持久化等合并提交） |
+| 最近 commit | `0e32414`（content: improve how-steel-structures-packed-loaded-export EN/ZH）+ baseline 回填提交 | 2026-12-13 | 存量轮：packed-loading 两篇 md + 2 张替换图 + weekly-log + weekly-20261213.md |
 
 ## 未索引观察名单（v3 §7A）
 
@@ -23,7 +23,7 @@
 
 | slug | 发布日期 | 观察天数 | 判定 |
 |---|---|---|---|
-| （暂无确认未索引的案例） | — | — | 2026-12-12：GSC 导出窗口仍止于 2026-11-02（已 40 天未更新，VM 直连 Google 不通）；11-15～12-10 发布/优化的文章均在窗口之后，导出中无展现不能判定未索引；满 14 天的 11-15～11-27 篇目待新导出复核，不写入名单 |
+| （暂无确认未索引的案例） | — | — | 2026-12-13 周日回检：GSC 导出窗口仍止于 2026-11-02（已 41 天未更新，VM 直连 Google 不通，Search Console UI 亦无法在云端登录），§7A 第 2、3 步无法执行；11-15～12-13 发布/优化的文章均在窗口之后，导出中无展现不构成未索引证据。满 14 天的 11-15～11-27 篇目仍待新导出复核，不写入名单；下次拿到 30 天内导出后一次性回检这 4 周 |
 
 ## 已知风险与待决
 
@@ -50,3 +50,6 @@
 - 2026-12-12：存量优化轮（周六常规轮，非周日轮），未新增 URL。起手 pull 带入上游 8 个提交（`0e6a92a` llms.txt、`9378b8e` 联系页邮件复制、`da3c454` WhatsApp B 号统一与品牌合规、`9a91626` WebSite/Article/FAQPage schema 与 image sitemap、`9b83381` 首页 WebSite schema 等，581 文件）。先按上游 HEAD 做一次干净基线构建：build 380 / `<loc>` 372 / paired 331，与既有基线一致，说明上游改动未增删路由页。目标 `steel-structure-erection-crane-selection`：GSC 页面 77 曝光 / 平均排位 5.5（第 1 页中上段），原页仅 828 词、0 独立 GEO 块、0 条博客内链。本轮按「吊装方案决策页」重建：四数字决策表（吊装重量/工作幅度/吊钩高度/地基承载力）、吊装重量构成表（含单人吊装 vs 双机抬吊说明）、载荷表六步读法、六类吊车与现场条件对比、吊装方法与编号包装对照、7 步顺序与稳定性、现场就绪清单、6 类海外失手点、6 个 GEO 问答、5 条博客内链（锚栓、高强螺栓、编号体系、装柜计划、临时支撑）+ 安装指导能力页；既有 5 图重新归位，未新增图片。build 380 / loc 372 / paired 331 持平。部署后线上 EN 15,598 B / ZH 16,257 B 与 5 图全部 200。GSC 导出仍止于 2026-11-02，已 40 天未更新。
 - 2026-12-12：连续第 13 轮未新建 URL（11-30 起均为存量优化）。缺口池 13 项（substation/switchyard、sugar mill、jetty、shipyard、rice-flour mill、sports hall、hospital、brewery、boiler house、glass plant、automotive、paper mill、PEB 术语）本轮重新按 8 维评分仍为 21–31，最高 31（sugar mill、rice/flour mill）低于 32 新建门槛；mining 簇（约 36 曝光，pos 9–19）已由 `/en/steel-mining-factory/` 与既有博客承接，不新建。建议仍由用户决定：转为正式「存量页集群化改造」，或放宽缺口池评分口径。
 - 2026-12-12：本轮 dist 构建于 `55d6ad2`（hub hero 优先 img + AVIF/WebP 变体，性能改动）之前，该提交在推送阶段随 rebase 进入 main，尚未部署；预计下一轮构建时一并生效。仅影响 hub 首图加载方式，不涉路由与内容。
+- 2026-12-13：周日存量优化轮，未新增 URL。起手 pull 带入上游合并提交 `ee44828`（lead 阶段持久化 + 稳定阶段码 + 去硬编码线索接收）与 `1ca2e07`/`b86a428`，并新增 `/zh/project-planning/` 等 2 条路由；先按上游 HEAD 做干净基线构建，得 pages 382 / routes 381 / `<loc>` 372 / paired 331，确认上游未改动博客内容后才开始本轮。目标 `how-steel-structures-packed-loaded-export`：GSC 页面 53 曝光、平均排位 11.0（Tier B，正卡在第 1 页边缘），原页仅 900 词、1 张表、0 条内链、无责任边界、无 FAQ H3。本轮按「包装装柜决策页」重建：正文 900→2355 词，四约束说明、五个决策表、六类包件对比表、单据对照表、装柜七步、8 项封柜前清单、6 类海外失效点、责任边界表、5 个 GEO 问答、6 条 FAQ H3、7 条内链（装箱单、编号、集装箱 vs 散杂货、收货卸货、发运前检验、出口交付能力页、联系表单）；同时补 translationKey 修复 EN/ZH 配对。配图：封面沿用既有（料场捆扎），两张段落图重生成并替换为 4:3（包件与垫木、柜内分层装载），两张均为新图，ALT 与实际画面一致。build 382 / routes 381 / `<loc>` 372 与当轮干净基线一致，paired 331→333 为配对修复。部署后线上 EN 16,233 B / ZH 17,170 B 与 3 图全部 200。GSC 导出仍止于 2026-11-02，已 41 天未更新。
+- 2026-12-13：连续第 14 轮未新建 URL（11-30 起）。缺口池（substation/switchyard、sugar mill、jetty、shipyard、rice-flour mill、sports hall、hospital、brewery、boiler house、glass plant、automotive、paper mill、PEB 术语）评分仍 21–31 低于 32 门槛；本轮改按 GSC Tier B（pos 11.0、53 曝光）优先做薄页重建，未动缺口池。新建候选（无图纸启动 33、设计优化与用钢量 33、材料清单完整性 32）已列入 `docs/CONTENT_CLUSTER_MAP.md` 排期，待用户确认后执行。
+- 2026-12-13：本轮发现旧版 Astro 页 `steel-structure-container-loading-guide`（EN-only，138 曝光 pos 8.3）与本轮页、`packing-list-container-loading-plan-guide` 构成装柜三页；本轮已在本页首段与相关阅读中做意图分工与互链（方法页 vs 单据页），旧版页仍是 EN-only，中文侧无对应页。
