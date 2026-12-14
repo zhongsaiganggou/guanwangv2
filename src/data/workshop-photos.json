@@ -178,8 +178,7 @@
       "width": 800,
       "height": 600,
       "profiles": {
-        "grid": { "widths": [400, 800] },
-        "band": { "widths": [1100, 1600], "aspect": 2.82, "upscale": true, "position": "centre" }
+        "grid": { "widths": [400, 800] }
       },
       "zh": { "alt": "厂区室外钢材堆场，型钢与钢板分区堆放，配两台黄色龙门吊", "caption": "室外钢材堆场与龙门吊" },
       "en": { "alt": "Outdoor steel yard with steel sections and plates in storage areas and two yellow gantry cranes", "caption": "Steel yard & gantry cranes" }
@@ -286,6 +285,18 @@
       "height": 600,
       "zh": { "alt": "车间内的抛丸清理设备，构件经辊道进入抛丸室进行表面处理", "caption": "抛丸清理设备" },
       "en": { "alt": "Shot-blasting equipment in the shop where components pass through the blast chamber on rollers", "caption": "Shot-blasting equipment" }
+    },
+    {
+      "slug": "yard-gantry-crane-band",
+      "file": "/images/company/factory-yard-gantry-crane.jpg",
+      "group": "line",
+      "width": 1920,
+      "height": 1440,
+      "profiles": {
+        "band": { "widths": [1100, 1920], "aspect": 2.05, "position": "centre" }
+      },
+      "zh": { "alt": "室外钢材堆场内的两台黄色龙门吊，下方为分区堆放的型钢与构件", "caption": "钢构堆场与龙门吊" },
+      "en": { "alt": "Two yellow gantry cranes over the outdoor steel yard with steel sections and fabricated members stacked below", "caption": "Steel yard & gantry cranes" }
     }
   ]
 }

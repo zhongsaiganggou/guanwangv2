@@ -385,6 +385,13 @@
       var large = overlay.querySelector('.c9-lightbox-img');
       var caption = overlay.querySelector('.c9-lightbox-caption');
       large.src = img.getAttribute('data-full') || img.currentSrc || img.src;
+      large.onerror = function () {
+        // data-full 指向更大的原图；万一该请求失败，回退到页面上已经加载完成的
+        // 响应式变体，避免光箱里出现破图。
+        large.onerror = null;
+        var fallback = img.currentSrc || img.src;
+        if (fallback && large.src !== fallback) large.src = fallback;
+      };
       large.alt = img.getAttribute('alt') || '';
       caption.textContent = captionFor(img);
       overlay.setAttribute('data-single', images.length <= 1 ? 'true' : 'false');

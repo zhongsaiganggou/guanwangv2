@@ -74,7 +74,11 @@ async function main() {
   let skipped = 0;
 
   for (const photo of photos) {
-    const srcRel = `${catalogue.source.replace(/^\//, '')}/${photo.file}`;
+    // `file` 可以是相对 catalogue.source 的文件名（30 张车间实拍），
+    // 也可以是以 / 开头的绝对站内路径（例如复用的高分辨率成品图）。
+    const srcRel = photo.file.startsWith('/')
+      ? photo.file.replace(/^\//, '')
+      : `${catalogue.source.replace(/^\//, '')}/${photo.file}`;
     const input = join(PUB, srcRel);
     try {
       await stat(input);
@@ -87,6 +91,13 @@ async function main() {
       : { grid: { widths: [400, 800] } };
 
     for (const [profileName, spec] of Object.entries(profiles)) {
+      const largestTarget = Math.max(...spec.widths);
+      if (largestTarget > photo.width) {
+        console.warn(
+          `  ! ${photo.slug}-${profileName}: target ${largestTarget}px exceeds source ` +
+            `${photo.width}px — the variant will be interpolated and look soft`
+        );
+      }
       for (const width of [...spec.widths].sort((a, b) => a - b)) {
         for (const fmt of FORMATS) {
           const outPath = join(OUT, `${photo.slug}-${profileName}-${width}.${fmt}`);
