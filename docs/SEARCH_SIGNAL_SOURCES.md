@@ -27,7 +27,26 @@
 
 云主机进不去 Google，但**本地 Windows 能**（`D:\中赛钢构官网\credentials\` 已有管理员与只读两套 SA）。让本地的周度任务把拉到的数据落成 `docs/gsc-history/gsc-queries-YYYYMMDD.json` 并 push，云主机下一轮 `git pull` 就能读到——**数据走 GitHub 过桥，绕开出口限制**，不需要开白名单。
 
-建议在本地用只读账号 `growth-data@zhongsai-ads-api.iam.gserviceaccount.com`（权限最小）。
+已备好脚本（随仓库下发，无需另装）：
+
+```
+D:\中赛钢构官网\scripts\gsc-bridge.cmd          :: 双击即可：拉数 → 写 JSON → commit → push
+python scripts\gsc-bridge.py --dry             # 只拉数看概要，不写文件
+python scripts\gsc-bridge.py --days 90         # 换窗口
+python scripts\gsc-bridge.py --no-push         # 提交但不推送
+python scripts\gsc-bridge.py --key D:\...\credentials\gsc-full-service-account.json
+```
+
+行为要点：
+
+- 输出与既有 GSC 导出**完全同构**（`property` / `startDate` / `endDate` / `fetchedAt` / `queries` / `pages`…），文件名 `gsc-queries-YYYYMMDD.json`，落在 `docs/gsc-history/`，v3 §1.5 的 glob 直接能命中。
+- 默认窗口「今天 −3 天」往前 28 天（GSC 有 2–3 天延迟）；`--end` 可指定。
+- 只 `git add` 本次那一个 JSON；提交信息 `data: GSC export YYYY-MM-DD (bridge)`；push 前自动 `git pull --rebase --autostash`，不会覆盖云主机的提交。
+- 数据与上一版完全相同时自动跳过提交，不会刷空 commit。
+- 密钥只读不打印；缺签名依赖会提示 `pip install cryptography`（google-auth / rsa 任一亦可）。
+- 若报"网络到不了 Google"，说明当前机器也不通；若报 403，去 GSC「设置 → 用户和权限」确认该 SA 是 Full 或 Restricted 用户。
+
+自动化建议：用 Windows 计划任务每周日 22:00 跑一次 `gsc-bridge.cmd`（早于周一 11:23 的周报任务），或直接挂在已有周报任务开头。建议用只读账号 `growth-data@zhongsai-ads-api.iam.gserviceaccount.com`（权限最小）。
 
 ### C. 出口白名单（一劳永逸，需平台侧）
 

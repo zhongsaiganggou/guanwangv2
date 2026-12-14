@@ -22,6 +22,9 @@ __pycache__/
 !tools/auto-publisher/**/*.py
 !tools/auto-publisher/*.py
 
+# 长期使用的数据桥接脚本（非一次性 helper，需随仓库下发到本地）
+!scripts/gsc-bridge.py
+
 # Image-audit regenerable scan caches & thumbnail dumps
 /_img_meta.json
 /_img_refs.json
