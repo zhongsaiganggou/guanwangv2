@@ -16,7 +16,8 @@
 | 最近活动 | 2026-12-14 | 2026-12-14 | 存量优化 `how-to-read-steel-structure-drawings`（正文 900→2424 词重建为审图决策页：六个图纸层级表、买家问题对应表、八步读图法、询价前完整性清单、修订控制三道控制、单位/截面/牌号三坑、6 类错误暴露点、责任边界表、5 个 GEO 问答、6 条 FAQ、7 条内链；既有封面 + 2 张段落图重新归位，未新增图片）；上次 2026-12-12 存量优化 `steel-structure-erection-crane-selection`（正文 828→2267 词重建：四数字决策表、吊装重量构成表、载荷表六步读法、六类吊车对比表、吊装方法与编号包装对照表、7 步顺序、现场清单、6 类失手点、6 个 GEO 问答、5 条博客内链 + 安装指导能力页，ZH 同构；既有 5 图重新归位，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
 | 最近部署别名 | `https://6c218dd5.zhongsai-website-v2.pages.dev` | 2026-12-14 | 上轮 `1e76ca77`；起手 HEAD `1696b19`（上游无新提交，拉取仅同步本机 baseline 提交） |
 | 最近 commit | `54e642a`（content: improve how-to-read-steel-structure-drawings EN/ZH）+ baseline 回填提交 | 2026-12-14 | 存量轮：read-drawings 两篇 md + weekly-log |
-| 搜索信号源 | `docs/bing-history/bing-20261211.json`（Bing，窗口 2026-11-14~2026-12-11） | 2026-12-14 | GSC 自 2026-11-02 起取不到（云主机出口挡 Google），改用 Bing Webmaster API；每轮先 `node scripts/bing-pull.mjs` 刷新后再读。详见 `docs/SEARCH_SIGNAL_SOURCES.md` |
+| 搜索信号源 | **GSC 已恢复**：`docs/gsc-history/gsc-queries-2026-12-11.json`（窗口 2026-11-14~2026-12-11，908 词/348 页）；Bing 作对照 `docs/bing-history/bing-20261211.json` | 2026-12-14 | 云主机进不去 Google，改由本地 Windows 跑 `scripts/gsc-bridge.py` 经 GitHub 回流（commit 122fc29）。GSC 优先、Bing 补位；每轮可先 `node scripts/bing-pull.mjs` 刷新 Bing。详见 `docs/SEARCH_SIGNAL_SOURCES.md` |
+| 待办观察（12-14 发现） | 中文博客 9 页位置 5.5–7.7 但 CTR≈0：1,320/686/638/542/412/390/377/321/212 曝光合计约 4,500，仅 2 次点击 | 2026-12-14 | 非内容缺口问题，优先做 title/meta 与意图对齐；4 周后用同口径复核 |
 
 ## 未索引观察名单（v3 §7A）
 
