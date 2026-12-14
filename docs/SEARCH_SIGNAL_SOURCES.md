@@ -75,3 +75,24 @@ python scripts\gsc-bridge.py --key D:\中赛钢构官网\credentials\gsc-full-se
 | `GetUserSites` / `GetQueryStats` / `GetPageStats` / `GetRankAndTrafficStats` / `GetCrawlStats` | 可用（576 / 222 / 110 / 105 行，覆盖 2026-08-25 起） |
 | `GetUrlTrafficInfo` | 返回 400，需按单 URL 传参，暂未使用 |
 | `SubmitUrl` / `SubmitUrlBatch` | 未接入；可用于新文章发布后主动推送，待评估 |
+
+## 6. IndexNow（2026-12-14 接入）
+
+Bing 建议的第 1 项。作用只在新文章：站点已有 372 条 URL 被正常抓取，IndexNow 不会改善老页面，但能让**新发的文章在几分钟内被 Bing 发现**，而不必等 sitemap 下一轮爬取。Bing 索引同时喂给 Copilot 类答案层，所以这是 GEO 动作，不只是 Bing 流量动作。
+
+| 项 | 值 |
+|---|---|
+| key 文件 | `public/08936fb0fed5a94a727184aa5731cac7.txt`，内容就是该 key；部署后可从 `https://zhongsai-steelstructure.com/08936fb0fed5a94a727184aa5731cac7.txt` 读到 |
+| 脚本 | `scripts/indexnow.mjs`，`npm run indexnow -- <URL…>` 或 `npm run indexnow -- --sitemap` |
+| 端点 | `POST https://api.indexnow.org/indexnow`（Bing / Yandex / Seznam 共用） |
+| 失败策略 | 只 warn，退出码恒为 0——ping 失败绝不能让发文流水线红掉 |
+
+用法：
+
+```
+npm run indexnow -- https://zhongsai-steelstructure.com/en/blog/新文章/
+npm run indexnow -- --sitemap          # 提交 dist/sitemap*.xml 里的全部 URL
+npm run indexnow -- --sitemap --dry    # 只打印 payload，不真发
+```
+
+注意：`keyLocation` 必须真的可访问且内容等于 key，否则 Bing 返回 403 且**静默不收录**。换域名或改 key 时两处必须同步改。
