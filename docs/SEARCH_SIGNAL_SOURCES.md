@@ -95,4 +95,8 @@ npm run indexnow -- --sitemap          # 提交 dist/sitemap*.xml 里的全部 U
 npm run indexnow -- --sitemap --dry    # 只打印 payload，不真发
 ```
 
-注意：`keyLocation` 必须真的可访问且内容等于 key，否则 Bing 返回 403 且**静默不收录**。换域名或改 key 时两处必须同步改。
+注意：
+
+- `keyLocation` 必须真的可访问且内容等于 key，否则 Bing 返回 403 且**静默不收录**。
+- **部署后立刻 ping 会偶发 403**：key 文件还没传到 IndexNow 取数所在的边缘节点。脚本现对 403/5xx 自动退避重试 3 次（20s / 40s）；2026-12-14 实测首次 403、约 5 秒后同批次 372 条返回 200。仍建议部署后等 30–60 秒再 ping。
+- 换域名或改 key 时两处必须同步改。
