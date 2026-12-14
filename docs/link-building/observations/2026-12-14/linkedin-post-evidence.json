@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "unit_type": "Tier B content repost",
+  "channel": "LinkedIn personal profile",
+  "account": "阎喜政 / Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd.",
+  "authorization": "automatic (register #33/#35 precedent)",
+  "published": true,
+  "visibility": "public",
+  "published_at_local": "2026-12-14T10:45:00+08:00",
+  "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/",
+  "share_urn": "urn:li:share:7538072081113169920",
+  "activity_urn": "urn:li:activity:7538072082027495424",
+  "source_slug": "cidb-coa-imported-steel-structures",
+  "landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/",
+      "browser_title": "CIDB COA for Imported Steel | Malaysia Documents",
+      "pre_publish_status": 200
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/",
+      "browser_title": "进口钢结构 CIDB COA 办理指南 | 发货前必备文件",
+      "pre_publish_status": 200
+    }
+  ],
+  "short_links": [
+    {
+      "short_url": "https://lnkd.in/gZXupjDg",
+      "target": "https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/",
+      "interstitial_target_confirmed": true
+    },
+    {
+      "short_url": "https://lnkd.in/gxjM_zm5",
+      "target": "https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/",
+      "interstitial_target_confirmed": true
+    },
+    {
+      "short_url": "https://lnkd.in/gDvKAeQ2",
+      "target": "https://wa.me/8613192007378",
+      "interstitial_target_confirmed": true
+    }
+  ],
+  "link_form": "LinkedIn /safety/go wrapper -> lnkd.in short link -> destination",
+  "rel": "rendered <a> has no rel attribute; outbound path is wrapped and starts with /safety/go. Record as nofollow / exposure only, pending 24h recheck.",
+  "body_chars_source": 2423,
+  "body_chars_dom_innertext": 2479,
+  "body_normalized_matches_source": true,
+  "urls_in_body": 3,
+  "hashtags": 12,
+  "language": "EN + ZH bilingual",
+  "raw_html_snippet": "<a class=\"bjxfvv bjxkg9\" aria-label=\"打开 https://lnkd.in/gZXupjDg\" href=\"https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgZXupjDg&amp;urlhash=3vLm&amp;mt=mT1caubKWb9e0ofLijBKeUAy9RCZQSHlwmS1vvULAlNQck2yodJd1m8n20G_64R9muIYiTq58qTCCrH1Bwl9uhHg6PpGYD8IEa5uUgOXZ07B6S6M3HNjXVBLJSk_zNcJE7CeqNRj6ZdPvy5BuWnAta4Nx-L1w2q6QYuoBPQEadXvziVadJ46T0lRy509hTgm3yU&amp;isSdui=true\" target=\"_blank\"><strong class=\"bjxjy4\">https://lnkd.in/gZXupjDg</strong></a>",
+  "publish_confirmation": "LinkedIn displayed “成功发布动态” and “查看动态”; post detail page returned 200 with the full text visible.",
+  "frequency_check": "Previous LinkedIn post was 2026-12-07 (#35); 2026-12-14 is the next weekly slot, within the ≤1 post/week limit.",
+  "fact_check": "Body was adapted from the published EN/ZH CIDB COA article. No customer, project, area, tonnage, lead time, price, certification expansion or local-office claim was added. Responsibility split matches the article and the company profile pack.",
+  "remaining_check": "24h recheck of post survival, public visibility and short-link reachability; 7-14d check of indexing and GA4 referrals if credentials are available."
+}

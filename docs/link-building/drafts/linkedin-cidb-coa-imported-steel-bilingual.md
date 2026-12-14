@@ -4,8 +4,9 @@
 - EN 落地页：https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/（2026-12-11 复核 200）
 - 平台格式：LinkedIn 普通帖正文 URL 自动成短链，无法给词加超链接；中英双语分段；整帖保留 2 个官网链接（EN/ZH 各一）+ 1 个 WhatsApp 链接
 - 口径：`manufacturing bases`，不使用“自有工厂”表述；不写未核实日期、费用、数量；CIDB 规则表述以官网文章为准
-- 计划发布：2026-12-14（周一，本周 LinkedIn 额度已于 12-07 使用）
-- 状态：**草稿，未发布**
+- 实际发布：2026-12-14（周一，本周 LinkedIn 额度上一帖为 12-07）
+- 状态：**已发布（公开）**
+- 永久链接：https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/
 
 ---
 
@@ -57,7 +58,10 @@ WhatsApp：https://wa.me/8613192007378
 
 ## 发布后回读清单
 
-- 记录永久链接、官网短链与 WhatsApp 短链
-- 回读渲染后的 `<a>` rel（LinkedIn 统一包装，预期无直链权重）
-- 检查预览卡片标题是否抓取正确
-- 更新 `backlink-register.md` 对应行
+- [x] 永久链接：`https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/`
+- [x] 官网短链：EN `https://lnkd.in/gZXupjDg`、ZH `https://lnkd.in/gxjM_zm5`
+- [x] WhatsApp 短链：`https://lnkd.in/gDvKAeQ2`
+- [x] 回读渲染后的 `<a>` rel：走 `linkedin.com/safety/go/` 包装，无直链权重
+- [x] 页面显示“成功发布动态”，帖子公开可见
+- [x] 更新 `backlink-register.md` #39 与第八节
+- [ ] 24h 存活与公开状态回读
