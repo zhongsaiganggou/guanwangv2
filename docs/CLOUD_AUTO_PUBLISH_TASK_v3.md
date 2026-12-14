@@ -33,7 +33,7 @@
 3. `source /home/user/workspace/zhongsai/credentials.env`（凭证只从该文件读，禁止打印明文；文件缺失即输出错误报告并停止），并导出：`PUBLIC_GA_MEASUREMENT_ID="G-KHMJM1QRCT"`、`PUBLIC_TURNSTILE_SITE_KEY="0x4AAAAAAEqsUE0gIcgV1fbT"`。
 4. **读取基线文件** `docs/publish-baseline.md`（首次不存在则由本轮创建）。它记录：上次成功部署的 build 页数、`<loc>` 数、paired 数、最近发布时间、未索引观察名单。本轮所有页数校验以它为基线，**不使用任何写死的绝对数字**。
 5. **查找 GSC 数据**：在 `site/docs/` 下递归查找文件名含 `gsc` / `coverage` / `performance` 的 `.xlsx` / `.csv` / `.json` 导出文件，取最近 30 天内最新的 1 份，记录完整路径到简报。读不到就在简报里写 `GSC DATA = UNAVAILABLE`，选题自动降级到候选缺口池，禁止编造任何搜索量、点击数或排名。
-5b. **GSC 不可用时的替代搜索信号（Bing）**：云主机出口被挡在 Google 之外（`www.googleapis.com` / `oauth2.googleapis.com` 均不通），GSC 在自动化环境里取不到数。此时改读 `docs/bing-history/` 下最新的 `bing-YYYYMMDD.json`（由 `node scripts/bing-pull.mjs` 生成，结构与 GSC 导出对齐：`queries` / `pages` 每项含 `keys` / `clicks` / `impressions` / `ctr` / `position`）。Bing 数据可真实支撑 Search 维度打分与 8–18 名机会词判定；但 Bing 与 Google 的份额和排名不同，简报必须注明 `SEARCH SIGNAL SOURCE = BING (window …)`，跨引擎结论只能作方向参考、不得写成 Google 侧事实。若 Bing 也取不到，才退回 `SEARCH DEMAND = UNCONFIRMED`。详见 `docs/SEARCH_SIGNAL_SOURCES.md`。
+5b. **搜索信号源与降级顺序**：GSC 为主，Bing 为补。GSC 由本地 Windows 跑 `scripts/gsc-bridge.py` 经 GitHub 回流（`docs/gsc-history/gsc-queries-YYYY-MM-DD.json`，详见 `docs/SEARCH_SIGNAL_SOURCES.md`）；若最新一份 GSC 距窗口结束已超 14 天（桥没跑），改读 `docs/bing-history/` 下最新的 `bing-YYYYMMDD.json`（`node scripts/bing-pull.mjs` 生成，结构与 GSC 对齐）。简报必须注明 `SEARCH SIGNAL SOURCE = GSC (<文件>)` 或 `= BING (<窗口>)`；跨引擎结论只作方向参考，不得把 Bing 排位写成 Google 排名，也不得把两套曝光相加。两者都无才退回 `SEARCH DEMAND = UNCONFIRMED`。另：查询词级点击受 Google 隐私抑制时，CTR 结论只看页面级。
 
 ## 2. 选题（按数据与缺口，禁止脑暴）
 
