@@ -2,26 +2,11 @@
   "source": "/images/manufacturing/workshop",
   "note": "30 张车间/设备实拍源图。image pipeline: tools/optimize-workshop-images.mjs -> /images/optimized/workshop/*.avif|webp|jpg（构建期生成，git-ignored）。",
   "groups": {
-    "line": {
-      "zh": "车间与生产线",
-      "en": "Workshop & Production Lines"
-    },
-    "weld": {
-      "zh": "组立与焊接",
-      "en": "Fit-up & Welding"
-    },
-    "component": {
-      "zh": "构件加工与半成品",
-      "en": "Component Fabrication & Semi-finished Parts"
-    },
-    "machine": {
-      "zh": "数控切割与加工设备",
-      "en": "CNC Cutting & Processing Equipment"
-    },
-    "surface": {
-      "zh": "表面处理与工装设施",
-      "en": "Surface Treatment, Fixtures & Facilities"
-    }
+    "line": { "zh": "车间与生产线", "en": "Workshop & Production Lines" },
+    "weld": { "zh": "组立与焊接", "en": "Fit-up & Welding" },
+    "component": { "zh": "构件加工与半成品", "en": "Component Fabrication & Semi-finished Parts" },
+    "machine": { "zh": "数控切割与加工设备", "en": "CNC Cutting & Processing Equipment" },
+    "surface": { "zh": "表面处理与工装设施", "en": "Surface Treatment, Fixtures & Facilities" }
   },
   "photos": [
     {
@@ -30,14 +15,8 @@
       "group": "component",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内摆放的箱形钢构件，蓝色厂房骨架与地面轨道可见",
-        "caption": "箱形构件车间摆放"
-      },
-      "en": {
-        "alt": "Box-section steel components stored inside the fabrication shop under a blue steel frame",
-        "caption": "Box sections in shop storage"
-      }
+      "zh": { "alt": "车间内摆放的箱形钢构件，蓝色厂房骨架与地面轨道可见", "caption": "箱形构件车间摆放" },
+      "en": { "alt": "Box-section steel components stored inside the fabrication shop under a blue steel frame", "caption": "Box sections in shop storage" }
     },
     {
       "slug": "overhead-crane-lifting-girder",
@@ -45,14 +24,8 @@
       "group": "component",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "行车吊钩吊运箱形钢构件，车间内进行构件转运",
-        "caption": "行车转运构件"
-      },
-      "en": {
-        "alt": "Overhead crane hook lifting a box-section girder for transfer inside the shop",
-        "caption": "Crane transfer of components"
-      }
+      "zh": { "alt": "行车吊钩吊运箱形钢构件，车间内进行构件转运", "caption": "行车转运构件" },
+      "en": { "alt": "Overhead crane hook lifting a box-section girder for transfer inside the shop", "caption": "Crane transfer of components" }
     },
     {
       "slug": "box-girder-welding-sparks",
@@ -60,14 +33,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "焊工在箱形构件端部进行焊接作业，可见焊接火花",
-        "caption": "箱形构件端部焊接"
-      },
-      "en": {
-        "alt": "Welder working at the end of a box-section girder with visible welding sparks",
-        "caption": "Welding at box girder end"
-      }
+      "zh": { "alt": "焊工在箱形构件端部进行焊接作业，可见焊接火花", "caption": "箱形构件端部焊接" },
+      "en": { "alt": "Welder working at the end of a box-section girder with visible welding sparks", "caption": "Welding at box girder end" }
     },
     {
       "slug": "yellow-fitup-stands",
@@ -75,14 +42,8 @@
       "group": "surface",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内成排黄色斜撑胎架与待装构件，用于构件定位组立",
-        "caption": "黄色斜撑胎架"
-      },
-      "en": {
-        "alt": "Rows of yellow inclined fit-up stands used for component positioning in the shop",
-        "caption": "Yellow fit-up stands"
-      }
+      "zh": { "alt": "车间内成排黄色斜撑胎架与待装构件，用于构件定位组立", "caption": "黄色斜撑胎架" },
+      "en": { "alt": "Rows of yellow inclined fit-up stands used for component positioning in the shop", "caption": "Yellow fit-up stands" }
     },
     {
       "slug": "workshop-beams-row",
@@ -90,14 +51,8 @@
       "group": "line",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "钢梁构件成排摆放在车间绿色地面上，上方为多台行车",
-        "caption": "钢梁成排摆放"
-      },
-      "en": {
-        "alt": "Steel beam components laid out in rows on the green shop floor beneath overhead cranes",
-        "caption": "Beams laid out in rows"
-      }
+      "zh": { "alt": "钢梁构件成排摆放在车间绿色地面上，上方为多台行车", "caption": "钢梁成排摆放" },
+      "en": { "alt": "Steel beam components laid out in rows on the green shop floor beneath overhead cranes", "caption": "Beams laid out in rows" }
     },
     {
       "slug": "large-box-girder",
@@ -105,14 +60,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "变截面大型箱形梁构件在车间内待运，旁边为型钢堆放区",
-        "caption": "大型变截面箱形梁"
-      },
-      "en": {
-        "alt": "Large tapered box-section girder staged in the shop beside a steel section area",
-        "caption": "Large tapered box girder"
-      }
+      "zh": { "alt": "变截面大型箱形梁构件在车间内待运，旁边为型钢堆放区", "caption": "大型变截面箱形梁" },
+      "en": { "alt": "Large tapered box-section girder staged in the shop beside a steel section area", "caption": "Large tapered box girder" }
     },
     {
       "slug": "box-girder-fitup-bay",
@@ -120,14 +69,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内箱形构件与拼装胎架，构件的组立拼装作业区",
-        "caption": "箱形构件组立区"
-      },
-      "en": {
-        "alt": "Box-section components and fit-up stands in the shop assembly area",
-        "caption": "Box girder fit-up bay"
-      }
+      "zh": { "alt": "车间内箱形构件与拼装胎架，构件的组立拼装作业区", "caption": "箱形构件组立区" },
+      "en": { "alt": "Box-section components and fit-up stands in the shop assembly area", "caption": "Box girder fit-up bay" }
     },
     {
       "slug": "tubular-truss-welding",
@@ -135,14 +78,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "工人在胎架上焊接圆管桁架节点，构件架于临时支架上",
-        "caption": "圆管桁架焊接"
-      },
-      "en": {
-        "alt": "Workers welding tubular truss joints on temporary supports",
-        "caption": "Tubular truss welding"
-      }
+      "zh": { "alt": "工人在胎架上焊接圆管桁架节点，构件架于临时支架上", "caption": "圆管桁架焊接" },
+      "en": { "alt": "Workers welding tubular truss joints on temporary supports", "caption": "Tubular truss welding" }
     },
     {
       "slug": "dimensional-inspection-girder",
@@ -150,14 +87,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "质检人员对箱形构件进行尺寸与外观检查",
-        "caption": "构件尺寸检查"
-      },
-      "en": {
-        "alt": "Inspector checking the dimensions and appearance of a box-section girder",
-        "caption": "Dimensional check"
-      }
+      "zh": { "alt": "质检人员对箱形构件进行尺寸与外观检查", "caption": "构件尺寸检查" },
+      "en": { "alt": "Inspector checking the dimensions and appearance of a box-section girder", "caption": "Dimensional check" }
     },
     {
       "slug": "cnc-drilling-line",
@@ -165,14 +96,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内的数控钻孔与加工设备成组布置，配有行车与操作平台",
-        "caption": "数控钻孔设备区"
-      },
-      "en": {
-        "alt": "Grouped CNC drilling and processing machines in the shop with overhead crane access",
-        "caption": "CNC drilling equipment area"
-      }
+      "zh": { "alt": "车间内的数控钻孔与加工设备成组布置，配有行车与操作平台", "caption": "数控钻孔设备区" },
+      "en": { "alt": "Grouped CNC drilling and processing machines in the shop with overhead crane access", "caption": "CNC drilling equipment area" }
     },
     {
       "slug": "primed-node-components",
@@ -180,14 +105,8 @@
       "group": "component",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内已做底漆处理的节点构件，含圆管与加劲板节点",
-        "caption": "底漆处理节点构件"
-      },
-      "en": {
-        "alt": "Primed node components with tubular members and stiffener plates staged in the shop",
-        "caption": "Primed node components"
-      }
+      "zh": { "alt": "车间内已做底漆处理的节点构件，含圆管与加劲板节点", "caption": "底漆处理节点构件" },
+      "en": { "alt": "Primed node components with tubular members and stiffener plates staged in the shop", "caption": "Primed node components" }
     },
     {
       "slug": "box-girder-outdoor-bay",
@@ -195,14 +114,8 @@
       "group": "line",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间出入口处的大型箱形构件，一侧为厂区外部道路",
-        "caption": "车间出入口大型构件"
-      },
-      "en": {
-        "alt": "Large box-section component at the shop entrance beside the outside yard",
-        "caption": "Large component at shop entrance"
-      }
+      "zh": { "alt": "车间出入口处的大型箱形构件，一侧为厂区外部道路", "caption": "车间出入口大型构件" },
+      "en": { "alt": "Large box-section component at the shop entrance beside the outside yard", "caption": "Large component at shop entrance" }
     },
     {
       "slug": "pipe-welding",
@@ -210,14 +123,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "焊工站在梯子上对大口径圆管进行环缝焊接",
-        "caption": "大口径圆管焊接"
-      },
-      "en": {
-        "alt": "Welder on a step ladder making a circumferential weld on a large-diameter steel pipe",
-        "caption": "Large-diameter pipe welding"
-      }
+      "zh": { "alt": "焊工站在梯子上对大口径圆管进行环缝焊接", "caption": "大口径圆管焊接" },
+      "en": { "alt": "Welder on a step ladder making a circumferential weld on a large-diameter steel pipe", "caption": "Large-diameter pipe welding" }
     },
     {
       "slug": "cnc-flame-cutting",
@@ -225,14 +132,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "龙门式数控切割机正在切割钢板，切割区可见火花与割缝",
-        "caption": "龙门数控切割机"
-      },
-      "en": {
-        "alt": "Gantry-type CNC cutting machine cutting steel plate with visible sparks and kerf lines",
-        "caption": "Gantry CNC cutting machine"
-      }
+      "zh": { "alt": "龙门式数控切割机正在切割钢板，切割区可见火花与割缝", "caption": "龙门数控切割机" },
+      "en": { "alt": "Gantry-type CNC cutting machine cutting steel plate with visible sparks and kerf lines", "caption": "Gantry CNC cutting machine" }
     },
     {
       "slug": "long-girder-assembly",
@@ -240,14 +141,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内超长构件带端板摆放，沿纵向延伸至车间纵深",
-        "caption": "超长构件制作"
-      },
-      "en": {
-        "alt": "Very long component with end plates staged in the shop, extending along the bay",
-        "caption": "Long component fabrication"
-      }
+      "zh": { "alt": "车间内超长构件带端板摆放，沿纵向延伸至车间纵深", "caption": "超长构件制作" },
+      "en": { "alt": "Very long component with end plates staged in the shop, extending along the bay", "caption": "Long component fabrication" }
     },
     {
       "slug": "box-girder-internal-welding",
@@ -255,14 +150,8 @@
       "group": "weld",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "焊工在大型箱形梁内部进行焊接与加劲板作业",
-        "caption": "箱形梁内部焊接"
-      },
-      "en": {
-        "alt": "Welder working inside a large box-section girder with stiffener plates",
-        "caption": "Welding inside box girder"
-      }
+      "zh": { "alt": "焊工在大型箱形梁内部进行焊接与加劲板作业", "caption": "箱形梁内部焊接" },
+      "en": { "alt": "Welder working inside a large box-section girder with stiffener plates", "caption": "Welding inside box girder" }
     },
     {
       "slug": "coated-girders-row",
@@ -270,14 +159,8 @@
       "group": "surface",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "已完成涂装的灰色钢构件成排摆放在车间内",
-        "caption": "涂装完成构件"
-      },
-      "en": {
-        "alt": "Coated grey steel components laid out in rows in the shop after painting",
-        "caption": "Coated components"
-      }
+      "zh": { "alt": "已完成涂装的灰色钢构件成排摆放在车间内", "caption": "涂装完成构件" },
+      "en": { "alt": "Coated grey steel components laid out in rows in the shop after painting", "caption": "Coated components" }
     },
     {
       "slug": "coated-girder-bay",
@@ -285,14 +168,8 @@
       "group": "surface",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "完成涂装的箱形构件带端板摆放在车间通道旁",
-        "caption": "涂装构件待发运"
-      },
-      "en": {
-        "alt": "Coated box-section component with end plates staged beside the shop aisle",
-        "caption": "Coated component ready for dispatch"
-      }
+      "zh": { "alt": "完成涂装的箱形构件带端板摆放在车间通道旁", "caption": "涂装构件待发运" },
+      "en": { "alt": "Coated box-section component with end plates staged beside the shop aisle", "caption": "Coated component ready for dispatch" }
     },
     {
       "slug": "steel-yard-gantry-cranes",
@@ -301,21 +178,10 @@
       "width": 800,
       "height": 600,
       "profiles": {
-        "grid": {
-          "widths": [
-            400,
-            800
-          ]
-        }
+        "grid": { "widths": [400, 800] }
       },
-      "zh": {
-        "alt": "厂区室外钢材堆场，型钢与钢板分区堆放，配两台黄色龙门吊",
-        "caption": "室外钢材堆场与龙门吊"
-      },
-      "en": {
-        "alt": "Outdoor steel yard with steel sections and plates in storage areas and two yellow gantry cranes",
-        "caption": "Steel yard & gantry cranes"
-      }
+      "zh": { "alt": "厂区室外钢材堆场，型钢与钢板分区堆放，配两台黄色龙门吊", "caption": "室外钢材堆场与龙门吊" },
+      "en": { "alt": "Outdoor steel yard with steel sections and plates in storage areas and two yellow gantry cranes", "caption": "Steel yard & gantry cranes" }
     },
     {
       "slug": "workshop-cross-bay",
@@ -323,14 +189,8 @@
       "group": "line",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间横向视角，绿色地面通道两侧为待加工构件与行车轨道",
-        "caption": "车间横向通道"
-      },
-      "en": {
-        "alt": "Cross-bay view of the shop showing components and crane rails along the green floor aisle",
-        "caption": "Cross-bay view"
-      }
+      "zh": { "alt": "车间横向视角，绿色地面通道两侧为待加工构件与行车轨道", "caption": "车间横向通道" },
+      "en": { "alt": "Cross-bay view of the shop showing components and crane rails along the green floor aisle", "caption": "Cross-bay view" }
     },
     {
       "slug": "workshop-production-line",
@@ -338,14 +198,8 @@
       "group": "line",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间纵向全景，绿色通道两侧成排摆放构件，多台行车覆盖作业区",
-        "caption": "车间产线全景"
-      },
-      "en": {
-        "alt": "Lengthwise view of the production floor with components staged along a green aisle and overhead cranes",
-        "caption": "Production floor overview"
-      }
+      "zh": { "alt": "车间纵向全景，绿色通道两侧成排摆放构件，多台行车覆盖作业区", "caption": "车间产线全景" },
+      "en": { "alt": "Lengthwise view of the production floor with components staged along a green aisle and overhead cranes", "caption": "Production floor overview" }
     },
     {
       "slug": "cnc-plate-cutting",
@@ -353,14 +207,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "数控切割设备割嘴正在切割厚钢板，板材置于切割平台上",
-        "caption": "数控切割厚板"
-      },
-      "en": {
-        "alt": "CNC cutting torch cutting thick steel plate on the cutting bed",
-        "caption": "CNC plate cutting"
-      }
+      "zh": { "alt": "数控切割设备割嘴正在切割厚钢板，板材置于切割平台上", "caption": "数控切割厚板" },
+      "en": { "alt": "CNC cutting torch cutting thick steel plate on the cutting bed", "caption": "CNC plate cutting" }
     },
     {
       "slug": "workshop-fabrication-bay",
@@ -368,14 +216,8 @@
       "group": "line",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内部作业区，工人在构件旁作业，绿色地面划分通道",
-        "caption": "车间作业区"
-      },
-      "en": {
-        "alt": "Fabrication bay with workers beside components and green floor aisle markings",
-        "caption": "Fabrication bay"
-      }
+      "zh": { "alt": "车间内部作业区，工人在构件旁作业，绿色地面划分通道", "caption": "车间作业区" },
+      "en": { "alt": "Fabrication bay with workers beside components and green floor aisle markings", "caption": "Fabrication bay" }
     },
     {
       "slug": "box-girder-end-plate",
@@ -383,14 +225,8 @@
       "group": "component",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "带端板的箱形构件摆放在车间地面，端板已开孔",
-        "caption": "箱形构件端板"
-      },
-      "en": {
-        "alt": "Box-section component with a drilled end plate staged on the shop floor",
-        "caption": "Box girder end plate"
-      }
+      "zh": { "alt": "带端板的箱形构件摆放在车间地面，端板已开孔", "caption": "箱形构件端板" },
+      "en": { "alt": "Box-section component with a drilled end plate staged on the shop floor", "caption": "Box girder end plate" }
     },
     {
       "slug": "gantry-crane-columns",
@@ -398,14 +234,8 @@
       "group": "surface",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内黄色门式起重机立柱与轨道，前方为黄色胎架",
-        "caption": "车间起重设备"
-      },
-      "en": {
-        "alt": "Yellow gantry crane columns and rails inside the shop with yellow stands in front",
-        "caption": "Gantry crane structure"
-      }
+      "zh": { "alt": "车间内黄色门式起重机立柱与轨道，前方为黄色胎架", "caption": "车间起重设备" },
+      "en": { "alt": "Yellow gantry crane columns and rails inside the shop with yellow stands in front", "caption": "Gantry crane structure" }
     },
     {
       "slug": "workshop-long-bay",
@@ -414,30 +244,11 @@
       "width": 800,
       "height": 600,
       "profiles": {
-        "grid": {
-          "widths": [
-            400,
-            800
-          ]
-        },
-        "wide": {
-          "widths": [
-            800,
-            1320
-          ],
-          "aspect": 3.14,
-          "upscale": true,
-          "position": "south"
-        }
+        "grid": { "widths": [400, 800] },
+        "wide": { "widths": [800, 1320], "aspect": 3.14, "upscale": true, "position": "south" }
       },
-      "zh": {
-        "alt": "车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长",
-        "caption": "车间纵深全景"
-      },
-      "en": {
-        "alt": "Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length",
-        "caption": "Long workshop view"
-      }
+      "zh": { "alt": "车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长", "caption": "车间纵深全景" },
+      "en": { "alt": "Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length", "caption": "Long workshop view" }
     },
     {
       "slug": "automatic-cutting-line",
@@ -445,14 +256,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "配长导轨的自动切割生产线，切割头架在导轨上行走",
-        "caption": "自动切割生产线"
-      },
-      "en": {
-        "alt": "Automated cutting line with a long rail track and travelling cutting carriage",
-        "caption": "Automated cutting line"
-      }
+      "zh": { "alt": "配长导轨的自动切割生产线，切割头架在导轨上行走", "caption": "自动切割生产线" },
+      "en": { "alt": "Automated cutting line with a long rail track and travelling cutting carriage", "caption": "Automated cutting line" }
     },
     {
       "slug": "hydraulic-press-unit",
@@ -460,14 +265,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内的黄色液压站与压型工装设备，用于构件校正与压型",
-        "caption": "液压压型工装"
-      },
-      "en": {
-        "alt": "Yellow hydraulic power unit and forming equipment used for component straightening and pressing",
-        "caption": "Hydraulic press unit"
-      }
+      "zh": { "alt": "车间内的黄色液压站与压型工装设备，用于构件校正与压型", "caption": "液压压型工装" },
+      "en": { "alt": "Yellow hydraulic power unit and forming equipment used for component straightening and pressing", "caption": "Hydraulic press unit" }
     },
     {
       "slug": "h-beam-assembly-machine",
@@ -475,14 +274,8 @@
       "group": "machine",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "H 型钢组立机与辊道输送线，用于翼缘与腹板的组立定位",
-        "caption": "H 型钢组立机"
-      },
-      "en": {
-        "alt": "H-beam assembly machine with roller conveyor used to position flanges and webs",
-        "caption": "H-beam assembly machine"
-      }
+      "zh": { "alt": "H 型钢组立机与辊道输送线，用于翼缘与腹板的组立定位", "caption": "H 型钢组立机" },
+      "en": { "alt": "H-beam assembly machine with roller conveyor used to position flanges and webs", "caption": "H-beam assembly machine" }
     },
     {
       "slug": "shot-blasting-machine",
@@ -490,14 +283,8 @@
       "group": "surface",
       "width": 800,
       "height": 600,
-      "zh": {
-        "alt": "车间内的抛丸清理设备，构件经辊道进入抛丸室进行表面处理",
-        "caption": "抛丸清理设备"
-      },
-      "en": {
-        "alt": "Shot-blasting equipment in the shop where components pass through the blast chamber on rollers",
-        "caption": "Shot-blasting equipment"
-      }
+      "zh": { "alt": "车间内的抛丸清理设备，构件经辊道进入抛丸室进行表面处理", "caption": "抛丸清理设备" },
+      "en": { "alt": "Shot-blasting equipment in the shop where components pass through the blast chamber on rollers", "caption": "Shot-blasting equipment" }
     },
     {
       "slug": "yard-gantry-crane-band",
@@ -506,29 +293,11 @@
       "width": 1920,
       "height": 1440,
       "profiles": {
-        "band": {
-          "widths": [
-            1100,
-            1920
-          ],
-          "aspect": 2.05,
-          "position": "centre"
-        },
-        "grid": {
-          "widths": [
-            400,
-            800
-          ]
-        }
+        "band": { "widths": [1100, 1920], "aspect": 2.05, "position": "centre" },
+        "grid": { "widths": [400, 800] }
       },
-      "zh": {
-        "alt": "室外钢材堆场内的两台黄色龙门吊，下方为分区堆放的型钢与构件",
-        "caption": "钢构堆场与龙门吊"
-      },
-      "en": {
-        "alt": "Two yellow gantry cranes over the outdoor steel yard with steel sections and fabricated members stacked below",
-        "caption": "Steel yard & gantry cranes"
-      }
+      "zh": { "alt": "室外钢材堆场内的两台黄色龙门吊，下方为分区堆放的型钢与构件", "caption": "钢构堆场与龙门吊" },
+      "en": { "alt": "Two yellow gantry cranes over the outdoor steel yard with steel sections and fabricated members stacked below", "caption": "Steel yard & gantry cranes" }
     }
   ]
 }
