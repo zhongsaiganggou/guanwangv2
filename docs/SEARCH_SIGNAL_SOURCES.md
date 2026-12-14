@@ -39,7 +39,7 @@ python scripts\gsc-bridge.py --key D:\...\credentials\gsc-full-service-account.j
 
 行为要点：
 
-- 输出与既有 GSC 导出**完全同构**（`property` / `startDate` / `endDate` / `fetchedAt` / `queries` / `pages`…），文件名 `gsc-queries-YYYYMMDD.json`，落在 `docs/gsc-history/`，v3 §1.5 的 glob 直接能命中。
+- 输出与既有 GSC 导出**完全同构**（`property` / `startDate` / `endDate` / `fetchedAt` / `queries` / `pages`…），文件名 `gsc-queries-YYYY-MM-DD.json`（与历史文件 `gsc-queries-2026-11-02.json` 同一风格，字典序与时间序一致），落在 `docs/gsc-history/`，v3 §1.5 的 glob 直接能命中。
 - 默认窗口「今天 −3 天」往前 28 天（GSC 有 2–3 天延迟）；`--end` 可指定。
 - 只 `git add` 本次那一个 JSON；提交信息 `data: GSC export YYYY-MM-DD (bridge)`；push 前自动 `git pull --rebase --autostash`，不会覆盖云主机的提交。
 - 数据与上一版完全相同时自动跳过提交，不会刷空 commit。

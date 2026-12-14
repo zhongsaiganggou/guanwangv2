@@ -4,7 +4,7 @@
 GSC 过桥脚本（中赛钢构）
 ------------------------------------------------
 为什么需要它：云主机出口被挡在 Google 之外，GSC 拉不到；但本地 Windows 能。
-于是让本地这台机器拉数 → 落成 docs/gsc-history/gsc-queries-YYYYMMDD.json → 直接 commit + push。
+于是让本地这台机器拉数 → 落成 docs/gsc-history/gsc-queries-YYYY-MM-DD.json → 直接 commit + push。
 云主机下一轮 `git pull` 就能读到新数据，数据走 GitHub 过桥，不需要开白名单。
 
 用法（在本地 Windows 的仓库根目录或任意位置执行）：
@@ -225,7 +225,7 @@ def git_sync(repo: pathlib.Path, rel_file: str, end_date: str, do_push: bool):
     if not staged:
         info("内容与上一版一致，无改动，跳过提交。")
         return False
-    run(["git", "commit", "-m", f"data: GSC export {end_date} (bridge)"], repo)
+    run(["git", "commit", "-m", f"[CF-Pages-Skip] data: GSC export {end_date} (bridge)"], repo)
     info(f"已提交：{rel_file}")
     # 先 rebase 再推，避免被云主机的提交挡回去
     run(["git", "pull", "--rebase", "--autostash", "origin", "main"], repo, check=False)
@@ -317,7 +317,7 @@ def main():
 
     out_dir = repo / "docs" / "gsc-history"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_file = out_dir / f"gsc-queries-{end.replace('-', '')}.json"
+    out_file = out_dir / f"gsc-queries-{end}.json"
     out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     info(f"\n已写入 {out_file.relative_to(repo)}")
 
