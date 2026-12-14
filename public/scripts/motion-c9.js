@@ -331,7 +331,7 @@
      ---------------------------------------------------------------------- */
   function setupLightbox() {
     var images = Array.prototype.slice.call(document.querySelectorAll(
-      'main .gallery-item img, main .evidence-item img, main .article-body img, main .legacy-article-body img'
+      'main .gallery-item img, main .evidence-item img, main .factory-tile img, main .article-body img, main .legacy-article-body img'
     )).filter(function (img) {
       if (!img || !img.getAttribute('src')) return false;
       if (img.closest('a')) return false;
@@ -384,7 +384,7 @@
       var img = images[index];
       var large = overlay.querySelector('.c9-lightbox-img');
       var caption = overlay.querySelector('.c9-lightbox-caption');
-      large.src = img.currentSrc || img.src;
+      large.src = img.getAttribute('data-full') || img.currentSrc || img.src;
       large.alt = img.getAttribute('alt') || '';
       caption.textContent = captionFor(img);
       overlay.setAttribute('data-single', images.length <= 1 ? 'true' : 'false');
@@ -509,7 +509,59 @@
   }
 
   /* ----------------------------------------------------------------------
-     07 — Init
+     07 — Data counters
+     Only for elements explicitly marked with [data-count]; the final value
+     is already in the DOM, so no-JS and reduced-motion users see it直接.
+     The home hero rail has its own counter in home-v3.js — skipped here.
+     ---------------------------------------------------------------------- */
+  function setupCounters() {
+    var items = Array.prototype.slice.call(document.querySelectorAll('main [data-count]')).filter(function (el) {
+      if (!el || el.hasAttribute('data-no-motion')) return false;
+      if (el.closest('.rail-num')) return false;
+      if (el.closest('.site-contact-d, .site-header, .mobile-nav')) return false;
+      var value = Number(el.getAttribute('data-count'));
+      return isFinite(value) && value > 0;
+    });
+
+    if (!items.length) return;
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+
+    function format(value) {
+      return String(Math.round(value)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+
+    function run(el) {
+      var target = Number(el.getAttribute('data-count'));
+      var duration = 900;
+      var start = null;
+      el.textContent = '0';
+      function step(ts) {
+        if (start === null) start = ts;
+        var progress = Math.min(1, (ts - start) / duration);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = format(target * eased);
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        } else {
+          el.textContent = format(target);
+        }
+      }
+      window.requestAnimationFrame(step);
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        run(entry.target);
+      });
+    }, { threshold: 0.5 });
+
+    items.forEach(function (el) { observer.observe(el); });
+  }
+
+  /* ----------------------------------------------------------------------
+     08 — Init
      ---------------------------------------------------------------------- */
   onReady(function () {
     setupHero();
@@ -518,5 +570,6 @@
     setupLightbox();
     setupBackToTop();
     setupReadingProgress();
+    setupCounters();
   });
 })();

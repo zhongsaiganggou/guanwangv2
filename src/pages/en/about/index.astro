@@ -11,10 +11,10 @@ const title = 'About ZhongSai | Steel Structure Manufacturing & Export';
 const description = 'China-based steel structure manufacturer and exporter with its manufacturing bases in Guangdong and coordinated production capacity in Dongguan and Huizhou: detailing, fabrication, QC, packing, container loading and export delivery.';
 
 const coreFacts = [
-  { num: '20+', label: 'Years in Steel Structures' },
-  { num: '15+', label: 'Years Export Experience' },
-  { num: '2', label: 'Manufacturing Bases in Guangdong' },
-  { num: '40+', label: 'Countries & Regions Served' }
+  { num: '20+', count: 20, suffix: '+', label: 'Years in Steel Structures' },
+  { num: '15+', count: 15, suffix: '+', label: 'Years Export Experience' },
+  { num: '2', count: 2, suffix: '', label: 'Manufacturing Bases in Guangdong' },
+  { num: '40+', count: 40, suffix: '+', label: 'Countries & Regions Served' }
 ];
 
 const services = [
@@ -107,7 +107,7 @@ const certifications = [
       <div class="about-facts">
         {coreFacts.map(fact => (
           <div class="about-fact-card">
-            <div class="about-fact-num">{fact.num}</div>
+            <div class="about-fact-num"><span data-count={fact.count} style="font-variant-numeric: tabular-nums">{fact.count}</span>{fact.suffix}</div>
             <div class="about-fact-label">{fact.label}</div>
           </div>
         ))}
