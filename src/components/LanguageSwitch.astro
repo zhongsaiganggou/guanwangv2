@@ -11,7 +11,8 @@ interface Props {
 const { lang, currentPath, singleLanguage = false } = Astro.props;
 const otherLang = lang === 'zh' ? 'en' : 'zh';
 const otherLangPath = alternateLanguagePath(currentPath, lang);
-const label = lang === 'zh' ? 'English' : '中文';
+// 走查 P0-1：只显示「另一种语言」——zh 页显示 EN，en 页显示 中文
+const label = lang === 'zh' ? 'EN' : '中文';
 ---
 
 {!singleLanguage && (

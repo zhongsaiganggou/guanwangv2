@@ -196,13 +196,14 @@
       return;
     }
 
+    // 走查 M2 — 错峰以「区块」为组（section / band / footer），与首页 zs-rise 同一手感；
+    // 延迟由 CSS 折算（--i × --c9-stagger），JS 只给序号。
     var groupCount = new Map();
     unique.forEach(function (el) {
-      var parent = el.parentElement || document.body;
-      var count = groupCount.get(parent) || 0;
-      groupCount.set(parent, count + 1);
-      var delay = count === 0 ? 0 : Math.min(count, 5) * 60;
-      el.style.setProperty('--c9-delay', delay + 'ms');
+      var group = el.closest('section, .band, footer') || el.parentElement || document.body;
+      var count = groupCount.get(group) || 0;
+      groupCount.set(group, count + 1);
+      el.style.setProperty('--i', String(Math.min(count, 6)));
     });
 
     var observer = new IntersectionObserver(function (entries) {
@@ -213,10 +214,16 @@
       });
     }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
 
+    // 首屏元素（视口 92% 以内）按设计不进 c9-reveal——但它们同样需要"逐条起势"，
+    // 否则一屏内容会整体"啪"地出现（走查 M2）。这里给它们第二条通道 c9-enter：
+    // 不设 opacity:0，内容自第一帧就可见，只做一次位移错峰（--i × --c9-stagger），
+    // 因此没有 FOUC，也不会把 LCP 元素藏起来。
+    var firstScreen = [];
     unique.forEach(function (el) {
       var rect = el.getBoundingClientRect();
       if (rect.top < window.innerHeight * 0.92) {
-        el.classList.add('is-inview');
+        el.classList.add('c9-enter');
+        firstScreen.push(el);
         return;
       }
       el.classList.add('c9-reveal');
@@ -224,6 +231,32 @@
     });
 
     document.body.classList.add('c9-motion-ready');
+
+    if (firstScreen.length) {
+      // 走查 M2 复测口径：先把 c9-enter 的起点（translateY 12px）真正结算进样式，
+      // 否则同一帧内翻到 is-inview 时浏览器拿不到起值，过渡会被并成一次瞬跳，
+      // 实测 transition-delay 有阶梯、画面却"一次性全亮"。
+      void firstScreen[0].offsetHeight;
+      var cs = window.getComputedStyle(document.body);
+      var stagger = parseFloat(cs.getPropertyValue('--c9-stagger')) || 70;
+      var dur = parseFloat(cs.getPropertyValue('--c9-dur-base')) || 480;
+      var maxI = 0;
+      firstScreen.forEach(function (el) {
+        var i = parseInt(el.style.getPropertyValue('--i'), 10);
+        if (!isNaN(i) && i > maxI) maxI = i;
+      });
+      // 两段式：c9-enter 已在上面结算过 12px 起点（无 transition），
+      // 下一帧再补 c9-run 才上过渡并给终态 0——起值落在上一帧，位移才真实可测。
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(function () {
+          firstScreen.forEach(function (el) { el.classList.add('c9-run', 'is-inview'); });
+          // 入场结束后撤掉 c9-enter / c9-run，避免常驻的 transform/transition 覆盖 hover 位移
+          window.setTimeout(function () {
+            firstScreen.forEach(function (el) { el.classList.remove('c9-enter', 'c9-run'); });
+          }, maxI * stagger + dur + 120);
+        });
+      });
+    }
 
     // Safety net: never leave content hidden if the observer is throttled
     // (background tab, print, unusual browser) or an element never intersects.

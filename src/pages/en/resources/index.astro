@@ -93,6 +93,7 @@ const engineeringResources = [
   <!-- Hero -->
   <section class="about-hero">
     <div class="container">
+      <div class="hub-breadcrumb"><a href="/en/">Home</a><span>/</span><span>Technical Resources</span></div>
       <span class="eyebrow">Technical Resources · Engineering Knowledge</span>
       <h1>Technical Resources for Steel Structure Projects</h1>
       <p class="lead">Practical engineering guides for importing, costing, shipping and delivering prefabricated steel structures from China. Learn what affects pricing, how container loading works, and what project information is needed to get started.</p>
@@ -102,14 +103,6 @@ const engineeringResources = [
       </div>
     </div>
   </section>
-
-  <nav class="detail-breadcrumb">
-    <div class="container">
-      <a href="/en/">Home</a>
-      <span>/</span>
-      <span>Technical Resources</span>
-    </div>
-  </nav>
 
   <!-- Direct Answer Block (GEO) -->
   <section class="detail-section" style="padding: 40px 0; background: #f8fafc;">
@@ -137,7 +130,7 @@ const engineeringResources = [
         <h2>Featured Engineering Guides</h2>
         <p>Technical articles covering the full project lifecycle — from initial planning and import procedures to cost factors, shipping logistics and container delivery.</p>
       </div>
-      <div class="feature-grid">
+      <div class="feature-grid feature-grid-lead">
         {allArticles.map((article, i) => (
           <a href={article.href} class={`feature-card reveal reveal-delay-${(i % 3) + 1}`} style="text-decoration: none; color: inherit; display: flex; flex-direction: column;">
             <div class="feature-body" style="flex: 1; display: flex; flex-direction: column;">

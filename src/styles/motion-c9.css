@@ -8,10 +8,11 @@ body.site-d {
   --c9-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --c9-dur-hover: 180ms;
   --c9-dur-fast: 220ms;
-  --c9-dur-base: 400ms;
+  --c9-dur-base: 480ms; /* 走查 M2：并入首页 --zs-dur-4（480ms） */
   --c9-dur-slow: 720ms;
   --c9-shift: 18px;
-  --c9-stagger: 60ms;
+  --c9-stagger: 70ms; /* 走查 M2：60–80ms 错峰，与首页 60ms 同档 */
+  --c9-shift-enter: 12px; /* 首屏入场位移（比 c9-shift 更小，只做"起势"不做大幅移动） */
 }
 
 /* --------------------------------------------------------------------------
@@ -83,13 +84,32 @@ body.site-d.c9-motion-ready .c9-reveal {
   opacity: 0;
   transform: translate3d(0, var(--c9-shift), 0);
   transition:
-    opacity var(--c9-dur-base) var(--c9-ease) var(--c9-delay, 0ms),
-    transform var(--c9-dur-base) var(--c9-ease) var(--c9-delay, 0ms);
+    opacity var(--c9-dur-base) var(--c9-ease) var(--c9-delay, calc(var(--i, 0) * var(--c9-stagger))),
+    transform var(--c9-dur-base) var(--c9-ease) var(--c9-delay, calc(var(--i, 0) * var(--c9-stagger)));
 }
 
 body.site-d.c9-motion-ready .c9-reveal.is-inview {
   opacity: 1;
   transform: translate3d(0, 0, 0);
+}
+
+/* 02b — FIRST-SCREEN ENTRANCE（走查 M2）
+   首屏元素不进 c9-reveal（内容自第一帧可见，故不存在 opacity:0 的 FOUC / LCP 隐藏），
+   只做一次位移错峰入场：延迟与下方 reveal 同一阶梯 --i × --c9-stagger。
+
+   两段式写法（M2 复测缺陷修复）：
+   ① .c9-enter 只负责把「起点」瞬间落到 12px —— 这里不能带 transition，
+      否则补类这一刻会从 0 过渡到 12px，起点根本来不及成型，下一帧翻终态时
+      浏览器没有起值，整段入场被并成一次瞬跳（实测 transition-delay 有阶梯、画面仍"一次性全亮"）。
+   ② 下一帧加 .c9-run 才上过渡并给终态 0，此时起值已在上一帧结算过，位移真实可测。
+   入场结束后 JS 会移除 c9-enter / c9-run，hover 位移不受残留 transform 影响。 */
+body.site-d.c9-motion-ready .c9-enter {
+  transform: translate3d(0, var(--c9-shift-enter), 0);
+}
+
+body.site-d.c9-motion-ready .c9-enter.c9-run {
+  transform: translate3d(0, 0, 0);
+  transition: transform var(--c9-dur-base) var(--c9-ease) calc(var(--i, 0) * var(--c9-stagger));
 }
 
 /* After reveal, no retained compositing state on mobile GPUs. */
@@ -805,6 +825,8 @@ body.site-d .c9-lightbox[data-single="true"] .c9-lightbox-next {
   body.site-d .c9-hero,
   body.site-d .c9-hero--media,
   body.site-d .c9-reveal,
+  body.site-d .c9-enter,
+  body.site-d .c9-enter.c9-run,
   body.site-d .c9-filter-in {
     animation: none !important;
     transition: none !important;

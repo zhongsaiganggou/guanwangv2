@@ -1,5 +1,6 @@
 ---
 // Header.astro - 统一Header组件（全站只维护一份）
+// 走查 P0-1：图片 logo 全站统一 + 76/62px 高度 + 6 项导航（词条见 data/nav-items.ts）
 import DesktopNav from './DesktopNav.astro';
 import MobileNav from './MobileNav.astro';
 import LanguageSwitch from './LanguageSwitch.astro';
@@ -11,25 +12,28 @@ interface Props {
 }
 
 const { lang, currentPath, singleLanguage = false } = Astro.props;
+const brandLabel = lang === 'zh' ? '中赛钢构 首页' : 'ZhongSai Steel Structure — Home';
+const ctaLabel = lang === 'zh' ? '获取项目报价' : 'Get a quote';
 ---
 
 <header class="site-header" data-header>
   <div class="container">
     <div class="header-inner">
-      <a href={`/${lang}/`} class="brand" aria-label="ZhongSai Steel Structure">
+      <a href={`/${lang}/`} class="brand" aria-label={brandLabel}>
         <picture class="brand-logo-pic">
-          <source type="image/avif" srcset="/images/optimized/design-d/logo-horizontal-white-360.avif 360w, /images/optimized/design-d/logo-horizontal-white-720.avif 720w" sizes="(max-width: 768px) 260px, 359px" />
-          <source type="image/webp" srcset="/images/optimized/design-d/logo-horizontal-white-360.webp 360w, /images/optimized/design-d/logo-horizontal-white-720.webp 720w" sizes="(max-width: 768px) 260px, 359px" />
-          <img src="/images/logo-horizontal-white-clean.png" alt="ZhongSai Steel Structure Logo" class="brand-logo-img" width="359" height="38" decoding="async" />
+          <source type="image/avif" srcset="/images/optimized/design-d/logo-horizontal-white-360.avif 360w, /images/optimized/design-d/logo-horizontal-white-720.avif 720w" sizes="(max-width: 1024px) 240px, 359px" />
+          <source type="image/webp" srcset="/images/optimized/design-d/logo-horizontal-white-360.webp 360w, /images/optimized/design-d/logo-horizontal-white-720.webp 720w" sizes="(max-width: 1024px) 240px, 359px" />
+          <img src="/images/logo-horizontal-white-clean.png" alt="" class="brand-logo-img" width="359" height="38" decoding="async" />
         </picture>
+        <span class="sr-only">{lang === 'zh' ? '中赛钢构' : 'ZhongSai Steel Structure'}</span>
       </a>
 
       <DesktopNav lang={lang} currentPath={currentPath} />
 
       <div class="header-actions">
         <LanguageSwitch lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
-        <a href={`/${lang}/contact/#quote-form`} class="btn btn-primary btn-small">
-          {lang === 'zh' ? '获取报价' : 'Get a quote'}
+        <a href={`/${lang}/contact/#quote-form`} class="btn btn-primary btn-quote">
+          {ctaLabel}<span class="quote-arrow" aria-hidden="true">↗</span>
         </a>
         <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label={lang === 'zh' ? '打开菜单' : 'Open menu'} aria-expanded="false" aria-controls="mobile-nav">
           <span></span>
@@ -42,6 +46,18 @@ const { lang, currentPath, singleLanguage = false } = Astro.props;
 </header>
 
 <MobileNav lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
+
+<style>
+/* 可访问性：图片 logo 保留可访问名，sr-only 同时给出品牌文本（不占视觉空间） */
+.brand .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.brand { position: relative; display: inline-flex; align-items: center; }
+.brand-logo-pic { display: block; line-height: 0; }
+.brand-logo-img { display: block; width: auto; height: 30px; object-fit: contain; }
+.quote-arrow { display: inline-block; margin-left: 6px; font-size: 11px; line-height: 1; }
+</style>
 
 <script>
   // Sticky header scroll state: add .scrolled when page scrolled

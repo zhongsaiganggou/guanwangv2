@@ -107,11 +107,11 @@ const faqLd = {
   }))
 };
 
-const stats = [
+const stats: Array<{ num: string; label: string; note?: string }> = [
   { num: '20+', label: 'Years of steel manufacturing' },
   { num: '40+', label: 'Countries & regions served' },
   { num: '4', label: 'Core export regions' },
-  { num: 'EN 1090 / ISO 3834-2 / CIDB', label: 'Certification documents' }
+  { num: '3', label: 'Certification systems', note: 'EN 1090 / ISO 3834-2 / CIDB' }
 ];
 ---
 
@@ -127,9 +127,9 @@ const stats = [
       <h1>Get Your Steel Structure Project Quote in 24 Hours</h1>
       <p class="quote-hero-sub">Factory-direct pricing from a China manufacturer with 15+ years of export experience. No middlemen, no hidden fees.</p>
       <div class="quote-hero-badges">
-        <span class="badge">✅ 24h Quote Turnaround</span>
-        <span class="badge">✅ Factory Direct</span>
-        <span class="badge">✅ 15+ Years Export</span>
+        <span class="badge">24h Quote Turnaround</span>
+        <span class="badge">Factory Direct</span>
+        <span class="badge">15+ Years Export</span>
       </div>
     </div>
   </section>
@@ -142,6 +142,7 @@ const stats = [
           <div class="trust-item">
             <div class="trust-num">{s.num}</div>
             <div class="trust-label">{s.label}</div>
+            {s.note && <div class="trust-note">{s.note}</div>}
           </div>
         ))}
       </div>

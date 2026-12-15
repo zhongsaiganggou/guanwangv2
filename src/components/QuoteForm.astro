@@ -376,7 +376,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       <input type="hidden" name="active_path" value="drawings" />
 
       <!-- Turnstile -->
-      <TurnstileWidget id={`${id}-turnstile`} />
+      <TurnstileWidget id={`${id}-turnstile`} lang={lang} />
 
       <button type="submit" class="btn btn-primary btn-submit-full" data-submit-text={texts.submitDrawings} data-submit-text-nodrawings={texts.submitNoDrawings}>
         {texts.submitDrawings}
@@ -568,7 +568,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       <input type="hidden" name="language" value={lang} />
       <input type="hidden" name="active_path" value="drawings" />
 
-      <TurnstileWidget id={`${id}-turnstile`} />
+      <TurnstileWidget id={`${id}-turnstile`} lang={lang} />
 
       <button type="submit" class="btn btn-primary btn-submit-full" data-submit-text={texts.submitDrawings} data-submit-text-nodrawings={texts.submitNoDrawings}>
         {texts.submitDrawings}

@@ -14,7 +14,8 @@
   --d-brass: #b8863b;
   --d-brass-light: #d2a55f;
   --d-text: #35434f;
-  --d-muted: #6f787f;
+  /* 纸底辅助字 4.02:1 → 5.3:1（走查 P1-6：AA 正文需 ≥4.5:1） */
+  --d-muted: #5a646c;
   --d-line: #d8d4c9;
   --d-line-dark: rgba(255, 255, 255, 0.16);
   --d-wrap: 1200px;
@@ -103,7 +104,7 @@
 }
 
 .site-d .site-header.scrolled {
-  height: 68px;
+  height: 62px;
   background: rgba(11, 26, 40, 0.99) !important;
   box-shadow: 0 12px 30px rgba(4, 12, 20, 0.22) !important;
 }
@@ -115,7 +116,7 @@
 }
 
 .site-d .site-header.scrolled .header-inner {
-  height: 68px;
+  height: 62px;
 }
 
 .site-d .brand-logo-img,
@@ -192,14 +193,21 @@
 }
 
 .site-d .lang-switch {
-  color: rgba(255, 255, 255, 0.7) !important;
-  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  /* 走查 P0-1：全站统一为 1px 描边胶囊，只显示另一种语言（zh→EN / en→中文） */
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  min-height: 30px;
+  color: rgba(245, 242, 234, 0.78) !important;
+  border: 1px solid rgba(245, 242, 234, 0.30) !important;
   background: transparent !important;
-  border-radius: 0 !important;
+  border-radius: 999px !important;
   font-size: 10px !important;
-  letter-spacing: 0.1em;
+  line-height: 1;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 8px 10px !important;
+  padding: 0 11px !important;
 }
 
 .site-d .lang-switch:hover {
@@ -208,7 +216,7 @@
 }
 
 .site-d .site-header .btn-primary {
-  min-height: 38px;
+  min-height: 40px;
   padding: 0 16px !important;
   font-size: 10px !important;
   letter-spacing: 0.10em;
@@ -249,8 +257,22 @@
 }
 
 .site-d .mobile-lang-switch {
-  color: var(--d-brass-light) !important;
-  border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+  /* 走查 P0-1：移动抽屉里的语言切换同样收成 1px 描边胶囊，只显示另一种语言 */
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  height: 30px;
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid rgba(245, 242, 234, 0.30) !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  color: rgba(245, 242, 234, 0.78) !important;
+  font-size: 10px !important;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .site-d .mobile-cta {
@@ -1003,11 +1025,12 @@
 .site-d .export-item,
 .site-d .definition-item,
 .site-d .uae-cap-item {
+  /* 走查 P0-3 ①：去掉 1px 灰边盒子，改白底 + 极轻投影，hover 抬 2px */
   background: var(--d-surface) !important;
-  border: 1px solid var(--d-line) !important;
+  border: 1px solid transparent !important;
   border-radius: 0 !important;
-  box-shadow: none !important;
-  transition: transform 220ms var(--d-ease), border-color 220ms ease, box-shadow 220ms ease;
+  box-shadow: 0 1px 0 rgba(11, 26, 40, 0.06) !important;
+  transition: transform 240ms var(--d-ease), border-color 240ms ease, box-shadow 240ms ease;
 }
 
 .site-d .requirement-card:hover,
@@ -1024,9 +1047,9 @@
 .site-d .entry-card:hover,
 .site-d .media-tile:hover,
 .site-d .factory-tile:hover {
-  transform: translateY(-3px);
-  border-color: var(--d-brass) !important;
-  box-shadow: 0 14px 34px rgba(11, 26, 40, 0.08) !important;
+  transform: translateY(-2px);
+  border-color: rgba(184, 134, 59, 0.55) !important;
+  box-shadow: 0 10px 24px rgba(11, 26, 40, 0.10) !important;
 }
 
 .site-d .requirement-card,
@@ -1042,7 +1065,10 @@
 .site-d .entry-card,
 .site-d .sidebar-card,
 .site-d .contact-card {
-  padding: 24px !important;
+  /* 走查 P0-3 ②：内距下压，标题/正文/尾注形成三段节奏 */
+  padding: 24px 24px 20px !important;
+  position: relative;
+}
 }
 
 .site-d .product-card,
@@ -2022,7 +2048,7 @@
 
 @media (max-width: 1024px) {
   .site-d {
-    --d-header: 68px;
+    --d-header: 76px;
   }
 
   .site-d .desktop-nav {
@@ -2030,9 +2056,13 @@
   }
 
   .site-d .site-header,
-  .site-d .site-header.scrolled,
   .site-d .header-inner {
-    height: 68px;
+    height: 76px;
+  }
+
+  .site-d .site-header.scrolled,
+  .site-d .site-header.scrolled .header-inner {
+    height: 62px;
   }
 
   .site-d .brand-logo-img {
@@ -2234,10 +2264,11 @@
   .site-d .lang-switch {
     width: auto !important;
     min-width: 34px;
-    padding: 7px 6px !important;
-    font-size: 9px !important;
-    letter-spacing: 0.02em;
-    line-height: 1.2;
+    height: 30px;
+    padding: 0 9px !important;
+    font-size: 9.5px !important;
+    letter-spacing: 0.1em;
+    line-height: 1;
     white-space: nowrap;
   }
 
@@ -2436,5 +2467,209 @@
 
   .site-d .article-related-card {
     min-height: 0;
+  }
+}
+
+/* ==========================================================================
+   13 — 走查修复批次（P0-3 / P1-5 / M1 / M3）
+   只做收敛与补层，不改信息架构；铜色每屏最多 1 处。
+   ========================================================================== */
+
+/* M1 — 页头收拢加过渡：height/padding 一起走，下滚是"收"不是"跳"（76→62px） */
+.site-d .site-header {
+  transition:
+    height 240ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 240ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 240ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 240ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.site-d .header-inner,
+.site-d .site-header.scrolled .header-inner {
+  transition: height 240ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-d .site-header,
+  .site-d .header-inner,
+  .site-d .site-header.scrolled .header-inner {
+    transition: none;
+  }
+}
+
+/* P0-3 ② 尾注锚点：卡内三段节奏的收口微线，不承载任何业务信息 */
+.site-d .feature-card::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 1px;
+  margin-top: 16px;
+  background: rgba(11, 26, 40, 0.16);
+}
+
+/* 资源页卡片正文自身已有内距，避免与外层 padding 叠成双份 */
+.site-d .feature-card .feature-body {
+  padding: 0 !important;
+}
+
+/* P0-3 ③ 强调格（资源页前 3 张）：深蓝底 + 米白字，与首页深蓝带呼应 */
+.site-d .feature-grid-lead .feature-card:nth-child(-n + 3) {
+  background: var(--d-ink) !important;
+  box-shadow: 0 1px 0 rgba(11, 26, 40, 0.12) !important;
+}
+
+.site-d .feature-grid-lead .feature-card:nth-child(-n + 3) h3 {
+  color: var(--d-paper) !important;
+}
+
+.site-d .feature-grid-lead .feature-card:nth-child(-n + 3) p {
+  color: rgba(245, 242, 234, 0.76) !important;
+}
+
+.site-d .feature-grid-lead .feature-card:nth-child(-n + 3)::after {
+  background: rgba(245, 242, 234, 0.24);
+}
+
+.site-d .feature-grid-lead .feature-card:nth-child(-n + 3):hover {
+  border-color: var(--d-brass) !important;
+}
+
+/* P0-3 ③ 强调格（制造页 4 个白盒 → 深蓝） */
+.site-d .mf-points .mf-point {
+  border-color: transparent;
+  box-shadow: 0 1px 0 rgba(11, 26, 40, 0.06);
+}
+
+.site-d .mf-points .mf-point:where(:nth-child(-n + 4)) {
+  background: var(--d-ink);
+  box-shadow: none;
+}
+
+.site-d .mf-points .mf-point:where(:nth-child(-n + 4)) h4 {
+  color: var(--d-paper);
+}
+
+.site-d .mf-points .mf-point:where(:nth-child(-n + 4)) p {
+  color: rgba(245, 242, 234, 0.72);
+}
+
+/* P1-5 — 联系页 H1 孤行：宽度放宽一档 + 平衡断行（zh 11 字不再甩出「需求」两字） */
+.site-d .contact-hero h1 {
+  max-width: 720px !important;
+  text-wrap: balance;
+}
+
+/* M3 — 项目卡补 hover 语言：卡本体动、描边走铜、图同步放大 */
+.site-d .project-card {
+  transition:
+    transform 240ms var(--d-ease),
+    border-color 240ms ease,
+    box-shadow 240ms ease;
+}
+
+.site-d .project-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--d-brass) !important;
+  box-shadow: 0 10px 24px rgba(11, 26, 40, 0.10);
+}
+
+/* P1-4 — 项目页末行单卡：整行横版收口（图左文右） */
+.site-d .project-card-wrapper--solo {
+  grid-column: 1 / -1;
+}
+
+.site-d .project-card-wrapper--solo .project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.site-d .project-card-wrapper--solo .project-card-image {
+  aspect-ratio: 16 / 9;
+  height: 100%;
+}
+
+.site-d .project-card-wrapper--solo .project-card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px 32px;
+}
+
+@media (max-width: 767px) {
+  .site-d .project-card-wrapper--solo .project-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-d .project-card-wrapper--solo .project-card-image {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+
+/* P1-2 — 报价页 hero 与其余六页对齐：H1 左对齐、徽章改纯文字（去 ✅ emoji / 灰底方块 / 9.5px） */
+.site-d .quote-hero {
+  text-align: left !important;
+}
+
+.site-d .quote-hero .hub-breadcrumb {
+  justify-content: flex-start !important;
+}
+
+.site-d .quote-hero-sub {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.site-d .quote-hero-badges {
+  justify-content: flex-start !important;
+  gap: 0 !important;
+}
+
+.site-d .quote-hero .badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.03em;
+  color: var(--d-ink) !important;
+  white-space: nowrap;
+}
+
+.site-d .quote-hero .badge + .badge::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  flex: none;
+  margin: 0 12px;
+  border-radius: 50%;
+  background: var(--d-brass);
+}
+
+/* P1-3 — 信任条第 4 格拆成「数值位 + 标签位 + 说明行」，四格行节奏对齐 */
+.site-d .trust-num {
+  white-space: nowrap;
+}
+
+.site-d .trust-note {
+  margin-top: 6px;
+  font-size: 12px !important;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--d-muted) !important;
+}
+
+@media (max-width: 767px) {
+  .site-d .quote-hero-badges {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .site-d .quote-hero .badge {
+    font-size: 12px !important;
   }
 }

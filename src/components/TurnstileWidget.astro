@@ -4,12 +4,15 @@
 // Site key from PUBLIC_TURNSTILE_SITE_KEY env var, passed to client via data attribute
 interface Props {
   id?: string;
+  lang?: 'zh' | 'en';
 }
-const { id = 'cf-turnstile' } = Astro.props;
+const { id = 'cf-turnstile', lang = 'zh' } = Astro.props;
+// P2-3 验证框语言跟随页面语言，而不是浏览器语言
+const hl = lang === 'en' ? 'en' : 'zh-CN';
 const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIcgV1fbT';
 ---
 
-<div class="turnstile-wrapper" id={id} data-sitekey={siteKey}>
+<div class="turnstile-wrapper" id={id} data-sitekey={siteKey} data-hl={hl}>
   {siteKey ? (
     <div class="cf-turnstile" data-turnstile-target></div>
   ) : (
@@ -22,7 +25,14 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
 
 <script>
   // Load Turnstile with render=explicit to prevent implicit auto-render (avoids "widget already exists")
-  const TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+  // P2-3 hl 按页面语言给值（data-hl 由组件按 lang 写入）
+  function getHl(): string {
+    return document.querySelector('.turnstile-wrapper')?.getAttribute('data-hl') || 'zh-CN';
+  }
+
+  function turnstileSrc(): string {
+    return 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&hl=' + encodeURIComponent(getHl());
+  }
 
   function getSiteKey(widget: Element): string {
     return widget.closest('.turnstile-wrapper')?.getAttribute('data-sitekey') || '';
@@ -40,6 +50,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
         const widgetId = window.turnstile.render(widget, {
           sitekey,
           theme: 'light',
+          language: getHl(),
           // Visible Managed/Non-Interactive widget. Valid size values are
           // normal/flexible/compact; 'invisible' is a widget mode (dashboard),
           // not a size, and previously threw a console error. 'flexible' fills
@@ -75,7 +86,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
       return;
     }
 
-    if (document.querySelector(`script[src="${TURNSTILE_SRC}"]`)) {
+    if (document.querySelector('script[src*="challenges.cloudflare.com/turnstile/v0/api.js"]')) {
       const check = setInterval(() => {
         if (window.turnstile) {
           clearInterval(check);
@@ -86,7 +97,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
     }
 
     const script = document.createElement('script');
-    script.src = TURNSTILE_SRC;
+    script.src = turnstileSrc();
     script.async = true;
     script.defer = true;
     script.onload = renderAll;

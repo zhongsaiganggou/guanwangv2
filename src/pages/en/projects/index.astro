@@ -42,8 +42,8 @@ const description = 'Explore selected ZhongSai Steel Structure project reference
         <button class="filter-btn" data-category="Overseas Projects">Overseas</button>
       </div>
       <div class="projects-grid" id="projectsGrid">
-        {projects.map(project => (
-          <div class="project-card-wrapper" data-category={project.category.en}>
+        {projects.map((project, i) => (
+          <div class={`project-card-wrapper${i === projects.length - 1 && projects.length % 2 === 1 ? ' project-card-wrapper--solo' : ''}`} data-category={project.category.en}>
             <ProjectCard project={project} lang={lang} />
           </div>
         ))}
@@ -105,6 +105,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (noProjects) {
       noProjects.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    // P1-4 过滤后若末行只剩一张卡，同样按整行横版收口
+    const visible = [];
+    cards.forEach(card => { if (card.style.display !== 'none') visible.push(card); });
+    cards.forEach(card => card.classList.remove('project-card-wrapper--solo'));
+    if (visible.length % 2 === 1 && visible.length > 0) {
+      visible[visible.length - 1].classList.add('project-card-wrapper--solo');
     }
   }
 
