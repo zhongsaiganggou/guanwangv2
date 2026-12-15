@@ -34,8 +34,6 @@
       dlPush({ event: "contact_whatsapp_click", link_zone: trackZone(el) });
     } else if (el.closest('a[href^="mailto:"]')) {
       dlPush({ event: "contact_email_click", link_zone: trackZone(el), method: "mailto" });
-    } else if (el.closest("[data-copy-mail]")) {
-      dlPush({ event: "contact_email_click", link_zone: trackZone(el), method: "copy" });
     } else if (el.closest('a[href^="tel:"]')) {
       dlPush({ event: "phone_click", link_zone: trackZone(el) });
     }
@@ -244,48 +242,6 @@
       runCounters();
     }
   }
-
-  /* ---------------- S0b 复制邮箱（悬浮栏 + 移动端底部条） ---------------- */
-  var copyMailBtns = document.querySelectorAll("[data-copy-mail]");
-  var copyTimers = new WeakMap();
-
-  var flashCopied = function (btn) {
-    btn.setAttribute("data-copied", "1");
-    var prev = copyTimers.get(btn);
-    if (prev) window.clearTimeout(prev);
-    copyTimers.set(btn, window.setTimeout(function () {
-      btn.removeAttribute("data-copied");
-    }, 2000));
-  };
-
-  var legacyCopy = function (text) {
-    var area = document.createElement("textarea");
-    area.value = text;
-    area.style.position = "fixed";
-    area.style.opacity = "0";
-    document.body.appendChild(area);
-    area.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-    document.body.removeChild(area);
-    return ok;
-  };
-
-  var copyText = function (text, btn) {
-    if (!text) return;
-    flashCopied(btn);
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(null, function () { legacyCopy(text); });
-      return;
-    }
-    legacyCopy(text);
-  };
-
-  Array.prototype.forEach.call(copyMailBtns, function (btn) {
-    btn.addEventListener("click", function () {
-      copyText(btn.getAttribute("data-copy-mail") || "", btn);
-    });
-  });
 
   /* ---------------- 导航当前态 ---------------- */
   var sectionIds = ["control", "manufacturing", "projects", "solutions"];

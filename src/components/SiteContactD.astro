@@ -1,13 +1,17 @@
 ---
 /* PHASE 23-C — full-site floating contact rail.
-   Four fixed channels, same production destinations and analytics class names.
+   Three fixed channels: WhatsApp / WeChat (personal accounts, two QR codes) / Email.
    PHASE 23-C7: remove visitor-based WhatsApp / Email rotation so every visitor
-   reaches the same published channel; keep the approved email-copy action.
-   PHASE 23-C8: WeCom uses the customer-acquisition assistant link. The QR
-   panel is temporarily removed until a verified QR is approved for publication.
-   PHASE 23-C8.2: restore two published mailboxes. Every email jump or copy uses
-   the next address, sharing one persisted click counter across both controls. */
+   reaches the same published channel.
+   PHASE 23-C8.2: restore two published mailboxes. Every email jump uses the next
+   address, sharing one persisted click counter across the controls.
+   PHASE 24-WX: the WeCom acquisition-assistant link and the WeCom customer-service
+   entry are retired — the two personal WeChat QR codes are the only WeChat channel.
+   Desktop shows the QR panel on hover / focus; mobile opens the shared big-image
+   overlay (WeChatQrOverlay) because a long-press menu is only available on a real
+   <img>. The copy-email button next to the rail email is removed; mailto only. */
 import '../styles/design-d.css';
+import WeChatQrOverlay from './WeChatQrOverlay.astro';
 const waText = 'Hi ZhongSai, I have a steel structure project and would like to discuss the requirements.';
 const waNumber = '8613192007378';
 const emailAddresses = ['iris@zhongsai-steelstructure.com', 'tangshuyu@zhongsai-steelstructure.com'];
@@ -15,13 +19,30 @@ const emailAddress = emailAddresses[0];
 const waTextEncoded = encodeURIComponent(waText);
 const emailSubjectEncoded = encodeURIComponent('Steel Structure Inquiry');
 const whatsappWebUrl = `https://wa.me/${waNumber}?text=${waTextEncoded}`;
-const wecomUrl = 'https://work.weixin.qq.com/ca/cawcdecda029b5c';
 const emailUrl = `mailto:${emailAddress}?subject=${emailSubjectEncoded}`;
-const kfUrl = 'https://work.weixin.qq.com/kfid/kfc0e249308343e2ace';
 const { lang = 'zh' } = Astro.props;
 const t = lang === 'zh'
-  ? { wecom: '企业微信', email: '邮箱', support: '在线客服', wa: 'WhatsApp' }
-  : { wecom: 'WeChat', email: 'Email', support: 'Support', wa: 'WhatsApp' };
+  ? {
+      email: '邮箱', wa: 'WhatsApp', wx: '微信',
+      wxOpen: '打开微信二维码',
+      wxPanelAria: '微信二维码',
+      wxIris: '中赛钢构小财神 倩怡Iris',
+      wxExport: '钢结构出口工厂',
+      wxIrisAlt: '微信二维码：中赛钢构小财神 倩怡Iris',
+      wxExportAlt: '微信二维码：钢结构出口工厂',
+      wxHint: '长按二维码，识别图中二维码添加微信好友',
+    }
+  : {
+      email: 'Email', wa: 'WhatsApp', wx: 'WeChat',
+      wxOpen: 'Open WeChat QR codes',
+      wxPanelAria: 'WeChat QR codes',
+      wxIris: 'Iris',
+      wxExport: 'Export Sales Team',
+      wxIrisAlt: 'WeChat QR code: Iris',
+      wxExportAlt: 'WeChat QR code: Export Sales Team',
+      wxHint: 'Press and hold to scan the QR code to add me on WeChat',
+    };
+const wxSvgPath = 'M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z';
 ---
 <div class="dD site-contact-d">
 <div class="floating-social d-contact" aria-label={lang === 'zh' ? '快速联系渠道' : 'Quick contact channels'}>
@@ -30,33 +51,35 @@ const t = lang === 'zh'
     <span class="float-label">{t.wa}</span>
   </a>
 
-  <a href={wecomUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-wecom d-float-wecom" aria-label={lang === 'zh' ? '通过企业微信联系中赛钢构' : 'Contact ZhongSai on WeCom'} title={t.wecom}>
-    <img src="/images/wecom-logo.png" alt="" width="26" height="26" aria-hidden="true" class="d-wecom-img" />
-    <span class="float-label">{t.wecom}</span>
-  </a>
-
-  <div class="float-email-wrap d-email-wrap">
-    <button type="button" class="float-email-copy d-email-copy" data-email-copy data-email={emailAddress} data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-    </button>
-    <a href={emailUrl} class="float-btn float-email d-float-email" aria-label={lang === 'zh' ? '通过 Email 联系中赛钢构' : 'Contact ZhongSai by Email'} title={t.email}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
-        <rect x="2" y="4" width="20" height="16" rx="2"/>
-        <path d="m22 7-10 6L2 7"/>
+  <div class="float-wx d-float-wx" data-wx-desktop>
+    <button type="button" class="float-btn float-wx-btn" data-wx-btn aria-haspopup="true" aria-expanded="false" aria-controls="d-wx-panel" aria-label={t.wxOpen} title={t.wx}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
+        <path d={wxSvgPath}/>
+        <path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"/>
       </svg>
-      <span class="float-label">{t.email}</span>
-    </a>
+      <span class="float-label">{t.wx}</span>
+    </button>
+    <div class="float-wx-panel" id="d-wx-panel" role="group" aria-label={t.wxPanelAria}>
+      <figure class="float-qr">
+        <img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt={t.wxIrisAlt} />
+        <figcaption>{t.wxIris}</figcaption>
+      </figure>
+      <figure class="float-qr">
+        <img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt={t.wxExportAlt} />
+        <figcaption>{t.wxExport}</figcaption>
+      </figure>
+      <p class="float-qr-hint">{t.wxHint}</p>
+    </div>
   </div>
 
-  <a href={kfUrl} target="_blank" rel="noopener noreferrer" class="float-btn float-kf d-float-kf" aria-label={lang === 'zh' ? '在线客服' : 'Customer service'} title={t.support}>
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
-      <path d="M4 14h3v5H5a1 1 0 0 1-1-1v-4Z"/>
-      <path d="M20 14h-3v5h2a1 1 0 0 0 1-1v-4Z"/>
-      <path d="M4 19a4 4 0 0 0 4 4h2"/>
+  <a href={emailUrl} class="float-btn float-email d-float-email" aria-label={lang === 'zh' ? '通过 Email 联系中赛钢构' : 'Contact ZhongSai by Email'} title={t.email}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m22 7-10 6L2 7"/>
     </svg>
-    <span class="float-label">{t.support}</span>
+    <span class="float-label">{t.email}</span>
   </a>
+
 </div>
 
 <div class="mobile-cta-bar d-mobile-cta" aria-label={lang === 'zh' ? '快速联系' : 'Quick contact'}>
@@ -64,10 +87,13 @@ const t = lang === 'zh'
     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
     <span>WhatsApp</span>
   </a>
-  <a href={wecomUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn mobile-cta-wechat" aria-label={lang === 'zh' ? '通过企业微信联系中赛钢构' : 'Contact ZhongSai on WeCom'}>
-    <img src="/images/wecom-logo.png" alt="" width="16" height="16" aria-hidden="true" />
-    <span>{t.wecom}</span>
-  </a>
+  <button type="button" class="mobile-cta-btn mobile-cta-wechat" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={t.wxOpen}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+      <path d={wxSvgPath}/>
+      <path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"/>
+    </svg>
+    <span>{t.wx}</span>
+  </button>
   <a href={emailUrl} class="mobile-cta-btn mobile-cta-email">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
       <rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -75,21 +101,10 @@ const t = lang === 'zh'
     </svg>
     <span>{t.email}</span>
   </a>
-  <a href={kfUrl} target="_blank" rel="noopener noreferrer" class="mobile-cta-btn mobile-cta-support">
-    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
-      <path d="M4 14h3v5H5a1 1 0 0 1-1-1v-4Z"/>
-      <path d="M20 14h-3v5h2a1 1 0 0 0 1-1v-4Z"/>
-      <path d="M4 19a4 4 0 0 0 4 4h2"/>
-    </svg>
-    <span>{t.support}</span>
-  </a>
-  <button type="button" class="mobile-cta-copy" data-email-copy data-email={emailAddress} data-cta-label={lang === 'zh' ? '复制邮箱' : 'Copy email'} aria-label={lang === 'zh' ? '复制邮箱地址' : 'Copy email address'}>
-    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-    <span>{lang === 'zh' ? '复制' : 'COPY'}</span>
-  </button>
 </div>
 </div>
+
+<WeChatQrOverlay lang={lang} />
 
 <script is:inline define:vars={{ emailAddresses, emailSubjectEncoded }}>
   (function () {

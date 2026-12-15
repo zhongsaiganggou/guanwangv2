@@ -102,6 +102,34 @@ const supportItems = [
     </div>
   </section>
 
+
+  <!-- Section 03b: 微信个人号（两个二维码；微信是核心联系通道） -->
+  <section class="hub-section hub-section-light wx-section">
+    <div class="container">
+      <div class="hub-section-head">
+        <h2>加微信，直接发图纸</h2>
+        <p class="section-subtitle">两个微信个人号均可添加，按业务类型选择即可。</p>
+      </div>
+      <div class="wx-cards">
+        <figure class="wx-card">
+          <img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt="微信二维码：中赛钢构小财神 倩怡Iris">
+          <figcaption>
+            <b>中赛钢构小财神 倩怡Iris</b>
+            <span>业务与项目对接</span>
+          </figcaption>
+        </figure>
+        <figure class="wx-card">
+          <img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt="微信二维码：钢结构出口工厂">
+          <figcaption>
+            <b>钢结构出口工厂</b>
+            <span>出口与海外项目</span>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="wx-hint">长按二维码，识别图中二维码添加微信好友；也可保存图片后用微信扫一扫。</p>
+    </div>
+  </section>
+
   <!-- Section 04: What Happens After You Submit -->
   <section class="hub-section hub-section-light">
     <div class="container">
@@ -495,5 +523,60 @@ const supportItems = [
   .trust-grid {
     grid-template-columns: 1fr;
   }
+}
+/* 微信个人号二维码（两个号并列；移动端可长按识别） */
+.wx-section .wx-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 22px;
+}
+.wx-card {
+  margin: 0;
+  padding: 18px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid rgba(11, 40, 64, .12);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(11, 40, 64, .06);
+}
+.wx-card img {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  background: #f4f6f8;
+}
+.wx-card figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+.wx-card figcaption b {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--primary, #0a3d62);
+}
+.wx-card figcaption span {
+  font-size: 0.82rem;
+  color: var(--text-secondary, #666);
+}
+.wx-hint {
+  margin: 18px 0 0;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--text-secondary, #666);
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .wx-section .wx-cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .wx-card img { max-width: 260px; }
 }
 </style>

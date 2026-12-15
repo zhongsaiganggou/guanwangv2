@@ -8,6 +8,7 @@ import '../styles/home-v3-tokens.css';
 import '../styles/home-v3.css';
 import SEOHead from '../components/SEOHead.astro';
 import WorkshopPhoto from '../components/WorkshopPhoto.astro';
+import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 
 interface Props { lang: 'en' | 'zh'; }
@@ -192,29 +193,42 @@ const zhT = {
   "footer.top": "回到顶部 ↑",
   "footer.legal": "法定公司：深圳市中赛钢结构进出口有限公司 · 中国广东省深圳市前海深港合作区南山街道恰海大道 1167 号海运中心主塔楼 1310 号-080A",
   "s0b.wa": "WhatsApp",
-  "s0b.wecom": "企业微信",
-  "s0b.copyMail": "复制邮箱",
-  "s0b.copied": "已复制",
+  "s0b.wx": "微信",
   "s0b.mail": "邮箱",
-  "s0b.kf": "在线客服",
-  "s0b.copy": "复制",
+  "s0b.wxOpen": "打开微信二维码",
+  "s0b.wxPanelAria": "微信二维码",
+  "s0b.wxIris": "中赛钢构小财神 倩怡Iris",
+  "s0b.wxExport": "钢结构出口工厂",
+  "s0b.wxIrisAlt": "微信二维码：中赛钢构小财神 倩怡Iris",
+  "s0b.wxExportAlt": "微信二维码：钢结构出口工厂",
+  "s0b.wxHint": "长按二维码，识别图中二维码添加微信好友",
+  "s0b.wxHintShort": "扫码添加微信好友",
+  "s0b.wxClose": "关闭",
   "hero.alt": "抛丸除锈与钢梁加工现场",
   "s3.alt": "樟宜机场 T2 Kingpost 管段构件",
   "s5.t2": "组立与焊接",
-  "s6.r1.img": "裂解炉主框架 · 项目资料图",
+  "s6.r1.img": "裂解炉主框架航拍 · 项目资料图",
   "s6.r2.img": "石化管廊项目现场",
   "s6.r3.img": "机场 Kingpost 构件包",
   "a11y.solutions": "解决方案分类",
   "a11y.menu": "打开菜单",
   "s0b.rail": "快速联系渠道",
-  "s0b.copyMailAria": "复制邮箱地址",
   "s0b.bar": "快速联系",
   "a11y.close": "关闭菜单"
 };
 const enT = {
   "rail.2": "years exporting",
+  "s0b.wx": "WeChat",
+  "s0b.wxOpen": "Open WeChat QR codes",
+  "s0b.wxPanelAria": "WeChat QR codes",
+  "s0b.wxIris": "Iris",
+  "s0b.wxExport": "Export Sales Team",
+  "s0b.wxIrisAlt": "WeChat QR code: Iris",
+  "s0b.wxExportAlt": "WeChat QR code: Export Sales Team",
+  "s0b.wxHint": "Press and hold to scan the QR code to add me on WeChat",
+  "s0b.wxHintShort": "Scan to add us on WeChat",
+  "s0b.wxClose": "Close",
   "s4.note": "Not a catalogue of adjectives. Four functions that determine whether steel arrives fit for erection — and the records we keep for each.",
-  "s0b.wecom": "WeCom",
   "s7.c5.d": "Shopping centres, supermarkets, showrooms, car dealerships, hospitals, schools, hotels, offices, museums and gymnasiums, with large spans, flexible layouts and public-safety requirements.",
   "s3.label": "Component package",
   "hero.alt": "Steel beams through the shot-blasting and fabrication line",
@@ -251,7 +265,7 @@ const enT = {
   "s9.start3.cta": "Send drawings for detailing advice",
   "s9.start1.desc": "Drawings or BOQ already in hand — go straight to technical review and pricing.",
   "s9.start1.cta": "Get a project quote",
-  "s6.r1.img": "Cracking furnace main frame · project record visual",
+  "s6.r1.img": "Aerial view of the cracking furnace main frame · project record visual",
   "s6.r1.steel": "approx. 6,000 t",
   "s8.zs": "ZhongSai scope",
   "s5.flabel": "ZhongSai manufacturing base · On site",
@@ -355,11 +369,9 @@ const enT = {
   "s0b.mail": "Email",
   "hero.h1": "From drawings<br>to construction site.",
   "s5.f2": "CNC cutting",
-  "s0b.copied": "Copied",
   "s4.c1.d": "Design coordination, connection detailing and shop drawings reviewed for buildability before cutting.",
   "s7.more": "View",
   "a11y.skip": "Skip to main content",
-  "s0b.kf": "Live support",
   "s8.zs3": "Marking, packing and container loading",
   "label.platforms": "Platforms",
   "footer.legal": "Legal Entity: Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. · Room 1310-080A, Main Tower, Shipping Center, No. 1167 Qiahai Avenue, Nanshan Sub-district, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen, Guangdong, China",
@@ -374,14 +386,12 @@ const enT = {
   "s6.r2.length": "150 m",
   "s3.projVal": "Singapore Changi Airport T2 Connect",
   "s5.t2": "Assembly & welding",
-  "s0b.copy": "Copy",
   "s4.h2": "A steel package is only as good as the evidence behind it.",
   "s7.c6.t": "Transport & Infrastructure",
   "s7.note": "Seven building applications map one-to-one to the full online solutions list; each states the structural scope and documents we deliver.",
   "s8.lo3": "Local labour and physical erection",
   "s3.h2": "209 kingposts, densely studded ends.",
   "s3.proj": "Project",
-  "s0b.copyMail": "Copy email",
   "s8.st6.d": "Technical support",
   "nav.projects": "Projects",
   "s9.maillabel": "Send documents to",
@@ -391,7 +401,6 @@ const enT = {
   "s5.s1.d": "CNC cutting, drilling and edge preparation to shop drawings.",
   "s7.c4.d": "Agricultural storage buildings, livestock sheds, poultry, cattle and pig farms, greenhouse steel frames, designed for ventilation, damp resistance, corrosion and the operating environment.",
   "s6.r3.detail": "Densely studded ends",
-  "s0b.copyMailAria": "Copy email address"
 };
 const t = c ? zhT : enT;
 const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
@@ -673,7 +682,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
         <div class="records">
           <article class="rec-main" data-reveal>
             <figure class="rec-media">
-              <img src="/images/home-v3/prj-cnpc.jpg" width="820" height="540" loading="lazy" decoding="async" alt={t['s6.r1.img']}>
+              <img src="/images/design/d/project-cnpc-cracking-furnace.jpg" width="1055" height="992" loading="lazy" decoding="async" alt={t['s6.r1.img']}>
             </figure>
             <div class="rec-head">
               <span class="rec-index">{t['s6.r1.idx']}</span>
@@ -977,57 +986,53 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
   </footer>
 
-  <!-- S0b 右侧悬浮联系栏（≥1024，对齐线上 ≤1023 切点）· v2.6 渠道：WhatsApp / 企业微信 / 邮箱+复制 / 在线客服，无电话 -->
+  <!-- S0b 右侧悬浮联系栏（≥1024，对齐线上 ≤1023 切点）· 渠道：WhatsApp / 微信（hover·focus 弹出双码面板） / 邮箱，无电话 -->
   <aside class="contact-rail" aria-label={t['s0b.rail']}>
     <a class="cr-btn" href="https://wa.me/8613192007378?text=%E6%82%A8%E5%A5%BD%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84%EF%BC%8C%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E9%92%A2%E7%BB%93%E6%9E%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E6%83%B3%E6%B2%9F%E9%80%9A%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E3%80%82" target="_blank" rel="noopener" aria-label={t['s0b.wa']}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"></path><path d="M8.9 8.4c.4 2.6 2.1 4.4 4.8 5l1.1-1.3 1.7.7c-.3 1.4-1.4 2-2.7 1.8-3-.5-5.4-2.9-5.9-5.9-.2-1.3.4-2.4 1.8-2.7l.7 1.7-1.5.7Z"></path></svg>
       <span class="cr-label">{t['s0b.wa']}</span>
     </a>
-    <a class="cr-btn" href="https://work.weixin.qq.com/ca/cawcdecda029b5c" target="_blank" rel="noopener" aria-label={t['s0b.wecom']}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 4.6c3 0 5.4 1.9 5.4 4.2 0 .5-.1.9-.3 1.4"></path><path d="M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z"></path><path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"></path></svg>
-      <span class="cr-label">{t['s0b.wecom']}</span>
-    </a>
-    <div class="cr-row">
-      <button class="cr-copy" type="button" data-copy-mail="iris@zhongsai-steelstructure.com" aria-label={t['s0b.copyMailAria']}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15"></path></svg>
-        <span class="cr-tip">{t['s0b.copyMail']}</span>
-        <span class="cr-tip cr-tip-done">{t['s0b.copied']}</span>
+    <div class="cr-wx" data-wx-desktop>
+      <button class="cr-btn cr-wx-btn" type="button" data-wx-btn aria-haspopup="true" aria-expanded="false" aria-controls="cr-wx-panel" aria-label={t['s0b.wxOpen']}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 4.6c3 0 5.4 1.9 5.4 4.2 0 .5-.1.9-.3 1.4"></path><path d="M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z"></path><path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"></path></svg>
+        <span class="cr-label">{t['s0b.wx']}</span>
       </button>
-      <a class="cr-btn cr-mail" href="mailto:iris@zhongsai-steelstructure.com" aria-label={t['s0b.mail']}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
-        <span class="cr-label">{t['s0b.mail']}</span>
-      </a>
+      <div class="cr-wx-panel" id="cr-wx-panel" role="group" aria-label={t['s0b.wxPanelAria']}>
+        <figure class="cr-qr">
+          <img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt={t['s0b.wxIrisAlt']}>
+          <figcaption class="cr-qr-name">{t['s0b.wxIris']}</figcaption>
+        </figure>
+        <figure class="cr-qr">
+          <img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt={t['s0b.wxExportAlt']}>
+          <figcaption class="cr-qr-name">{t['s0b.wxExport']}</figcaption>
+        </figure>
+        <p class="cr-qr-hint">{t['s0b.wxHintShort']}</p>
+      </div>
     </div>
-    <a class="cr-btn" href="https://work.weixin.qq.com/kfid/kfc0e249308343e2ace" target="_blank" rel="noopener" aria-label={t['s0b.kf']}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14v-2.5a7.5 7.5 0 0 1 15 0V14"></path><rect x="2.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><rect x="17.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><path d="M19.5 19.6c0 1.4-1.6 2.4-4.3 2.4"></path></svg>
-      <span class="cr-label">{t['s0b.kf']}</span>
+    <a class="cr-btn cr-mail" href="mailto:iris@zhongsai-steelstructure.com" aria-label={t['s0b.mail']}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
+      <span class="cr-label">{t['s0b.mail']}</span>
     </a>
   </aside>
 
-  <!-- S0b 底部固定操作条（≤1023，平板也用这一档）· 五格：WhatsApp / 企业微信 / 邮箱 / 在线客服 / 复制 -->
+  <!-- S0b 底部固定操作条（≤1023，平板也用这一档）· 三格：WhatsApp / 微信（点开二维码浮层） / 邮箱 -->
   <div class="mobile-bar" role="group" aria-label={t['s0b.bar']}>
     <a class="mb-cell" href="https://wa.me/8613192007378?text=%E6%82%A8%E5%A5%BD%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84%EF%BC%8C%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E9%92%A2%E7%BB%93%E6%9E%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E6%83%B3%E6%B2%9F%E9%80%9A%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E3%80%82" target="_blank" rel="noopener" aria-label={t['s0b.wa']}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.5-4.6A8.4 8.4 0 1 1 20.5 11.6Z"></path><path d="M8.9 8.4c.4 2.6 2.1 4.4 4.8 5l1.1-1.3 1.7.7c-.3 1.4-1.4 2-2.7 1.8-3-.5-5.4-2.9-5.9-5.9-.2-1.3.4-2.4 1.8-2.7l.7 1.7-1.5.7Z"></path></svg>
       <span>{t['s0b.wa']}</span>
     </a>
-    <a class="mb-cell" href="https://work.weixin.qq.com/ca/cawcdecda029b5c" target="_blank" rel="noopener" aria-label={t['s0b.wecom']}>
+    <button class="mb-cell mb-wx" type="button" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={t['s0b.wxOpen']}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 4.6c3 0 5.4 1.9 5.4 4.2 0 .5-.1.9-.3 1.4"></path><path d="M4.2 8.9c0-2.3 2.4-4.3 5.4-4.3S15 6.6 15 8.9s-2.4 4.2-5.4 4.2c-.6 0-1.2-.1-1.8-.2l-2.6 1.3.5-1.9c-.9-.7-1.5-1.7-1.5-3.4Z"></path><path d="M12.6 12.4c0 2 2 3.6 4.6 3.6.5 0 1-.1 1.5-.2l2.2 1.1-.4-1.6c.7-.6 1.2-1.5 1.2-2.9 0-2-2-3.6-4.5-3.6s-4.6 1.6-4.6 3.6Z"></path></svg>
-      <span>{t['s0b.wecom']}</span>
-    </a>
+      <span>{t['s0b.wx']}</span>
+    </button>
     <a class="mb-cell" href="mailto:iris@zhongsai-steelstructure.com" aria-label={t['s0b.mail']}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
       <span>{t['s0b.mail']}</span>
     </a>
-    <a class="mb-cell" href="https://work.weixin.qq.com/kfid/kfc0e249308343e2ace" target="_blank" rel="noopener" aria-label={t['s0b.kf']}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14v-2.5a7.5 7.5 0 0 1 15 0V14"></path><rect x="2.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><rect x="17.6" y="13.4" width="3.8" height="6.2" rx="1.6"></rect><path d="M19.5 19.6c0 1.4-1.6 2.4-4.3 2.4"></path></svg>
-      <span>{t['s0b.kf']}</span>
-    </a>
-    <button class="mb-cell" type="button" data-copy-mail="iris@zhongsai-steelstructure.com" aria-label={t['s0b.copyMailAria']}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4h-8A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15"></path></svg>
-      <span class="mb-text">{t['s0b.copy']}</span>
-      <span class="mb-text mb-text-done">{t['s0b.copied']}</span>
-    </button>
   </div>
+
+  <!-- 微信二维码浮层（移动端 tap 打开；桌面端悬浮轨 hover/focus 出现的是内联面板，不走这里） -->
+  <WeChatQrOverlay lang={lang} />
 
 
 <!-- 设计说明 -->

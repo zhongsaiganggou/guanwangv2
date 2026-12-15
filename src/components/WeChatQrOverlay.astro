@@ -1,0 +1,200 @@
+---
+// WeChatQrOverlay.astro — 微信个人号二维码大图浮层（移动端 ≤1023 使用）
+// 触发：任何带 data-wx-open 的按钮/链格；关闭：遮罩、右上角关闭键、Esc。
+// 图片必须是 <img>（不是 background-image），否则移动端长按不出「识别图中二维码」。
+// 二维码素材：public/images/contact/wechat-qr-iris.png（中赛钢构小财神 倩怡Iris / Iris）
+//              public/images/contact/wechat-qr-export.png（钢结构出口工厂 / Export Sales Team）
+interface Props { lang?: 'zh' | 'en' }
+const { lang = 'zh' } = Astro.props;
+const zh = lang === 'zh';
+const t = {
+  title: zh ? '微信二维码' : 'WeChat QR codes',
+  close: zh ? '关闭' : 'Close',
+  iris: zh ? '中赛钢构小财神 倩怡Iris' : 'Iris',
+  exportName: zh ? '钢结构出口工厂' : 'Export Sales Team',
+  irisAlt: zh ? '微信二维码：中赛钢构小财神 倩怡Iris' : 'WeChat QR code: Iris',
+  exportAlt: zh ? '微信二维码：钢结构出口工厂' : 'WeChat QR code: Export Sales Team',
+  hint: zh ? '长按二维码，识别图中二维码添加微信好友' : 'Press and hold to scan the QR code to add me on WeChat',
+};
+---
+<div class="wx-overlay" id="wx-overlay" data-wx-overlay hidden>
+  <button class="wx-overlay-scrim" type="button" data-wx-close tabindex="-1" aria-label={t.close}></button>
+  <div class="wx-overlay-panel" role="dialog" aria-modal="true" aria-label={t.title}>
+    <button class="wx-overlay-close" type="button" data-wx-close aria-label={t.close}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+    </button>
+    <p class="wx-overlay-title">{t.title}</p>
+    <div class="wx-overlay-list">
+      <figure class="wx-overlay-item">
+        <img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt={t.irisAlt}>
+        <figcaption>{t.iris}</figcaption>
+      </figure>
+      <figure class="wx-overlay-item">
+        <img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt={t.exportAlt}>
+        <figcaption>{t.exportName}</figcaption>
+      </figure>
+    </div>
+    <p class="wx-overlay-hint">{t.hint}</p>
+  </div>
+</div>
+
+<style>
+.wx-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.wx-overlay[hidden] { display: none; }
+.wx-overlay-scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: rgba(6, 16, 26, 0.76);
+  cursor: pointer;
+}
+.wx-overlay-panel {
+  position: relative;
+  width: min(100%, 520px);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  padding: 18px 16px 20px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #0f2233;
+  box-shadow: 0 24px 60px rgba(3, 10, 18, 0.45);
+}
+.wx-overlay-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #eef2f6;
+  color: #0f2233;
+  cursor: pointer;
+}
+.wx-overlay-close svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wx-overlay-close:hover,
+.wx-overlay-close:focus-visible { background: #dde5ee; outline: 2px solid #1f4e79; outline-offset: 2px; }
+.wx-overlay-title {
+  margin: 0 42px 12px 2px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.wx-overlay-list { display: grid; gap: 16px; }
+.wx-overlay-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.wx-overlay-item img {
+  display: block;
+  width: min(300px, 78vw);
+  height: auto;
+  border-radius: 8px;
+  background: #f4f6f8;
+}
+.wx-overlay-item figcaption {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+.wx-overlay-hint {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #51606e;
+  text-align: center;
+}
+@media (min-width: 640px) {
+  .wx-overlay-list { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .wx-overlay-item img { width: min(224px, 40vw); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wx-overlay-panel { box-shadow: 0 8px 24px rgba(3, 10, 18, 0.4); }
+}
+</style>
+
+<script is:inline>
+  (function () {
+    var overlay = document.querySelector('[data-wx-overlay]');
+    if (!overlay) return;
+    var lastOpener = null;
+    var setScrollLock = function (lock) {
+      document.documentElement.style.overflow = lock ? 'hidden' : '';
+    };
+    var close = function () {
+      if (overlay.hidden) return;
+      overlay.hidden = true;
+      setScrollLock(false);
+      if (lastOpener && typeof lastOpener.focus === 'function') lastOpener.focus();
+      lastOpener = null;
+    };
+    var open = function (opener) {
+      lastOpener = opener || null;
+      overlay.hidden = false;
+      setScrollLock(true);
+      var closeBtn = overlay.querySelector('.wx-overlay-close');
+      if (closeBtn) closeBtn.focus();
+    };
+    document.addEventListener('click', function (event) {
+      var el = event.target;
+      if (!(el instanceof Element)) return;
+      var opener = el.closest('[data-wx-open]');
+      if (opener) {
+        event.preventDefault();
+        open(opener);
+        return;
+      }
+      if (el.closest('[data-wx-close]')) {
+        event.preventDefault();
+        close();
+      }
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' || event.key === 'Esc') close();
+    });
+
+    // 桌面端悬浮轨（contact-rail / .dD 浮动轨）：面板由 CSS :hover / :focus-within 显示，
+    // 这里只同步 aria-expanded 的无障碍状态；触屏等无 hover 设备（如 1024+ 平板）点击时改走大图浮层，
+    // 保证「hover 弹不出面板」的环境仍能看到二维码。
+    Array.prototype.forEach.call(document.querySelectorAll('[data-wx-desktop]'), function (group) {
+      var btn = group.querySelector('[data-wx-btn]');
+      if (!btn) return;
+      var setExpanded = function (v) { btn.setAttribute('aria-expanded', v ? 'true' : 'false'); };
+      group.addEventListener('mouseenter', function () { setExpanded(true); });
+      group.addEventListener('mouseleave', function () { setExpanded(false); });
+      group.addEventListener('focusin', function () { setExpanded(true); });
+      group.addEventListener('focusout', function (event) {
+        if (!group.contains(event.relatedTarget)) setExpanded(false);
+      });
+      btn.addEventListener('click', function () {
+        if (window.matchMedia && window.matchMedia('(hover: none)').matches) open(btn);
+      });
+    });
+  })();
+</script>
