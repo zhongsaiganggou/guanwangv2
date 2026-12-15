@@ -24,7 +24,7 @@
 | Global Trade Plaza（globaltradeplaza.com） | ❌ 资料保存未持久化 | 账号已建、邮箱 OTP 已验证、Seller 可登录；条款已接受；但分 Tab 公司资料填写后点 Save 刷新仍全空（前端校验/状态卡点，无可见报错）；全站无独立官网字段，URL 只能写简介纯文本；产品未发布 |
 | ExportersIndia（exportersindia.com，印度系） | ❌ IEC 证件卡点 | 账号已建、邮箱 OTP 已验证、后台可登录；官网字段与 3 条产品已存后台；但 Statutory Details 强制印度 IEC Code + IEC 证书上传，中国主体无 IEC；产品 Approved 0、公开主页 URL 待 IEC 通过，公开站暂未索引 |
 | ECVV（ecvv.com） | ❌ 连接超时 | 浏览器导航与 HTTP GET 均 read timeout，站点不可达/过慢，未进入注册 |
-| Hotfrog（hotfrog.com，美国免费本地目录） | ⏳ 待审核 / 公开页 404 | 用户账号已建、邮箱已验证；商家条目已提交成功（分类 Building Materials & Equipment，官网/电话/邮箱/中国地址 516100 已填后台）；后台状态 Pending；公开公司页 2026-12-08 第 5 次回查仍 404（11-27、12-01、12-04、12-06、12-08），待审核通过后生效；归类 Hotfrog US。条目 ID AaH23WvocA-rTJhVCwPfkg，待审核链接 https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg |
+| Hotfrog（hotfrog.com，美国免费本地目录） | ⏳ 待审核 / 公开页 404 | 用户账号已建、邮箱已验证；商家条目已提交成功（分类 Building Materials & Equipment，官网/电话/邮箱/中国地址 516100 已填后台）；后台状态 Pending；公开公司页 2026-12-15 第 6 次回查仍 404（11-27、12-01、12-04、12-06、12-08、12-15），待审核通过后生效；归类 Hotfrog US。条目 ID AaH23WvocA-rTJhVCwPfkg，待审核链接 https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg |
 | Africa Business Pages（africabusinesspages.com） | ❌ 域名不可解析 | DNS getaddrinfo failed，浏览器导航与 HTTP GET 均无法解析，站点不存在/已下线 |
 | gulfio.com（Gulf Industry Online） | ❌ 域名停放待售 | 打开跳 GoDaddy 待售页「gulfio.com 正在出售」，非运营站点 |
 | BizVibe（bizvibe.com） | ❌ 买家侧 SaaS 不适用 | 注册为「Start Free Trial」买家情报试用（connect.bizvibe.com/signup），无供应商自助建档/官网字段；公司资料由平台 AI 抓取，不产出公开外链 |
@@ -63,7 +63,7 @@
 ### 阿联酋
 
 - 平台：Yellow Pages UAE（https://www.yellowpages-uae.com/pages/list-your-business）
-- 状态：⏳ **已提交成功**，页面回「Thank you for your interest in listing your business」，等人工审核上线；2026-12-08 回读 `/uae/zhongsai` 25s 超时、curl 90s 0 bytes，本轮无法确认，上次 2026-12-06 仍只有路由 slug 回显和 Timpex 结果、无我方条目
+- 状态：⏳ **已提交成功**，页面回「Thank you for your interest in listing your business」，等人工审核上线；2026-12-15 回读 `/uae/zhongsai` 200（193 KB），正文为 `1 results for Zhongsai Suppliers in UAE`，唯一结果 Timpex Global General Trading，仍无我方条目（2026-12-08 曾 25s 超时）
 - 提交内容：公司名、业务（钢结构制作：预制仓库/车间/屋架/管廊）、地址 Yuanzhou Town, Boluo County / Huizhou / China、官网 https://zhongsai-steelstructure.com、电话 +86 8613192007378
 - 备注：免费、无需邮箱验证、接受境外地址（Country 为自由文本）；审核后需回查条目页 URL；不能把 `/uae/zhongsai` 路由页当作已上线条目
 
@@ -131,3 +131,13 @@
 - **新候选探测：IndustryStock**（V2 候选库 76 分、标注免费 Basic）。`/en/`、`/en/register`、`/en/registration` 均返回 HTTP 403，页面 `Just a moment...`（Cloudflare 人机挑战）；未绕过、未注册、未提交表单，免费 Basic 资格与官网字段未核实。本轮不新增目录条目；待有可用浏览器会话时由本人正常通过页面验证后再进入评分/提交流程。
 - **环境限制**：本轮两个可用 Windows 环境的内置浏览器均返回 `BrowserUse sending window is unavailable`，因此只用 HTTP/HTML 与 sitemap 回读；403/超时不直接判死，已人工可访问的页面仍以浏览器复核为优先。
 - **证据**：`observations/2026-12-08/directory-recheck.md`、`observations/2026-12-08/http-check.json`。
+
+## 八、2026-12-15 周二 Tier C 回查与候选探测
+
+- **Hotfrog**：公开页第 6 次 404（11-27、12-01、12-04、12-06、12-08、12-15），后台仍 Pending。首次请求遇 DNS 瞬时解析失败，重试后 `hotfrog.com` 与 `www.hotfrog.com` 均 404；按 60 天窗口继续观察，不重复提交。
+- **Yellow Pages UAE**：`/uae/zhongsai` 200（193,979 字节），正文 `1 results for Zhongsai Suppliers in UAE`，唯一结果仍是 Timpex Global General Trading，无我方条目；不把路由页当已上线。
+- **Link Centre**：profile 200、`index,follow`、canonical 自身；2 条官网链接仍无 `rel`（dofollow）；review 页 200、canonical 归并到 `/review/1752251/`。仍是当前唯一可索引的 dofollow 目录资产。
+- **go4WorldBusiness**：站点首页 200；未登录、未触碰人机验证，无公开条目 URL，状态不变。
+- **新候选探测：Cybo（cybo.com）**：`/add-business/` 带常规浏览器 UA 返回 200，标题 `Add a Business - Cybo`，表单含 Business Name / Country（下拉含 China）/ Address / Phone / Email / Website，首屏无可见 CAPTCHA，属免费自助目录；但为通用商业目录，行业相关性低，V2 口径评分低于 50，按 SOP §3「停止低价值扩张」不提交，仅登记避免重复探测。注：curl 默认 UA 会被 403，需常规浏览器 UA 才能读到表单。
+- **IndustryStock**：`/en/register` 仍 403 `Just a moment...`（Cloudflare 挑战），免费 Basic 资格仍未核实，未绕过。
+- **结论**：0 新增外链、0 目录提交；Hotfrog 与 UAE 均无公开页；本轮回查不产生新条目，下一轮按周轮换进入 Tier A 外联准备。
