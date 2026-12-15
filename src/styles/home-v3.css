@@ -140,6 +140,7 @@ html[lang="en"] .section-head .h2 { max-width: 15em; }
 #control .section-head { column-gap: clamp(20px, 3.2vw, 48px); }
 /* 04 四张控制卡片的工序小图（3:2，随卡片宽收缩，永不放大） */
 .control-thumb {
+  position: relative;
   margin: 0 0 var(--zs-space-3);
 }
 .control-thumb picture,
@@ -152,6 +153,100 @@ html[lang="en"] .section-head .h2 { max-width: 15em; }
   aspect-ratio: 3 / 2;
   object-fit: cover;
   background: var(--zs-surface);
+  filter: saturate(.55) contrast(1.03) brightness(.97);
+}
+/* 统一调色：实拍再压一层深蓝，与 01/04 铭牌落在同一色调 */
+.control-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 26, 40, .12);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+/* 04 文件铭牌：与工序小图同尺寸（满卡宽、3:2），01/04 用它替代照片；只写文件类型 */
+.control-plate {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  padding: 15px 16px;
+  background: #0b1a28;
+  color: #f5f2ea;
+}
+.plate-corner {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 0 solid #78572d;
+}
+.plate-tl { top: 6px; left: 6px; border-top-width: 1px; border-left-width: 1px; }
+.plate-tr { top: 6px; right: 6px; border-top-width: 1px; border-right-width: 1px; }
+.plate-bl { bottom: 6px; left: 6px; border-bottom-width: 1px; border-left-width: 1px; }
+.plate-br { bottom: 6px; right: 6px; border-bottom-width: 1px; border-right-width: 1px; }
+.plate-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--zs-space-2);
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(245, 242, 234, .14);
+}
+.plate-tag {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  color: #b8863b;
+}
+.plate-when {
+  font-size: 9px;
+  letter-spacing: .04em;
+  color: #966e37;
+  white-space: nowrap;
+}
+.plate-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.plate-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--zs-space-2);
+}
+.plate-n {
+  font-size: 9px;
+  letter-spacing: .1em;
+  color: #b8863b;
+  font-variant-numeric: tabular-nums;
+}
+.plate-t {
+  font-size: 12px;
+  letter-spacing: .1em;
+  color: #f5f2ea;
+}
+.plate-lead {
+  flex: 1;
+  min-width: 12px;
+  height: 1px;
+  background-image: repeating-linear-gradient(90deg, rgba(245, 242, 234, .28) 0 3px, transparent 3px 9px);
+}
+/* ≥768：证据位（图/铭牌）靠底，正文上顶，四格由 grid 拉伸等高；≤767 的栅格规则不动 */
+@media (min-width: 768px) {
+  #control .control { display: flex; flex-direction: column; }
+  #control .control-thumb,
+  #control .control-plate { margin-top: auto; margin-bottom: 0; }
+}
+/* 04 上带说明段：左对齐，与左侧头图顶部齐平（基线 .section-head .head-note 是右对齐） */
+#control .section-head .head-note {
+  text-align: left;
+  justify-self: start;
+  align-self: start;
 }
 /* ---------- S0 导航 ---------- */
 .site-header {
@@ -1687,7 +1782,8 @@ html[data-rm="1"] { scroll-behavior: auto; }
     padding-block: var(--zs-space-4);
     border-top-width: 1px;
   }
-.control-thumb { grid-column: 1 / -1; grid-row: 1; margin-bottom: var(--zs-space-3); }
+.control-thumb,
+.control-plate { grid-column: 1 / -1; grid-row: 1; margin-bottom: var(--zs-space-3); }
 .control-idx { grid-row: 2 / span 2; grid-column: 1; padding-top: 4px; }
 .control-title { margin-top: 0; grid-column: 2; grid-row: 2; }
 .control-text { grid-column: 2; grid-row: 3; }

@@ -84,18 +84,28 @@ const zhT = {
   "s4.label": "我们控制什么",
   "s4.note": "不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。",
   "s4.thumbAlt": "H 型钢组立机与辊道输送线，用于翼缘与腹板的组立定位",
-  "s4.c1.imgAlt": "车间内已做底漆处理的节点构件，含圆管与加劲板节点",
   "s4.c1.t": "工程支持",
   "s4.c1.d": "设计协调、节点深化与加工图，在切割前完成可制造性复核。",
+  "s4.c1.plateTag": "SHOP DRAWING",
+  "s4.c1.plateWhen": "切割前",
+  "s4.c1.plateAria": "切割前复核文件：加工图、节点详图、可制造性复核",
+  "s4.c1.p1": "加工图",
+  "s4.c1.p2": "节点详图",
+  "s4.c1.p3": "可制造性复核",
   "s4.c2.imgAlt": "配长导轨的自动切割生产线，切割头架在导轨上行走",
   "s4.c2.t": "制造",
   "s4.c2.d": "东莞、惠州两个制造基地承担切割、钻孔、组立、焊接与表面处理。",
   "s4.c3.imgAlt": "质检人员对箱形构件进行尺寸与外观检查",
   "s4.c3.t": "质量",
   "s4.c3.d": "尺寸检验、焊缝检验、涂层厚度与可追溯批次记录。",
-  "s4.c4.imgAlt": "完成涂装的箱形构件带端板摆放在车间通道旁",
   "s4.c4.t": "出口交付",
   "s4.c4.d": "构件标记、装箱单、装柜方案与出口单证成套交付。",
+  "s4.c4.plateTag": "PACKING LIST",
+  "s4.c4.plateWhen": "装柜前",
+  "s4.c4.plateAria": "装柜前交付文件：构件标记、装箱单、装柜方案",
+  "s4.c4.p1": "构件标记",
+  "s4.c4.p2": "装箱单",
+  "s4.c4.p3": "装柜方案",
   "s4.quote": "“不在记录里的数字，不上页面。”",
   "s4.quotNote": "记录纪律 · 项目名称、吨位与尺寸在进入报价或案例之前，均按制造数据复核。",
   "s5.label": "制造与质量",
@@ -285,7 +295,6 @@ const enT = {
   "s8.label": "Procurement journey",
   "s5.t3cap": "Weld inspection",
   "s5.link": "View manufacturing & quality",
-  "s4.c4.imgAlt": "Coated box-section component with end plates staged beside the shop aisle",
   "s4.c4.t": "Export delivery",
   "label.detail": "Member detail",
   "s6.r2.title": "CNOOC PR6 Pipe Rack 4-SS2 Frame",
@@ -329,6 +338,12 @@ const enT = {
   "s4.c2.imgAlt": "Automated cutting line with a long rail track and travelling cutting carriage",
   "s4.c2.t": "Fabrication",
   "s4.c4.d": "Member marking, packing lists, container loading plans and shipping documents issued as one set.",
+  "s4.c4.plateTag": "PACKING LIST",
+  "s4.c4.plateWhen": "before loading",
+  "s4.c4.plateAria": "Documents issued before loading: component marking, packing list, container loading plan",
+  "s4.c4.p1": "Component marking",
+  "s4.c4.p2": "Packing list",
+  "s4.c4.p3": "Container loading plan",
   "s9.cta": "Send documents",
   "rail.3": "manufacturing bases",
   "s8.st5.t": "Export coordination",
@@ -348,7 +363,6 @@ const enT = {
   "s9.start1": "Drawings or bill of quantities available",
   "s4.c3.d": "Dimensional checks, weld inspection, coating thickness and traceable batch records.",
   "s8.st1.t": "Project review",
-  "s4.c1.imgAlt": "Primed node components with tubular members and stiffener plates staged in the shop",
   "s4.c1.t": "Engineering support",
   "s2.g1": "Workshop floor, crew working beside fabricated members, green walkways marked on the floor",
   "s2.g2": "Cross view of the workshop, green walkway with members awaiting fabrication and crane rails on both sides",
@@ -390,6 +404,12 @@ const enT = {
   "hero.h1": "From drawings<br>to construction site.",
   "s5.f2": "CNC cutting",
   "s4.c1.d": "Design coordination, connection detailing and shop drawings reviewed for buildability before cutting.",
+  "s4.c1.plateTag": "SHOP DRAWING",
+  "s4.c1.plateWhen": "before cutting",
+  "s4.c1.plateAria": "Documents reviewed before cutting: shop drawings, connection detailing, manufacturability review",
+  "s4.c1.p1": "Shop drawings",
+  "s4.c1.p2": "Connection detailing",
+  "s4.c1.p3": "Manufacturability review",
   "s7.more": "View",
   "a11y.skip": "Skip to main content",
   "s8.zs3": "Marking, packing and container loading",
@@ -633,26 +653,29 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
         </div>
         <div class="control-grid">
           <article class="control" data-reveal style="--reveal-delay:0ms">
-            <figure class="control-thumb">
-              <picture>
-                <source type="image/avif"
-                        srcset="/images/optimized/workshop/primed-node-components-grid-400.avif 400w, /images/optimized/workshop/primed-node-components-grid-800.avif 800w"
-                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
-                <source type="image/webp"
-                        srcset="/images/optimized/workshop/primed-node-components-grid-400.webp 400w, /images/optimized/workshop/primed-node-components-grid-800.webp 800w"
-                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
-                <img src="/images/optimized/workshop/primed-node-components-grid-800.jpg"
-                     srcset="/images/optimized/workshop/primed-node-components-grid-400.jpg 400w, /images/optimized/workshop/primed-node-components-grid-800.jpg 800w"
-                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
-                     width="800" height="600" loading="lazy" decoding="async"
-                     alt={t['s4.c1.imgAlt']} />
-              </picture>
-            </figure>
             <p class="control-idx">01</p>
             <h3 class="control-title">{t['s4.c1.t']}</h3>
             <p class="control-text">{t['s4.c1.d']}</p>
+            <div class="control-plate" role="img" aria-label={t['s4.c1.plateAria']}>
+              <span class="plate-corner plate-tl" aria-hidden="true"></span>
+              <span class="plate-corner plate-tr" aria-hidden="true"></span>
+              <span class="plate-corner plate-bl" aria-hidden="true"></span>
+              <span class="plate-corner plate-br" aria-hidden="true"></span>
+              <div class="plate-head">
+                <span class="plate-tag">{t['s4.c1.plateTag']}</span>
+                <span class="plate-when">{t['s4.c1.plateWhen']}</span>
+              </div>
+              <ul class="plate-list">
+                <li><span class="plate-n">01</span><span class="plate-t">{t['s4.c1.p1']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+                <li><span class="plate-n">02</span><span class="plate-t">{t['s4.c1.p2']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+                <li><span class="plate-n">03</span><span class="plate-t">{t['s4.c1.p3']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+              </ul>
+            </div>
           </article>
           <article class="control" data-reveal style="--reveal-delay:60ms">
+            <p class="control-idx">02</p>
+            <h3 class="control-title">{t['s4.c2.t']}</h3>
+            <p class="control-text">{t['s4.c2.d']}</p>
             <figure class="control-thumb">
               <picture>
                 <source type="image/avif"
@@ -668,11 +691,11 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
                      alt={t['s4.c2.imgAlt']} />
               </picture>
             </figure>
-            <p class="control-idx">02</p>
-            <h3 class="control-title">{t['s4.c2.t']}</h3>
-            <p class="control-text">{t['s4.c2.d']}</p>
           </article>
           <article class="control" data-reveal style="--reveal-delay:120ms">
+            <p class="control-idx">03</p>
+            <h3 class="control-title">{t['s4.c3.t']}</h3>
+            <p class="control-text">{t['s4.c3.d']}</p>
             <figure class="control-thumb">
               <picture>
                 <source type="image/avif"
@@ -688,29 +711,26 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
                      alt={t['s4.c3.imgAlt']} />
               </picture>
             </figure>
-            <p class="control-idx">03</p>
-            <h3 class="control-title">{t['s4.c3.t']}</h3>
-            <p class="control-text">{t['s4.c3.d']}</p>
           </article>
           <article class="control" data-reveal style="--reveal-delay:180ms">
-            <figure class="control-thumb">
-              <picture>
-                <source type="image/avif"
-                        srcset="/images/optimized/workshop/coated-girder-bay-grid-400.avif 400w, /images/optimized/workshop/coated-girder-bay-grid-800.avif 800w"
-                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
-                <source type="image/webp"
-                        srcset="/images/optimized/workshop/coated-girder-bay-grid-400.webp 400w, /images/optimized/workshop/coated-girder-bay-grid-800.webp 800w"
-                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
-                <img src="/images/optimized/workshop/coated-girder-bay-grid-800.jpg"
-                     srcset="/images/optimized/workshop/coated-girder-bay-grid-400.jpg 400w, /images/optimized/workshop/coated-girder-bay-grid-800.jpg 800w"
-                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
-                     width="800" height="600" loading="lazy" decoding="async"
-                     alt={t['s4.c4.imgAlt']} />
-              </picture>
-            </figure>
             <p class="control-idx">04</p>
             <h3 class="control-title">{t['s4.c4.t']}</h3>
             <p class="control-text">{t['s4.c4.d']}</p>
+            <div class="control-plate" role="img" aria-label={t['s4.c4.plateAria']}>
+              <span class="plate-corner plate-tl" aria-hidden="true"></span>
+              <span class="plate-corner plate-tr" aria-hidden="true"></span>
+              <span class="plate-corner plate-bl" aria-hidden="true"></span>
+              <span class="plate-corner plate-br" aria-hidden="true"></span>
+              <div class="plate-head">
+                <span class="plate-tag">{t['s4.c4.plateTag']}</span>
+                <span class="plate-when">{t['s4.c4.plateWhen']}</span>
+              </div>
+              <ul class="plate-list">
+                <li><span class="plate-n">01</span><span class="plate-t">{t['s4.c4.p1']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+                <li><span class="plate-n">02</span><span class="plate-t">{t['s4.c4.p2']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+                <li><span class="plate-n">03</span><span class="plate-t">{t['s4.c4.p3']}</span><span class="plate-lead" aria-hidden="true"></span></li>
+              </ul>
+            </div>
           </article>
         </div>
         <div class="quote-strip" data-reveal>
