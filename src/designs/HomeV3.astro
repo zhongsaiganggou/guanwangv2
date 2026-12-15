@@ -70,7 +70,12 @@ const zhT = {
   "s2.areaVal": "按项目排产",
   "s2.process": "工序",
   "s2.processVal": "切割 · 钻孔 · 组立 · 焊接 · 表面处理 · 包装",
-  "s2.caption": "钢构堆场与龙门吊 · 广东制造基地",
+  "s2.g1": "车间内部作业区，工人在构件旁作业，绿色地面划分通道",
+  "s2.g2": "车间横向视角，绿色地面通道两侧为待加工构件与行车轨道",
+  "s2.g3": "焊工在箱形构件端部进行焊接作业，可见焊接火花",
+  "s2.g4": "车间内的数控钻孔与加工设备成组布置，配有行车与操作平台",
+  "s2.g5": "已完成涂装的灰色钢构件成排摆放在车间内",
+  "s2.g6": "车间内黄色门式起重机立柱与轨道，前方为黄色胎架",
   "s3.label": "构件包",
   "s3.steel": "用钢量",
   "s3.steelVal": "约 4,600 吨",
@@ -336,7 +341,12 @@ const enT = {
   "s4.c3.d": "Dimensional checks, weld inspection, coating thickness and traceable batch records.",
   "s8.st1.t": "Project review",
   "s4.c1.t": "Engineering support",
-  "s2.caption": "Steel yard & gantry cranes · Guangdong manufacturing base",
+  "s2.g1": "Workshop floor, crew working beside fabricated members, green walkways marked on the floor",
+  "s2.g2": "Cross view of the workshop, green walkway with members awaiting fabrication and crane rails on both sides",
+  "s2.g3": "Welder working at the end of a box girder, welding sparks visible",
+  "s2.g4": "CNC drilling and machining equipment grouped inside the workshop, served by overhead cranes and an operating platform",
+  "s2.g5": "Coated grey steel members laid out in rows inside the workshop",
+  "s2.g6": "Yellow gantry crane columns and rails inside the workshop, with yellow supports in the foreground",
   "s7.c3.d": "Mine conveying structures, power plant steelwork, petrochemical pipe racks, equipment support platforms, heavy industrial buildings, chimneys and silos, designed for heavy loads, vibration and harsh environments.",
   "s0b.wa": "WhatsApp",
   "s5.t4cap": "Surface treatment",
@@ -403,6 +413,15 @@ const enT = {
   "s6.r3.detail": "Densely studded ends",
 };
 const t = c ? zhT : enT;
+/* S2 基地多宫格：6 张车间实拍（生产环境已存在 -grid-400/-grid-800 变体，源图 800×600） */
+const bandGrid = [
+  { slug: 'workshop-fabrication-bay', key: 's2.g1' },
+  { slug: 'workshop-cross-bay', key: 's2.g2' },
+  { slug: 'box-girder-welding-sparks', key: 's2.g3' },
+  { slug: 'cnc-drilling-line', key: 's2.g4' },
+  { slug: 'coated-girders-row', key: 's2.g5' },
+  { slug: 'gantry-crane-columns', key: 's2.g6' },
+] as const;
 const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
 ---
 
@@ -524,10 +543,25 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </section>
 
     <!-- S2 基地全景带 -->
-    <section class="band band-aerial" id="base" data-screen-label="S2 基地全景带">
-      <WorkshopPhoto slug="yard-gantry-crane-band" profile="band" sizes="100vw"
-                     imgClass="band-img" pictureClass="band-picture"
-                     alt={t['s2.caption']} />
+    <section class="band band-aerial has-grid" id="base" data-screen-label="S2 基地全景带">
+      <div class="band-grid">
+        {bandGrid.map((cell) => (
+          <div class="band-cell">
+            <picture>
+              <source type="image/avif"
+                      srcset={`/images/optimized/workshop/${cell.slug}-grid-400.avif 400w, /images/optimized/workshop/${cell.slug}-grid-800.avif 800w`}
+                      sizes="(max-width: 767px) 50vw, 33vw" />
+              <source type="image/webp"
+                      srcset={`/images/optimized/workshop/${cell.slug}-grid-400.webp 400w, /images/optimized/workshop/${cell.slug}-grid-800.webp 800w`}
+                      sizes="(max-width: 767px) 50vw, 33vw" />
+              <img src={`/images/optimized/workshop/${cell.slug}-grid-800.jpg`}
+                   srcset={`/images/optimized/workshop/${cell.slug}-grid-400.jpg 400w, /images/optimized/workshop/${cell.slug}-grid-800.jpg 800w`}
+                   sizes="(max-width: 767px) 50vw, 33vw"
+                   width="800" height="600" loading="lazy" decoding="async" alt={t[cell.key]} />
+            </picture>
+          </div>
+        ))}
+      </div>
       <div class="band-scrim" aria-hidden="true"></div>
       <div class="container band-inner">
         <div class="band-copy" data-reveal>
@@ -543,7 +577,6 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
           </div>
         </div>
       </div>
-      <p class="band-caption">{t['s2.caption']}</p>
     </section>
 
     <!-- S3 构件超宽带 -->

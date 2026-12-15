@@ -664,6 +664,38 @@ html[lang="en"] .hero-sublink { letter-spacing: 0; }
   height: 100%;
   object-fit: cover;
 }
+/* ---------- S2 基地多宫格 ---------- */
+.band-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: var(--zs-grid-gap);
+  max-width: 2400px;
+  margin-inline: auto;
+  background: var(--zs-ink);
+}
+.band-cell {
+  position: relative;
+  overflow: hidden;
+  background: var(--zs-ink);
+}
+.band-cell picture { display: block; width: 100%; height: 100%; }
+.band-cell img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+.has-grid .band-scrim {
+  background:
+    linear-gradient(90deg, rgba(11,26,40,.96) 0%, rgba(11,26,40,.72) 38%, rgba(11,26,40,.34) 72%, rgba(11,26,40,.12) 100%),
+    linear-gradient(180deg, rgba(11,26,40,.28) 0%, rgba(11,26,40,0) 26%, rgba(11,26,40,0) 70%, rgba(11,26,40,.42) 100%);
+}
 .band-scrim {
   position: absolute;
   inset: 0;
@@ -720,23 +752,6 @@ html[lang="en"] .hero-sublink { letter-spacing: 0; }
   letter-spacing: .06em;
   line-height: 1.2;
   white-space: nowrap;
-}
-.band-caption {
-  position: absolute;
-  right: var(--zs-gutter);
-  bottom: var(--zs-space-5);
-  writing-mode: vertical-rl;
-  font-size: var(--zs-fs-12);
-  letter-spacing: .08em;
-  color: var(--zs-on-dark-muted);
-}
-.band-caption::after {
-  content: "";
-  display: block;
-  width: 1px;
-  height: 32px;
-  margin: 10px auto 0;
-  background: var(--zs-on-dark-line-2);
 }
 /* S3 深色面板 */
 .steel-panel {
@@ -1607,7 +1622,22 @@ html[data-rm="1"] { scroll-behavior: auto; }
 .band-inner { padding-block: var(--zs-space-8); }
 .band-aerial .band-inner { padding-block: var(--zs-space-8); }
 .band-copy { max-width: none; }
-.band-caption { display: none; }
+.band-aerial.has-grid { display: flex; flex-direction: column; }
+.band-aerial.has-grid .band-inner { order: 1; }
+.band-aerial.has-grid .band-grid {
+    order: 2;
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    max-width: none;
+    margin: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    gap: 8px;
+    padding: 0 var(--zs-gutter) var(--zs-space-8);
+  }
+.band-aerial.has-grid .band-cell { aspect-ratio: 3 / 2; }
+.band-aerial.has-grid .band-scrim { display: none; }
 .band .h2 { font-size: var(--zs-fs-34); max-width: none; }
 .band-lead { font-size: var(--zs-fs-15); }
 .spec-row { grid-template-columns: 68px minmax(0, 1fr); font-size: var(--zs-fs-13); }
