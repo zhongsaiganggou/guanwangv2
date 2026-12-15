@@ -84,12 +84,16 @@ const zhT = {
   "s4.label": "我们控制什么",
   "s4.note": "不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。",
   "s4.thumbAlt": "H 型钢组立机与辊道输送线，用于翼缘与腹板的组立定位",
+  "s4.c1.imgAlt": "车间内已做底漆处理的节点构件，含圆管与加劲板节点",
   "s4.c1.t": "工程支持",
   "s4.c1.d": "设计协调、节点深化与加工图，在切割前完成可制造性复核。",
+  "s4.c2.imgAlt": "配长导轨的自动切割生产线，切割头架在导轨上行走",
   "s4.c2.t": "制造",
   "s4.c2.d": "东莞、惠州两个制造基地承担切割、钻孔、组立、焊接与表面处理。",
+  "s4.c3.imgAlt": "质检人员对箱形构件进行尺寸与外观检查",
   "s4.c3.t": "质量",
   "s4.c3.d": "尺寸检验、焊缝检验、涂层厚度与可追溯批次记录。",
+  "s4.c4.imgAlt": "完成涂装的箱形构件带端板摆放在车间通道旁",
   "s4.c4.t": "出口交付",
   "s4.c4.d": "构件标记、装箱单、装柜方案与出口单证成套交付。",
   "s4.quote": "“不在记录里的数字，不上页面。”",
@@ -281,6 +285,7 @@ const enT = {
   "s8.label": "Procurement journey",
   "s5.t3cap": "Weld inspection",
   "s5.link": "View manufacturing & quality",
+  "s4.c4.imgAlt": "Coated box-section component with end plates staged beside the shop aisle",
   "s4.c4.t": "Export delivery",
   "label.detail": "Member detail",
   "s6.r2.title": "CNOOC PR6 Pipe Rack 4-SS2 Frame",
@@ -321,6 +326,7 @@ const enT = {
   "brand.sub": "STEEL STRUCTURE",
   "s5.s4.t": "Marking & loading",
   "s6.r2.steel": "approx. 5,000 t",
+  "s4.c2.imgAlt": "Automated cutting line with a long rail track and travelling cutting carriage",
   "s4.c2.t": "Fabrication",
   "s4.c4.d": "Member marking, packing lists, container loading plans and shipping documents issued as one set.",
   "s9.cta": "Send documents",
@@ -342,6 +348,7 @@ const enT = {
   "s9.start1": "Drawings or bill of quantities available",
   "s4.c3.d": "Dimensional checks, weld inspection, coating thickness and traceable batch records.",
   "s8.st1.t": "Project review",
+  "s4.c1.imgAlt": "Primed node components with tubular members and stiffener plates staged in the shop",
   "s4.c1.t": "Engineering support",
   "s2.g1": "Workshop floor, crew working beside fabricated members, green walkways marked on the floor",
   "s2.g2": "Cross view of the workshop, green walkway with members awaiting fabrication and crane rails on both sides",
@@ -372,6 +379,7 @@ const enT = {
   "nav.solutions": "Solutions",
   "s6.h2": "Three projects. Three different tolerances.",
   "s6.r3.steel": "approx. 4,600 t",
+  "s4.c3.imgAlt": "Inspector checking the dimensions and appearance of a box-section girder",
   "s4.c3.t": "Quality control",
   "s6.r2.height": "23 m",
   "s8.zs4": "Export coordination",
@@ -625,21 +633,81 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
         </div>
         <div class="control-grid">
           <article class="control" data-reveal style="--reveal-delay:0ms">
+            <figure class="control-thumb">
+              <picture>
+                <source type="image/avif"
+                        srcset="/images/optimized/workshop/primed-node-components-grid-400.avif 400w, /images/optimized/workshop/primed-node-components-grid-800.avif 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <source type="image/webp"
+                        srcset="/images/optimized/workshop/primed-node-components-grid-400.webp 400w, /images/optimized/workshop/primed-node-components-grid-800.webp 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <img src="/images/optimized/workshop/primed-node-components-grid-800.jpg"
+                     srcset="/images/optimized/workshop/primed-node-components-grid-400.jpg 400w, /images/optimized/workshop/primed-node-components-grid-800.jpg 800w"
+                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
+                     width="800" height="600" loading="lazy" decoding="async"
+                     alt={t['s4.c1.imgAlt']} />
+              </picture>
+            </figure>
             <p class="control-idx">01</p>
             <h3 class="control-title">{t['s4.c1.t']}</h3>
             <p class="control-text">{t['s4.c1.d']}</p>
           </article>
           <article class="control" data-reveal style="--reveal-delay:60ms">
+            <figure class="control-thumb">
+              <picture>
+                <source type="image/avif"
+                        srcset="/images/optimized/workshop/automatic-cutting-line-grid-400.avif 400w, /images/optimized/workshop/automatic-cutting-line-grid-800.avif 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <source type="image/webp"
+                        srcset="/images/optimized/workshop/automatic-cutting-line-grid-400.webp 400w, /images/optimized/workshop/automatic-cutting-line-grid-800.webp 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <img src="/images/optimized/workshop/automatic-cutting-line-grid-800.jpg"
+                     srcset="/images/optimized/workshop/automatic-cutting-line-grid-400.jpg 400w, /images/optimized/workshop/automatic-cutting-line-grid-800.jpg 800w"
+                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
+                     width="800" height="600" loading="lazy" decoding="async"
+                     alt={t['s4.c2.imgAlt']} />
+              </picture>
+            </figure>
             <p class="control-idx">02</p>
             <h3 class="control-title">{t['s4.c2.t']}</h3>
             <p class="control-text">{t['s4.c2.d']}</p>
           </article>
           <article class="control" data-reveal style="--reveal-delay:120ms">
+            <figure class="control-thumb">
+              <picture>
+                <source type="image/avif"
+                        srcset="/images/optimized/workshop/dimensional-inspection-girder-grid-400.avif 400w, /images/optimized/workshop/dimensional-inspection-girder-grid-800.avif 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <source type="image/webp"
+                        srcset="/images/optimized/workshop/dimensional-inspection-girder-grid-400.webp 400w, /images/optimized/workshop/dimensional-inspection-girder-grid-800.webp 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <img src="/images/optimized/workshop/dimensional-inspection-girder-grid-800.jpg"
+                     srcset="/images/optimized/workshop/dimensional-inspection-girder-grid-400.jpg 400w, /images/optimized/workshop/dimensional-inspection-girder-grid-800.jpg 800w"
+                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
+                     width="800" height="600" loading="lazy" decoding="async"
+                     alt={t['s4.c3.imgAlt']} />
+              </picture>
+            </figure>
             <p class="control-idx">03</p>
             <h3 class="control-title">{t['s4.c3.t']}</h3>
             <p class="control-text">{t['s4.c3.d']}</p>
           </article>
           <article class="control" data-reveal style="--reveal-delay:180ms">
+            <figure class="control-thumb">
+              <picture>
+                <source type="image/avif"
+                        srcset="/images/optimized/workshop/coated-girder-bay-grid-400.avif 400w, /images/optimized/workshop/coated-girder-bay-grid-800.avif 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <source type="image/webp"
+                        srcset="/images/optimized/workshop/coated-girder-bay-grid-400.webp 400w, /images/optimized/workshop/coated-girder-bay-grid-800.webp 800w"
+                        sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px" />
+                <img src="/images/optimized/workshop/coated-girder-bay-grid-800.jpg"
+                     srcset="/images/optimized/workshop/coated-girder-bay-grid-400.jpg 400w, /images/optimized/workshop/coated-girder-bay-grid-800.jpg 800w"
+                     sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 40px), 272px"
+                     width="800" height="600" loading="lazy" decoding="async"
+                     alt={t['s4.c4.imgAlt']} />
+              </picture>
+            </figure>
             <p class="control-idx">04</p>
             <h3 class="control-title">{t['s4.c4.t']}</h3>
             <p class="control-text">{t['s4.c4.d']}</p>
