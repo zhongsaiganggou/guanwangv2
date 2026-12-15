@@ -83,6 +83,7 @@ const zhT = {
   "s3.projVal": "新加坡樟宜机场 T2 Connect",
   "s4.label": "我们控制什么",
   "s4.note": "不是形容词清单。四个决定构件能否顺利安装的环节，以及我们为每个环节留下的记录。",
+  "s4.thumbAlt": "H 型钢组立机与辊道输送线，用于翼缘与腹板的组立定位",
   "s4.c1.t": "工程支持",
   "s4.c1.d": "设计协调、节点深化与加工图，在切割前完成可制造性复核。",
   "s4.c2.t": "制造",
@@ -234,6 +235,7 @@ const enT = {
   "s0b.wxHintShort": "Scan to add us on WeChat",
   "s0b.wxClose": "Close",
   "s4.note": "Not a catalogue of adjectives. Four functions that determine whether steel arrives fit for erection — and the records we keep for each.",
+  "s4.thumbAlt": "H-beam assembly machine with roller conveyor used to position flanges and webs",
   "s7.c5.d": "Shopping centres, supermarkets, showrooms, car dealerships, hospitals, schools, hotels, offices, museums and gymnasiums, with large spans, flexible layouts and public-safety requirements.",
   "s3.label": "Component package",
   "hero.alt": "Steel beams through the shot-blasting and fabrication line",
@@ -603,6 +605,21 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
           <div>
             <p class="sec-label"><span class="idx">04</span><span>{t['s4.label']}</span></p>
             <h2 class="h2" set:html={t['s4.h2']}></h2>
+            <figure class="head-thumb">
+              <picture>
+                <source type="image/avif"
+                        srcset="/images/optimized/workshop/h-beam-assembly-machine-grid-400.avif 400w, /images/optimized/workshop/h-beam-assembly-machine-grid-800.avif 800w"
+                        sizes="(max-width: 767px) 100vw, (max-width: 1023px) 420px, 320px" />
+                <source type="image/webp"
+                        srcset="/images/optimized/workshop/h-beam-assembly-machine-grid-400.webp 400w, /images/optimized/workshop/h-beam-assembly-machine-grid-800.webp 800w"
+                        sizes="(max-width: 767px) 100vw, (max-width: 1023px) 420px, 320px" />
+                <img src="/images/optimized/workshop/h-beam-assembly-machine-grid-800.jpg"
+                     srcset="/images/optimized/workshop/h-beam-assembly-machine-grid-400.jpg 400w, /images/optimized/workshop/h-beam-assembly-machine-grid-800.jpg 800w"
+                     sizes="(max-width: 767px) 100vw, (max-width: 1023px) 420px, 320px"
+                     width="800" height="600" loading="lazy" decoding="async"
+                     alt={t['s4.thumbAlt']} />
+              </picture>
+            </figure>
           </div>
           <p class="head-note">{t['s4.note']}</p>
         </div>

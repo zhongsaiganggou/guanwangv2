@@ -120,6 +120,24 @@ button { font: inherit; color: inherit; }
 .s-paper .head-note, .s-paper-deep .head-note { color: var(--zs-text); }
 .section-head .head-link { justify-self: end; margin-bottom: 6px; }
 html[lang="en"] .section-head .h2 { max-width: 15em; }
+/* 04 左栏车间小图（3:2，随栏宽收缩，永不放大） */
+.head-thumb {
+  margin: clamp(20px, 2.4vw, 28px) 0 0;
+  max-width: 320px;
+}
+.head-thumb picture,
+.head-thumb img {
+  display: block;
+  width: 100%;
+}
+.head-thumb img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--zs-surface);
+}
+/* 04 左右两列间距收紧一档：只作用于本板块，其它 section-head 保持原值 */
+#control .section-head { column-gap: clamp(20px, 3.2vw, 48px); }
 /* ---------- S0 导航 ---------- */
 .site-header {
   position: fixed;
@@ -1498,6 +1516,7 @@ html[data-rm="1"] { scroll-behavior: auto; }
 .stage-grid, .scope-col { grid-column: span 12; }
 .cta-copy, .cta-panel { grid-column: span 12; }
 .section-head { grid-template-columns: minmax(0, 1fr); }
+.head-thumb { max-width: 420px; }
 /* 基线是 .section-head .head-note（两段选择器），这里必须同权重才能覆盖右对齐 */
   .section-head .head-note { justify-self: start; text-align: left; }
 .section-head .head-link { justify-self: start; }
@@ -1638,6 +1657,7 @@ html[data-rm="1"] { scroll-behavior: auto; }
   }
 .band-aerial.has-grid .band-cell { aspect-ratio: 3 / 2; }
 .band-aerial.has-grid .band-scrim { display: none; }
+.head-thumb { max-width: 100%; margin-top: var(--zs-space-5); }
 .band .h2 { font-size: var(--zs-fs-34); max-width: none; }
 .band-lead { font-size: var(--zs-fs-15); }
 .spec-row { grid-template-columns: 68px minmax(0, 1fr); font-size: var(--zs-fs-13); }
