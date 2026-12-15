@@ -6,16 +6,16 @@
 
 | 项 | 值 | 更新时间 | 备注 |
 |---|---|---|---|
-| build 页数 | 382 | 2026-12-14 | 存量优化轮 `how-to-read-steel-structure-drawings`；本地产出不新增 URL，routes 381、页数 382 与前一轮一致（无新路由） |
-| sitemap `<loc>` | 372 | 2026-12-14 | 存量轮持平，dangling 0 |
-| paired en/zh | 333 | 2026-12-14 | 存量轮持平（333），dangling 0；上轮 +2 来自 packed-loading 的 translationKey 配对修复 |
+| build 页数 | 382 | 2026-12-15 | 存量优化轮 `steel-structure-installation-process-guide`；不新增 URL，routes 381、页数 382 与前一轮一致 |
+| sitemap `<loc>` | 372 | 2026-12-15 | 存量轮持平，dangling 0 |
+| paired en/zh | 333 | 2026-12-15 | 存量轮持平（333），dangling 0 |
 | benign SAME_TARGET | 2 | 2026-11-27 | 既有 `/countries`；另有 acknowledged shadow 1（`/zh/steel-building-solutions/blog`） |
 | SHADOWED_WRONG_TARGET | 0 | 2026-11-27 | 必须恒为 0 |
 | blog EN 篇数 | 122 | 2026-11-27 | 新建 school 篇 |
 | blog ZH 篇数 | 121 | 2026-11-27 | 新建 school 篇（cms-publishing-test 无 ZH 配对） |
-| 最近活动 | 2026-12-14 | 2026-12-14 | 存量优化 `how-to-read-steel-structure-drawings`（正文 900→2424 词重建为审图决策页：六个图纸层级表、买家问题对应表、八步读图法、询价前完整性清单、修订控制三道控制、单位/截面/牌号三坑、6 类错误暴露点、责任边界表、5 个 GEO 问答、6 条 FAQ、7 条内链；既有封面 + 2 张段落图重新归位，未新增图片）；上次 2026-12-12 存量优化 `steel-structure-erection-crane-selection`（正文 828→2267 词重建：四数字决策表、吊装重量构成表、载荷表六步读法、六类吊车对比表、吊装方法与编号包装对照表、7 步顺序、现场清单、6 类失手点、6 个 GEO 问答、5 条博客内链 + 安装指导能力页，ZH 同构；既有 5 图重新归位，未新增图片/路由）；最近新建仍为 2026-11-27 school 篇 |
-| 最近部署别名 | `https://6c218dd5.zhongsai-website-v2.pages.dev` | 2026-12-14 | 上轮 `1e76ca77`；起手 HEAD `1696b19`（上游无新提交，拉取仅同步本机 baseline 提交） |
-| 最近 commit | `54e642a`（content: improve how-to-read-steel-structure-drawings EN/ZH）+ baseline 回填提交 | 2026-12-14 | 存量轮：read-drawings 两篇 md + weekly-log |
+| 最近活动 | 2026-12-15 | 2026-12-15 | 存量优化 `steel-structure-installation-process-guide`（旧版 Astro 页，GSC 1,320 曝光 / 1 点击 / pos 6.8，全站 CTR 最差大页之一；正文 ZH 3,632→5,405 汉字、EN 2,795→4,155 词，新增四个 H2：八阶段责任表、前置条件表、12 项验收自检清单、中赛/当地责任边界表；加 Direct Answer 与 5 个 GEO 问答、4 条博客内链；标题与 meta 重写，JSON-LD dateModified 更新；7 张既有配图重新归位，未新增图片/路由）。上次 2026-12-14 存量优化 `how-to-read-steel-structure-drawings`；最近新建仍为 2026-11-27 school 篇 |
+| 最近部署别名 | `https://b57def72.zhongsai-website-v2.pages.dev` | 2026-12-15 | 上轮 `6c218dd5`；起手 HEAD `c9234da`（上游 12-14 晚 workshop-photos 两个提交） |
+| 最近 commit | `85ced68`（content: improve steel-structure-installation-process-guide EN/ZH page）+ 本轮 baseline 回填提交 | 2026-12-15 | 存量轮：installation-process 两个 .astro |
 | 搜索信号源 | **GSC 已恢复**：`docs/gsc-history/gsc-queries-2026-12-11.json`（窗口 2026-11-14~2026-12-11，908 词/348 页）；Bing 作对照 `docs/bing-history/bing-20261211.json` | 2026-12-14 | 云主机进不去 Google，改由本地 Windows 跑 `scripts/gsc-bridge.py` 经 GitHub 回流（commit 122fc29）。GSC 优先、Bing 补位；每轮可先 `node scripts/bing-pull.mjs` 刷新 Bing。详见 `docs/SEARCH_SIGNAL_SOURCES.md` |
 | 待办观察（12-14 发现） | 中文博客 9 页位置 5.5–7.7 但 CTR≈0：1,320/686/638/542/412/390/377/321/212 曝光合计约 4,500，仅 2 次点击 | 2026-12-14 | 非内容缺口问题，优先做 title/meta 与意图对齐；4 周后用同口径复核 |
 
@@ -56,4 +56,4 @@
 - 2026-12-13：连续第 14 轮未新建 URL（11-30 起）。缺口池（substation/switchyard、sugar mill、jetty、shipyard、rice-flour mill、sports hall、hospital、brewery、boiler house、glass plant、automotive、paper mill、PEB 术语）评分仍 21–31 低于 32 门槛；本轮改按 GSC Tier B（pos 11.0、53 曝光）优先做薄页重建，未动缺口池。新建候选（无图纸启动 33、设计优化与用钢量 33、材料清单完整性 32）已列入 `docs/CONTENT_CLUSTER_MAP.md` 排期，待用户确认后执行。
 - 2026-12-13：本轮发现旧版 Astro 页 `steel-structure-container-loading-guide`（EN-only，138 曝光 pos 8.3）与本轮页、`packing-list-container-loading-plan-guide` 构成装柜三页；本轮已在本页首段与相关阅读中做意图分工与互链（方法页 vs 单据页），旧版页仍是 EN-only，中文侧无对应页。
 - 2026-12-14：周一常规轮，未新增 URL（第 15 轮）。起手 HEAD `1696b19`，上游无新提交（`git fetch` 后 HEAD=ORIGIN），工作区干净。选题改判：按 `CONTENT_CLUSTER_MAP.md` 原排期为「项目时间线」，但 GSC 页面数据显示 `how-to-read-steel-structure-drawings` 有 EN 33 曝光 pos 7.5（1 点击）+ ZH 13 曝光 pos 6.6，合计 46 曝光、处 Tier A 区间，而原页仅 900 词、2 表、无独立 GEO 块，遂改做该页。新建候选（G1 无图纸启动、G2 设计优化与用钢量、G4 材料清单完整性）在 GSC 已 42 天未更新的条件下 Real Search Signal 只能给 1–2 分，8 维总分 29–31，低于 32 新建门槛，故继续存量优化；本页同时把「建筑图/结构图/深化图区别」这一矩阵方向并入，避免后续为该方向另建 URL 造成蚕食。本轮改动：正文 900→2424 词（ZH 3583 汉字）、3 表、6 条 FAQ、5 个 GEO 问答、7 条内链（变更单管理、公制英制、深化图、报价单阅读、询价清单、工程设计能力页、中文报价页），新建六个图纸层级表、买家问题对应表、八步读图法、询价前完整性清单、修订控制三道控制、单位/截面/牌号三坑、6 类错误暴露点；既有封面 + `ga.jpg` + `marks.jpg` 重新归位（`detail.jpg`/`review.jpg` 作为资产冻结未引用），未生成新图、未改路由。build 382 / routes 381 / `<loc>` 372 / paired 333 与基线一致。部署别名 `6c218dd5`，线上 EN 16,082 B / ZH 17,132 B 与 3 图全部 200。GSC 导出仍止于 2026-11-02，已 42 天未更新。
-
+- 2026-12-15：周二常规轮，未新增 URL（第 16 轮）。起手 HEAD `c9234da`；本地 `src/data/workshop-photos.json` 旧改动已被上游 `f1745c6`（grid profile）取代，先 stash 未丢弃。选题：GSC 新导出（窗口 2026-11-14~12-11）显示中文博客 9 页位置 5.5–7.7 几乎零点击，其中本页 1,320 曝光 / 1 点击 / pos 6.8 为全站最大单页损失，且是旧版 Astro 页、3,632 汉字 0 张表；未采用批量改 9 页标题的做法（不可归因），改为深改这一页。本轮改动：新增四个 H2（八阶段责任表 8 行、前置条件 6 行表、12 项验收清单、中赛/当地责任边界 8 行表）、Direct Answer、5 个 GEO 问答、4 条内链（锚栓安装、包装装柜、高强螺栓、构件编号）、标题与 meta 重写（ZH 29 字 title / 77 字 meta；EN 56 字符 title / 144 字符 meta，首版 213 字符超限已压）、JSON-LD headline 与 dateModified 同步。数据纪律：不写具体工期天数与新造价数字（v3 铁律）。build 382 / routes 381 / `<loc>` 372 / paired 333 / single-language 10 / dangling 0 / WRONG_TARGET 0 / benign 2，与基线一致。部署别名 `b57def72`，线上 EN 32,628 B / ZH 33,143 B 与 7 图全部 200。遗留：ZH 5,405 汉字已远超 v3「1500–2500 字」指引，是否单列一轮做中文瘦身待用户决定；中文侧其余 8 页（warehouse-cost、gangjiegou-changfang-zaojia、steel-grades、corrosion、wind-load、bolt、installation-guide、storage-silo）CTR 仍未处理。
