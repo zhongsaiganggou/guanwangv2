@@ -780,7 +780,9 @@
   border: 1px solid rgba(11,26,40,.22);
   border-radius: 50%;
   box-shadow: 0 8px 22px rgba(4,13,22,.14);
-  transition: width 220ms var(--zs-ease), border-radius 220ms var(--zs-ease), background 180ms ease, color 180ms ease;
+  opacity: .85;
+  transition: width 220ms var(--zs-ease), border-radius 220ms var(--zs-ease), background 180ms ease,
+    color 180ms ease, opacity 180ms ease;
 }
 .dD .float-btn .float-label {
   display: none;
@@ -797,10 +799,13 @@
   justify-content: flex-start;
   border-radius: 25px;
   background: var(--d-paper);
+  opacity: 1;
 }
 .dD .float-btn:hover .float-label,
 .dD .float-btn:focus-visible .float-label { display: inline; }
 .dD .float-wa-img { width: 30px; height: 30px; flex: 0 0 auto; }
+.dD .float-wa-svg { width: 22px; height: 22px; flex: 0 0 auto; color: #1f8f4e; }
+.dD .float-wx-btn svg { color: #1a5c9e; }
 
 .dD .float-email svg { color: var(--d-steel); }
 
@@ -909,6 +914,8 @@
   letter-spacing: .03em;
   text-transform: uppercase;
   border-right: 1px solid rgba(255,255,255,.12);
+  opacity: .85;
+  transition: opacity 180ms ease;
 }
 .dD .d-mobile-cta .mobile-cta-btn {
   width: 100%;
@@ -919,6 +926,10 @@
   font-family: inherit;
   cursor: pointer;
 }
+.dD .d-mobile-cta a:hover,
+.dD .d-mobile-cta a:focus-visible,
+.dD .d-mobile-cta .mobile-cta-btn:hover,
+.dD .d-mobile-cta .mobile-cta-btn:focus-visible { opacity: 1; }
 .dD .d-mobile-cta a:last-of-type { border-right: 0; }
 .dD .d-mobile-cta .mobile-cta-whatsapp { background: #1f8f4e; }
 .dD .d-mobile-cta .mobile-cta-wechat { background: #1a5c9e; }
