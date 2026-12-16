@@ -85,7 +85,9 @@ body.site-d.c9-motion-ready .c9-reveal {
   transform: translate3d(0, var(--c9-shift), 0);
   transition:
     opacity var(--c9-dur-base) var(--c9-ease) var(--c9-delay, calc(var(--i, 0) * var(--c9-stagger))),
-    transform var(--c9-dur-base) var(--c9-ease) var(--c9-delay, calc(var(--i, 0) * var(--c9-stagger)));
+    transform var(--c9-dur-base) var(--c9-ease) var(--c9-delay, calc(var(--i, 0) * var(--c9-stagger))),
+    /* b4: 卡片 hover 位移走同一 480ms；不带 stagger delay，与卡内图片 scale 同帧起止 */
+    translate var(--c9-dur-base) var(--c9-ease);
 }
 
 body.site-d.c9-motion-ready .c9-reveal.is-inview {

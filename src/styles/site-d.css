@@ -890,7 +890,11 @@
   border-right: 1px solid var(--d-line);
   border-bottom: 1px solid var(--d-line);
   text-decoration: none;
-  transition: background 0.18s ease;
+  transition:
+    background 0.18s ease,
+    /* b4 残余：首屏 faq 卡拿不到 .c9-reveal（入场走 c9-enter/c9-run 后撤除），
+       这行 transition 就是它的唯一过渡来源；补 translate 让 hover 位移与卡内动效同曲线 */
+    translate var(--c9-dur-base) var(--c9-ease);
 }
 
 .site-d .d-faq-card:hover {
