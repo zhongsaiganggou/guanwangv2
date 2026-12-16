@@ -34,8 +34,12 @@ type Catalog = {
   photos: WorkshopPhoto[];
 };
 
+type PhotoRow = Omit<WorkshopPhoto, 'profiles'> & { profiles?: Record<string, PhotoProfile> };
+
 const raw = catalog as unknown as Catalog & {
-  photos: Array<Omit<WorkshopPhoto, 'profiles'> & { profiles?: Record<string, PhotoProfile> }>;
+  photos: PhotoRow[];
+  /** 横幅专用条目：独立于 photos，不计入 workshopPhotos.length / 分组迭代 */
+  banners?: PhotoRow[];
 };
 
 const DEFAULT_PROFILES: Record<string, PhotoProfile> = {
@@ -50,7 +54,14 @@ export const workshopPhotos: WorkshopPhoto[] = raw.photos.map((p) => ({
   profiles: p.profiles ?? DEFAULT_PROFILES,
 }));
 
-const bySlug = new Map(workshopPhotos.map((p) => [p.slug, p]));
+export const workshopBanners: WorkshopPhoto[] = (raw.banners ?? []).map((p) => ({
+  ...p,
+  profiles: p.profiles ?? DEFAULT_PROFILES,
+}));
+
+// 横幅条目单独成表，只并入按 slug 的查找索引；不并进 workshopPhotos，
+// 因此制造与质量页的「共 N 张」与分组网格张数不受横幅条目影响。
+const bySlug = new Map([...workshopPhotos, ...workshopBanners].map((p) => [p.slug, p]));
 
 export function getWorkshopPhoto(slug: string): WorkshopPhoto {
   const photo = bySlug.get(slug);

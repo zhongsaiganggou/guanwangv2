@@ -1,6 +1,6 @@
 {
   "source": "/images/manufacturing/workshop",
-  "note": "30 张车间/设备实拍源图。image pipeline: tools/optimize-workshop-images.mjs -> /images/optimized/workshop/*.avif|webp|jpg（构建期生成，git-ignored）。",
+  "note": "车间/设备实拍源图。image pipeline: tools/optimize-workshop-images.mjs -> /images/optimized/workshop/*.avif|webp|jpg（构建期生成，git-ignored）。banners 为横幅专用条目：独立于 photos，不计入 workshopPhotos.length、不参与制造页网格分组。",
   "groups": {
     "line": { "zh": "车间与生产线", "en": "Workshop & Production Lines" },
     "weld": { "zh": "组立与焊接", "en": "Fit-up & Welding" },
@@ -244,8 +244,7 @@
       "width": 800,
       "height": 600,
       "profiles": {
-        "grid": { "widths": [400, 800] },
-        "wide": { "widths": [800, 1320], "aspect": 3.14, "upscale": true, "position": "south" }
+        "grid": { "widths": [400, 800] }
       },
       "zh": { "alt": "车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长", "caption": "车间纵深全景" },
       "en": { "alt": "Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length", "caption": "Long workshop view" }
@@ -298,6 +297,20 @@
       },
       "zh": { "alt": "室外钢材堆场内的两台黄色龙门吊，下方为分区堆放的型钢与构件", "caption": "钢构堆场与龙门吊" },
       "en": { "alt": "Two yellow gantry cranes over the outdoor steel yard with steel sections and fabricated members stacked below", "caption": "Steel yard & gantry cranes" }
+    }
+  ],
+  "banners": [
+    {
+      "slug": "factory-hall-banner",
+      "file": "/images/manufacturing/real/factory-overview-9819.jpg",
+      "group": "banner",
+      "width": 1920,
+      "height": 1440,
+      "profiles": {
+        "wide": { "widths": [1320, 1920], "aspect": 3.14, "position": "centre" }
+      },
+      "zh": { "alt": "车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长", "caption": "车间纵深全景" },
+      "en": { "alt": "Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length", "caption": "Long workshop view" }
     }
   ]
 }

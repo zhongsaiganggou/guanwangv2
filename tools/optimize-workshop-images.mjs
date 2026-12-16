@@ -68,12 +68,16 @@ async function emit(input, outPath, width, spec, fmt) {
 async function main() {
   const catalogue = JSON.parse(await readFile(CATALOGUE, 'utf8'));
   const photos = catalogue.photos || [];
-  if (photos.length === 0) throw new Error('No photos found in src/data/workshop-photos.json');
+  // banners 是横幅专用条目（photos 之外单独一组），走同一套变体生成与命名，
+  // 但不计入 photos 张数、不参与制造页分组网格。
+  const banners = catalogue.banners || [];
+  const sources = [...photos, ...banners];
+  if (sources.length === 0) throw new Error('No photos found in src/data/workshop-photos.json');
 
   let generated = 0;
   let skipped = 0;
 
-  for (const photo of photos) {
+  for (const photo of sources) {
     // `file` 可以是相对 catalogue.source 的文件名（30 张车间实拍），
     // 也可以是以 / 开头的绝对站内路径（例如复用的高分辨率成品图）。
     const srcRel = photo.file.startsWith('/')
@@ -118,7 +122,7 @@ async function main() {
 
   console.log(
     `[optimize-workshop-images] ${generated} generated, ${skipped} up-to-date, ` +
-      `${photos.length} source photos`
+      `${photos.length} source photos + ${banners.length} banner(s)`
   );
 }
 
