@@ -389,6 +389,8 @@
   max-width: 960px !important;
   margin: 0 0 22px !important;
   text-transform: none;
+  /* P2 本批 — 内页 H1 全局平衡断行（英文制造页末行「Projects」孤词）；只上 balance，字号不动 */
+  text-wrap: balance;
 }
 
 .site-d .detail-hero .lead,
@@ -1031,6 +1033,23 @@
   border-radius: 0 !important;
   box-shadow: 0 1px 0 rgba(11, 26, 40, 0.06) !important;
   transition: transform 240ms var(--d-ease), border-color 240ms ease, box-shadow 240ms ease;
+}
+
+/* P1 本批 — 制造与质量 6 卡并入 site-d 卡片归一：描边 0 / 极轻下投影 / 直角 / 内距 24 24 20。
+   与上方归一列表同口径，但 border 取 0 而不是 1px transparent：
+   设计师验收口径是「描边 0」，而 1px transparent 的 computed border-width 仍是 1px，故单列一条。
+   原样式写在制造页 / 出口交付页的页面内联 <style> 里（.mfg-card / .mfg-body），
+   这里用 .site-d 前缀 + !important 覆盖，zh/en 同源。 */
+.site-d .mfg-card {
+  background: var(--d-surface) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 1px 0 rgba(11, 26, 40, 0.06) !important;
+  transition: transform 240ms var(--d-ease), box-shadow 240ms ease;
+}
+
+.site-d .mfg-card .mfg-body {
+  padding: 24px 24px 20px !important;
 }
 
 .site-d .requirement-card:hover,
@@ -2551,6 +2570,11 @@
 
 .site-d .mf-points .mf-point:where(:nth-child(-n + 4)) p {
   color: rgba(245, 242, 234, 0.72);
+}
+
+/* P2 本批 — 询盘页 hero 另有一套 H1 样式，不在上面那一组里，balance 单列补上（不改字号 / 宽度） */
+.site-d .quote-hero h1 {
+  text-wrap: balance;
 }
 
 /* P1-5 — 联系页 H1 孤行：宽度放宽一档 + 平衡断行（zh 11 字不再甩出「需求」两字） */

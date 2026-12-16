@@ -1619,6 +1619,32 @@ html[lang="en"] .hero-sublink { letter-spacing: 0; }
    ≤1023 断点里 `.lang-switch{display:none}` 只用于隐藏页头那一枚，抽屉这枚必须保留 */
 .drawer-lang .lang-switch { display: inline-flex; }
 .drawer-lang { display: flex; align-items: center; gap: 12px; }
+/* P2 本批 — 抽屉语言行命中区 40×30 → ≥44×44。
+   视觉胶囊仍保持 30px 高（与页头一致），描边改由 ::before 绘制：
+   元素自身 border:0，命中盒 44×44，胶囊在盒内垂直居中，文字位置与外观不变。 */
+.drawer-lang .lang-switch {
+  position: relative;
+  height: 44px;
+  min-height: 44px;
+  min-width: 44px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.drawer-lang .lang-switch::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 30px;
+  transform: translateY(-50%);
+  border: 1px solid rgba(245, 242, 234, 0.3);
+  border-radius: 999px;
+  pointer-events: none;
+  transition: border-color var(--zs-dur-2) var(--zs-ease-out);
+}
+.drawer-lang .lang-switch:hover::before { border-color: var(--zs-brass); }
 .drawer-close {
   width: 44px;
   height: 44px;
