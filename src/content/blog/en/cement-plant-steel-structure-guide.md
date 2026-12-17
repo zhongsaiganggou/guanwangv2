@@ -1,7 +1,7 @@
 ---
 title: "Steel Structure for a Cement Plant: Loads, Silos and Scope"
 seoTitle: "Steel Structure for a Cement Plant: Loads, Silos and Scope"
-metaDescription: "Which steel structures a cement plant needs, what the kiln line, clinker silo and packing plant demand, and where process and steel scopes split."
+metaDescription: "The kiln piers and the main mill foundations are usually concrete, and that split is a structural decision, not a supplier preference, by a 20-year fabricator."
 h1: "Steel Structure for a Cement Plant: Kiln Line, Silos and Packing Plant"
 language: en
 category: Installation & Technical

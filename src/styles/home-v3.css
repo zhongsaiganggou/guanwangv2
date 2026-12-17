@@ -1937,3 +1937,22 @@ html[data-rm="1"] { scroll-behavior: auto; }
 .cta-actions .btn { width: 100%; }
 .footer-nav { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* b8-C2：首页悬浮轨 / 底栏 —— 品牌图标改官方字形（fill path），半透明 .85，hover/focus 恢复 */
+.cr-brand svg, .mb-brand svg {
+  fill: currentColor;
+  stroke: none;
+}
+.cr-btn {
+  opacity: .85;
+  transition: color var(--zs-dur-2) var(--zs-ease-out),
+              background-color var(--zs-dur-2) var(--zs-ease-out),
+              border-color var(--zs-dur-2) var(--zs-ease-out),
+              opacity 180ms ease;
+}
+.cr-btn:hover, .cr-btn:focus-visible { opacity: 1; }
+.mb-cell {
+  opacity: .85;
+  transition: opacity 180ms ease;
+}
+.mb-cell:hover, .mb-cell:focus-visible { opacity: 1; }

@@ -1,7 +1,7 @@
 ---
 title: "Labour Camp Steel Structure: Blocks, Heat and Phasing"
 seoTitle: "Labour Camp Steel Structure: Blocks, Heat and Phasing"
-metaDescription: "Which blocks in a labour camp are steel-framed, how heat, dust and phased occupancy change the details, where the steel scope stops and who owns the foundations."
+metaDescription: "Most camp enquiries arrive as a headcount and a site plan. The headcount sets how many beds are needed; it says nothing about what the steel has to do."
 h1: "Steel Structure for a Labour Camp: Accommodation Blocks, Heat and Phased Occupancy"
 language: en
 category: Installation & Technical

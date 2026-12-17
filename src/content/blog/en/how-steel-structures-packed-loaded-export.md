@@ -4,7 +4,7 @@ language: en
 category: Import & Shipping
 status: published
 seoTitle: "How Steel Structures Are Packed for Export Shipping"
-metaDescription: "How export packing and container loading work for fabricated steel: bundle design, dunnage, lashing, marks, weight limits and what buyers verify before the seal."
+metaDescription: "Export packing is a design decision, not a warehouse task. How bundle type, dunnage, marks, weight and documents are decided before a container is sealed."
 h1: How Steel Structures Are Packed and Loaded for Export
 excerpt: "Export packing is a design decision, not a warehouse task. How bundle type, dunnage, marks, weight and documents are decided before a container is sealed."
 coverImage: /images/blog/packing-loading-steel-export/cover.jpg

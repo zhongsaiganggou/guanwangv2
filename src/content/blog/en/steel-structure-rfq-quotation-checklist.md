@@ -4,7 +4,7 @@ language: en
 category: Cost & Planning
 status: published
 seoTitle: "What Info Is Needed for a Steel Structure Quote?"
-metaDescription: "RFQ checklist for steel projects: location, building use, dimensions, drawings, loads, crane, cladding and shipping needs. More data means a more accurate price."
+metaDescription: "What do you need to provide for an accurate steel structure quotation? Drawings, loads, spans, crane data, cladding scope and delivery terms, listed one by one."
 h1: What Information Is Needed for a Steel Structure Quotation? Complete RFQ Checklist
 excerpt: What do you need to provide to get an accurate steel structure quotation? This complete RFQ checklist covers project location, dimensions, drawings, loads, crane, cladding, shipping and more.
 coverImage: /images/blog/steel-structure-rfq-checklist/cover.jpg
