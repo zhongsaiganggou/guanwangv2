@@ -34,3 +34,4 @@
 | 2026-12-14 | 存量优化 | 如何看懂钢结构图纸：正文 900→2424 词重建为「审图决策页」，新增六个图纸层级表、买家问题对应表、八步读图法、询价前完整性清单、修订控制三道控制、单位/截面/牌号三坑、6 类错误暴露点、责任边界表、5 个 GEO 问答、6 条 FAQ、7 条内链；既有封面与 2 张段落图重新归位，未新增图片 | https://zhongsai-steelstructure.com/zh/blog/how-to-read-steel-structure-drawings/ |
 | 2026-12-15 | 存量优化 | 钢结构安装流程：正文 ZH 3,632→5,405 汉字、EN 2,795→4,155 词，新增八阶段责任表、前置条件表、12 项验收自检清单、中赛/当地责任边界表、Direct Answer、5 个 GEO 问答与 4 条内链，标题与 meta 重写；7 张既有配图重新归位，未新增图片 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-installation-process-guide/ |
 | 2026-12-16 | 存量优化 | 钢材等级 Q235/Q345/Q355：按 GB/T 1591-2018 纠正 Q345 为旧牌号、Q355 为现行牌号；新增厚度折减表、图纸 Q345 澄清表、责任边界表、6 条 FAQ、5 个 GEO 问答、7 条内链，补 translationKey；标题 meta 重写 | https://zhongsai-steelstructure.com/zh/blog/steel-grades-explained-q235-q345/ |
+| 2026-12-17 | 存量优化 | 钢结构料仓（筒仓）选型与设计输入：重写标题 meta，补料仓组成表、设计荷载表、按物料选型表、6 条 FAQ、5 个 GEO 问答、7 条内链，责任边界改为表；沿用既有 3 图 | https://zhongsai-steelstructure.com/zh/blog/steel-storage-silo-guide/ |
