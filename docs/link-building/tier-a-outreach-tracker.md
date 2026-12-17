@@ -56,8 +56,24 @@
 
 | 渠道 | 类型 | 入口 | 费用 | 下一步 | 状态 |
 |---|---|---|---|---|---|
-| BMAAK | 肯尼亚建材协会 | https://bmaak.or.ke/membership/ | Corporate Ksh 20,000/年 | 确认加入 → 填表 + 付款凭证 | 🔍 待确认 |
+| BMAAK | 肯尼亚建材协会 | https://bmaak.or.ke/membership/ | Corporate Ksh 20,000/年 | 本人确认是否加入 → 发送资格确认邮件草稿 `drafts/outreach-bmaak-membership-inquiry-en.md` → 填表 + 付款凭证 | 📝 已备草稿（待本人确认发送） |
 | TheConstructor | 全球工程知识平台 | https://www.theconstructor.org/write-for-us/ | 免费 | 确认选题 → 作者简介 + Google Doc 稿件 | 🔍 待确认 |
 | SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | S$100 + S$1,000/年 | 确认 proposer/seconder → 提交申请 | 🔍 待确认 |
 | MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | RM5,000 含前 2 年 | 确认境外供应商资格 → 申请表 + Statutory Declaration | 🔍 待确认 |
 | MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价 | 邮件询价 + 理事会审批 | 🔍 待确认 |
+
+## 七、2026-12-17 周四 外联准备记录（BMAAK；补 12-16 周三轮）
+
+- 背景：12-16 周三轮未产出；12-17 周四按轮换本应做 Tier B 内容补发，但门禁检查无可用渠道（LinkedIn 本周 12-14 #39 已用 ≤1 帖/周 额度；简书 #36 于 12-10 落草稿，仍在 ≤1 篇/2 周 窗口；CSDN 卡点未解；知乎暂停第二篇；Scribd 暂停），按 SOP §8.1「没有合格渠道时转为资料准备或外联跟进」转本轮外联准备。
+- 选定渠道：**BMAAK**（肯尼亚建材及配套协会，V2 评分 94，TOP5 第 1，资格 ✅ 明确欢迎国际企业）。
+- 本轮产出：`drafts/outreach-bmaak-membership-inquiry-en.md` —— Corporate Membership 资格确认 + 入会流程问询邮件草稿（EN，未发送，待本人确认）。
+- 2026-12-17 回读 `https://bmaak.or.ke/membership/` 返回 200，核实：
+  - 官网原话 "The Association welcomes both international corporations and local SMEs…"；会员含 manufacturers / distributors / suppliers / service providers，子行业含 steel。
+  - 会费：Ordinary/MSME Ksh 10,000；Corporate Member **Ksh 20,000/年**，按年续费。
+  - 入会：填 membership form + 付款凭证提交，或到内罗毕总部（5th Floor, Trance Towers, Tsavo Road, off Mombasa Road）。
+  - 付款：Standard Chartered Bank，Account No. 4206449403，Branch: Kenyatta Avenue；M-Pesa Till 483389；确认短信 0700 643935 / info@bmaak.or.ke。
+  - 联系：info@bmaak.or.ke、build@bmaak.co.ke；(+254) 732-409690。
+  - 未核实点：官网未见公开会员名录页，是否给会员网站展示/官网链接需在邮件中询问（不预设）。
+- 落地页复核（2026-12-17，均 200）：`https://zhongsai-steelstructure.com/en/about/`（`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/`、`/en/`、`/zh/`。
+- 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Ksh 20,000/年 会费（约 USD 150–160，按付款日汇率为准）＋ 发件人署名/职务；发送邮箱 zb@zhongsai-steelstructure.com。
+- 队列其余：TheConstructor（投稿包 12-11 已备，待本人确认后提交）；MSSA / MSI / SSSS 仍 🔍 待确认（未备草稿）。
