@@ -369,6 +369,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       <input type="hidden" name="gclid" />
       <input type="hidden" name="gbraid" />
       <input type="hidden" name="wbraid" />
+      <input type="hidden" name="cta_source" />
       <input type="hidden" name="landing_page" />
       <input type="hidden" name="referrer" />
       <input type="hidden" name="source_page" />
@@ -562,6 +563,7 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
       <input type="hidden" name="utm_campaign" />
       <input type="hidden" name="utm_content" />
       <input type="hidden" name="utm_term" />
+      <input type="hidden" name="cta_source" />
       <input type="hidden" name="landing_page" />
       <input type="hidden" name="referrer" />
       <input type="hidden" name="source_page" />
@@ -590,7 +592,9 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
   const UTM_STORAGE_KEY = 'zs_utm_data';
   const UTM_FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
   const CLICK_ID_FIELDS = ['gclid', 'gbraid', 'wbraid', 'fbclid'];
-  const ALL_PERSIST_FIELDS = UTM_FIELDS.concat(CLICK_ID_FIELDS);
+  // cta_source：配置器等站内 CTA 的归因码，随点击进站后必须跨页/跨会话保留，否则到站即丢。
+  const CTA_FIELDS = ['cta_source'];
+  const ALL_PERSIST_FIELDS = UTM_FIELDS.concat(CLICK_ID_FIELDS, CTA_FIELDS);
   const COOKIE_MAX_AGE = 30 * 24 * 60 * 60; // 30 days
 
   function readStoredUtm() {

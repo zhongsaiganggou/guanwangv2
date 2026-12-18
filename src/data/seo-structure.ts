@@ -14,6 +14,11 @@ type Lang = 'zh' | 'en';
 
 // 静态内容页面包屑（文字必须与页面可见面包屑完全一致）
 const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
+  // 2026-12-18 配置器页上线：可见面包屑由 ConfiguratorShell 的顶部导流条渲染，文字与此处逐字一致
+  configurator: {
+    en: [{ name: 'Home', href: '/en/' }, { name: 'Configurator' }],
+    zh: [{ name: '首页', href: '/zh/' }, { name: '在线配置器' }],
+  },
   'project-planning': {
     en: [{ name: 'Home', href: '/en/' }, { name: 'Project Planning' }],
     zh: [{ name: '首页', href: '/zh/' }, { name: '项目前期方案' }],
@@ -671,6 +676,8 @@ const SITEMAP_SECTIONS = [
   'services/structural-steel-detailing',
   // 2026-12-12 P1 获客改造：项目前期方案落地页（zh/en 各一条，由 SITEMAP_SECTIONS 双语循环生成）
   'project-planning',
+  // 2026-12-18 配置器页：/zh/configurator/ 与 /en/configurator/ 各一条，同样由双语循环生成
+  'configurator',
 ];
 
 // 仅英文的 Legacy Blog 页面（无对应中文版本）
