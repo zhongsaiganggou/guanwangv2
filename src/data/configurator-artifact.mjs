@@ -16,8 +16,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'e567ebe1fbb5c1f0c11055234074f45e1207c2f0a187f615eab132d21255c368', // v8 文案修订（2026-12-18）
-  bundle: '0cced05ddd0b00214893419e5174e1ae48d82c1a4b934d9e24e138a049b06384', // v8
+  indexHtml: 'ca8dba8bfa622e1636fbd3006f8041f1bc9cd94f81fb4f6b28e4d61ebe5a4b1f', // v9（2026-12-18：P0-1 提示渲染兼容 / C1 落点 / 措辞 / 阈值说明）
+  bundle: 'dd3e0c85ef951d5729c81131f4e93bfc5b97a1a6fe0844a09bb13fa16a92f781', // v9
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));

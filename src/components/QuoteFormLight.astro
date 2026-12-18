@@ -261,6 +261,7 @@ const COUNTRIES_ZH = [
   <input type="hidden" name="utm_campaign" />
   <input type="hidden" name="utm_content" />
   <input type="hidden" name="utm_term" />
+  <input type="hidden" name="cta_source" />
   <input type="hidden" name="gclid" />
   <input type="hidden" name="gbraid" />
   <input type="hidden" name="wbraid" />
@@ -293,7 +294,7 @@ const COUNTRIES_ZH = [
 
   if (form) {
     // ---- UTM + Google Ads click ID persistence (30-day first-party cookie) ----
-    const ZS_PERSIST = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid'];
+    const ZS_PERSIST = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid','cta_source'];
     function zsReadUtm() {
       try {
         const m = document.cookie.match(/(?:^|;\s*)zs_utm_data=([^;]+)/);
