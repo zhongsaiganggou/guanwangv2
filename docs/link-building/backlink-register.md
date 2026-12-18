@@ -51,6 +51,7 @@
 | 38 | 2026-12-12 | LinkedIn（拟）/ 简书（拟） | B | EN + ZH | 钢结构报价单逐行阅读（steel-structure-quotation-reading-guide） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-quotation-reading-guide/；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-quotation-reading-guide/ | EN: steel structure quotation / Zhongsai Steel Structure；ZH: 钢结构报价单 / 中赛钢构 | 草稿 `drafts/linkedin-steel-structure-quotation-bilingual.md`、`drafts/jianshu-steel-structure-quotation-reading-zh.txt`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，未发布、无新链接） | LinkedIn 自动 / 简书人工 | 未发布，无观测 | 2026-12-12 周六素材适配；基于已上线文章（2026-11-05 published）改写；EN/ZH 落地页本轮均 200；LinkedIn 稿 2,158 字符、3 条外链（EN/ZH/WA）、双语标签，排 2026-12-21（12-14 已排 CIDB COA）；简书纯段落稿 3,591 字符、2 条外链（文章+首页）、无表格/无微信；PDF 源本轮未生成，因 Scribd 仍处删除暂停，待恢复后再做 PDF |
 | 39 | 2026-12-14 | LinkedIn 个人号 | B | EN/ZH | CIDB COA 进口钢结构（cidb-coa-imported-steel-structures） | EN: https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/ | 裸 URL，自动成 `https://lnkd.in/gZXupjDg`（EN）、`https://lnkd.in/gxjM_zm5`（ZH）与 `https://lnkd.in/gDvKAeQ2`（WhatsApp）；普通帖无法给词加超链接 | 永久链接 `https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/`；share URN `urn:li:share:7538072081113169920`；activity URN `urn:li:activity:7538072082027495424` | `linkedin.com/safety/go/` + `lnkd.in` 短链包装 | 渲染 `<a>` 无 rel；外链经 LinkedIn `/safety/go` 包装，按 nofollow / 仅曝光计，待 24h 复核 | ✅ 已上线（公开发布，页面显示“成功发布动态”；帖子详情 200、正文完整） | 自动 | 发布当天 200；三条短链均已在浏览器中间页确认目标：EN 文章、ZH 文章、wa.me/8613192007378；2026-12-15 24h 回读：帖子 200、`lnkd.in/gZXupjDg` 与 `lnkd.in/gxjM_zm5` 均 200 | 2,423 字符源稿（DOM innerText 2,479，含换行），3 条链接、12 个中英标签；无禁用词、未新增事实数字；EN/ZH 落地页发布前浏览器复核均 200；上一帖为 2026-12-07 #35，本周额度符合 ≤1 帖/周；证据 `observations/2026-12-14/linkedin-post-evidence.json` |
 | 40 | 2026-12-17 | BMAAK（拟，肯尼亚建材协会） | A | EN | 会员资格确认邮件（Corporate Membership 问询，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-bmaak-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-17 回读 bmaak.or.ke/membership 200：明确欢迎国际企业，Corporate Member Ksh 20,000/年；官网未见公开会员名录，是否给链接在邮件中询问；发送前需本人确认会费与署名；不自动提交表单/邮件 |
+| 41 | 2026-12-18 | LinkedIn（拟，2026-12-28 周一） | B | EN + ZH | 钢结构出口单据（steel-structure-export-documents-guide） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-export-documents-guide/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-export-documents-guide/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-export-documents-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,644 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-18 均 200；排 2026-12-28（12-21 已排报价单帖，LinkedIn ≤1 帖/周）；无新增事实数字 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -258,4 +259,16 @@
   - 落地页复核：`/en/about/` 200（`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/` 200、`/en/` 200、`/zh/` 200。
   - 待本人确认：是否接受 Ksh 20,000/年 会费（约 USD 150–160）；发件人姓名/职务；确认后发送至 info@bmaak.or.ke（抄送 build@bmaak.co.ke）。
 - 台账：`tier-a-outreach-tracker.md` 第六节 BMAAK 状态改为 📝 已备草稿（待本人确认发送），新增第七节；主表新增 #40。
+- Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
+
+## 十一、2026-12-18 周五 机动单位 → 素材适配（LinkedIn 12-28 帖）
+
+- 单位类型：周五机动。Tier B 仍无可用渠道：LinkedIn 12-14 #39 已用本周 ≤1 帖/周（下一可用 12-21）；简书 #36 仍在 ≤1 篇/2 周 窗口且发布按钮属本人；CSDN 卡点未解；知乎暂停第二篇；Scribd 暂停；SOP §9 对 Telegraph 明确「仅保留现有条目，不再新增」。故本轮转**素材适配**，新增外链 **0 条**，未登录平台、未发布内容、未提交表单。
+- 选题：`steel-structure-export-documents-guide`（钢结构出口单据）。理由：发货阶段的硬需求，目标客户（进口商、承包商、EPC）必查；此前外链未用过该主题（已用：螺栓vs焊接、采矿钢结构、CIDB COA、报价单、基础设计、选型、进口常见错误）；与 12-21 报价单帖形成「报价 → 单据 → 发货」的连续内容，不蚕食。
+- 落地页复核（2026-12-18）：EN `https://zhongsai-steelstructure.com/en/blog/steel-structure-export-documents-guide/` 200（`Steel Structure Export Documents | ZhongSai`）；ZH `https://zhongsai-steelstructure.com/zh/blog/steel-structure-export-documents-guide/` 200（`钢结构出口单据指南 | 中赛钢构`）。
+- 产出：`drafts/linkedin-steel-structure-export-documents-bilingual.md`。中英双语，2,644 字符、54 行、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；内容全部取自该篇已上线文章（单据清单与由谁准备、装箱单要素、封柜前五项核对、责任边界），品牌事实仅用 20 年钢结构、15 年出口、广东制造基地。
+- 排期：2026-12-28（周一）。2026-12-21 已排 `drafts/linkedin-steel-structure-quotation-bilingual.md`；两帖间隔一周，符合 ≤1 帖/周。
+- 观测待办：#39（12-14 帖）7 日回读落在 2026-12-21；12-20 周日观测轮可合并做存活与短链回读。#36 简书草稿仍待本人发布。
+- 渠道分级：不调整。本周唯一实际发布仍为 12-14 #39（LinkedIn 个人号）。
+- 连续无可投递：12-15（Tier C）、12-16（未产出）、12-17（Tier A）、12-18（素材适配）四轮无新增外链；按规则在简报提出「暂停铺量、先恢复登录态/解除卡点」建议，由本人决定。
 - Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
