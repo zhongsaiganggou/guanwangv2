@@ -29,6 +29,8 @@ const ALLOWED = [
   // 运行时语言 chip 的叶子是单字「中」（app.mjs 用 textContent 设，进不了静态 HTML）；
   // 静态页上真出现的「中文」只有 EN 页 <noscript> 里的 /zh/ 切换链接，两者都属语言入口，逐条按字面收
   { text: '中文', reason: 'EN 页 noscript 语言切换链接（待拍板）' },
+  // EN 页语言 chip 的静态叶：标的是「切换到的目标语言」，英文页写「中」（构建期定值，不再是首帧 EN 自我指向）
+  { text: '中', reason: 'EN 页语言 chip（构建期定值）' },
 ];
 
 /** 去注释 / 脚本 / 样式，按标签切成文本节点，并解码数字实体（&#x4e2d; 也要判得出中文） */
@@ -72,8 +74,8 @@ const art = loadC12Artifact();
 const enBody = localizeShellBody(art.body, 'en');
 
 let ok = true;
-// ① 注入体：只允许「中赛钢构」这一条（语言切换器在 Astro 模板的页脚里，不在产物体内）
-ok = scan('注入体 EN body', enBody, ['中赛钢构']) && ok;
+// ① 注入体：只允许「中赛钢构」品牌与语言 chip 的单字「中」（页脚的语言切换链接是 Astro 模板加的，不在产物体内）
+ok = scan('注入体 EN body', enBody, ['中赛钢构', '中']) && ok;
 
 // ② 构建产物：整页，例外清单允许两条
 const distEn = join(process.cwd(), 'dist', 'en', 'configurator', 'index.html');
@@ -81,6 +83,11 @@ if (existsSync(distEn)) {
   // 例外清单必须逐条都在页面上出现，避免「文案改过了、清单还在」的假绿
   const pageHtml = readFileSync(distEn, 'utf8');
   ok = scan('dist/en/configurator/index.html', pageHtml, ALLOWED.map((a) => a.text)) && ok;
+  const absent = ALLOWED.map((a) => a.text).filter((t) => !textNodes(pageHtml).includes(t));
+  if (absent.length) {
+    console.error(`FAIL  例外清单过期：以下条目在 dist EN 页已不存在 —— ${absent.join(' / ')}（文案改过就同步清单）`);
+    ok = false;
+  }
   const zhPage = join(process.cwd(), 'dist', 'zh', 'configurator', 'index.html');
   if (existsSync(zhPage)) {
     const zhNodes = textNodes(readFileSync(zhPage, 'utf8'));

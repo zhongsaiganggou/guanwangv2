@@ -260,6 +260,11 @@ const a11y = isZh
        没有父页注入时（直接打开 /zh/configurator/?embed=1）回退 12px。 */
     html[data-embed="1"] { scroll-padding-bottom: var(--zs-embed-occl, 0px); }
     html[data-embed="1"] .zs-c12 { padding-bottom: var(--zs-embed-occl, 0px); }
+    /* HUD（性能遥测）在父页底栏可见的任何宽度都要收：iOS/Android 平板档（父页 861–1023 仍显示 .mobile-bar）
+       实测 900×900 上 HUD 屏幕 820.1–843.1、底栏顶 844，只差 0.9px 就贴死。断点不写在这——父页底栏的
+       display 断点在父页 CSS（1023），帧内看不见，维护第二个常量必然漂移；改由父页注入 data-zs-occl="1"
+       （occl > 0 才打）驱动，底部栏一消失标记就摘掉，HUD 自动回来。≤860 另有产物内规则兜底。 */
+    html[data-embed="1"][data-zs-occl="1"] .zs-c12 .stage-hud { display: none; }
     @media (min-width: 861px) {
       /* 桌面无底栏时注入值恒为 0，仍等于 16px；平板（父页 886–1023 仍显示 .mobile-bar）靠这一档把实测抬高量接上，
          否则 16px 相对帧底、正好落进底栏那 56px 里 */

@@ -17,8 +17,8 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'd0568abf56df8d94151803f1153ac0429dd7df5f9a2707b96c89c2fcb666a6e5', // v12.2（2026-12-19：HUD ≤860 隐藏 / 面板与页尾按父页实占留白 / 提示胶囊抬高量改由父页注入）
-  bundle: 'b4659c04ad98cee591b03b81aa16a4ca56011a88c3d52a0345f6653dbf252b38', // v12.2（BOM 依据列与表头一起隐、单位并入数量、名称列拿回 33px）
+  indexHtml: '36a85127e2e76fa44101812d9d621cb121827ba63ece0abfe981f1b72a7676e9', // v12.3（2026-12-19：单张 SVG/DXF 导出补跨零点身份日期刷新；壳页 A/B/D 改动见 bundle）
+  bundle: '2c2e4ec5896b4c17d3658dde954768c0d389d7bbc79d15c7cf9b57e2d4f674e8', // v12.3（644,554 B：单张导出 guard 两处 = refreshIdentDate + recompute('ident-date')，导出后重取 sheets）
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -182,6 +182,23 @@ export function localizeShellBody(body, lang) {
       if (lang === 'en' && CJK_RE.test(m[1])) fail(`英文壳页 aria-label 仍残留中文：${key} → "${m[1]}"`);
       if (m[1] !== htmlAttr(SHELL_I18N[key][lang])) fail(`壳页 aria-label 未按 ${lang} 映射替换：${key}`);
     }
+  }
+
+  // 语言 chip 的静态叶：产物写死「EN」（语义是"切换到 EN"），英文页首帧就成了「EN → EN」自我指向。
+  // bundle 起来后 applyStaticText 会写「中」，慢网下（644 KB 外链）这段窗口可达数秒。
+  // 这里按 lang 在构建期定值，与 shell-dict 同源：zh 页 EN、en 页 中。不加 data-i18n 键——
+  // 那会改动 DICT 口径（39 = 34 + 5）并要求重出产物、重锁哈希，而这一处根本不需要 bundle 参与。
+  const langBtnWant = lang === 'en' ? '中' : 'EN';
+  let langBtnCount = 0;
+  out = out.replace(/(<button[^>]*\bid="langBtn"[^>]*>)([^<]*)(<\/button>)/g, (m, p1, p2, p3) => {
+    langBtnCount += 1;
+    return p1 + langBtnWant + p3;
+  });
+  if (langBtnCount !== 1) {
+    fail(`壳页 #langBtn 静态叶应恰好 1 处，实际 ${langBtnCount} 处（产物结构变了，请同步 configurator-artifact.mjs）`);
+  }
+  if (!out.includes(`id="langBtn" class="chip" type="button">${langBtnWant}</button>`)) {
+    fail(`壳页 #langBtn 未按 ${lang} 定值（期望静态叶「${langBtnWant}」）`);
   }
   return out;
 }

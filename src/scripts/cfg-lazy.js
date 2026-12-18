@@ -30,6 +30,9 @@
    * 68px 在 390×844 够用，在 320×720 完全失效）。实测值有两个用处：
    *   --zs-hint-lift  = occl + 12   提示胶囊抬高量（12 = 胶囊与底栏的间隙）
    *   --zs-embed-occl = occl        可滚动根 / #panel 的 padding-bottom，让页尾与抽屉最后一段能翻到底栏之上
+   *   data-zs-occl    = occl > 0 时打 "1"，壳内据此隐藏 HUD（断点跟着父页底栏走，不在帧内再维护一个常量）
+   * occl 有两道边界：上界取帧高（遮挡不可能超过帧自身高度）、帧整体离屏时归零不量，
+   * 否则父页滚到顶部会把 13,308.8px 写进 padding / scroll-padding，帧内 scrollHeight 涨到 17,182。
    * 同源读取，跨域/未加载时静默跳过，绝不把异常抛到首页。 */
   function syncOcclusion() {
     if (!iframe.getAttribute('src')) return;
@@ -48,18 +51,31 @@
       if (barRect.height > 0 && window.getComputedStyle(bar).display !== 'none') barTop = barRect.top;
     }
 
+    var root = doc.documentElement;
+    var frameRect = frame.getBoundingClientRect();
+    // 帧整体在视口外（父页滚到文档顶部时帧顶在 13,000+，或已滚过帧底）时，差值没有物理意义：
+    // 不钳制会写出 13,308.8px，把 body padding-bottom / scroll-padding-bottom 撑开，帧内 scrollHeight 从 3,989 涨到 17,182，
+    // 任何读 scrollHeight 的溢出判定都会被带偏（2026-12-19 UI 设计师实测）。离屏时写 0 并摘标记，而不是留着上一轮残值。
+    var viewportH = window.innerHeight || doc.documentElement.clientHeight || 0;
+    var offscreen = frameRect.bottom <= 0 || frameRect.top >= viewportH;
+
     var occl = 0;
-    if (barTop !== null) {
-      var frameRect = frame.getBoundingClientRect();
+    if (barTop !== null && !offscreen) {
       occl = Math.max(0, frameRect.bottom - barTop);
+      // 遮挡不可能超过帧自身高度（帧被滚到只剩一条时差值会虚高），取上界兜住
+      occl = Math.min(occl, frameRect.height);
       // 0.1px 精度：844 上实测 51.84，四舍五入成 52 会吃掉余量里最后一点
       occl = Math.round(occl * 10) / 10;
     }
 
-    var root = doc.documentElement;
     try {
       root.style.setProperty('--zs-embed-occl', occl + 'px');
       root.style.setProperty('--zs-hint-lift', (occl + 12) + 'px');
+      // 遮挡存在才打标记：壳内据此隐藏 HUD。断点不在这里写死——父页底栏的显示断点在 1023，
+      // 而帧内 CSS 看不到父页，维护第二个常量必然漂移（900×900 上就漏了 861–1023 这一档）。
+      // 挂 data-zs-occl 让壳内规则跟着父页实际遮挡走。occl 归零即摘掉，HUD 恢复。
+      if (occl > 0) root.setAttribute('data-zs-occl', '1');
+      else root.removeAttribute('data-zs-occl');
     } catch (e) {
       /* 只读样式表的环境忽略 */
     }
