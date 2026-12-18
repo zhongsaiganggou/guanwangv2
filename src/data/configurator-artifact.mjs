@@ -16,8 +16,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'ca8dba8bfa622e1636fbd3006f8041f1bc9cd94f81fb4f6b28e4d61ebe5a4b1f', // v9（2026-12-18：P0-1 提示渲染兼容 / C1 落点 / 措辞 / 阈值说明）
-  bundle: 'dd3e0c85ef951d5729c81131f4e93bfc5b97a1a6fe0844a09bb13fa16a92f781', // v9
+  indexHtml: '96e414cbc8324b68e694b4739c724afa3241a41e970ecce0c977f568296e9451', // v10（2026-12-18：数量 min=1 / 看门狗双条件 / 英文提示带数值 / 去内部版本号）
+  bundle: 'a93078a59559c95669ffcdcb6d19692dadc3eeadd7ca8690cc488e61a8324ae8', // v10
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -148,7 +148,8 @@ export function loadC12Artifact() {
 
   const bodyOut =
     bodyInner.subarray(0, scriptOpenAt).toString('utf8') +
-    `<script src="${C12_BUNDLE_URL_PATH}"></script>` +
+    // onerror 兜底：外链形态下 bundle 下载失败要立刻弹老设备提示，不能等 15 s 定时器
+    `<script src="${C12_BUNDLE_URL_PATH}" onerror="window.__zsLegacyFallback&amp;&amp;window.__zsLegacyFallback()"></script>` +
     bodyInner.subarray(inlineEnd + SCRIPT_CLOSE.length).toString('utf8');
 
   for (const anchor of REQUIRED_ANCHORS) {
