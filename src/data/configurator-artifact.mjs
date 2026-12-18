@@ -17,8 +17,8 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'a91b97c342b0b1da05c704ba7a1c3683cc7429ba48d0e3a8bd2e6968b0b7e076', // v12（2026-12-18：精度按量纲分配 / 跨零点日期刷新 / 性能卡括号注本地化 / 死代码清理 / 注释中性化 / panel.note 静态串与 DICT.zh 对齐）
-  bundle: '89cc06cf81a1a60933b0724d4dc9c86a14e64d1e3eca421261d55022d342dcfb', // v12
+  indexHtml: 'd388382b0c14e26a7bc1119a35ab7489d8bc880c1794397982047d1124da08cc', // v12.1（2026-12-18：兜底块按 data-lang-only 分语言 / 首帧 banner 与单位按钮由内联脚本按语言填，静态不留中文）
+  bundle: '5367c71750b9a5b34ba78e06cd83742816b92a2accfaa28f58d5ea3f3b9351f5', // v12.1（canvas aria-label 走 DICT aria.canvas，切语言随之更新）
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -77,6 +77,67 @@ export function collectShellI18nKeys(body) {
   return [...keys];
 }
 
+/* ------------------------------------------------ 按语言丢弃整块（legacyNotice / noscript） */
+
+const LANG_ONLY_OPEN_RE = /<([a-zA-Z][\w.-]*)(\s[^>]*?data-lang-only="(zh|en)"[^>]*?)>/g;
+const LANG_ONLY_ATTR_RE = /\sdata-lang-only="(?:zh|en)"/g;
+
+/** 从 openTagStart 之后找到同名标签的配对结束位置（同标签名计数，避免被同名嵌套截断） */
+function findElementEnd(html, tagName, openEnd) {
+  const re = new RegExp(`<(/?)${tagName}\\b[^>]*>`, 'gi');
+  re.lastIndex = openEnd;
+  let depth = 1;
+  let m;
+  while ((m = re.exec(html))) {
+    if (m[1] === '/') {
+      depth -= 1;
+      if (depth === 0) return m.index + m[0].length;
+    } else if (!m[0].endsWith('/>')) {
+      depth += 1;
+    }
+  }
+  fail(`壳页 ${tagName} 标签未闭合，无法按语言分块`);
+}
+
+/**
+ * 丢掉不属于 lang 的整块内容（产物里用 data-lang-only="zh|en" 标出）。
+ *
+ * 为什么必须在构建期丢、而不是运行时按 <html lang> 隐藏：
+ * 兜底块和 <noscript> 段所在的场景里 bundle 根本不执行（老设备 / JS 全禁），运行时没有再切换语言的机会；
+ * 而英文页 HTML 里只要还留着中文，构建门禁 tools/check-shell-cjk.mjs 就会直接失败——
+ * 门禁能过的前提是这一层先把另一种语言真正删掉，不是靠 CSS 遮住。
+ */
+export function dropForeignLangBlocks(html, lang) {
+  // 一次扫描收集所有「不属于 lang」的整块区间，再统一拼接；区间可能重叠（外层块内的内层块），按起点排序后合并
+  const ranges = [];
+  const re = new RegExp(LANG_ONLY_OPEN_RE.source, 'g');
+  let m;
+  while ((m = re.exec(html))) {
+    if (m[3] === lang) continue; // 保留这块，lastIndex 已推进，继续往后扫
+    ranges.push([m.index, findElementEnd(html, m[1], m.index + m[0].length)]);
+  }
+  let removed = 0;
+  let out = html;
+  if (ranges.length) {
+    ranges.sort((a, b) => a[0] - b[0]);
+    const merged = [ranges[0]];
+    for (const r of ranges.slice(1)) {
+      const last = merged[merged.length - 1];
+      if (r[0] < last[1]) last[1] = Math.max(last[1], r[1]);
+      else merged.push(r);
+    }
+    out = '';
+    let cursor = 0;
+    for (const [start, end] of merged) {
+      out += html.slice(cursor, start);
+      cursor = end;
+      removed += 1;
+    }
+    out += html.slice(cursor);
+  }
+  return { body: out.replace(LANG_ONLY_ATTR_RE, ''), removed };
+}
+
 /**
  * 把壳页标记按 lang 生成本地化注入体。
  * 英文页首帧就应是英文：bundle 是 644 KB 外链，慢网下要 8 秒才到，
@@ -94,7 +155,13 @@ export function localizeShellBody(body, lang) {
     fail(`壳页 i18n 键在映射里缺 ${lang}：${missing.join(', ')}（请在源码 DICT 补齐后重跑 emit-shell-dict）`);
   }
 
-  let out = body;
+  // 先按语言丢掉另一种语言的整块（兜底块 / noscript），再替换 39 个 i18n 节点
+  const dropped = dropForeignLangBlocks(body, lang);
+  if (dropped.removed === 0) {
+    fail(`壳页没有可丢弃的另一种语言块（lang=${lang}）：data-lang-only 标记丢失会让英文页残留中文`);
+  }
+
+  let out = dropped.body;
   for (const key of keys) {
     const want = SHELL_I18N[key][lang];
     const k = escRe(key);

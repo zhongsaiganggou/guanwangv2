@@ -53,7 +53,7 @@ const a11y = isZh
       home: '中赛钢构首页',
       quote: '获取项目报价',
       planning: '项目前期方案',
-      scrollHint: '上下滑动查看图纸与材料清单',
+      scrollHint: '下滑查看：图纸 · BOM · 导出',
       otherLang: 'English',
       otherLangHref: '/en/configurator/',
       disclaimer: '本页产出为方案级初步图纸与材料清单，不得直接用于施工与报审。',
@@ -67,7 +67,7 @@ const a11y = isZh
       home: 'ZhongSai home',
       quote: 'Get a quote',
       planning: 'Project planning',
-      scrollHint: 'Scroll for drawings and bill of materials',
+      scrollHint: 'Scroll for drawings · BOM · export',
       otherLang: '中文',
       otherLangHref: '/zh/configurator/',
       disclaimer: 'Output is scheme-level preliminary drawings and a bill of materials — not for construction or approval.',
@@ -119,14 +119,22 @@ const a11y = isZh
 
   <script is:inline>
     // 帧内可滚提示（仅 ?embed=1）：暗示首屏外还有图纸 / BOM / 导出。
-    // 不拦滚动、不占交互区；内容不溢出或用户已往下滚 60px 即收起。
+    // 不拦滚动、不占交互区；内容不溢出不出现，用户往下滚 24px 即本次加载内永久收起（回顶不再重现）。
     (function () {
       try {
         if (!/[?&]embed=1(&|$)/.test(location.search)) return;
         var doc = document.documentElement;
+        var dismissed = false; // once-only：靠标记，不靠属性来来回回
         var sync = function () {
+          if (dismissed) return;
+          // 24px 而不是 60px：轻微误触（回弹、地址栏收缩）不该把提示吃掉，但一旦真的往下读就收
+          if ((window.scrollY || 0) >= 24) {
+            dismissed = true;
+            doc.removeAttribute('data-scroll-hint');
+            return;
+          }
           var overflow = doc.scrollHeight - window.innerHeight > 120;
-          if (overflow && (window.scrollY || 0) < 60) doc.setAttribute('data-scroll-hint', '1');
+          if (overflow) doc.setAttribute('data-scroll-hint', '1');
           else doc.removeAttribute('data-scroll-hint');
         };
         window.addEventListener('scroll', sync, { passive: true });
@@ -210,12 +218,23 @@ const a11y = isZh
     }
 
     /* 帧内可滚提示：只管暗示，不加遮罩、不拦滚动；
-       仅在 ?embed=1 且内容确实溢出、且用户还没往下滚时由脚本打开 */
+       仅在 ?embed=1 且内容确实溢出、且用户还没往下滚时由脚本打开。
+       定位（2026-12-18 UI 设计师在真首页实测规格）：
+       - 不能再用 left:50% + translateX(-50%)：fixed 元素可用宽只剩一半（375−187.5），
+         文案被压成两行并盖住「6 榀 · 12 柱 · 13 檩」那行数据；改用 left/right+margin-inline:auto 撑满可用宽，
+         再由 width:max-content 收成单行。
+       - 手机帧底（帧内 837）有 49px 恒在父页底栏之后（.mobile-bar 56px 占屏幕 788–844），所以 ≤860 必须抬
+         --zs-hint-lift:68px（= 底栏 56 + 12 安全间距）。父页底栏高度一改，同步改这个常数。
+       - ≥861 桌面无底栏，只需防视口裁切（帧底在 900px 视口下裁 15px，12px 会跟着被裁掉），故 bottom:16px。 */
     .cfg-scrollhint {
       position: fixed;
-      left: 50%;
-      bottom: 12px;
-      transform: translateX(-50%) translateY(6px);
+      left: 0;
+      right: 0;
+      margin-inline: auto;
+      bottom: calc(12px + var(--zs-hint-lift, 0px));
+      width: max-content;
+      max-width: calc(100% - 24px);
+      white-space: nowrap;
       display: flex;
       align-items: center;
       gap: 6px;
@@ -225,14 +244,21 @@ const a11y = isZh
       color: #e8eef5;
       font-size: 13px;
       line-height: 1.2;
-      max-width: calc(100% - 24px);
+      box-shadow: 0 8px 20px rgba(8, 20, 32, 0.22);
       pointer-events: none;
       opacity: 0;
+      transform: translateY(6px);
       transition: opacity 0.2s ease, transform 0.2s ease;
       z-index: 40;
     }
-    .cfg-scrollhint-arrow { font-size: 14px; }
-    html[data-scroll-hint="1"] .cfg-scrollhint { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .cfg-scrollhint-arrow { font-size: 14px; color: var(--accent); }
+    html[data-scroll-hint="1"] .cfg-scrollhint { opacity: 1; transform: translateY(0); }
+    @media (max-width: 860px) {
+      html[data-embed="1"] .cfg-scrollhint { --zs-hint-lift: 68px; }
+    }
+    @media (min-width: 861px) {
+      html[data-embed="1"] .cfg-scrollhint { bottom: 16px; }
+    }
     @media (prefers-reduced-motion: reduce) { .cfg-scrollhint { transition: none; } }
   </style>
 </head>
