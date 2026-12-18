@@ -13,11 +13,12 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: '1dd2e285519d34390f1b04831e8b704e572e4ccf69529fbeae8e9b989e14fc6f', // v11（2026-12-18：派生量双语+去内部键名 / 图纸标题栏身份 ZS-SCHEME-0001 / 精度统一 / 导出中性文件名 / BOM 身份列）
-  bundle: '9b8dc2d4701501d2b26f9c96b067090e711900fd9d216e1160addf5c37691a1f', // v11
+  indexHtml: 'a91b97c342b0b1da05c704ba7a1c3683cc7429ba48d0e3a8bd2e6968b0b7e076', // v12（2026-12-18：精度按量纲分配 / 跨零点日期刷新 / 性能卡括号注本地化 / 死代码清理 / 注释中性化 / panel.note 静态串与 DICT.zh 对齐）
+  bundle: '89cc06cf81a1a60933b0724d4dc9c86a14e64d1e3eca421261d55022d342dcfb', // v12
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -57,6 +58,65 @@ const REQUIRED_ANCHORS = ['id="stage"', 'id="ctaReview"', 'id="ctaQuote"', 'id="
 
 function fail(message) {
   throw new Error(`[c12-artifact] ${message}`);
+}
+
+/* ------------------------------------------------ 壳页 i18n（按 lang 生成注入体） */
+
+const SHELL_KEY_RE = /data-i18n="([^"]+)"/g;
+const SHELL_ARIA_RE = /data-i18n-aria="([^"]+)"/g;
+const CJK_RE = /[\u3400-\u9fff]/;
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const htmlText = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const htmlAttr = (s) => htmlText(s).replace(/"/g, '&quot;');
+
+/** 壳页实际节点集（34 个文本 + 5 个 aria），按产物 DOM 现场枚举，不写死数量 */
+export function collectShellI18nKeys(body) {
+  const keys = new Set();
+  for (const m of body.matchAll(SHELL_KEY_RE)) keys.add(m[1]);
+  for (const m of body.matchAll(SHELL_ARIA_RE)) keys.add(m[1]);
+  return [...keys];
+}
+
+/**
+ * 把壳页标记按 lang 生成本地化注入体。
+ * 英文页首帧就应是英文：bundle 是 644 KB 外链，慢网下要 8 秒才到，
+ * 期间若壳页是中文，英文访客开局读的是整页中文（N9A）。
+ * 映射来自 DICT（scripts/emit-shell-dict.mjs 生成），不手抄，避免改文案时两处不同步。
+ * 两种语言都按 DICT 生成：zh 侧不能留产物里的静态串，否则 DICT.zh 与静态串一旦不同步，
+ * 用户看到的就是「首帧一个版本、bundle 起来（applyStaticText 在 init 与切语言时各跑一次）后换成另一版」的跳变。
+ * 2026-12-18 实测正是这一处：panel.note 静态串缺「36 m 阈值」一句，DICT.zh 有。
+ * 断言：产物里出现的每个键都必须按 lang 齐全；替换后逐个回读，英文侧残留中文即构建失败。
+ */
+export function localizeShellBody(body, lang) {
+  const keys = collectShellI18nKeys(body);
+  const missing = keys.filter((k) => !SHELL_I18N[k] || !String(SHELL_I18N[k][lang] || '').trim());
+  if (missing.length) {
+    fail(`壳页 i18n 键在映射里缺 ${lang}：${missing.join(', ')}（请在源码 DICT 补齐后重跑 emit-shell-dict）`);
+  }
+
+  let out = body;
+  for (const key of keys) {
+    const want = SHELL_I18N[key][lang];
+    const k = escRe(key);
+    out = out.replace(new RegExp(`(data-i18n="${k}"[^>]*>)([^<]*)(<)`, 'g'), (m, p1, p2, p3) => p1 + htmlText(want) + p3);
+    out = out.replace(new RegExp(`(aria-label=")([^"]*)("[^>]*data-i18n-aria="${k}")`, 'g'), (m, p1, p2, p3) => p1 + htmlAttr(want) + p3);
+  }
+
+  // 回读：文本节点必须等于该语言的映射值；英文侧另加「不得残留中文」（brand 厂名等非 i18n 节点不在断言范围）
+  for (const key of keys) {
+    const k = escRe(key);
+    const wantText = htmlText(SHELL_I18N[key][lang]);
+    for (const m of out.matchAll(new RegExp(`data-i18n="${k}"[^>]*>([^<]*)<`, 'g'))) {
+      const got = m[1];
+      if (lang === 'en' && CJK_RE.test(got)) fail(`英文壳页仍残留中文：${key} → "${got}"`);
+      if (got !== wantText) fail(`壳页文本未按 ${lang} 映射替换：${key} → "${got}"`);
+    }
+    for (const m of out.matchAll(new RegExp(`aria-label="([^"]*)"[^>]*data-i18n-aria="${k}"`, 'g'))) {
+      if (lang === 'en' && CJK_RE.test(m[1])) fail(`英文壳页 aria-label 仍残留中文：${key} → "${m[1]}"`);
+      if (m[1] !== htmlAttr(SHELL_I18N[key][lang])) fail(`壳页 aria-label 未按 ${lang} 映射替换：${key}`);
+    }
+  }
+  return out;
 }
 
 function sha256(buffer) {
