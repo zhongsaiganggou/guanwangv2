@@ -223,8 +223,9 @@ const a11y = isZh
        - 不能再用 left:50% + translateX(-50%)：fixed 元素可用宽只剩一半（375−187.5），
          文案被压成两行并盖住「6 榀 · 12 柱 · 13 檩」那行数据；改用 left/right+margin-inline:auto 撑满可用宽，
          再由 width:max-content 收成单行。
-       - 手机帧底（帧内 837）有 49px 恒在父页底栏之后（.mobile-bar 56px 占屏幕 788–844），所以 ≤860 必须抬
-         --zs-hint-lift:68px（= 底栏 56 + 12 安全间距）。父页底栏高度一改，同步改这个常数。
+       - 手机帧底（帧内 837）有 49px 恒在父页底栏之后（.mobile-bar 56px 占屏幕 788–844），所以必须抬过底栏。
+         抬高量自 v12.2 起由父页实测注入 --zs-hint-lift（cfg-lazy.js：帧底 − 底栏顶 + 12），
+         不再写死常量——常量相对帧底，而 320×720 上帧底整条在屏幕外，常量会跟着落进死区。
        - ≥861 桌面无底栏，只需防视口裁切（帧底在 900px 视口下裁 15px，12px 会跟着被裁掉），故 bottom:16px。 */
     .cfg-scrollhint {
       position: fixed;
@@ -253,9 +254,12 @@ const a11y = isZh
     }
     .cfg-scrollhint-arrow { font-size: 14px; color: var(--accent); }
     html[data-scroll-hint="1"] .cfg-scrollhint { opacity: 1; transform: translateY(0); }
-    @media (max-width: 860px) {
-      html[data-embed="1"] .cfg-scrollhint { --zs-hint-lift: 68px; }
-    }
+    /* 抬高量不再写死：帧底被父页底栏遮住多少只能由父页实测（cfg-lazy.js 注入 --zs-hint-lift /
+       --zs-embed-occl）。写死 68px 在矮屏上失效——320×720 时帧高撞 700 下限 + 顶栏 80 > 视口，
+       帧底整条落到屏幕外，相对帧底的常量怎么算都在死区里（2026-12-19 UI 设计师实测）。
+       没有父页注入时（直接打开 /zh/configurator/?embed=1）回退 12px。 */
+    html[data-embed="1"] { scroll-padding-bottom: var(--zs-embed-occl, 0px); }
+    html[data-embed="1"] .zs-c12 { padding-bottom: var(--zs-embed-occl, 0px); }
     @media (min-width: 861px) {
       html[data-embed="1"] .cfg-scrollhint { bottom: 16px; }
     }

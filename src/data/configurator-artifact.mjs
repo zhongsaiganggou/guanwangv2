@@ -17,8 +17,8 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'd388382b0c14e26a7bc1119a35ab7489d8bc880c1794397982047d1124da08cc', // v12.1（2026-12-18：兜底块按 data-lang-only 分语言 / 首帧 banner 与单位按钮由内联脚本按语言填，静态不留中文）
-  bundle: '5367c71750b9a5b34ba78e06cd83742816b92a2accfaa28f58d5ea3f3b9351f5', // v12.1（canvas aria-label 走 DICT aria.canvas，切语言随之更新）
+  indexHtml: 'd0568abf56df8d94151803f1153ac0429dd7df5f9a2707b96c89c2fcb666a6e5', // v12.2（2026-12-19：HUD ≤860 隐藏 / 面板与页尾按父页实占留白 / 提示胶囊抬高量改由父页注入）
+  bundle: 'b4659c04ad98cee591b03b81aa16a4ca56011a88c3d52a0345f6653dbf252b38', // v12.2（BOM 依据列与表头一起隐、单位并入数量、名称列拿回 33px）
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
