@@ -261,7 +261,9 @@ const a11y = isZh
     html[data-embed="1"] { scroll-padding-bottom: var(--zs-embed-occl, 0px); }
     html[data-embed="1"] .zs-c12 { padding-bottom: var(--zs-embed-occl, 0px); }
     @media (min-width: 861px) {
-      html[data-embed="1"] .cfg-scrollhint { bottom: 16px; }
+      /* 桌面无底栏时注入值恒为 0，仍等于 16px；平板（父页 886–1023 仍显示 .mobile-bar）靠这一档把实测抬高量接上，
+         否则 16px 相对帧底、正好落进底栏那 56px 里 */
+      html[data-embed="1"] .cfg-scrollhint { bottom: calc(16px + var(--zs-hint-lift, 0px)); }
     }
     @media (prefers-reduced-motion: reduce) { .cfg-scrollhint { transition: none; } }
   </style>
