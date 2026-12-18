@@ -16,8 +16,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: '8b09f00b1214dfd50273412d4441e039559829c7a3de5da33d7fe89bde345636',
-  bundle: '3063e611466bdcd74694fb069ce2c3b5e16818a30af8e92c1722372c52e9c563',
+  indexHtml: 'e567ebe1fbb5c1f0c11055234074f45e1207c2f0a187f615eab132d21255c368', // v8 文案修订（2026-12-18）
+  bundle: '0cced05ddd0b00214893419e5174e1ae48d82c1a4b934d9e24e138a049b06384', // v8
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -42,8 +42,13 @@ export const C12_V7_DIR = join(REPO_ROOT, 'src', 'c12', 'v7');
 export const C12_BUNDLE_URL_PATH = '/c12/bundle.js';
 export const C12_BUNDLE_PUBLIC_PATH = join(REPO_ROOT, 'public', 'c12', 'bundle.js');
 
-/** 内联 bundle 的唯一起始标记：用它定位，比正则扫 640KB 更稳且可断言语义 */
-const INLINE_BUNDLE_MARKER = '<script>(()=>{var Dn="zs-param@2.0-joint";';
+/**
+ * 内联 bundle 的定位锚点 = 源码常量 "zs-param@2.0-joint"。
+ * 不能用 `var Dn=` 这类压缩变量名做锚点：2026-12-18 文案修订后 esbuild 把它重命名成 Nn，
+ * 硬编码标记直接失配（构建报"找不到内联 bundle"）。版本字符串来自源码字面量，压缩不会改写。
+ * 定位之后仍然做字节全等校验，锚点只负责找位置，不承担正确性。
+ */
+const INLINE_BUNDLE_ANCHOR = Buffer.from('"zs-param@2.0-joint"');
 const SCRIPT_OPEN = '<script>';
 const SCRIPT_CLOSE = '</script>';
 
@@ -129,11 +134,12 @@ export function loadC12Artifact() {
   const bodyInner = html.subarray(bodyStart, bodyClose);
 
   // ---- 内联 bundle → 外链 ----
-  const markerAt = bodyInner.indexOf(INLINE_BUNDLE_MARKER);
-  if (markerAt < 0) fail('body 中找不到内联 bundle 标记，结构与验收版本不一致');
-  if (bodyInner.indexOf(INLINE_BUNDLE_MARKER, markerAt + 1) !== -1) fail('内联 bundle 标记出现多次，无法安全替换');
-  const inlineStart = markerAt + SCRIPT_OPEN.length;
-  const inlineEnd = bodyInner.indexOf(SCRIPT_CLOSE, inlineStart);
+  const anchorAt = bodyInner.lastIndexOf(INLINE_BUNDLE_ANCHOR);
+  if (anchorAt < 0) fail('body 中找不到版本锚点 "zs-param@2.0-joint"，结构与验收版本不一致');
+  const scriptOpenAt = bodyInner.lastIndexOf(Buffer.from(SCRIPT_OPEN), anchorAt);
+  if (scriptOpenAt < 0) fail('版本锚点之前没有 <script> 开标签，无法定位内联 bundle');
+  const inlineStart = scriptOpenAt + SCRIPT_OPEN.length;
+  const inlineEnd = bodyInner.indexOf(Buffer.from(SCRIPT_CLOSE), anchorAt);
   if (inlineEnd < 0) fail('内联 bundle 缺少 </script> 收口');
   const inlineScript = bodyInner.subarray(inlineStart, inlineEnd);
   if (inlineScript.length !== bundle.length || !inlineScript.equals(bundle)) {
@@ -141,7 +147,7 @@ export function loadC12Artifact() {
   }
 
   const bodyOut =
-    bodyInner.subarray(0, markerAt).toString('utf8') +
+    bodyInner.subarray(0, scriptOpenAt).toString('utf8') +
     `<script src="${C12_BUNDLE_URL_PATH}"></script>` +
     bodyInner.subarray(inlineEnd + SCRIPT_CLOSE.length).toString('utf8');
 
