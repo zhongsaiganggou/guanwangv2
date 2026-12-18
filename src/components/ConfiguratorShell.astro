@@ -1,0 +1,223 @@
+---
+// ConfiguratorShell.astro - /zh/configurator/ 与 /en/configurator/ 的完整文档外壳。
+//
+// 页面内容不重写、不重排版：body 直接来自验收锁定的 C12 v7 产物（见 data/configurator-artifact.mjs），
+// 这里只负责四件事：
+//   1. 换掉联调演示的 head —— 按获客文档第十二节 12.6 的 title / description / canonical+hreflang；
+//   2. <html lang> 按语言前缀写成 zh-CN / en（v7 原是硬编码 lang="zh"）；
+//   3. 保留站点既有口径：OG / Twitter / Organization + BreadcrumbList、预览环境 noindex、GTM 容器；
+//   4. 加站点级 chrome（前期页导流条 + 页脚内链），嵌入首页 iframe 时（?embed=1）自动隐藏。
+import { loadC12Artifact } from '../data/configurator-artifact.mjs';
+import { buildOrganizationJsonLd, buildBreadcrumbJsonLd, SITE_URL } from '../data/seo-structure';
+
+interface Props {
+  lang: 'zh' | 'en';
+}
+
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+
+const path = `/${lang}/configurator/`;
+const canonicalUrl = `${SITE_URL}${path}`;
+const enUrl = `${SITE_URL}/en/configurator/`;
+const zhUrl = `${SITE_URL}/zh/configurator/`;
+
+// 获客文档 12.6 原文（不得改写、不得加"免费"类表述）
+const title = isZh
+  ? '钢结构方案配置器：在线生成初步图纸与材料清单 | 中赛钢构'
+  : 'Steel Structure Configurator: Preliminary Drawings and BOM Online';
+const description = isZh
+  ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
+  : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing.';
+
+const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const ogImageUrl = `${SITE_URL}/images/og-default.jpg`;
+const gtmInit =
+  "window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());";
+
+const orgLd = buildOrganizationJsonLd();
+const crumbLd = buildBreadcrumbJsonLd(path);
+
+const art = loadC12Artifact();
+
+const a11y = isZh
+  ? {
+      // 面包屑文字必须与 seo-structure.ts 里 STATIC_BREADCRUMBS.configurator 逐字一致
+      crumbAria: '面包屑',
+      crumbHome: '首页',
+      crumbSelf: '在线配置器',
+      strip: '还没有尺寸？从地块与用途开始',
+      footNav: '站内链接',
+      home: '中赛钢构首页',
+      quote: '获取项目报价',
+      planning: '项目前期方案',
+      otherLang: 'English',
+      otherLangHref: '/en/configurator/',
+      disclaimer: '本页产出为方案级初步图纸与材料清单，不得直接用于施工与报审。',
+    }
+  : {
+      crumbAria: 'Breadcrumb',
+      crumbHome: 'Home',
+      crumbSelf: 'Configurator',
+      strip: 'No dimensions yet? Start from site and purpose',
+      footNav: 'Site links',
+      home: 'ZhongSai home',
+      quote: 'Get a quote',
+      planning: 'Project planning',
+      otherLang: '中文',
+      otherLangHref: '/zh/configurator/',
+      disclaimer: 'Output is scheme-level preliminary drawings and a bill of materials — not for construction or approval.',
+    };
+---
+
+<!DOCTYPE html>
+<html lang={isZh ? 'zh-CN' : 'en'}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta name="robots" content={isPreview ? 'noindex, follow' : 'index, follow'} />
+  <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
+
+  <!-- Hreflang：zh-CN 与 en 互指，x-default 指向英文（与站内 SEOHead 同口径） -->
+  <link rel="alternate" hreflang="en" href={enUrl} />
+  <link rel="alternate" hreflang="zh-CN" href={zhUrl} />
+  <link rel="alternate" hreflang="x-default" href={enUrl} />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content={ogImageUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="ZhongSai Steel Structure" />
+  <meta property="og:locale" content={isZh ? 'zh_CN' : 'en_US'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImageUrl} />
+
+  <!-- 首屏立刻取到 bundle：配置器 3D 与图纸都靠它，preload 让它与 CSS 并行 -->
+  <link rel="preload" as="script" href="/c12/bundle.js" />
+
+  <script is:inline set:html={gtmInit}></script>
+  {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
+  <script is:inline>
+    // 嵌入首页 iframe 时（?embed=1）收起站点级 chrome，避免与首页自身导航重复
+    try {
+      if (/[?&]embed=1(&|$)/.test(location.search)) document.documentElement.setAttribute('data-embed', '1');
+    } catch (e) {}
+  </script>
+
+  {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
+  {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+
+  <!-- v7 产物的全部样式（规则已收敛在 .zs-c12 下，不会溢出到其他页面） -->
+  <style is:inline set:html={art.css}></style>
+
+  <!-- 本页站点级 chrome（不属于配置器产物，单独一层命名） -->
+  <style is:inline>
+    html[data-embed="1"] .cfg-chrome { display: none !important; }
+
+    .cfg-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      flex-wrap: wrap;
+      padding: 8px 20px;
+      background: #0e2135;
+      color: #e8eef5;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    .cfg-crumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #cfdae6;
+    }
+    .cfg-crumbs a {
+      color: #cfdae6;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(207, 218, 230, .4);
+    }
+    .cfg-crumbs a:hover { color: #fff; border-bottom-color: #fff; }
+    .cfg-crumbs span[aria-current] { color: #fff; }
+    .cfg-strip-cta {
+      color: #f3d6a4;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(243, 214, 164, .5);
+      white-space: nowrap;
+    }
+    .cfg-strip-cta:hover { color: #fff; border-bottom-color: #fff; }
+    .cfg-strip a:focus-visible { outline: 2px solid #f3d6a4; outline-offset: 2px; }
+
+    .cfg-foot {
+      margin: 0 18px;
+      padding: 18px 0 32px;
+      border-top: 1px solid #dde4ec;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 24px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #47576a;
+    }
+    .cfg-foot nav { display: flex; gap: 8px 18px; flex-wrap: wrap; }
+    .cfg-foot a {
+      color: #16324f;
+      text-decoration: none;
+      border-bottom: 1px solid #b7c6d6;
+    }
+    .cfg-foot a:hover { border-bottom-color: #16324f; }
+    .cfg-foot a:focus-visible { outline: 2px solid #16324f; outline-offset: 2px; }
+    .cfg-foot p { margin: 0; max-width: 46ch; }
+
+    @media (max-width: 640px) {
+      .cfg-strip { padding: 8px 14px; font-size: 12px; }
+      .cfg-foot { margin: 0 12px; padding-bottom: 26px; }
+    }
+  </style>
+</head>
+
+<body class="zs-c12">
+  <div class="cfg-chrome cfg-strip">
+    <nav class="cfg-crumbs" aria-label={a11y.crumbAria}>
+      <a href={`/${lang}/`}>{a11y.crumbHome}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{a11y.crumbSelf}</span>
+    </nav>
+    <a class="cfg-strip-cta" href={`/${lang}/project-planning/`}>{a11y.strip} →</a>
+  </div>
+
+  <div class="cfg-app" set:html={art.body} />
+
+  <footer class="cfg-chrome cfg-foot">
+    <nav aria-label={a11y.footNav}>
+      <a href={`/${lang}/`}>{a11y.home}</a>
+      <a href={`/${lang}/steel-structure-quote/`}>{a11y.quote}</a>
+      <a href={`/${lang}/project-planning/`}>{a11y.planning}</a>
+      <a href={a11y.otherLangHref} hreflang={isZh ? 'en' : 'zh'}>{a11y.otherLang}</a>
+    </nav>
+    <p>{a11y.disclaimer}</p>
+  </footer>
+
+  {!isPreview && (
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-KTPL3HPN"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe>
+    </noscript>
+  )}
+</body>
+</html>

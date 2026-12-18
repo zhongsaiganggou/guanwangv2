@@ -20,6 +20,9 @@ const u = (p: string) => base + p;
 const langHref = base;
 const altLangHref = c ? '/en/' : '/zh/';
 const quoteHref = u('steel-structure-quote/');
+/* S8T 在线配置器：独立页与首页板块共用同一份页面，iframe 里带 ?embed=1 收起站点级 chrome */
+const cfgPageHref = u('configurator/');
+const cfgEmbedSrc = u('configurator/?embed=1');
 /* 走查 P0-1：首页导航与内页共用同一份 6 项（data/nav-items.ts），不再各写一套 */
 const navItems = mainNav(lang, '#solutions');
 const solutionsItem = navItems.find((i): i is Extract<NavItem, { kind: 'dropdown' }> => i.kind === 'dropdown')!;
@@ -37,6 +40,17 @@ const description = c
   : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong.';
 
 const zhT = {
+  // S8T 在线配置器板块（2026-12-18）：文案红线按获客文档 12.7 —— 不写"免费"，图纸一律"方案级初步图纸"
+  "cfg.label": "在线配置器",
+  "cfg.h2": "<span class=\"cl\">先按尺寸配一版，</span><span class=\"cl\">再谈报价。</span>",
+  "cfg.note": "在三维视图里调整跨度、檐高与吊车吨位，参数、方案级初步图纸与材料清单同源更新。结果可交工程师复核，也可按清单询价。",
+  "cfg.facadeTitle": "三维配置器 · 参数、图纸、材料清单同源",
+  "cfg.facadeNote": "滚动到此处才开始加载，不影响本页其余内容的打开速度。",
+  "cfg.load": "加载配置器",
+  "cfg.iframeTitle": "中赛钢构参数化钢结构配置器：三维视图、方案级初步图纸与材料清单",
+  "cfg.open": "在新页面打开完整配置器",
+  "cfg.noscript": "配置器需要启用 JavaScript。可",
+  "cfg.noscriptLink": "直接打开完整配置器",
   "hero.h1": "从图纸<br>到施工现场。",
   "hero.lead": "钢板进厂，集装箱出厂。<span class=\"nw\">深化</span>、<span class=\"nw\">切割</span>、<span class=\"nw\">组立</span>、<span class=\"nw\">焊接</span>、<span class=\"nw\">涂装</span>、<span class=\"nw\">质检</span>、<span class=\"nw\">装柜</span>，一条链路在东莞、惠州两个制造基地里走完。",
   "s2.h2": "<span class=\"cl\">两个基地，</span><span class=\"cl\">一条受控链路。</span>",
@@ -243,6 +257,16 @@ const zhT = {
   "a11y.close": "关闭菜单"
 };
 const enT = {
+  "cfg.label": "Online configurator",
+  "cfg.h2": "<span class=\"cl\">Configure to size first,</span><span class=\"cl\">quote second.</span>",
+  "cfg.note": "Set span, eave height and crane capacity in a 3D view; parameters, scheme-level preliminary drawings and the bill of materials update from one source. Send the result for engineering review, or request pricing from the list.",
+  "cfg.facadeTitle": "3D configurator · one source for parameters, drawings and BOM",
+  "cfg.facadeNote": "It loads only when you scroll here, so the rest of this page stays fast.",
+  "cfg.load": "Load the configurator",
+  "cfg.iframeTitle": "ZhongSai parametric steel structure configurator: 3D view, scheme-level preliminary drawings and bill of materials",
+  "cfg.open": "Open the full configurator in a new page",
+  "cfg.noscript": "The configurator needs JavaScript enabled. You can ",
+  "cfg.noscriptLink": "open the full configurator directly",
   "rail.2": "years exporting",
   "s0b.wx": "WeChat",
   "s0b.wxOpen": "Open WeChat QR codes",
@@ -1047,6 +1071,54 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
       </div>
     </section>
 
+    <!-- S8T 在线配置器（2026-12-18）：iframe 隔离承载 v7 完整配置器，进视口才写 src；高度固定，零 CLS -->
+    <section class="section cfg-band" id="configurator" data-screen-label="S8T 在线配置器">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="sec-label"><span>{t['cfg.label']}</span></p>
+            <h2 class="h2" set:html={t['cfg.h2']}></h2>
+          </div>
+          <p class="head-note">{t['cfg.note']}</p>
+        </div>
+
+        <div class="cfg-frame" data-cfg-frame>
+          <iframe
+            class="cfg-iframe"
+            id="cfgIframe"
+            data-src={cfgEmbedSrc}
+            title={t['cfg.iframeTitle']}
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="fullscreen"
+          ></iframe>
+          <div class="cfg-facade" data-cfg-facade>
+            <div class="cfg-facade-inner">
+              <p class="cfg-facade-title">{t['cfg.facadeTitle']}</p>
+              <button class="btn btn-brass cfg-facade-btn" type="button" data-cfg-load>
+                <span>{t['cfg.load']}</span><span class="arrow" aria-hidden="true">↗</span>
+              </button>
+              <p class="cfg-facade-note">{t['cfg.facadeNote']}</p>
+              <a class="cfg-facade-alt tlink" href={cfgPageHref} data-cfg-alt>
+                <span>{t['cfg.open']}</span><span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cfg-band-foot">
+          <a class="tlink" href={cfgPageHref}>
+            <span>{t['cfg.open']}</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <noscript>
+          <p class="cfg-noscript">
+            {t['cfg.noscript']}<a class="tlink" href={cfgPageHref}>{t['cfg.noscriptLink']}</a>
+          </p>
+        </noscript>
+      </div>
+    </section>
+
     <!-- S9 询价 -->
     <section class="cta" id="rfq" data-screen-label="S9 询价">
       <img class="cta-bg" src="/images/home-v3/mfg-4-painting.jpg" width="800" height="533" loading="lazy" decoding="async" alt="">
@@ -1216,6 +1288,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
 
 
+  <script src="../scripts/cfg-lazy.js"></script>
   <script src="../scripts/home-v3.js"></script>
 </body>
 </html>
