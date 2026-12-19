@@ -118,29 +118,48 @@ const a11y = isZh
   </script>
 
   <script is:inline>
-    // 帧内可滚提示（仅 ?embed=1）：暗示首屏外还有图纸 / BOM / 导出。
-    // 不拦滚动、不占交互区；内容不溢出不出现，用户往下滚 24px 即本次加载内永久收起（回顶不再重现）。
+    // 帧内可滚提示（仅 ?embed=1）：暗示首屏外还有图纸 / BOM / 导出。不拦滚动、不占交互区。
+    // v12.4 三条修法（QA A 线 7720734459959495658 实测：原实现只挂 scroll/resize + 600/1800ms 两个定时点，
+    // 且 scrollY ≥ 24 一出现就永久 dismissed——程序滚动、回弹、地址栏收缩都会把提示白白吃掉）：
+    //  ① 触发改由内容尺寸驱动：ResizeObserver 盯 html + body（bundle 挂载、图纸渲染、切语言换文案都会改内容高度），
+    //     定时点只留一个 4s 兜底（极老浏览器没有 ResizeObserver 时才有意义）。
+    //  ② dismissed 只在「用户自己滚」时置位：wheel / touchmove / 键盘滚动先打 userScrolled，程序滚动不算。
+    //  ③ 提示节点已挪到 bundle 脚本之前（body 里 .cfg-scrollhint 排在 .cfg-app 前），12KB/s 慢网下不再等 644KB 脚本。
     (function () {
       try {
         if (!/[?&]embed=1(&|$)/.test(location.search)) return;
         var doc = document.documentElement;
-        var dismissed = false; // once-only：靠标记，不靠属性来来回回
+        var dismissed = false; // once-only：本次加载内不再出现
+        var userScrolled = false; // 只有真实输入产生的滚动才算「用户往下读了」
         var sync = function () {
           if (dismissed) return;
-          // 24px 而不是 60px：轻微误触（回弹、地址栏收缩）不该把提示吃掉，但一旦真的往下读就收
-          if ((window.scrollY || 0) >= 24) {
+          if (userScrolled && (window.scrollY || 0) >= 24) {
             dismissed = true;
             doc.removeAttribute('data-scroll-hint');
             return;
           }
-          var overflow = doc.scrollHeight - window.innerHeight > 120;
-          if (overflow) doc.setAttribute('data-scroll-hint', '1');
+          if (doc.scrollHeight - window.innerHeight > 120) doc.setAttribute('data-scroll-hint', '1');
           else doc.removeAttribute('data-scroll-hint');
         };
+        var onUser = function () {
+          userScrolled = true;
+        };
+        window.addEventListener('wheel', onUser, { passive: true });
+        window.addEventListener('touchmove', onUser, { passive: true });
+        // 键盘滚动同样是真实输入：否则 PageDown / 空格滚下去，提示会一直挂着
+        window.addEventListener('keydown', function (e) {
+          if (e.key === 'PageDown' || e.key === ' ' || e.key === 'ArrowDown' || e.key === 'End') userScrolled = true;
+        });
         window.addEventListener('scroll', sync, { passive: true });
         window.addEventListener('resize', sync);
-        setTimeout(sync, 600); // 配置器挂载后布局才定稿，晚两次各判一次
-        setTimeout(sync, 1800);
+        if (window.ResizeObserver) {
+          try {
+            var ro = new ResizeObserver(sync);
+            ro.observe(doc);
+            if (document.body) ro.observe(document.body);
+          } catch (e) {}
+        }
+        setTimeout(sync, 4000); // 兜底：没有 ResizeObserver 的浏览器只看这一次
       } catch (e) {}
     })();
   </script>
@@ -284,13 +303,15 @@ const a11y = isZh
     <a class="cfg-strip-cta" href={`/${lang}/project-planning/`}>{a11y.strip} →</a>
   </div>
 
-  <div class="cfg-app" set:html={shellBody} />
-
   {/* 帧内可滚提示：首页 iframe 只露 757px，BOM / 图纸 / 导出都在首屏外（390×844 实测内容 3,635px）。
-      只做暗示，不加遮罩、不拦滚动；用户往下滚一点即自动消失（JS 只在 ?embed=1 时打开）。 */}
+      只做暗示，不加遮罩、不拦滚动；用户往下滚一点即自动消失（JS 只在 ?embed=1 时打开）。
+      v12.4：节点排在 .cfg-app 之前——产物把 644KB 的 bundle 脚本放在 .cfg-app 末尾，12KB/s 慢网下
+      解析会卡在那儿几秒，节点排在它后面就等于「脚本没到、提示不出现」，白白空出一个空白窗。 */}
   <div class="cfg-scrollhint" id="cfgScrollHint" aria-hidden="true">
     <span>{a11y.scrollHint}</span><span class="cfg-scrollhint-arrow" aria-hidden="true">↓</span>
   </div>
+
+  <div class="cfg-app" set:html={shellBody} />
 
   <footer class="cfg-chrome cfg-foot">
     <nav aria-label={a11y.footNav}>
