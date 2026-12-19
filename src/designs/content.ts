@@ -16,7 +16,7 @@ export const brand = {
     yearsSteel: 20,
     yearsExport: 15,
     bases: '2',
-    countries: '60+',
+    countries: '40+',
   },
   email: 'zb@zhongsai-steelstructure.com',
   whatsapp: 'https://wa.me/8613192007378',
