@@ -23,12 +23,16 @@ const enUrl = `${SITE_URL}/en/configurator/`;
 const zhUrl = `${SITE_URL}/zh/configurator/`;
 
 // 获客文档 12.6 原文（不得改写、不得加"免费"类表述）
+// v12.7：本处是全站唯一描述来源 —— 静态 meta / og / twitter 与运行时最终值都读这一个字符串。
+// C12 产物原先在运行时改写 document meta description（自带一份不同词的中英描述，英文侧无国家口径），
+// 造成「静态值 ≠ 运行时值」；已在产物里删掉那段改写（见 data/configurator-artifact.mjs 的 PIN 注释）。
+// 英文侧补齐与中文同口径的已批准事实（40+ countries / 15 years of export experience），不引入新事实。
 const title = isZh
   ? '钢结构方案配置器：在线生成初步图纸与材料清单 | 中赛钢构'
   : 'Steel Structure Configurator: Preliminary Drawings and BOM Online';
 const description = isZh
   ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
-  : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing.';
+  : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing. CE EN 1090 and CIDB certified, with 15 years of export experience and 40+ countries of project experience.';
 
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const ogImageUrl = `${SITE_URL}/images/og-default.jpg`;
