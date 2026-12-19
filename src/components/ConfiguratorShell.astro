@@ -308,7 +308,7 @@ const a11y = isZh
       v12.4：节点排在 .cfg-app 之前——产物把 644KB 的 bundle 脚本放在 .cfg-app 末尾，12KB/s 慢网下
       解析会卡在那儿几秒，节点排在它后面就等于「脚本没到、提示不出现」，白白空出一个空白窗。 */}
   <div class="cfg-scrollhint" id="cfgScrollHint" aria-hidden="true">
-    <span>{a11y.scrollHint}</span><span class="cfg-scrollhint-arrow" aria-hidden="true">↓</span>
+    <span data-i18n="hint.scroll">{a11y.scrollHint}</span><span class="cfg-scrollhint-arrow" aria-hidden="true">↓</span>
   </div>
 
   <div class="cfg-app" set:html={shellBody} />
