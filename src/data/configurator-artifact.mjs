@@ -17,10 +17,10 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'aa74741d84fe409498d042c916ba5382d968e7cecf5dcd6a84829e9734f4c1fe', // v12.4（2026-12-19：BOM 容器查询门控 280/260 + 320 档隐藏编号 + DXF \U+ 转义 + 图签品牌收口 + A01–A07 名称与一致性表同词）
-  bundle: 'f6379b669ffeed39c3c1b9b1a6668ac67ad5701ef4a92fb23a9bc81d3c35dd78', // v12.4（644,657 B：styles.css 两条 @container 排在基础规则之后；common.mjs dxfAscii；bom.mjs 名称去单位括号）
+  indexHtml: '7208efbe380be6bb1a71cb8213b4f7a434c150d6a6f9b101472dd182def98abc', // v12.4.1（2026-12-19：BOM 隐藏编号门槛 260→297 + 英文一致性表 7 串单数化 + 英文项目名 Title Case）
+  bundle: 'a8ac899e2a4b647daeade55b5de4a217022c8413d0e24239ca6a4578773df235', // v12.4.1（644,603 B：同批文案与门控改动，样式/逻辑结构不变）
   // 字节数以这里为唯一来源：验收脚本别再写死数字（v12.3 → v12.4 换包时写死的那处 644554 就是这么红的）。
-  bundleBytes: 644657,
+  bundleBytes: 644603,
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
