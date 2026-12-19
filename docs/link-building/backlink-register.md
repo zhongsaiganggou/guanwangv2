@@ -52,6 +52,7 @@
 | 39 | 2026-12-14 | LinkedIn 个人号 | B | EN/ZH | CIDB COA 进口钢结构（cidb-coa-imported-steel-structures） | EN: https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/ | 裸 URL，自动成 `https://lnkd.in/gZXupjDg`（EN）、`https://lnkd.in/gxjM_zm5`（ZH）与 `https://lnkd.in/gDvKAeQ2`（WhatsApp）；普通帖无法给词加超链接 | 永久链接 `https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/`；share URN `urn:li:share:7538072081113169920`；activity URN `urn:li:activity:7538072082027495424` | `linkedin.com/safety/go/` + `lnkd.in` 短链包装 | 渲染 `<a>` 无 rel；外链经 LinkedIn `/safety/go` 包装，按 nofollow / 仅曝光计，待 24h 复核 | ✅ 已上线（公开发布，页面显示“成功发布动态”；帖子详情 200、正文完整） | 自动 | 发布当天 200；三条短链均已在浏览器中间页确认目标：EN 文章、ZH 文章、wa.me/8613192007378；2026-12-15 24h 回读：帖子 200、`lnkd.in/gZXupjDg` 与 `lnkd.in/gxjM_zm5` 均 200 | 2,423 字符源稿（DOM innerText 2,479，含换行），3 条链接、12 个中英标签；无禁用词、未新增事实数字；EN/ZH 落地页发布前浏览器复核均 200；上一帖为 2026-12-07 #35，本周额度符合 ≤1 帖/周；证据 `observations/2026-12-14/linkedin-post-evidence.json` |
 | 40 | 2026-12-17 | BMAAK（拟，肯尼亚建材协会） | A | EN | 会员资格确认邮件（Corporate Membership 问询，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-bmaak-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-17 回读 bmaak.or.ke/membership 200：明确欢迎国际企业，Corporate Member Ksh 20,000/年；官网未见公开会员名录，是否给链接在邮件中询问；发送前需本人确认会费与署名；不自动提交表单/邮件 |
 | 41 | 2026-12-18 | LinkedIn（拟，2026-12-28 周一） | B | EN + ZH | 钢结构出口单据（steel-structure-export-documents-guide） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-export-documents-guide/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-export-documents-guide/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-export-documents-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,644 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-18 均 200；排 2026-12-28（12-21 已排报价单帖，LinkedIn ≤1 帖/周）；无新增事实数字 |
+| 42 | 2026-12-19 | LinkedIn（拟，2027-01-04 周一） | B | EN + ZH | 中国钢结构工厂验厂清单（steel-structure-factory-audit-checklist） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-factory-audit-checklist/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-factory-audit-checklist/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-factory-audit-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,995 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-19 均 200；排 2027-01-04（12-21 报价单帖、12-28 出口单据帖之后，LinkedIn ≤1 帖/周）；无新增事实数字 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -271,4 +272,17 @@
 - 观测待办：#39（12-14 帖）7 日回读落在 2026-12-21；12-20 周日观测轮可合并做存活与短链回读。#36 简书草稿仍待本人发布。
 - 渠道分级：不调整。本周唯一实际发布仍为 12-14 #39（LinkedIn 个人号）。
 - 连续无可投递：12-15（Tier C）、12-16（未产出）、12-17（Tier A）、12-18（素材适配）四轮无新增外链；按规则在简报提出「暂停铺量、先恢复登录态/解除卡点」建议，由本人决定。
+- Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
+
+## 十二、2026-12-19 周六 素材适配（LinkedIn 2027-01-04 帖）
+
+- 单位类型：周六素材适配。Tier B 仍无可用渠道：LinkedIn 本周额度已于 12-14 #39 用掉（12-21 报价单帖已排）；简书处于 ≤1 篇/2 周 窗口且发布按钮属本人；CSDN 等级/标签/封面卡点未解；知乎暂停第二篇；Scribd 暂停；SOP §9 对 Telegraph 明确「仅保留现有条目，不再新增」。本轮新增外链 **0 条**，未登录平台、未发布内容、未提交表单。
+- 选题：`steel-structure-factory-audit-checklist`（如何审核中国钢结构工厂）。理由：验厂是海外买家下单前最硬的信任问题，直接服务询盘转化；此前外链未用过该主题（已用：螺栓vs焊接、采矿钢结构、CIDB COA、报价单、基础设计、选型、进口常见错误、出口单据）；与 12-21 报价单帖、12-28 出口单据帖组成「验厂 → 报价 → 单据」的采购链，互不蚕食；与 12-19 站内新发的仓库成本文章意图不同。
+- 落地页复核（2026-12-19，命令行 GET + 标题回读）：EN `https://zhongsai-steelstructure.com/en/blog/steel-structure-factory-audit-checklist/` 200（`Steel Factory Audit Checklist for Overseas Buyers`）；ZH `https://zhongsai-steelstructure.com/zh/blog/steel-structure-factory-audit-checklist/` 200（`如何审核中国钢结构工厂？实用验厂清单 | 中赛钢构`）。
+- 产出：`drafts/linkedin-steel-structure-factory-audit-bilingual.md`。2,995 字符、44 行、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；7 个板块（工厂 vs 中间商、产能设备、焊接质控、检测记录、包装与出口、危险信号、远程验厂）与责任边界全部取自该篇已上线文章；品牌事实仅用 20 年钢结构、15 年出口、广东制造基地、CE EN 1090 / CSA CWB / CIDB，无新增数字。
+- 排期：2027-01-04（周一）。12-21 报价单帖、12-28 出口单据帖已排，三帖间隔一周，符合 ≤1 帖/周。
+- 本轮未做：Scribd PDF 排版源（渠道仍处 410 删除暂停）；简书新稿（#36 待本人发布，报价单简书稿已在库，继续堆稿无意义）。
+- 观测待办：#39（12-14 帖）7 日回读落在 2026-12-21；12-20 周日观测轮执行存活、短链与 rel 回读。
+- 渠道分级：不调整。本周实际发布仍只有 12-14 #39。
+- 连续无可投递：12-15（Tier C）、12-16（未产出）、12-17（Tier A）、12-18（素材适配）、12-19（素材适配）五轮 0 新增；按规则再次提出「暂停铺量、先集中恢复登录态 / 解除卡点」，由本人决定。
 - Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
