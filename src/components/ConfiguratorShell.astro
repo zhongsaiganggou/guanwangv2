@@ -31,12 +31,17 @@ const description = isZh
   ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
   : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing. CE EN 1090 and CIDB certified; 15 years of export experience and projects in 40+ countries.';
 
-// v12.8 窄屏候选样式：只随英文页输出（见样式内注释）。
-const enNarrowCss = `/* 英文窄屏松弛：只放开换行，≥421px 不生效 */
-@media (max-width: 420px) {
+// v12.10 窄屏候选样式：只随英文页输出（见样式内注释）。
+const enNarrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收内边距，≥426px 不生效 */
+@media (max-width: 425px) {
   .zs-c12 .badge-joint { white-space: normal; }
   .zs-c12 #modeSeg { flex-wrap: wrap; max-width: 100%; }
   .zs-c12 .bom-table .st { white-space: normal; }
+  /* 编号列可见（可视箱 ≥297，与产物同阈值）时横向内边距 8→4 */
+  @container (min-width: 297px) {
+    .zs-c12 .bom-table thead th,
+    .zs-c12 .bom-table tbody td { padding-left: 4px; padding-right: 4px; }
+  }
 }`;
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -65,11 +70,14 @@ const enNarrowCss = `/* 英文窄屏松弛：只放开换行，≥421px 不生�
 //   英文不含国家口径），于是爬虫 / 分享卡读到站点口径、浏览器里读到另一套。守卫只把这两个值锚回上方常量，
 //   不改产物其他行为——产物是字节锁定的验收件，不能靠改它来对齐。
 //
-// [narrow] 英文窄屏（≤420px）横向溢出：① 页级——头部 badge-joint 单行 342px、#modeSeg 三枚 chip 合计 340.9px，
+// [narrow] 英文窄屏（≤425px）横向溢出：① 页级——头部 badge-joint 单行 342px、#modeSeg 三枚 chip 合计 340.9px，
 //   320 视口把文档撑到 354px（+34；中文页 0）；② 帧内——BOM 表 min-content 275.3（≤375 段）/ 335.1（390 段）
 //   大于可视箱，.st「TBC by engineer」nowrap 是最大一块（108.9），右边界裁掉 STATE 列。
-//   三条规则只放开换行：不改字串、字号、列序、不动产物字节；只发英文页（中文本来零溢出，
-//   放开换行只会让 Description/State 两列在 ≤420 重新分配：360 实测 89→102.5 / 93→79.5）。
+//   规则只放开换行 + 收内边距：不改字串、字号、列序、不动产物字节；只发英文页（中文本来零溢出，
+//   放开换行只会让 Description/State 两列在窄档重新分配：360 实测 89→102.5 / 93→79.5）。
+//   断点 425 而不是 420：421–424 还有 1–4px 残差（表宽/页级各一处），425 箱 335 ≥ 地板 294.7 已干净。
+//   内边距 8→4 只在「编号列可见」档生效（与产物 @container 297 同阈值，用容器查询而非视口判断）：
+//   4 个支撑 min-content 的列各让 8px，地板 294.7→262.7，390/375 那 +10 由内边距消化，不必再收字串。
 //   [strip-cta] 窄屏导流条 CTA：英文长句单行 301px，带滚动条的窄窗（clientWidth 305）右边界 315 会撑出 10px，
 //   ≤420 允许换行即可；中文短句 181.9，不受影响。
 
