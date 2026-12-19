@@ -23,12 +23,13 @@ const enUrl = `${SITE_URL}/en/configurator/`;
 const zhUrl = `${SITE_URL}/zh/configurator/`;
 
 // 获客文档 12.6 原文（不得改写、不得加"免费"类表述）
+// v12.7：英文描述补国家口径，与中文「40+ 国家项目经验」对称；两条都不得出现 "free" 类表述。
 const title = isZh
   ? '钢结构方案配置器：在线生成初步图纸与材料清单 | 中赛钢构'
   : 'Steel Structure Configurator: Preliminary Drawings and BOM Online';
 const description = isZh
   ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
-  : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing.';
+  : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing. CE EN 1090 and CIDB certified; 15 years of export experience and projects in 40+ countries.';
 
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const ogImageUrl = `${SITE_URL}/images/og-default.jpg`;
@@ -312,6 +313,38 @@ const a11y = isZh
   </div>
 
   <div class="cfg-app" set:html={shellBody} />
+
+  <script is:inline define:vars={{ seoTitle: title, seoDesc: description }}>
+    // v12.7：静态与运行时描述同源。
+    // 产物 bundle 启动时与每次切语言都会执行 applyMeta（document.title = t('meta.title')、
+    // meta[name=description] = t('meta.desc')），把本页 head 换成产物自带文案：中文描述不含
+    // 「40+ 国家项目经验」、英文描述不含国家口径。结果就是爬虫 / 分享卡读到站点口径，
+    // 浏览器里（渲染 JS 的搜索与用户）读到另一套——同一页面两条描述。
+    // 这里只把 title 与 description 锚回本文件上方那对常量（唯一来源），不改产物任何其他行为；
+    // 产物是字节锁定的验收件（C12_PINS），不能靠改它来对齐。
+    (function () {
+      var fix = function () {
+        try {
+          if (document.title !== seoTitle) document.title = seoTitle;
+          var m = document.querySelector('meta[name="description"]');
+          if (m && m.getAttribute('content') !== seoDesc) m.setAttribute('content', seoDesc);
+        } catch (e) {}
+      };
+      fix();
+      try {
+        new MutationObserver(fix).observe(document.head, {
+          childList: true,
+          subtree: true,
+          characterData: true,
+          attributes: true,
+        });
+      } catch (e) {
+        // 没有 MutationObserver / document.head 异常时退回事件兜底
+        document.addEventListener('DOMContentLoaded', fix);
+        window.addEventListener('load', fix);
+      }
+    })();
+  </script>
 
   <footer class="cfg-chrome cfg-foot">
     <nav aria-label={a11y.footNav}>
