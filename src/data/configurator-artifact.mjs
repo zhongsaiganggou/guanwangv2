@@ -17,10 +17,10 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: '7208efbe380be6bb1a71cb8213b4f7a434c150d6a6f9b101472dd182def98abc', // v12.4.1（2026-12-19：BOM 隐藏编号门槛 260→297 + 英文一致性表 7 串单数化 + 英文项目名 Title Case）
-  bundle: 'a8ac899e2a4b647daeade55b5de4a217022c8413d0e24239ca6a4578773df235', // v12.4.1（644,603 B：同批文案与门控改动，样式/逻辑结构不变）
+  indexHtml: 'a66fdeaa57e660786d4752e4e9082b614d940602a8f95426f324f23b26019897', // v12.4.2（2026-12-19：提示灯随 #langBtn 切语言 + 297 门控注释更正并补 DICT 键）
+  bundle: '4a3c7ec0313a3e4737ee1f71fdab9136b98b00028b052074293d3e4560977704', // v12.4.2（644,746 B：多出的 143 B 全是 hint.scroll 双语串）
   // 字节数以这里为唯一来源：验收脚本别再写死数字（v12.3 → v12.4 换包时写死的那处 644554 就是这么红的）。
-  bundleBytes: 644603,
+  bundleBytes: 644746,
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
