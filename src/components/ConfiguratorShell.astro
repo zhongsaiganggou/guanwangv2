@@ -31,6 +31,22 @@ const description = isZh
   ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
   : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing. CE EN 1090 and CIDB certified; 15 years of export experience and projects in 40+ countries.';
 
+// v12.8 窄屏候选样式：只随英文页输出（见样式内注释）。
+const enNarrowCss = `/* v12.8：英文页在窄屏（≤420px）有两类横向溢出，根因都是产物里 nowrap 的英文长串。
+   ① 页级：头部 badge-joint「Parametric scheme · 3D / drawings / BOM from one source」单行 342px、
+      模式分段三枚 chip 合计 340.9px，320px 视口下把文档撑到 354px（+34px，中文页为 0）；
+   ② 帧内：BOM 表 min-content 275.3（≤375 段）/ 335.1（390 段）大于可视箱 260/300/315/330，
+      状态胶囊「TBC by engineer」nowrap 是其中最大一块（108.9），右边界把 STATE 列裁掉。
+   三条规则只放开换行：不改字串、不改字号、不改列序、不动产物字节（C12_PINS 不涉及）。
+   ≥421px 一律不生效，桌面与平板版式零变化。
+   只输出到 /en/configurator/：中文页本来就没有溢出，放开换行会让 Description/State 两列在 ≤420
+   重新分配（360 实测 89→102.5 / 93→79.5，行高不变），属无收益改动，连样式一起不发给中文页。 */
+@media (max-width: 420px) {
+  .zs-c12 .badge-joint { white-space: normal; }
+  .zs-c12 #modeSeg { flex-wrap: wrap; max-width: 100%; }
+  .zs-c12 .bom-table .st { white-space: normal; }
+}`;
+
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const ogImageUrl = `${SITE_URL}/images/og-default.jpg`;
 const gtmInit =
@@ -292,6 +308,7 @@ const a11y = isZh
     }
     @media (prefers-reduced-motion: reduce) { .cfg-scrollhint { transition: none; } }
   </style>
+  {!isZh && <style is:inline set:html={enNarrowCss} />}
 </head>
 
 <body class="zs-c12">
