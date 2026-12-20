@@ -31,16 +31,18 @@ const description = isZh
   ? '按尺寸在线配置钢结构方案，即时查看三维建造演示，生成方案级初步图纸与材料清单，可交工程师复核或直接询价。CE EN 1090、CIDB 认证，出口 15 年、40+ 国家项目经验。'
   : 'Configure a steel structure by size online, view a 3D build demo, and generate scheme-level preliminary drawings with a bill of materials. Send it to our engineers for review or request pricing. CE EN 1090 and CIDB certified; 15 years of export experience and projects in 40+ countries.';
 
-// v12.10 窄屏候选样式：只随英文页输出（见样式内注释）。
-const enNarrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收内边距，≥426px 不生效 */
+// v12.11 窄屏松弛：按「内容语言」生效，不再按「壳语言」决定是否输出。
+// 两个入口都下发这段样式，选择器统一加 html[lang="en"]：中文内容（html lang="zh-CN"）天然不命中，
+// 而 /zh/ 入口切英文后产物会把 documentElement.lang 写成 "en"（bundle 内 applyLang），规则随即生效。
+const narrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收内边距，≥426px 不生效 */
 @media (max-width: 425px) {
-  .zs-c12 .badge-joint { white-space: normal; }
-  .zs-c12 #modeSeg { flex-wrap: wrap; max-width: 100%; }
-  .zs-c12 .bom-table .st { white-space: normal; }
+  html[lang="en"] .zs-c12 .badge-joint { white-space: normal; }
+  html[lang="en"] .zs-c12 #modeSeg { flex-wrap: wrap; max-width: 100%; }
+  html[lang="en"] .zs-c12 .bom-table .st { white-space: normal; }
   /* 编号列可见（可视箱 ≥297，与产物同阈值）时横向内边距 8→4 */
   @container (min-width: 297px) {
-    .zs-c12 .bom-table thead th,
-    .zs-c12 .bom-table tbody td { padding-left: 4px; padding-right: 4px; }
+    html[lang="en"] .zs-c12 .bom-table thead th,
+    html[lang="en"] .zs-c12 .bom-table tbody td { padding-left: 4px; padding-right: 4px; }
   }
 }`;
 
@@ -51,6 +53,11 @@ const enNarrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收�
 //
 // [chrome] 导流条 / 页脚：面包屑文字必须与 seo-structure.ts 的 STATIC_BREADCRUMBS.configurator
 //   逐字一致；?embed=1 时整层 .cfg-chrome 隐藏（首页 iframe 已有自己的导航，不重复）。
+//   v12.11 语言同步：这层文案原来在构建期按 isZh 定死，从 /zh/ 入口切英文后整套留在中文。
+//   现在每个可见节点带 data-i18n-zh / -en（文案）、data-href-zh / -en（链接）、data-aria-zh / -en
+//   （aria-label）、data-hreflang-zh / -en（换语言链接的 hreflang），由页尾内联脚本按
+//   documentElement.lang 同步（产物 #langBtn 写的是 "en" / "zh-CN"，bundle 内 applyLang 已核实）。
+//   跟随的是「内容语言」而不是「哪个入口」，与窄屏样式同一判据；页级品牌常量仍按品牌决策冻结。
 //
 // [scrollhint] 帧内可滚提示（只在 ?embed=1 且内容真溢出时打开）：
 //   v12.4 三条修法（原实现只挂 scroll/resize + 600/1800ms 定时点，且 scrollY ≥ 24 一出现就永久 dismissed，
@@ -73,8 +80,12 @@ const enNarrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收�
 // [narrow] 英文窄屏（≤425px）横向溢出：① 页级——头部 badge-joint 单行 342px、#modeSeg 三枚 chip 合计 340.9px，
 //   320 视口把文档撑到 354px（+34；中文页 0）；② 帧内——BOM 表 min-content 275.3（≤375 段）/ 335.1（390 段）
 //   大于可视箱，.st「TBC by engineer」nowrap 是最大一块（108.9），右边界裁掉 STATE 列。
-//   规则只放开换行 + 收内边距：不改字串、字号、列序、不动产物字节；只发英文页（中文本来零溢出，
-//   放开换行只会让 Description/State 两列在窄档重新分配：360 实测 89→102.5 / 93→79.5）。
+//   规则只放开换行 + 收内边距：不改字串、字号、列序、不动产物字节；中文本来零溢出，
+//   放开换行只会让 Description/State 两列在窄档重新分配（360 实测 89→102.5 / 93→79.5），
+//   所以规则保留 html[lang="en"] 前缀——中文内容（zh-CN）不命中。
+//   v12.11：这段样式原来只随英文壳输出，从 /zh/ 入口切英文就整套缺席；改为两个入口都下发、
+//   选择器按 html[lang="en"] 门控（唯一能覆盖「/zh/ 切英文」的落法），代价是中文页多约 0.5 KB
+//   样式字节、几何不变（中文内容不命中任何一条）。
 //   断点 425 而不是 420：421–424 还有 1–4px 残差（表宽/页级各一处），425 箱 335 ≥ 地板 294.7 已干净。
 //   内边距 8→4 只在「编号列可见」档生效（与产物 @container 297 同阈值，用容器查询而非视口判断）：
 //   4 个支撑 min-content 的列各让 8px，地板 294.7→262.7，390/375 那 +10 由内边距消化，不必再收字串。
@@ -93,36 +104,38 @@ const art = loadC12Artifact();
 // 英文页首帧即英文：bundle 是 644 KB 外链，慢网 78 KB/s 要 8 秒才到，壳页这 39 个节点不能等它（N9A）
 const shellBody = localizeShellBody(art.body, lang);
 
-const a11y = isZh
-  ? {
-      // 面包屑文字必须与 seo-structure.ts 里 STATIC_BREADCRUMBS.configurator 逐字一致
-      crumbAria: '面包屑',
-      crumbHome: '首页',
-      crumbSelf: '在线配置器',
-      strip: '还没有尺寸？从地块与用途开始',
-      footNav: '站内链接',
-      home: '中赛钢构首页',
-      quote: '获取项目报价',
-      planning: '项目前期方案',
-      scrollHint: '下滑查看：图纸 · BOM · 导出',
-      otherLang: 'English',
-      otherLangHref: '/en/configurator/',
-      disclaimer: '本页产出为方案级初步图纸与材料清单，不得直接用于施工与报审。',
-    }
-  : {
-      crumbAria: 'Breadcrumb',
-      crumbHome: 'Home',
-      crumbSelf: 'Configurator',
-      strip: 'No dimensions yet? Start from site and purpose',
-      footNav: 'Site links',
-      home: 'ZhongSai home',
-      quote: 'Get a quote',
-      planning: 'Project planning',
-      scrollHint: 'Scroll for drawings · BOM · export',
-      otherLang: '中文',
-      otherLangHref: '/zh/configurator/',
-      disclaimer: 'Output is scheme-level preliminary drawings and a bill of materials — not for construction or approval.',
-    };
+// 两种语言的壳层文案：只在这里定义一次——渲染用当前语言那份，另一半作为 data-i18n-* 的值下发，
+// 由页尾脚本按内容语言切换（不要把中文字面量再抄一遍进模板，否则两处必然漂移）。
+const stringsZh = {
+  // 面包屑文字必须与 seo-structure.ts 里 STATIC_BREADCRUMBS.configurator 逐字一致
+  crumbAria: '面包屑',
+  crumbHome: '首页',
+  crumbSelf: '在线配置器',
+  strip: '还没有尺寸？从地块与用途开始',
+  footNav: '站内链接',
+  home: '中赛钢构首页',
+  quote: '获取项目报价',
+  planning: '项目前期方案',
+  scrollHint: '下滑查看：图纸 · BOM · 导出',
+  otherLang: 'English',
+  otherLangHref: '/en/configurator/',
+  disclaimer: '本页产出为方案级初步图纸与材料清单，不得直接用于施工与报审。',
+};
+const stringsEn = {
+  crumbAria: 'Breadcrumb',
+  crumbHome: 'Home',
+  crumbSelf: 'Configurator',
+  strip: 'No dimensions yet? Start from site and purpose',
+  footNav: 'Site links',
+  home: 'ZhongSai home',
+  quote: 'Get a quote',
+  planning: 'Project planning',
+  scrollHint: 'Scroll for drawings · BOM · export',
+  otherLang: '中文',
+  otherLangHref: '/zh/configurator/',
+  disclaimer: 'Output is scheme-level preliminary drawings and a bill of materials — not for construction or approval.',
+};
+const a11y = isZh ? stringsZh : stringsEn;
 ---
 
 <!DOCTYPE html>
@@ -321,17 +334,40 @@ const a11y = isZh
     }
     @media (prefers-reduced-motion: reduce) { .cfg-scrollhint { transition: none; } }
   </style>
-  {!isZh && <style is:inline set:html={enNarrowCss} />}
+  {/* v12.11：两个入口都下发，按 html[lang="en"] 门控（见 frontmatter [narrow]）。 */}
+  <style is:inline set:html={narrowCss} />
 </head>
 
 <body class="zs-c12">
   <div class="cfg-chrome cfg-strip">
-    <nav class="cfg-crumbs" aria-label={a11y.crumbAria}>
-      <a href={`/${lang}/`}>{a11y.crumbHome}</a>
+    <nav
+      class="cfg-crumbs"
+      aria-label={a11y.crumbAria}
+      data-aria-zh={stringsZh.crumbAria}
+      data-aria-en={stringsEn.crumbAria}
+    >
+      <a
+        href={`/${lang}/`}
+        data-i18n-zh={stringsZh.crumbHome}
+        data-i18n-en={stringsEn.crumbHome}
+        data-href-zh="/zh/"
+        data-href-en="/en/"
+      >{a11y.crumbHome}</a>
       <span aria-hidden="true">/</span>
-      <span aria-current="page">{a11y.crumbSelf}</span>
+      <span
+        aria-current="page"
+        data-i18n-zh={stringsZh.crumbSelf}
+        data-i18n-en={stringsEn.crumbSelf}
+      >{a11y.crumbSelf}</span>
     </nav>
-    <a class="cfg-strip-cta" href={`/${lang}/project-planning/`}>{a11y.strip} →</a>
+    <a
+      class="cfg-strip-cta"
+      href={`/${lang}/project-planning/`}
+      data-i18n-zh={`${stringsZh.strip} →`}
+      data-i18n-en={`${stringsEn.strip} →`}
+      data-href-zh="/zh/project-planning/"
+      data-href-en="/en/project-planning/"
+    >{a11y.strip} →</a>
   </div>
 
   {/* 帧内可滚提示：首页 iframe 只露 757px，BOM / 图纸 / 导出都在首屏外（390×844 实测内容 3,635px）。
@@ -339,7 +375,10 @@ const a11y = isZh
       v12.4：节点排在 .cfg-app 之前——产物把 644KB 的 bundle 脚本放在 .cfg-app 末尾，12KB/s 慢网下
       解析会卡在那儿几秒，节点排在它后面就等于「脚本没到、提示不出现」，白白空出一个空白窗。 */}
   <div class="cfg-scrollhint" id="cfgScrollHint" aria-hidden="true">
-    <span data-i18n="hint.scroll">{a11y.scrollHint}</span><span class="cfg-scrollhint-arrow" aria-hidden="true">↓</span>
+    <span data-i18n="hint.scroll"
+      data-i18n-zh={stringsZh.scrollHint}
+      data-i18n-en={stringsEn.scrollHint}
+    >{a11y.scrollHint}</span><span class="cfg-scrollhint-arrow" aria-hidden="true">↓</span>
   </div>
 
   <div class="cfg-app" set:html={shellBody} />
@@ -371,14 +410,76 @@ const a11y = isZh
   </script>
 
   <footer class="cfg-chrome cfg-foot">
-    <nav aria-label={a11y.footNav}>
-      <a href={`/${lang}/`}>{a11y.home}</a>
-      <a href={`/${lang}/steel-structure-quote/`}>{a11y.quote}</a>
-      <a href={`/${lang}/project-planning/`}>{a11y.planning}</a>
-      <a href={a11y.otherLangHref} hreflang={isZh ? 'en' : 'zh'}>{a11y.otherLang}</a>
+    <nav
+      aria-label={a11y.footNav}
+      data-aria-zh={stringsZh.footNav}
+      data-aria-en={stringsEn.footNav}
+    >
+      <a
+        href={`/${lang}/`}
+        data-i18n-zh={stringsZh.home}
+        data-i18n-en={stringsEn.home}
+        data-href-zh="/zh/"
+        data-href-en="/en/"
+      >{a11y.home}</a>
+      <a
+        href={`/${lang}/steel-structure-quote/`}
+        data-i18n-zh={stringsZh.quote}
+        data-i18n-en={stringsEn.quote}
+        data-href-zh="/zh/steel-structure-quote/"
+        data-href-en="/en/steel-structure-quote/"
+      >{a11y.quote}</a>
+      <a
+        href={`/${lang}/project-planning/`}
+        data-i18n-zh={stringsZh.planning}
+        data-i18n-en={stringsEn.planning}
+        data-href-zh="/zh/project-planning/"
+        data-href-en="/en/project-planning/"
+      >{a11y.planning}</a>
+      <a
+        href={a11y.otherLangHref}
+        hreflang={isZh ? 'en' : 'zh'}
+        data-i18n-zh={stringsZh.otherLang}
+        data-i18n-en={stringsEn.otherLang}
+        data-href-zh={stringsZh.otherLangHref}
+        data-href-en={stringsEn.otherLangHref}
+        data-hreflang-zh="en"
+        data-hreflang-en="zh"
+      >{a11y.otherLang}</a>
     </nav>
-    <p>{a11y.disclaimer}</p>
+    <p
+      data-i18n-zh={stringsZh.disclaimer}
+      data-i18n-en={stringsEn.disclaimer}
+    >{a11y.disclaimer}</p>
   </footer>
+
+  <script is:inline>
+    // 按内容语言同步壳层文案 / 链接 / aria（判据 documentElement.lang，细则见源码 [chrome]）。
+    (function () {
+      var sync = function () {
+        var k = /^en/i.test(document.documentElement.lang || '') ? 'en' : 'zh';
+        var els = document.querySelectorAll('[data-i18n-zh],[data-href-zh],[data-aria-zh],[data-hreflang-zh]');
+        for (var i = 0; i < els.length; i++) {
+          var el = els[i];
+          var v = el.getAttribute('data-i18n-' + k);
+          if (v !== null) el.textContent = v;
+          v = el.getAttribute('data-href-' + k);
+          if (v !== null) el.setAttribute('href', v);
+          v = el.getAttribute('data-aria-' + k);
+          if (v !== null) el.setAttribute('aria-label', v);
+          v = el.getAttribute('data-hreflang-' + k);
+          if (v !== null) el.setAttribute('hreflang', v);
+        }
+      };
+      sync();
+      try {
+        new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      } catch (e) {
+        document.addEventListener('DOMContentLoaded', sync);
+        window.addEventListener('load', sync);
+      }
+    })();
+  </script>
 
   {!isPreview && (
     <noscript>
