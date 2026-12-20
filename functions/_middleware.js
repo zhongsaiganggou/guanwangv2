@@ -331,6 +331,27 @@ export async function onRequest(context) {
     norm = raw + '/';
   }
 
+  // 0) Legacy configurator hosts/paths -> live localized configurators.
+  // `/c12/` was the old artifact-only host, `/configurator/` the pre-localization
+  // path. Only exact prefixes are matched, and only for extensionless paths or
+  // `.html` documents: the live shells load `src="/c12/bundle.js"`, so a `/c12/*`
+  // wildcard here would 301 that script and blank both configurator pages.
+  // Checked before ROUTES so a future stale `/c12/` page can never be served.
+  if (!hasDot || raw.endsWith('.html')) {
+    if (norm.startsWith('/c12/')) {
+      return redirect('/zh/configurator/');
+    }
+    if (norm.startsWith('/zh/c12/')) {
+      return redirect('/zh/configurator/');
+    }
+    if (norm.startsWith('/en/c12/')) {
+      return redirect('/en/configurator/');
+    }
+    if (norm === '/configurator/' || norm === '/configurator/index/') {
+      return redirect('/en/configurator/');
+    }
+  }
+
   // 1) Real route: serve it (normalizing the URL when needed).
   if (ROUTES.has(norm)) {
     if (norm === raw) {

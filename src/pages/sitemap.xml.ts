@@ -64,7 +64,10 @@ export const GET: APIRoute = async () => {
   // 5. 生成固定页面XML
   // 存在性感知（existence-aware）：仅当对应语言版本真实存在于固定路由清单时，
   // 才输出跨语言 alternate，避免对 EN-only / ZH-only 页面机械生成指向
-  // 404 / 301 / 非等价页面的 hreflang。x-default 策略本轮保持不变（固定页不输出）。
+  // 404 / 301 / 非等价页面的 hreflang。
+  // x-default：站点默认语言为 EN（边缘 `/` 也 301 到 `/en/`），统一指向 EN 对应页；
+  // 只有中文版的固定页没有 EN 对应页，x-default 指向自身——不能指向 sitemap 之外
+  // 的 URL，否则会触发 check_sitemap_hreflang 的 dangling 判据。
   const fixedPathSet = new Set(fixedPaths);
   const fixedUrlsXml = fixedPaths
     .map((path) => {
@@ -85,6 +88,8 @@ export const GET: APIRoute = async () => {
       if (fixedPathSet.has(zhPath)) {
         lines.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${escapeXml(`${SITE_URL}${zhPath}`)}"/>`);
       }
+      const defaultPath = fixedPathSet.has(enPath) ? enPath : path;
+      lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${defaultPath}`)}"/>`);
       lines.push(`    <lastmod>${today}</lastmod>`);
       lines.push('  </url>');
       return lines.join('\n');
@@ -118,6 +123,10 @@ export const GET: APIRoute = async () => {
         if (defaultPost) {
           lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${defaultPost.path}`)}"/>`);
         }
+      } else {
+        // 单语文章（无 translationKey 或未配对）：x-default 指向自身，
+        // 保证每条 <url> 都携带 x-default，且永远不指向 sitemap 之外的 URL。
+        lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(loc)}"/>`);
       }
       
       lines.push(`    <lastmod>${url.lastmod}</lastmod>`);
