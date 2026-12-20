@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "common-mistakes-importing-steel-structures-china"
 ---
 
 从中国进口钢结构可以显著降低成本，并获得世界一流的制造能力。然而，许多买家——尤其是首次进口商——会犯代价高昂的错误，导致延误、质量问题、预算超支，甚至收到无法使用的货物。

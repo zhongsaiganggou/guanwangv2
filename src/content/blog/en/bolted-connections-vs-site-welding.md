@@ -13,6 +13,7 @@ updatedAt: "2026-09-18"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
+translationKey: "bolted-connections-vs-site-welding"
 ---
 
 Bolted and welded connections each have a place in steel construction. For export projects, bolted connections are usually preferred because they allow shop fabrication, quality control under factory conditions, and faster site erection. Site welding remains necessary for certain splices, special connections and repairs. The choice depends on member type, seismic detail, site labor, crane access and inspection requirements.

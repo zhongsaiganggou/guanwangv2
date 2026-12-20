@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "common-mistakes-importing-steel-structures-china"
 ---
 
 Importing steel structures from China can deliver significant cost savings and access to large-scale manufacturing capacity. However, many buyers — especially first-time importers — make costly mistakes that lead to delays, quality issues, budget overruns, and even unusable shipments.

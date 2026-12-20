@@ -13,6 +13,7 @@ updatedAt: "2026-09-14"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构工程团队
+translationKey: "steel-structure-rfq-quotation-checklist"
 ---
 
 申请钢结构报价时，客户提供的资料越完整，供应商给出的报价越准确、越快速。很多询盘因为缺少关键信息，需要反复沟通才能确定范围。本文整理了中赛钢构在海外项目中收到完整RFQ时所需的全部资料。

@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "how-to-steel-structure-cost"
 ---
 
 在为您的项目采购钢结构时，了解how to steel structure cost对于做出明智决策至关重要。本指南涵盖您需要知道的一切，从关键考虑因素到最佳实践，以及需要避免的常见陷阱。

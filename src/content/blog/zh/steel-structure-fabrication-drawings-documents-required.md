@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "steel-structure-fabrication-drawings-documents-required"
 ---
 
 买家最常问的问题之一是：**"我需要发送什么资料才能加工我的钢结构？"**

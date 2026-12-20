@@ -14,6 +14,7 @@ updatedAt: "2026-09-16"
 ctaType: send-drawings
 ctaText: Send Your Drawings
 author: ZhongSai Engineering Team
+translationKey: "steel-structure-project-timeline-drawing-to-delivery"
 ---
 
 A typical overseas steel structure project takes **8–16 weeks from confirmed drawings to delivery**, depending on building size, complexity, steel grade availability and shipping schedule. This breakdown covers the main phases so you can plan realistically rather than relying on a single number.

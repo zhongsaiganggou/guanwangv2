@@ -13,6 +13,7 @@ updatedAt: "2026-09-16"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
+translationKey: "how-to-choose-steel-structure-manufacturer-china"
 ---Choosing a steel structure manufacturer in China is one of the most important decisions for an overseas project. The market is large, and quality, delivery, and communication vary widely. This guide focuses on practical criteria you can verify yourself, not marketing claims.
 
 

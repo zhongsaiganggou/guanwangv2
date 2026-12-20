@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "steel-structure-building-lifespan-guide"
 ---
 
 在投资钢结构建筑时，买家最常问的问题之一是：**"它能用多久？"**

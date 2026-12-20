@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "how-to-steel-structure-cost"
 ---
 
 When sourcing steel structures for your project, understanding how to steel structure cost is essential for making informed decisions. This guide covers everything you need to know, from key considerations to best practices and common pitfalls to avoid.

@@ -13,6 +13,7 @@ updatedAt: "2026-09-20"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
+translationKey: "steel-structure-factory-audit-checklist"
 ---
 
 A factory audit is the most reliable way to tell a real steel structure manufacturer from a trading company or broker. You do not need to be a structural engineer to run one; you need a clear checklist covering production capacity, equipment, welding control, testing, packing, and export experience. For overseas buyers, a short on-site visit or a structured video walkthrough usually reveals the difference between a capable supplier and a middleman within half a day.

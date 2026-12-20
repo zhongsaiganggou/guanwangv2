@@ -13,6 +13,7 @@ updatedAt: "2026-09-14"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
+translationKey: "steel-structure-rfq-quotation-checklist"
 ---
 
 The more complete your information when requesting a steel structure quotation, the faster and more accurate the supplier's response will be. Many inquiries require multiple rounds of clarification because key information is missing. This checklist covers everything ZhongSai needs to provide a reliable quotation for your overseas steel structure project.

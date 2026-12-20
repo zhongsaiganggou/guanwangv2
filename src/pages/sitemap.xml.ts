@@ -3,6 +3,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { SITE_URL, buildSitemapPaths } from '../data/seo-structure';
+import { alternateLanguagePath } from '../data/language-pairs';
 
 function escapeXml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -44,51 +45,51 @@ export const GET: APIRoute = async () => {
   const cmsUrls = validBlogPosts.map((post) => ({
     path: `/${post.data.language}/blog/${post.slug}/`,
     language: post.data.language,
-    translationKey: post.data.translationKey,
     lastmod: post.data.updatedAt || post.data.publishedAt || new Date().toISOString().slice(0, 10),
     coverImage: post.data.coverImage || null,
   }));
   
-  // 4. 按translationKey分组，识别双语对应
-  const translationGroups = new Map<string, typeof cmsUrls>();
-  for (const url of cmsUrls) {
-    if (url.translationKey) {
-      const group = translationGroups.get(url.translationKey) || [];
-      group.push(url);
-      translationGroups.set(url.translationKey, group);
-    }
-  }
+  // 4. 配对统一走页面 HTML 同一套规则（src/data/language-pairs.ts 的
+  // alternateLanguagePath：显式映射优先，其余按语言前缀互换）。此前 sitemap 按
+  // translationKey 分组，与页面同slug互指的口径不一致：同 slug 的中英两版各自
+  // 只输出自己那条 alternate，互不指认。存在性判据用「固定页 + CMS」全量路径集，
+  // 只在对方语言版本真实是本 sitemap 的 <loc> 时才输出跨语言 alternate。
+  const allPaths = new Set<string>([...fixedPaths, ...cmsUrls.map((u) => u.path)]);
+  const pairHreflang = (path: string, current: 'en' | 'zh') => {
+    const other = alternateLanguagePath(path, current);
+    const en = current === 'en' ? path : other;
+    const zh = current === 'zh' ? path : other;
+    return {
+      en: allPaths.has(en) ? en : null,
+      zh: allPaths.has(zh) ? zh : null,
+    };
+  };
   
   const today = new Date().toISOString().slice(0, 10);
   
   // 5. 生成固定页面XML
-  // 存在性感知（existence-aware）：仅当对应语言版本真实存在于固定路由清单时，
+  // 存在性感知（existence-aware）：仅当对应语言版本真实存在于本 sitemap 的路径集时，
   // 才输出跨语言 alternate，避免对 EN-only / ZH-only 页面机械生成指向
-  // 404 / 301 / 非等价页面的 hreflang。
+  // 404 / 301 / 非等价页面的 hreflang。配对规则与页面 HTML 同源（见上一条注释）。
   // x-default：站点默认语言为 EN（边缘 `/` 也 301 到 `/en/`），统一指向 EN 对应页；
   // 只有中文版的固定页没有 EN 对应页，x-default 指向自身——不能指向 sitemap 之外
   // 的 URL，否则会触发 check_sitemap_hreflang 的 dangling 判据。
-  const fixedPathSet = new Set(fixedPaths);
   const fixedUrlsXml = fixedPaths
     .map((path) => {
       const loc = `${SITE_URL}${path}`;
-      const isEn = path.startsWith('/en/');
-      const altPath = isEn
-        ? path.replace('/en/', '/zh/')
-        : path.replace('/zh/', '/en/');
-      const enPath = isEn ? path : altPath;
-      const zhPath = isEn ? altPath : path;
+      const currentLang: 'en' | 'zh' = path.startsWith('/zh/') ? 'zh' : 'en';
+      const { en: enPath, zh: zhPath } = pairHreflang(path, currentLang);
       const lines = [
         '  <url>',
         `    <loc>${escapeXml(loc)}</loc>`,
       ];
-      if (fixedPathSet.has(enPath)) {
+      if (enPath) {
         lines.push(`    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(`${SITE_URL}${enPath}`)}"/>`);
       }
-      if (fixedPathSet.has(zhPath)) {
+      if (zhPath) {
         lines.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${escapeXml(`${SITE_URL}${zhPath}`)}"/>`);
       }
-      const defaultPath = fixedPathSet.has(enPath) ? enPath : path;
+      const defaultPath = enPath ?? path;
       lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${defaultPath}`)}"/>`);
       lines.push(`    <lastmod>${today}</lastmod>`);
       lines.push('  </url>');
@@ -106,28 +107,18 @@ export const GET: APIRoute = async () => {
         lines.push(`    <image:image><image:loc>${escapeXml(`${SITE_URL}${url.coverImage}`)}</image:loc></image:image>`);
       }
       
-      // 只有存在双语对应时才添加hreflang
-      if (url.translationKey && translationGroups.has(url.translationKey)) {
-        const group = translationGroups.get(url.translationKey)!;
-        const enPost = group.find((p) => p.language === 'en');
-        const zhPost = group.find((p) => p.language === 'zh');
-        
-        if (enPost) {
-          lines.push(`    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(`${SITE_URL}${enPost.path}`)}"/>`);
-        }
-        if (zhPost) {
-          lines.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${escapeXml(`${SITE_URL}${zhPost.path}`)}"/>`);
-        }
-        // x-default
-        const defaultPost = enPost || zhPost;
-        if (defaultPost) {
-          lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${defaultPost.path}`)}"/>`);
-        }
-      } else {
-        // 单语文章（无 translationKey 或未配对）：x-default 指向自身，
-        // 保证每条 <url> 都携带 x-default，且永远不指向 sitemap 之外的 URL。
-        lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(loc)}"/>`);
+      // 与固定页同一套配对规则（alternateLanguagePath + 全量路径存在性）；
+      // 同 slug 的中英两版因此互相指认，zh 侧 x-default 指向 EN 版。
+      const currentLang: 'en' | 'zh' = url.language === 'zh' ? 'zh' : 'en';
+      const { en: enPath, zh: zhPath } = pairHreflang(url.path, currentLang);
+      if (enPath) {
+        lines.push(`    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(`${SITE_URL}${enPath}`)}"/>`);
       }
+      if (zhPath) {
+        lines.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${escapeXml(`${SITE_URL}${zhPath}`)}"/>`);
+      }
+      // x-default 恒输出：有 EN 版指向 EN，纯中文版指向自身（永不指到 sitemap 之外）。
+      lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${enPath ?? url.path}`)}"/>`);
       
       lines.push(`    <lastmod>${url.lastmod}</lastmod>`);
       lines.push('  </url>');
