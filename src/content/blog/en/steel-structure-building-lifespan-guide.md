@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "steel-structure-building-lifespan-guide"
 ---
 
 When investing in a steel structure building, one of the most common questions buyers ask is: **"How long will it last?"**

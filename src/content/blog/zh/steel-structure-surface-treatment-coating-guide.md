@@ -18,6 +18,7 @@ relatedComponents:
   - "/zh/components/fabricated-steel-beams-columns/"
 ctaType: "discuss-project"
 ctaText: "讨论您的涂层要求"
+translationKey: "steel-structure-surface-treatment-coating-guide"
 ---
 
 ## 直接回答：钢结构需要什么样的表面处理？

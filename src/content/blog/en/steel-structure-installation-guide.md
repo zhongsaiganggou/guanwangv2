@@ -13,6 +13,7 @@ updatedAt: "2026-09-08"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "steel-structure-installation-guide"
 ---
 
 Proper installation is critical to the safety, durability, and performance of any steel structure. For overseas projects, coordination between the steel supplier, local contractors, and project owners becomes even more important.

@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构编辑团队
+translationKey: "steel-structure-installation-guide"
 ---
 
 正确的安装对任何钢结构的安全性、耐久性和使用性能都至关重要。对于海外项目，钢结构供应商、当地承包商和项目业主之间的协调配合显得尤为重要。

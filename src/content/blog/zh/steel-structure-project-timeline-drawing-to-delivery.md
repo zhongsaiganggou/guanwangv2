@@ -14,6 +14,7 @@ updatedAt: "2026-09-16"
 ctaType: send-drawings
 ctaText: 提交项目图纸
 author: 中赛钢构工程团队
+translationKey: "steel-structure-project-timeline-drawing-to-delivery"
 ---
 
 一个典型的海外钢结构项目，从图纸确认到发货交付通常需要 **8–16周**，具体取决于建筑规模、复杂程度、钢材供应和船期安排。以下按阶段分解，帮助你合理规划，而不是依赖一个笼统的数字。

@@ -18,6 +18,7 @@ relatedComponents:
   - "/en/components/fabricated-steel-beams-columns/"
 ctaType: "discuss-project"
 ctaText: "Discuss Your Coating Requirements"
+translationKey: "steel-structure-surface-treatment-coating-guide"
 ---
 
 ## Direct Answer: What Surface Treatment Does a Steel Structure Need?

@@ -13,6 +13,7 @@ updatedAt: "2026-09-20"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构工程团队
+translationKey: "steel-structure-factory-audit-checklist"
 ---
 
 验厂是判断一家中国钢结构厂家是真实制造商还是贸易中间商最可靠的办法。你不需要是结构工程师才能做，只需要一份清楚的清单，覆盖产能、设备、焊接质量控制、检测、包装和出口经验。对海外买家来说，哪怕是一次半天的实地走访或结构化视频走访，通常就能看出供应商是真厂家还是中间商。

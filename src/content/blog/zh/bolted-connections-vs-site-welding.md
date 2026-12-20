@@ -13,6 +13,7 @@ updatedAt: "2026-09-18"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛工程技术团队
+translationKey: "bolted-connections-vs-site-welding"
 ---
 
 螺栓连接和现场焊接在钢结构中各有适用场景。对于出口项目，通常优先采用螺栓连接，因为它便于工厂预制、车间质量控制和现场快速安装。现场焊接在特定拼接节点、特殊连接和修复时仍然必要。具体选择取决于构件类型、抗震构造、现场劳动力、吊装条件和检验要求。

@@ -13,6 +13,7 @@ updatedAt: "2026-09-09"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
+translationKey: "steel-structure-fabrication-drawings-documents-required"
 ---
 
 One of the most common questions buyers ask is: **"What do I need to send to get my steel structure fabricated?"**
