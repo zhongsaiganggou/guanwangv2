@@ -10,17 +10,32 @@ excerpt: "High-strength bolts are tightened to a defined tension, not just to a 
 coverImage: "/images/blog/steel-structure-bolt-installation-guide/cover.jpg"
 coverImageAlt: "Worker tightening high-strength bolts on a steel connection with a torque wrench (illustrative concept image)"
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-07"
+updatedAt: "2026-12-20"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-bolt-installation-guide"
----High-strength bolts are tightened to a defined bolt tension, not merely to a snug fit. The installation method — snug-tight or preloaded — and the tightening procedure (torque method, turn-of-nut, or tension-control bolts) are specified by the design and the applicable code, and they determine whether the connection carries load by friction or by bearing. Correct installation matters because under-tightened bolts can loosen and slip, while over-tightening can damage the bolt or the connection. The procedure depends on the bolt grade, connection type and local code, so the site team must follow the approved drawings and the fabricator's guidance. Buyers should confirm the bolt specification and tightening method before fabrication and verify installation on site.
+---High-strength bolts are not installed by tightening them "until they feel tight". Whether a connection is friction-type or bearing-type, which grade is used, what tension it must reach, and whether tightening is done by torque, turn-of-nut or tension-control bolts are all set by the approved drawings and the project specification. The site task is to follow that procedure and leave an inspection record traceable to each connection. Under-tightening allows slip and loosening; over-tightening damages the bolt or the connection, so the procedure matters more than feel.
 
-This guide explains bolt grades, the difference between snug-tight and preloaded connections, the main tightening methods, common installation errors, and what to check after bolting.
+This guide covers bolt grades and markings, snug-tight versus preloaded connections, the four main tightening methods, the site inspection checklist, common errors and the responsibility boundary. Anchor bolts at the column base, and the question of bolting versus site welding, are different jobs — Part 1 routes you to the right page.
 
+## Part 1: Three different "bolt" jobs — which page you need
 
-## Part 1: Why bolt tension matters
+In a steel project, "bolts" usually means one of three completely different things: high-strength bolting between members, anchor bolts at the column base, or the decision whether a joint should be bolted or welded on site. Mix them up and the specification, procedure and inspection will not line up.
+
+| What you are dealing with (job type) | What controls it | Where to read |
+|---|---|---|
+| Tightening and verifying high-strength bolts at member connections (member-to-member bolting) | Bolt grade and size, specified tension, tightening procedure and sequence, inspection records | This page |
+| Fixing a steel column to the concrete foundation and setting anchor bolts (base plate anchor bolts) | Setting-out and level, thread projection, checks before and after pouring, base plate grouting | [Anchor bolt installation](/en/blog/steel-structure-anchor-bolt-installation-guide/), [Anchor bolt design](/en/blog/steel-column-base-anchor-bolt-design-guide/) |
+| Whether a joint should be bolted or welded on site (connection type selection) | Site conditions, quality control, transport and erection, future disassembly | [Bolted vs site welding](/en/blog/bolted-connections-vs-site-welding/) |
+
+Member-to-member connections are covered here; member-to-foundation connections belong to the two anchor bolt guides; if the connection type is still open, read the comparison first and then come back here to fix the bolt specification.
+
+**Are high-strength bolts and anchor bolts the same thing?**
+
+No. High-strength bolts clamp two or more steel members together and transfer load through friction between the plates or bearing against the hole walls. Anchor bolts anchor a column base plate into the concrete foundation and transfer the base reaction through embedment length, an anchor plate or hook, and grout. The specification systems, installation sequence and inspection methods differ, and one cannot substitute for the other.
+
+## Part 2: Why bolt tension matters
 
 A high-strength bolt works by clamping the connected plates together. The clamping force (bolt tension) is what resists slip in friction-type connections and prevents loosening under vibration and repeated loading.
 
@@ -31,21 +46,25 @@ A high-strength bolt works by clamping the connected plates together. The clampi
 
 The tightening requirement is set by the design and the applicable code, and the same connection can behave differently if the procedure is not followed.
 
-## Part 2: Bolt grades and markings
+## Part 3: Bolt grades and markings
 
-| Bolt grade | Typical standard | Typical use | Marking |
-|---|---|---|---|
-| 8.8 | ISO / GB 1228 class | General high-strength bolting | Property class 8.8 marked on head |
-| 10.9 | ISO / GB 1228 class | Higher-strength connections | Property class 10.9 marked on head |
-| A325 | ASTM | Structural steel (North America) | A325 marked on head |
-| A490 | ASTM | Higher strength (North America) | A490 marked on head |
-| Grade 8.8 / 10.9 equivalents | EN 14399 (Europe) | Preloaded bolting systems | Head markings per standard |
+| Bolt grade and standard | Typical use | Head marking |
+|---|---|---|
+| 8.8 (ISO / GB 1228 class) | General high-strength bolting | 8.8 marked on head |
+| 10.9 (ISO / GB 1228 class) | Higher-strength connections | 10.9 marked on head |
+| A325 (ASTM) | Structural steel, North America | A325 marked on head |
+| A490 (ASTM) | Higher strength, North America | A490 marked on head |
+| 8.8 / 10.9 equivalents (EN 14399, Europe) | Preloaded bolting systems | Head markings per standard |
 
 The grade and the matching nut and washer must be verified against the approved drawings. Mixing bolts of different grades in one connection should not be accepted.
 
+**Can bolts of different grades be mixed in one connection?**
+
+Not on a "use what is on site" basis. The grade, and the matching nut and washer, are specified on the approved drawings for that connection; mixing grades means the preload and capacity of that connection can no longer be verified against the design assumption. If the correct bolts are short on site, replace the batch with the specified grade and record which batch was actually installed.
+
 ![High-strength bolts with nuts and washers on a workbench, head markings visible (illustrative concept image)](/images/blog/steel-structure-bolt-installation-guide/bolt-grades.jpg)
 
-## Part 3: Snug-tight vs preloaded connections
+## Part 4: Snug-tight vs preloaded connections
 
 | Aspect | Snug-tight connection | Preloaded connection |
 |---|---|---|
@@ -57,16 +76,24 @@ The grade and the matching nut and washer must be verified against the approved 
 
 The connection type is shown on the approved drawings; the site team must follow it, because the same bolt installed by the wrong procedure can fail the design intent.
 
-## Part 4: Tightening methods compared
+**What actually differs on site between a friction-type and a bearing-type connection?**
 
-| Method | How it works | Suited for | Key points |
-|---|---|---|---|
-| **Torque method** | Apply specified torque with a calibrated torque wrench | General preloaded connections | Torque-tension relationship must be verified; re-calibrate wrenches |
-| **Turn-of-nut** | Tighten snug, then rotate nut a specified additional angle | Common structural bolting | Removes torque-tension uncertainty; measured in degrees/hex flats |
-| **Tension-control (TC) bolts** | Splined end breaks off at design tension | Fast, reliable preloading | No torque wrench needed; sheared spline confirms tension |
-| **Direct tension indicator** | Washer with bumps flattens at design tension | Verification-oriented projects | Visual check of washer gaps |
+The tension the bolts must reach, and how the faying surfaces are prepared. A friction-type connection requires the bolts to be preloaded to the specified tension and the faying surfaces to be prepared and protected as the specification requires, because load is carried by friction between the plates. A bearing-type connection carries load by bearing of the bolt against the hole wall, with preload requirements set by the design and code. If the drawings do not state the connection type, do not assume that snug is enough — confirm it first.
+
+## Part 5: Tightening methods compared
+
+| Tightening method | How it works and where it suits | Key point |
+|---|---|---|
+| **Torque method** | A calibrated torque wrench applies the specified torque; general preloaded connections | Torque-tension relationship must be verified; re-calibrate wrenches |
+| **Turn-of-nut** | Snug the joint, then rotate the nut a specified additional angle; common structural bolting | Removes torque-tension uncertainty; measured in degrees or hex flats |
+| **Tension-control (TC) bolts** | Splined end shears off at design tension; fast, reliable preloading | No torque wrench needed; sheared spline confirms tension |
+| **Direct tension indicator** | Washer bumps flatten at design tension; verification-oriented projects | Visual check of washer gaps |
 
 The chosen method is specified by the design and code. Whatever the method, the procedure must be done in the correct sequence: start from the stiffest point and work outward, tightening to partial torque in stages where required.
+
+**Can bolts be tightened by hand if no calibrated torque wrench is available?**
+
+Snugging — bringing the plies into firm contact — can be done with ordinary tools. But if final tightening is specified as the torque method, it must be done with a calibrated torque wrench and verified at the frequency the specification requires. Torque applied by feel with an uncalibrated tool cannot demonstrate that the specified tension was reached. Where calibrated tools are not available, the project specification may allow turn-of-nut or tension-control bolts instead, and that has to be settled in the drawings and technical documents before fabrication rather than improvised on site.
 
 ![Workers snug-tightening bolts on a steel beam connection and marking the joint (illustrative concept image)](/images/blog/steel-structure-bolt-installation-guide/snug-tight.jpg)
 
@@ -74,7 +101,7 @@ The chosen method is specified by the design and code. Whatever the method, the 
 
 ![Tension-control bolts with sheared splines confirming preload (illustrative concept image)](/images/blog/steel-structure-bolt-installation-guide/tc-bolts.jpg)
 
-## Part 5: Installation steps and checklist
+## Part 6: Installation steps and checklist
 
 1. Verify bolt grade, size, length and nut/washer match the approved drawings.
 2. Clean the bolt threads and the faying surfaces as specified (for friction-type connections, the friction surface must meet the specified slip factor).
@@ -93,7 +120,7 @@ The chosen method is specified by the design and code. Whatever the method, the 
 - [ ] No missing, loose or damaged bolts
 - [ ] Records completed and traceable to the connection
 
-## Part 6: Common bolting errors
+## Part 7: Common bolting errors
 
 - **Using the wrong bolt grade or length** — the connection strength changes.
 - **Skipping snug-tight stage** — final tension becomes uneven across the connection.
@@ -103,7 +130,26 @@ The chosen method is specified by the design and code. Whatever the method, the 
 - **Accepting bolts that are not fully engaged** — insufficient thread engagement reduces strength.
 - **No inspection records** — the connection cannot be verified later.
 
-## Part 7: Responsibility boundary — supplier vs local team
+**What if a few bolts are found loose or under-torqued after final tightening?**
+
+Follow the project specification and the approved repair procedure: re-tighten the affected bolts, re-check the adjacent bolts, and record the scope, method and result in the inspection file. Do not simply fix the one bolt — tightening sequence and adjacent connections interact, and whether the check has to be widened is a decision for the project quality lead under the specification.
+
+## Part 8: What buyers should prepare
+
+Bolts are often the line missing from the drawing, and that gap turns into a site dispute: wrong grade, nuts and washers not supplied, nobody responsible for the calibrated wrench. Before enquiry and order, settle these six points:
+
+- [ ] Connection type for each joint (friction-type or bearing-type) and the drawing number it appears on
+- [ ] Bolt grade and size (diameter, length, thread length), plus the nut and washer requirements
+- [ ] Tightening method and inspection requirement (torque, turn-of-nut or tension-control), and who provides calibrated tools and records
+- [ ] Whether bolts ship with the steel package or are bought locally, which changes packing, marking and spares
+- [ ] Packing and marking: packed by connection or by zone, with the packing list matching the member marks
+- [ ] Arrival inspection and how non-conforming bolts are handled: replacement supply, return, or re-test
+
+**Who supplies the bolts on an export project, and how are they shipped?**
+
+ZhongSai supplies bolts, nuts and washers to the approved specification from our manufacturing bases, packed in units that match the member marks and shipped with the steel package. Bolt grade and tightening method are confirmed in the contract and technical documents, while physical installation, final tightening and final inspection on site are carried out by the local team. Packing and shipping arrangements are covered under [export delivery](/en/export-delivery/), and fabrication and quality documents under [manufacturing and quality](/en/manufacturing-quality/).
+
+## Part 9: Responsibility boundary — supplier vs local team
 
 | Stage | ZhongSai (steel supplier) | Local team |
 |---|---|---|
@@ -112,6 +158,8 @@ The chosen method is specified by the design and code. Whatever the method, the 
 | Installation | Provides installation technical guidance; supports interpretation of the tightening method | Physical installation by local labour; site tools and torque verification |
 | Inspection | Provides documentation of supplied materials | Performs final inspection; keeps records |
 | Corrections | Supplies replacements per spec if bolts are found defective | Reports issues promptly with photos and measurements |
+
+The technical guidance ZhongSai provides covers the tightening method and inspection points; physical installation, tooling and final inspection on site remain with the local team. The scope of that guidance is described under [installation guidance](/en/installation-guidance/).
 
 ![Engineer inspecting bolted connections on site with an inspection record board (illustrative concept image)](/images/blog/steel-structure-bolt-installation-guide/inspection.jpg)
 

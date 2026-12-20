@@ -37,3 +37,4 @@
 | 2026-12-17 | 存量优化 | 钢结构料仓（筒仓）选型与设计输入：重写标题 meta，补料仓组成表、设计荷载表、按物料选型表、6 条 FAQ、5 个 GEO 问答、7 条内链，责任边界改为表；沿用既有 3 图 | https://zhongsai-steelstructure.com/zh/blog/steel-storage-silo-guide/ |
 | 2026-12-18 | 存量优化 | 钢结构厂房造价：重写标题 meta（修复截断），新增建筑类型分界表、报价构成表、7 个定价变量分区、报价同口径对比表、责任边界表、常见错误清单、7 条 FAQ、5 个 GEO 问答、6 条内链；EN 同构（workshop cost 页同步重建），沿用既有 5 图 | https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/ |
 | 2026-12-19 | 存量优化 | 钢结构仓库造价：驳回全部虚构数值（kg/m²、40–60% 成本占比等）改写为「8 项报价构成 + 6 个仓库特有变量 + 同口径对比」决策页；3 张宽表压缩为 3 列以适配移动端，新增 7 条 FAQ、4 个 GEO 问答、6 条内链、责任边界表；EN 同构重建，沿用既有 2 张实拍 + 封面 | https://zhongsai-steelstructure.com/zh/blog/steel-warehouse-cost-guide/ |
+| 2026-12-20 | 存量优化（周日） | 钢结构高强螺栓安装：开头改为判定式直答，新增三类螺栓作业分流表（把柱脚锚栓/螺栓vs焊接两簇意图显式导流，6 条内链），新增「采购方要准备什么」6 项询价清单与 4 个 GEO 问答，5 张表统一压到 3 列适配移动端；EN 同构（Part 1–9 对齐），沿用既有 5 图 + 封面 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-bolt-installation-guide/ |
