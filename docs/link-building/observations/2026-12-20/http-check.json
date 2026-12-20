@@ -1,0 +1,443 @@
+{
+  "checked_at": "2026-12-20T10:38:34",
+  "targets": [
+    {
+      "num": "2",
+      "name": "知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2107112275148654357",
+      "status": 403,
+      "final": "https://zhuanlan.zhihu.com/p/2107112275148654357",
+      "bytes": 650,
+      "title": null,
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "3",
+      "name": "LinkedIn #3",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7529469851870957568/",
+      "status": 451,
+      "final": "https://www.linkedin.cn/incareer/home",
+      "bytes": 0,
+      "title": null,
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "6",
+      "name": "Hotfrog",
+      "url": "https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg",
+      "status": 404,
+      "final": "https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg",
+      "bytes": 33263,
+      "title": "404 | Not Found         -     \n    Hotfrog US Business Directory",
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "7",
+      "name": "UAE YP",
+      "url": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "status": 200,
+      "final": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "bytes": 176311,
+      "title": "Zhongsai Suppliers in UAE",
+      "robots": "index, follow",
+      "canonical": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "official_anchors": []
+    },
+    {
+      "num": "10",
+      "name": "MeWebLink",
+      "url": "https://meweblink.com/site/8097-zhongsai-steelstructure-com/",
+      "status": 200,
+      "final": "https://meweblink.com/site/8097-zhongsai-steelstructure-com/",
+      "bytes": 15444,
+      "title": "Zhongsai Steel Structure — Website information | MeWebLink",
+      "robots": "index,follow",
+      "canonical": "https://meweblink.com/site/8097-zhongsai-steelstructure-com/",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/",
+          "rel": "ugc nofollow noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "num": "11",
+      "name": "Zearches",
+      "url": "https://zearches.com/site/business-company/zhongsai-steelstructure-com-f5a250c9ad",
+      "status": 200,
+      "final": "https://zearches.com/site/business-company/zhongsai-steelstructure-com-f5a250c9ad",
+      "bytes": 33325,
+      "title": "Zhongsai Steel Structure — Business &amp; Company Sites | Zearches",
+      "robots": "index,follow",
+      "canonical": "https://zearches.com/site/business-company/zhongsai-steelstructure-com-f5a250c9ad",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/en",
+          "rel": "ugc nofollow noopener noreferrer"
+        },
+        {
+          "href": "/contact.php?url=https%3A%2F%2Fzhongsai-steelstructure.com%2Fen#report",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com/en",
+          "rel": "ugc nofollow noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "num": "12",
+      "name": "ChipJourney",
+      "url": "https://chipjourney.com/directory/?site=zhongsai-steelstructure-com-e85746f",
+      "status": 200,
+      "final": "https://chipjourney.com/directory/?site=zhongsai-steelstructure-com-e85746f",
+      "bytes": 21964,
+      "title": "Zhongsai Steel Structure — Website Details | ChipJourney",
+      "robots": "index,follow,max-image-preview:large",
+      "canonical": "https://chipjourney.com/directory/?site=zhongsai-steelstructure-com-e85746f",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/",
+          "rel": "ugc nofollow noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "num": "14",
+      "name": "Viberank",
+      "url": "https://viberank.dev/apps/Zhongsai%20Steel%20Structure",
+      "status": 200,
+      "final": "https://viberank.dev/apps/Zhongsai%20Steel%20Structure",
+      "bytes": 207549,
+      "title": "Zhongsai Steel Structure: Steel structure design and export | VibeRank",
+      "robots": null,
+      "canonical": "https://viberank.dev/apps/Zhongsai%20Steel%20Structure",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "num": "15",
+      "name": "AZN8",
+      "url": "https://azn8.com/listing/zhongsai-steel-structure",
+      "status": 200,
+      "final": "https://azn8.com/listing/zhongsai-steel-structure",
+      "bytes": 60084,
+      "title": "Zhongsai Steel Structure | AZN8",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://azn8.com/listing/zhongsai-steel-structure",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "/domain-rating?domain=zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        }
+      ]
+    },
+    {
+      "num": "16",
+      "name": "DevElif",
+      "url": "https://develif.com/s/zhongsai-steel-structure",
+      "status": 200,
+      "final": "https://develif.com/s/zhongsai-steel-structure",
+      "bytes": 54728,
+      "title": "DevElif | Zhongsai Steel Structure",
+      "robots": "index, follow",
+      "canonical": "https://develif.com/s/zhongsai-steel-structure",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com/",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "num": "20",
+      "name": "CurlShip",
+      "url": "https://curlship.com/l/12026",
+      "status": 200,
+      "final": "https://curlship.com/l/12026",
+      "bytes": 17218,
+      "title": "ZhongSai Steel Structure | Design, Fabrication &amp; Export — CurlShip",
+      "robots": null,
+      "canonical": "https://curlship.com/l/12026",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/?ref=curlship",
+          "rel": "noopener nofollow"
+        },
+        {
+          "href": "/pricing?url=https%3A%2F%2Fzhongsai-steelstructure.com%2F",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com/?ref=curlship",
+          "rel": "noopener nofollow"
+        }
+      ]
+    },
+    {
+      "num": "21",
+      "name": "PromoteIndex",
+      "url": "https://promoteindex.com/p/zhongsai-steel-structure",
+      "status": 200,
+      "final": "https://promoteindex.com/p/zhongsai-steel-structure",
+      "bytes": 525084,
+      "title": "Zhongsai Steel Structure — Steel structure design and export · PromoteIndex",
+      "robots": null,
+      "canonical": "https://promoteindex.com/p/zhongsai-steel-structure",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": "nofollow ugc noopener"
+        }
+      ]
+    },
+    {
+      "num": "22",
+      "name": "TechTools",
+      "url": "https://techtools.cz/tools/launchpad/?tool=13142",
+      "status": 200,
+      "final": "https://techtools.cz/tools/launchpad/?tool=13142",
+      "bytes": 94044,
+      "title": "Submit Your Tool or Startup Free: Bot-Friendly Launchpad",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+      "canonical": "https://techtools.cz/tools/launchpad/",
+      "official_anchors": []
+    },
+    {
+      "num": "24",
+      "name": "FBacklink",
+      "url": "https://fbacklink.com/textad/zhongsai-steel-structure/",
+      "status": 200,
+      "final": "https://fbacklink.com/textad/zhongsai-steel-structure/",
+      "bytes": 50890,
+      "title": "Zhongsai Steel Structure - FBacklink",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "canonical": "https://fbacklink.com/textad/zhongsai-steel-structure/",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        }
+      ]
+    },
+    {
+      "num": "25",
+      "name": "Telegraph",
+      "url": "https://telegra.ph/Steel-Structure-Design-and-Export-What-Zhongsai-Provides-11-26",
+      "status": "ERR",
+      "error": "ProxyError: HTTPSConnectionPool(host='telegra.ph', port=443): Max retries exceeded with url: /Steel-Structure-Design-and-Export-What-Zhongsai-Provides-11-26 (Caused by Prox"
+    },
+    {
+      "num": "27",
+      "name": "Make.rs",
+      "url": "https://make.rs/project/12589-zhongsai-steel-structure",
+      "status": 200,
+      "final": "https://make.rs/project/12589-zhongsai-steel-structure",
+      "bytes": 20994,
+      "title": "Zhongsai Steel Structure | Make.rs",
+      "robots": null,
+      "canonical": "https://make.rs/project/12589-zhongsai-steel-structure",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com/?ref=make.rs",
+          "rel": "ugc nofollow noopener"
+        }
+      ]
+    },
+    {
+      "num": "28",
+      "name": "Link Centre",
+      "url": "https://www.linkcentre.com/profile/zhongsai/",
+      "status": 200,
+      "final": "https://www.linkcentre.com/profile/zhongsai/",
+      "bytes": 75472,
+      "title": "Zhongsai Steel Structure | Steel Structure Manufacturing Profile | LinkCentre",
+      "robots": "index, follow",
+      "canonical": "https://www.linkcentre.com/profile/zhongsai/",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        }
+      ]
+    },
+    {
+      "num": "29",
+      "name": "Mssg.me",
+      "url": "https://zhongsai.mssg.me/",
+      "status": 200,
+      "final": "https://zhongsai.mssg.me/",
+      "bytes": 23524,
+      "title": "Zhongsai Steel Structure",
+      "robots": "noindex, nofollow",
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "30",
+      "name": "ShowMySites",
+      "url": "https://www.showmysites.com/zhongsai/zhongsai-steel-structure/",
+      "status": 200,
+      "final": "https://www.showmysites.com/zhongsai/zhongsai-steel-structure/",
+      "bytes": 36677,
+      "title": "Zhongsai Steel Structure - ShowMySites",
+      "robots": "index, follow",
+      "canonical": "https://www.showmysites.com/zhongsai/zhongsai-steel-structure/",
+      "official_anchors": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": "noopener nofollow"
+        }
+      ]
+    },
+    {
+      "num": "33",
+      "name": "LinkedIn #33",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534087569446379520/",
+      "status": 451,
+      "final": "https://www.linkedin.cn/incareer/home",
+      "bytes": 0,
+      "title": null,
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "35",
+      "name": "LinkedIn #35",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7535562006855176192/",
+      "status": 451,
+      "final": "https://www.linkedin.cn/incareer/home",
+      "bytes": 0,
+      "title": null,
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "39",
+      "name": "LinkedIn #39",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/",
+      "status": 451,
+      "final": "https://www.linkedin.cn/incareer/home",
+      "bytes": 0,
+      "title": null,
+      "robots": null,
+      "canonical": null,
+      "official_anchors": []
+    },
+    {
+      "num": "L-EN-cidb",
+      "name": "落地页 EN CIDB",
+      "url": "https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/",
+      "status": 200,
+      "final": "https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/",
+      "bytes": 68864,
+      "title": "CIDB COA for Imported Steel | Malaysia Documents",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/cidb-coa-imported-steel-structures/",
+      "official_anchors": [
+        {
+          "href": "mailto:zb@zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        }
+      ]
+    },
+    {
+      "num": "L-ZH-cidb",
+      "name": "落地页 ZH CIDB",
+      "url": "https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/",
+      "status": 200,
+      "final": "https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/",
+      "bytes": 65783,
+      "title": "进口钢结构 CIDB COA 办理指南 | 发货前必备文件",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/cidb-coa-imported-steel-structures/",
+      "official_anchors": [
+        {
+          "href": "mailto:zb@zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        }
+      ]
+    },
+    {
+      "num": "L-EN-mining",
+      "name": "落地页 EN mining",
+      "url": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
+      "status": 200,
+      "final": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
+      "bytes": 70821,
+      "title": "Steel Structure for Mining Equipment: Loads | ZhongSai",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/mining-equipment-steel-structure-guide/",
+      "official_anchors": [
+        {
+          "href": "mailto:zb@zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        },
+        {
+          "href": "mailto:iris@zhongsai-steelstructure.com?subject=Steel%20Structure%20Inquiry",
+          "rel": null
+        }
+      ]
+    }
+  ]
+}
