@@ -46,6 +46,16 @@ const narrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收内�
   }
 }`;
 
+// 六列区间长词换行：英文「材料名称 / 依据」列的长 token 不再撑出横向溢出。
+// 与产物 CSS 同一机制、中英不分叉；仅作用表体第 2 列、依据列与状态徽标。
+const sixColCss = `@media (min-width:481px) {
+  @container (max-width:600px) {
+    .zs-c12 .bom-table tbody td:nth-child(2),
+    .zs-c12 .bom-table tbody td.basis { overflow-wrap: anywhere; }
+    .zs-c12 .bom-table .st { white-space: normal; }
+  }
+}`;
+
 // ─────────────────────────────────────────────────────────────────────────────
 // 实现说明（只留在源码里，不下发）：Astro 不输出 frontmatter，出厂 HTML 里这类段落
 // 曾被逐字节发到公网（含内部验收件代号与视口实测数字），v12.9 起统一收回到这里，
@@ -336,6 +346,7 @@ const a11y = isZh ? stringsZh : stringsEn;
   </style>
   {/* v12.11：两个入口都下发，按 html[lang="en"] 门控（见 frontmatter [narrow]）。 */}
   <style is:inline set:html={narrowCss} />
+  <style is:inline set:html={sixColCss} />
 </head>
 
 <body class="zs-c12">
