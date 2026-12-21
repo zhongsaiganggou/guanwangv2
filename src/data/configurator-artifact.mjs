@@ -17,10 +17,10 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: 'c39769811660a564eaa4dd40b33ca68a2c19600cc7f63faa9b4e38fb0c0f5419', // v12.10（2026-12-21：BOM 屏表跟随单位开关 + 英文六列换行；内联 bundle 与 bundle.js 同源同步换版）
-  bundle: '001b4f1d75606464b6ef026a1e8c3d8629976ea248deea8b74cb19cc4cbd3347', // v12.10（646,408 B：BOM 单位换算分支 + 名称/依据文案修订；导出数据层未动）
+  indexHtml: 'ee41e8b6e526b9ea167482e2c8100d3e3374f709bea5a75c6949864611f50f71', // v12.10 r21（2026-12-21：BOM 屏表跟随单位开关 + 英文六列换行 + 图纸区 SI 标注；内联 bundle 与 bundle.js 同源同步换版）
+  bundle: '3933a89605d0bf221e5a1ad8390cffe522e81e80a53333ae232e67c11e0c01d0', // v12.10 r21（647,333 B：参数提示/banner 跟随单位开关 + B02 依据文案 ≈ + 图纸区 SI 标注；导出数据层未动）
   // 字节数以这里为唯一来源：验收脚本别再写死数字（v12.3 → v12.4 换包时写死的那处 644554 就是这么红的）。
-  bundleBytes: 646408,
+  bundleBytes: 647333,
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));

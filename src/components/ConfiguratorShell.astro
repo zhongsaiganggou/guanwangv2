@@ -46,15 +46,17 @@ const narrowCss = `/* 英文窄屏松弛：放开换行 + 编号可见档收内�
   }
 }`;
 
-// 六列区间长词换行：英文「材料名称 / 依据」列的长 token 不再撑出横向溢出。
-// 与产物 CSS 同一机制、中英不分叉；仅作用表体第 2 列、依据列与状态徽标。
-const sixColCss = `@media (min-width:481px) {
+// 六列区间（箱 ≥391）：名称/依据列允许断词（英文长 token 不再撑出横向溢出），中英同一机制、不分叉；
+// 状态徽标 .st 保持 nowrap 单行（代价：EN 在 481–519 表内横向溢出 20–39px，箱内可横滚、页级 0，已裁决接受）；
+// 图纸区 SI 标注 .sheet-si 独立成行，不占三列网格单元。
+const sixColCss = `/* 六列区间（箱 ≥391）名称/依据允许断词（中英同一机制、不分叉）；状态徽标 .st 保持 nowrap 单行 */
+@media (min-width:481px) {
   @container (max-width:600px) {
     .zs-c12 .bom-table tbody td:nth-child(2),
     .zs-c12 .bom-table tbody td.basis { overflow-wrap: anywhere; }
-    .zs-c12 .bom-table .st { white-space: normal; }
   }
-}`;
+}
+.zs-c12 .sheet-si { grid-column: 1 / -1; align-self: start; margin: 0 0 2px; font-size: 11px; line-height: 1.5; color: var(--ink-3); letter-spacing: .02em; }`;
 
 // ─────────────────────────────────────────────────────────────────────────────
 // 实现说明（只留在源码里，不下发）：Astro 不输出 frontmatter，出厂 HTML 里这类段落
