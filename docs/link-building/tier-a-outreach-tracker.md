@@ -60,7 +60,7 @@
 | TheConstructor | 全球工程知识平台 | https://www.theconstructor.org/write-for-us/ | 免费 | 确认选题 → 作者简介 + Google Doc 稿件 | 🔍 待确认 |
 | SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | S$100 + S$1,000/年 | 确认 proposer/seconder → 提交申请 | 🔍 待确认 |
 | MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | RM5,000 含前 2 年 | 确认境外供应商资格 → 申请表 + Statutory Declaration | 🔍 待确认 |
-| MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价 | 邮件询价 + 理事会审批 | 🔍 待确认 |
+| MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价（官网未公开） | 邮件询价 + 理事会审批 | 📝 已备草稿（`drafts/outreach-mssa-membership-inquiry-en.md`，待本人确认发送） |
 
 ## 七、2026-12-17 周四 外联准备记录（BMAAK；补 12-16 周三轮）
 
@@ -77,3 +77,19 @@
 - 落地页复核（2026-12-17，均 200）：`https://zhongsai-steelstructure.com/en/about/`（`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/`、`/en/`、`/zh/`。
 - 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Ksh 20,000/年 会费（约 USD 150–160，按付款日汇率为准）＋ 发件人署名/职务；发送邮箱 zb@zhongsai-steelstructure.com。
 - 队列其余：TheConstructor（投稿包 12-11 已备，待本人确认后提交）；MSSA / MSI / SSSS 仍 🔍 待确认（未备草稿）。
+
+## 八、2026-12-21 周一 外联准备记录（MSSA；Tier B 会话失效后转）
+
+- 背景：周一本应做 Tier B 内容补发（计划 LinkedIn 报价单双语帖），会话核验判定本机 5 个 Chrome 配置均无可用 LinkedIn 登录态（用户1 被 302 到 `/uas/login`；Profile 1/3/6 的 Cookie 库无任何 linkedin 记录；Default 与 Profile 2 的 Cookie 库被运行中 Chrome 独占，Profile 2 打开 LinkedIn 报 `Error 400`）。按 SOP「无合格渠道时转资料准备或外联跟进」改做 Tier A 外联准备。
+- 选定渠道：**MSSA**（马来西亚结构钢协会，V2 86 分，TOP5 第 5）。理由：与 CIDB / 马来西亚市场主线一致，官网明确设有 Institutional Membership（面向 legally constituted 的 firm, company or organisation），且会费与名录政策未公开，适合先用问询邮件确认资格，零成本。
+- 本轮产出：`drafts/outreach-mssa-membership-inquiry-en.md` —— Institutional Membership 资格 + 会费 + 会员名录链接政策 + 申请流程四点问询（EN，未发送，待本人确认）。
+- 2026-12-21 回读 `https://www.mssa.org.my/beamember.php` 返回 200，核实：
+  - MSSA 1996 年 3 月成立，非营利；会员分 Honorary / Ordinary（限 Malaysian）/ Institutional / Associate / Student 五类。
+  - Institutional Membership 原文口径：a legally constituted professional institution, association, firm, company or organisation... whose activities include or concern the structural steel construction industry。
+  - 会员权益：会议/研讨会/技术课程折扣、技术咨询、工地参观、国际会议折扣参与。
+  - 秘书处：Wisma Bina Puri, 88, Jalan Bukit Idaman 8/1, Bukit Idaman, 68100 Selayang, Selangor；Tel 03-6136 3333；Email resources@mssa.org.my。
+  - 未公开：会费金额、会员名录页与链接政策、境外企业可否入会 → 已在邮件中逐项问询，不预设。
+- 落地页复核（2026-12-21，均 200）：`https://zhongsai-steelstructure.com/en/about/`、`/en/`、`/zh/`、`/en/blog/steel-structure-quotation-reading-guide/`、`/zh/blog/steel-structure-quotation-reading-guide/`。
+- 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：署名/职务、是否附公司简介或证书扫描件、是否接受对方回复的会费。
+- 队列其余：BMAAK（草稿已备，待本人确认会费与发送）；TheConstructor（投稿包已备）；SSSS / MSI 仍 🔍 待确认。
+
