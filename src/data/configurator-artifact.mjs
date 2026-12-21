@@ -17,10 +17,10 @@ import SHELL_I18N from './configurator-shell-en.mjs';
 import { dirname, join } from 'node:path';
 
 export const C12_PINS = Object.freeze({
-  indexHtml: '10c68eceac5695ba4259fb548758ceceb33e4696131555625274ccce4160f1de', // v12.5（2026-12-19：DXF 自带 TABLES/STYLE + TEXT 组码 7，编码路线不变）
-  bundle: '1e150a8f895f7fa808753720ba7f59f98e50ff5316de61ded29f66ac7ce08c9f', // v12.5（644,965 B：+219 B 全是 STYLE 表与组码 7 的写出代码/字面）
+  indexHtml: 'c39769811660a564eaa4dd40b33ca68a2c19600cc7f63faa9b4e38fb0c0f5419', // v12.10（2026-12-21：BOM 屏表跟随单位开关 + 英文六列换行；内联 bundle 与 bundle.js 同源同步换版）
+  bundle: '001b4f1d75606464b6ef026a1e8c3d8629976ea248deea8b74cb19cc4cbd3347', // v12.10（646,408 B：BOM 单位换算分支 + 名称/依据文案修订；导出数据层未动）
   // 字节数以这里为唯一来源：验收脚本别再写死数字（v12.3 → v12.4 换包时写死的那处 644554 就是这么红的）。
-  bundleBytes: 644965,
+  bundleBytes: 646408,
 });
 
 const HERE = dirname(fileURLToPath(import.meta.url));
