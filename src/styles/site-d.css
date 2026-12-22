@@ -2816,22 +2816,23 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
   }
 }
 
-/* 2026-12-22 r34 改动 2（分组长裁定）：≤400 时语言胶囊是唯一换语入口，命中区提到 44×44。
+/* 2026-12-22 r34 改动 2（分组长裁定）：语言胶囊命中区提到 44×44。
    视觉尺寸不动（高度仍 30px、内距 padding 0 11px 均未改），顶栏高度与汉堡位置因此不变：
    用 ::after 生成绝对定位的扩面层，脱离布局流，只吃命中不占空间。
-   ≤400 的排布里胶囊中心两侧各有 8 px 间距、上下在 44 px 内容行内，44×44 扩面不会压到邻居或溢出顶栏。 */
-@media (max-width: 400px) {
-  .site-d .site-header .lang-switch {
-    position: relative;
-  }
+   2026-12-23 r41（分组长派单）：撤掉 @media (max-width: 400px) 包裹，改为全档生效。
+   理由：桌面档（≥401）与 ≤400 一样，顶栏语言胶囊是唯一的换语入口（导航里没有第二个语言入口），
+   只有低档有 44px 热区会让同一控件在不同视口下触控手感不一致；视觉盒、内距、位置一律不动，
+   扩面层只存在于命中空间（透明、不占位、不进布局）。逐档命中与相邻元素零重叠实测见 r41 证据。 */
+.site-d .site-header .lang-switch {
+  position: relative;
+}
 
-  .site-d .site-header .lang-switch::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 44px;
-    height: 44px;
-    transform: translate(-50%, -50%);
-  }
+.site-d .site-header .lang-switch::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
 }
