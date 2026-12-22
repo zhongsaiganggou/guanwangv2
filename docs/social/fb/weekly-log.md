@@ -39,3 +39,4 @@
 | 2026-12-19 | 存量优化 | 钢结构仓库造价：驳回全部虚构数值（kg/m²、40–60% 成本占比等）改写为「8 项报价构成 + 6 个仓库特有变量 + 同口径对比」决策页；3 张宽表压缩为 3 列以适配移动端，新增 7 条 FAQ、4 个 GEO 问答、6 条内链、责任边界表；EN 同构重建，沿用既有 2 张实拍 + 封面 | https://zhongsai-steelstructure.com/zh/blog/steel-warehouse-cost-guide/ |
 | 2026-12-20 | 存量优化（周日） | 钢结构高强螺栓安装：开头改为判定式直答，新增三类螺栓作业分流表（把柱脚锚栓/螺栓vs焊接两簇意图显式导流，6 条内链），新增「采购方要准备什么」6 项询价清单与 4 个 GEO 问答，5 张表统一压到 3 列适配移动端；EN 同构（Part 1–9 对齐），沿用既有 5 图 + 封面 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-bolt-installation-guide/ |
 | 2026-12-21 | 存量优化 | 钢管廊结构：按「管道布置先定」重建——三尺寸决策表（层数/刚架间距/宽度）、荷载传力表（含热位移）、管道应力分析与支架表分界、管廊 vs 厂房对照、防火与防腐分离、模块化断点与拼装顺序、8 项询价清单、责任边界表；4 个 GEO、7 条 FAQ、6 条内链；图片 4→3 张 | https://zhongsai-steelstructure.com/zh/blog/steel-pipe-rack-structure/ |
+| 2026-12-22 | 存量优化 | 钢结构支撑系统：按「支撑系统怎么布置」重建——六类支撑位置表、支撑开间 vs 门式刚架选择表、设计输入表（风/地震/吊车/洞口）、杆件形式表、5 个 GEO、8 条 FAQ、6 条深化加工要点、6 步安装顺序、责任边界表、6 条常见错误、7 条内链；图片 5→3 张 | https://zhongsai-steelstructure.com/zh/blog/steel-building-bracing-systems/ |
