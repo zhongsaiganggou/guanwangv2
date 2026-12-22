@@ -56,12 +56,17 @@ export interface ConfiguratorCopy {
   landingH1: string;
   /** 落地页正文一句话 */
   landingBody: string;
+  /** 落地页 meta description（<meta name="description"> 与 og:description / twitter:description 同源，只此一处） */
+  metaDescription: string;
 }
 
 /**
  * 关闭态覆盖（2026-12-22 产品经理五槽定稿，组长逐字派发）：只在 CONFIGURATOR_ENABLED=false 时生效。
  * 五槽对位：槽1=按钮(cta)、槽2=落地页正文(landingBody)、槽3=首页 S8T 说明(homeNote)、
- * 槽4=提示(homeHint)、槽5=noscript；另含 H1(landingH1)。开启态同名字段一律不改。
+ * 槽4=提示(homeHint)、槽5=noscript；另含 H1(landingH1)。
+ * 槽6=落地页 meta description(metaDescription) —— 2026-12-22 组长裁定按第六槽收口：
+ * 该串原本写死在两个落地页 astro 里（开启态措辞），开关一开就得改回，故与五槽同源管理。
+ * 开启态同名字段一律不改。
  * 首页 S8T 的 label(homeLabel) 与 H2(homeH2) 按组长裁定不动。
  * 导航词条(nav) 不在这里：EN 的 'Configurator' 缩词属版面杠杆、与开关状态无关，
  * 已落在基座 CONFIGURATOR_COPY.en.nav（2026-12-22 组长复核后归位）。
@@ -79,6 +84,7 @@ export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy
     homeHint: '暂未开放',
     noscript: '在线配置器尚未对外开放。',
     landingH1: '在线配置器',
+    metaDescription: '中赛钢构在线配置器：旧版已停用，新版尚未对外开放。',
     landingContact: { before: '报价与技术支持仍可通过', link: '联系页面', after: '获取。', href: '/zh/contact/' },
   },
   en: {
@@ -88,6 +94,8 @@ export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy
     homeHint: 'Not yet available',
     noscript: 'The online configurator is not yet publicly available.',
     landingH1: 'Online Configurator',
+    metaDescription:
+      'ZhongSai Steel Structure online configurator: the previous version has been discontinued; the new one is not yet publicly available.',
     landingContact: { before: ' Pricing and technical support remain available via the ', link: 'contact page', after: '.', href: '/en/contact/' },
   },
 };
@@ -112,6 +120,7 @@ export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
     noscript: '在线配置器在新窗口打开，需要启用 JavaScript。',
     landingH1: '在线配置器已升级',
     landingBody: '旧版配置器已停用。点下方按钮，在新窗口打开新的在线配置器；在浏览器里直接用，无需安装。',
+    metaDescription: '中赛钢构在线配置器已升级。在浏览器里直接打开，无需下载或安装。',
   },
   en: {
     // EN 导航词条缩到 12 字符（组长 2026-12-22 裁定）：缩词是版面杠杆、与开关状态无关，
@@ -127,5 +136,7 @@ export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
     noscript: 'The online configurator opens in a new window and needs JavaScript enabled.',
     landingH1: 'Our Online Configurator Has Been Upgraded',
     landingBody: 'The previous configurator is no longer available. Click the button below to open the new one in a new window. It runs in your browser, with nothing to download or install.',
+    metaDescription:
+      'Our online configurator has been upgraded. Open it in a new window. It runs in your browser, with nothing to download or install.',
   },
 };

@@ -2753,3 +2753,55 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
     font-size: 12px !important;
   }
 }
+
+/* 2026-12-22 r34（分组长裁定，累积一次推送）：内页顶栏报价按钮按语种分档隐藏。
+   构成账（实测宽）：
+     EN 内容 = 品牌 128.56 + 8 + 语言 40.91 + 8 + 报价 121.52 + 8 + 汉堡 44 = 358.99，
+       加左右内边距各 20 = 398.99 → 视口 ≥399（401 起第一档）才放得进 20 px 边距；
+     ZH 内容 = 品牌 128.56 + 8 + 语言 35.11 + 8 + 报价 110.58 + 8 + 汉堡 44 = 342.25
+       （中文「获取项目报价」自然宽 129.33，≤400 档被 flex-shrink 压到 110.58，文字未被裁：
+        scrollWidth == clientWidth == 109）；
+       加左右内边距各 20 = 382.25 → 整数宽度 383 起右边距才回到 20.0 px；
+       实测 381 档右边距 18.75、382 档 19.75、383/390/400 档 20.0（口径：汉堡右缘 = 视口 − 右边距）。
+   分档取 EN ≤400 隐藏、ZH ≤380 隐藏：381–400 中文保住铜色 CTA —— 390 是 iPhone 13/14/15
+   主宽，这条分档的全部意义就在这一档。320 隐藏后汉堡右缘 = 视口 −20、44×44、页级溢出 0
+   （320 为站内支持下限）；桌面窄窗带 15 px 经典滚动条时 401–412 档边距压到 7–8 px，仍不裁。
+   实现方式：只写两条 hide 规则，用语种属性各自限域（ZH 页 html lang="zh-CN"，EN 页 lang="en"），
+   381–400 的 ZH 落在两条规则之外 → 回落到基线 inline-flex 可见态。
+   因此**没有**任何 display:inline-flex !important 反向例外被新增，不存在被更宽 important 打开的口子。
+   !important 的必要性：基线 .site-d .btn, .site-d .btn-primary, … { display: inline-flex !important }（03 段）
+   只能被同等 important 覆盖——这不是绕过特异性，而是与既有重要性级别对齐。
+   匹配范围：仅 .site-d 内页 .site-header 内的 .btn-quote（全站唯一 1 个，仅 Header.astro 渲染）；
+   首页 HomeV3 无该元素、body 无 .site-d，天然不受影响。
+   报价入口保留在抽屉 #mobile-nav（a[href$="/contact/#quote-form"]）；底部 .d-mobile-cta 只有 WhatsApp 与 Email。 */
+@media (max-width: 400px) {
+  html:not([lang^="zh"]) .site-d .site-header .btn-quote {
+    display: none !important;
+  }
+}
+
+@media (max-width: 380px) {
+  html[lang^="zh"] .site-d .site-header .btn-quote {
+    display: none !important;
+  }
+}
+
+/* 2026-12-22 r34 改动 2（分组长裁定）：≤400 时语言胶囊是唯一换语入口，命中区提到 44×44。
+   视觉尺寸不动（高度仍 30px、内距 padding 0 11px 均未改），顶栏高度与汉堡位置因此不变：
+   用 ::after 生成绝对定位的扩面层，脱离布局流，只吃命中不占空间。
+   ≤400 的排布里胶囊中心两侧各有 8 px 间距、上下在 44 px 内容行内，44×44 扩面不会压到邻居或溢出顶栏。 */
+@media (max-width: 400px) {
+  .site-d .site-header .lang-switch {
+    position: relative;
+  }
+
+  .site-d .site-header .lang-switch::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 44px;
+    height: 44px;
+    transform: translate(-50%, -50%);
+  }
+}
