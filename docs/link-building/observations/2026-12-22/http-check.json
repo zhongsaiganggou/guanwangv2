@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-22",
+  "weekday": "Tuesday",
+  "unit_type": "Tier C directory recheck + 1 new free self-serve directory probe",
+  "environment": "client:1044603:1395744648732007",
+  "method": "curl.exe 8.21 (Schannel), desktop Chrome UA, HTTP GET with redirects; HTML parsed for title/robots/canonical/rel and body text",
+  "landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "status": 200,
+      "bytes": 64375,
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "status": 200,
+      "bytes": 63174,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/"
+    }
+  ],
+  "checks": [
+    {
+      "target": "Hotfrog #6",
+      "url": "https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg",
+      "status": 404,
+      "bytes": 33263,
+      "title": "404 | Not Found - Hotfrog US Business Directory",
+      "observation": "Public company page still 404; 8th public recheck (11-27, 12-01, 12-04, 12-06, 12-08, 12-15, 12-20, 12-22); backend Pending, no public entry; 60-day window runs to about 2027-01-19",
+      "action": "keep low-frequency observation; do not resubmit"
+    },
+    {
+      "target": "Yellow Pages UAE #7",
+      "url": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "status": 200,
+      "bytes": 197451,
+      "title": "Zhongsai Suppliers in UAE",
+      "robots": "index, follow",
+      "canonical": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "body_evidence": "1 results for Zhongsai Suppliers In UAE - Timpex Global General Trading (Abu Dhabi)",
+      "observation": "Route page readable; only result is Timpex Global General Trading; no ZhongSai entry; the only href containing zhongsai is the page's own canonical URL",
+      "action": "status unchanged (pending review); do not treat route page as live listing"
+    },
+    {
+      "target": "go4WorldBusiness #8",
+      "url": "https://www.go4worldbusiness.com/",
+      "status": 200,
+      "bytes": 551376,
+      "title": "go4WorldBusiness | Global B2B Marketplace for Buyers & Suppliers",
+      "observation": "Homepage 200; not logged in; no CAPTCHA touched; no public listing URL to read back",
+      "action": "status unchanged"
+    },
+    {
+      "target": "Link Centre #28",
+      "url": "https://www.linkcentre.com/profile/zhongsai/",
+      "status": 200,
+      "bytes": 75472,
+      "title": "Zhongsai Steel Structure | Steel Structure Manufacturing Profile | LinkCentre",
+      "robots": "index, follow",
+      "canonical": "https://www.linkcentre.com/profile/zhongsai/",
+      "outbound_links": [
+        "<a href=\"https://zhongsai-steelstructure.com\" class=\"v2-listing-url\">",
+        "<a href=\"https://zhongsai-steelstructure.com\">"
+      ],
+      "rel": "none (both links plain, dofollow)",
+      "observation": "Profile 200, index,follow, canonical self; 2 outbound links to https://zhongsai-steelstructure.com with no rel attribute",
+      "action": "keep; still the only indexable dofollow directory asset"
+    },
+    {
+      "target": "WhatLaunched #13",
+      "url": "https://whatlaunched.today/",
+      "status": 200,
+      "bytes": 6690054,
+      "sitemap": {
+        "index": "https://whatlaunched.today/sitemap.xml",
+        "children": [
+          {"url": "https://whatlaunched.today/sitemap-0.xml", "locs": 2000, "zhongsai_hits": 0},
+          {"url": "https://whatlaunched.today/sitemap-1.xml", "locs": 2000, "zhongsai_hits": 0},
+          {"url": "https://whatlaunched.today/sitemap-2.xml", "locs": 2000, "zhongsai_hits": 0},
+          {"url": "https://whatlaunched.today/sitemap-3.xml", "locs": 1287, "zhongsai_hits": 0}
+        ],
+        "total_locs": 7287,
+        "zhongsai_hits": 0,
+        "note": "sitemap children lastmod 2026-12-21T06:46:44Z; was 6,911 URLs on 2026-12-08"
+      },
+      "observation": "Home 200; 7,287 URLs across 4 child sitemaps, 0 containing zhongsai; no public listing; Pending and Launch date 2027-04-25 unchanged",
+      "action": "keep waiting; no extra action"
+    },
+    {
+      "target": "NextGenTools #23",
+      "url": "https://nextgentools.me/?s=zhongsai",
+      "status": 200,
+      "bytes": 32008,
+      "title": "NextGenTools — Find the right AI tool for your next task",
+      "canonical": "https://nextgentools.me/",
+      "observation": "Search URL returns the generic directory homepage (client-side search); 0 occurrences of zhongsai in HTML; no public listing",
+      "action": "still Airtable manual review; no public page"
+    },
+    {
+      "target": "Telegraph #25",
+      "url": "https://telegra.ph/Steel-Structure-Design-and-Export-What-Zhongsai-Provides-11-26",
+      "status": "no response",
+      "error": "curl (28) Failed to connect to telegra.ph:443 after 21058 ms: Could not connect to server",
+      "observation": "Still unreachable from this network (2026-12-20 proxy 504 / direct timeout; same today); last confirmed 2026-12-06 as 200 + dofollow",
+      "action": "not reclassified as dead; retry when network recovers"
+    },
+    {
+      "target": "IndustryStock (probed 2026-12-08 / 12-15)",
+      "url": "https://www.industrystock.com/en/register",
+      "status": 403,
+      "bytes": 5218,
+      "observation": "Still 403 (Cloudflare challenge); free Basic eligibility and website field still unverified; not bypassed",
+      "action": "unchanged; only real browser session by the account owner could proceed"
+    }
+  ],
+  "linkedin": {
+    "post_39": {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7538072081113169920/",
+      "status": 451,
+      "effective_url": "https://www.linkedin.cn/incareer/home",
+      "observation": "Network-level 451 to linkedin.cn again on 2026-12-22; post page could not be read back from this network; not evidence of post removal"
+    },
+    "short_links": [
+      {"url": "https://lnkd.in/gZXupjDg", "status": 200, "bytes": 5331, "for": "#39 EN article"},
+      {"url": "https://lnkd.in/gxjM_zm5", "status": 200, "bytes": 5331, "for": "#39 ZH article"},
+      {"url": "https://lnkd.in/gDvKAeQ2", "status": 200, "bytes": 5227, "for": "WhatsApp wa.me/8613192007378"},
+      {"url": "https://lnkd.in/gwsjXqT8", "status": 200, "bytes": 5339, "for": "#35 EN article"},
+      {"url": "https://lnkd.in/ghyfVMVf", "status": 200, "bytes": 5331, "for": "#33 EN article"},
+      {"url": "https://lnkd.in/gu4P7YzX", "status": 200, "bytes": 5371, "for": "#3 EN article"}
+    ]
+  },
+  "new_directory_probe": {
+    "name": "BuildMost (buildmost.com)",
+    "homepage": {
+      "url": "https://www.buildmost.com/",
+      "status": 200,
+      "bytes": 368640,
+      "title": "BuildMost, O2O Platform for Real Estate, Engineering, Design, Building Materials and Furnishing Industry"
+    },
+    "supplier_join_page": {
+      "url": "https://www.buildmost.com/settlement_product_supplier.html",
+      "status": 200,
+      "bytes": 97786,
+      "title": "BuildMost Platform-International Building Materials Leader",
+      "text_excerpt": "Sign up BuildMost Suppliers can easily find global clients ... suppliers (factories) ... Complete Business Info / Upload Products / Quote ... Join as a Product Supplier"
+    },
+    "register_page": {
+      "url": "https://www.buildmost.com/register.html",
+      "status": 200,
+      "bytes": 92244,
+      "title": "BuildMost- Free Register",
+      "fields": ["mobile number (with country code)", "username", "email", "verification code (Get Code)", "password", "confirm password", "company name", "invitation code (optional)", "agreement checkbox"],
+      "social_signup": ["WeChat", "Alipay", "QQ", "Google", "Facebook"]
+    },
+    "category_evidence": "Homepage has service type TYPE_DESIGN_STEEL_STRUCTURE ('Steel Structure Design') under design services; product categories shown are Hospitality, Bathroom, Stone & Tiles, Doors & Windows, MEPF, Lighting, Furniture; 0 hits for 'prefab'.",
+    "what_was_not_done": "No account created, no verification code requested, no form submitted, no CAPTCHA touched.",
+    "assessment": "Reachable and free to register, but registration is gated by mobile + email verification codes (OTP, not touched); the open categories are building-materials/fit-out oriented and steel structure appears only as a design-service type; whether a public supplier page carries an outbound website link is unverified without an account.",
+    "action": "Record only; do not submit this round; low priority under V2 (industry relevance partial, link value unverified)"
+  },
+  "reachability_screen_only": [
+    {"host": "https://www.tradekey.com/", "status": 403, "detail": "Apache 403 Forbidden (321 bytes) with browser UA and full Accept headers; not entered"},
+    {"host": "https://www.archiexpo.com/", "status": 403, "detail": "403 challenge page; not entered"},
+    {"host": "https://structurae.net/", "status": 403, "detail": "403 challenge page; not entered"},
+    {"host": "https://www.businesslist.my/", "status": 403, "detail": "403; businesslist.com.my did not resolve; businesslist.co.ke / businesslist.com.ng 403"}
+  ],
+  "conclusion": "0 new backlinks, 0 submissions. Hotfrog 404 (8th), UAE YP no entry, NextGenTools/WhatLaunched no public listing, Telegraph unreachable, LinkedIn post 451 (short links 200). Link Centre dofollow profile still live. New probe BuildMost recorded only, not submitted."
+}

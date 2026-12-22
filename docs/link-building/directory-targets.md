@@ -141,3 +141,17 @@
 - **新候选探测：Cybo（cybo.com）**：`/add-business/` 带常规浏览器 UA 返回 200，标题 `Add a Business - Cybo`，表单含 Business Name / Country（下拉含 China）/ Address / Phone / Email / Website，首屏无可见 CAPTCHA，属免费自助目录；但为通用商业目录，行业相关性低，V2 口径评分低于 50，按 SOP §3「停止低价值扩张」不提交，仅登记避免重复探测。注：curl 默认 UA 会被 403，需常规浏览器 UA 才能读到表单。
 - **IndustryStock**：`/en/register` 仍 403 `Just a moment...`（Cloudflare 挑战），免费 Basic 资格仍未核实，未绕过。
 - **结论**：0 新增外链、0 目录提交；Hotfrog 与 UAE 均无公开页；本轮回查不产生新条目，下一轮按周轮换进入 Tier A 外联准备。
+
+## 九、2026-12-22 周二 Tier C 回查与候选探测
+
+- **Hotfrog**：公开页第 8 次 404（11-27、12-01、12-04、12-06、12-08、12-15、12-20、12-22），页面标题 `404 | Not Found - Hotfrog US Business Directory`；后台仍 Pending。60 天窗口约至 2027-01-19，继续低频观察、不重复提交。
+- **Yellow Pages UAE**：`/uae/zhongsai` 200（197,451 字节，`index, follow`，canonical 自身），正文 `1 results for Zhongsai Suppliers In UAE`，唯一结果仍是 Timpex Global General Trading，无我方条目；不把路由页当已上线。
+- **Link Centre**：profile 200（75,472 字节）、`index, follow`、canonical 自身；2 条官网链接仍无 `rel`（dofollow）。仍是当前唯一可索引的 dofollow 目录资产。
+- **go4WorldBusiness**：站点首页 200；未登录、未触碰人机验证，无公开条目 URL，状态不变。
+- **WhatLaunched**：首页 200；sitemap index 4 个子表合计 7,287 条 URL（12-08 为 6,911），`zhongsai` 命中 0；仍 Pending（Launch date 2027-04-25）。
+- **NextGenTools**：`?s=zhongsai` 返回通用目录首页（客户端搜索），HTML 中 `zhongsai` 0 次；仍 Airtable 人工审核。
+- **Telegraph**：`curl (28)` 连接 telegra.ph:443 超时 21s，仍不可达（与 12-20 相同），不据此判失效。
+- **新候选探测：BuildMost（buildmost.com）**：首页 200（368,640 字节，`BuildMost, O2O Platform for Real Estate, Engineering, Design, Building Materials and Furnishing Industry`）；供应商入驻页 `/settlement_product_supplier.html` 200（面向 product suppliers / factories）；注册页 `/register.html` 200（`BuildMost- Free Register`），字段为手机号（带区号）+ 用户名 + 邮箱 + 验证码（Get Code）+ 密码 + 公司名 + 邀请码（选填）+ 协议勾选，另有微信/支付宝/QQ/Google/Facebook 注册。首页服务类型含 `TYPE_DESIGN_STEEL_STRUCTURE`（Steel Structure Design），商品类目为 Hospitality、Bathroom、Stone & Tiles、Doors & Windows、MEPF、Lighting、Furniture，`prefab` 0 次。未注册、未请求验证码、未提交表单。评估：注册依赖手机+邮箱验证码（OTP，不碰），类目偏建材/装修，公开供应商页是否带官网外链未证实 → 只登记不提交，列低优先级候选。
+- **可达性初筛（仅首页 HTTP 状态，未进入深度探测、未绕过）**：tradekey.com 403（Apache Forbidden，带完整浏览器请求头仍 403）；archiexpo.com 403；structurae.net 403；businesslist.my / businesslist.co.ke / businesslist.com.ng 403，businesslist.com.my 域名不解析。仅登记避免重复探测，403 不直接判死。
+- **IndustryStock**：`/en/register` 仍 403（Cloudflare 挑战），免费 Basic 资格仍未核实，未绕过。
+- **结论**：0 新增外链、0 目录提交；Hotfrog / UAE / WhatLaunched / NextGenTools 均无公开页；本轮仅新增候选登记（BuildMost）。证据见 `observations/2026-12-22/directory-recheck.md`、`http-check.json`。
