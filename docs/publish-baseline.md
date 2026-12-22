@@ -290,3 +290,11 @@ r37 段之前的关闭态清单把 ZH 落地段的两句记成两个槽位。本
 3. ZH 1015–1119、EN 1025–1279 两段的逐档行为；
 4. 真机（iOS Safari / Android Chrome）与 iOS `visualViewport` 软键盘路径；
 5. 入口常量所指的应用地址在开关打开后的匿名 200（见 §5）。
+
+## r39 小注：构建期还会轮换 `hoisted.*.js` 包装名（补 r38 §0.1）
+
+r38 §0.1 那半句「字节数相同，内容仅差 CSS 资产名」说得不全：docs-only 构建除 CSS 资产名之外，还会轮换 `hoisted.*.js` 包装名——页面 sha 因此每次部署都可能变，而字节数不变。
+
+证据（组长 2026-12-23 部署复核实测：r38 提交 `c93f7f3864`、CF 部署 `d61e8a84`）：六页字节数与上线前逐个相同（62,287 / 63,436 / 141,732 / 144,062 / 42,286 / 42,973），但 `/zh/about/`、`/en/about/`、`/zh/projects/`、`/en/projects/` 四页 sha 变了；逐字节 diff 只差一处 8 位 token，`/_astro/hoisted.DhGtm-hM.js` → `/_astro/hoisted.CNJ2Xx3k.js`。两份包装各 61 B，内容是把同样两个 chunk 的 `import` 顺序翻转（旧 `CuSKp-FD`→`Dw7c8MHK`，新 `Dw7c8MHK`→`CuSKp-FD`），被引的两个 chunk 未变（1,607 B / `8ee53c09…`、8,007 B / `ed2c6e37…`）；执行序不受影响——`CuSKp-FD` 自身静态 `import` 了 `Dw7c8MHK`，依赖边保证后者先求值。首页与两语 configurator 的 hoisted 名这次没变（`CtomjHg0` / `J6ro_e3D`），这几页 sha 也未变——哪些页会变，取决于该页有几个客户端 chunk。
+
+结论：这是构建期生成物的名轮换，语义等价、功能无变化；**页面 sha 不是稳定不变量，字节数才是**。发布核对与「构建产物是否被改」的判定按字节数比对，sha 变了不等于内容变了。（本轮只做字节 / token / chunk 内容的静态比对，浏览器侧运行时行为未验。）
