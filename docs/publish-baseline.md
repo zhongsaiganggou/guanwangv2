@@ -85,11 +85,11 @@
 
 1. **meta description 收口到 `configuratorCopy()` 第六槽（`metaDescription`）**：`src/data/configurator-link.ts` 的 `ConfiguratorCopy` 新增 `metaDescription: string`，开启/关闭两态各一份中英文案；`src/pages/{en,zh}/configurator/index.astro` 两个薄壳改读 `const description = copy.metaDescription;`。全站 `description` / `og:description` / `twitter:description` 的唯一出口仍是 `SEOHead.astro`（三处同源、无兜底串）。只影响关闭态与开启态两份落地页 HTML，其余页面逐字节未变。
 2. **EN 桌面导航维持 1280 断点，不再补 1279 档**：EN 导航实宽 714.7（首页）/ 759.8（内页），加动作区后 1280 档余 113.7 px；1200 档强行内联只剩 33.7 px（上轮 logo 被压扁的成因），故 1025–1279 只保留汉堡，判**已接受的代价**。交换条件：抽屉必须永远带齐 7 项（含语言切换与询价入口、面板通栏、可内部滚动）。ZH 仍 1025 起显示桌面导航；品牌宽度恒 128.6 px、ZH 内页导航实宽 555.8 px，零漂移。
-3. **内页顶栏报价按钮按语种分档隐藏（EN ≤400 / ZH ≤380）**：EN 顶栏内容预算 = 品牌 128.56 + 8 + 语言 40.91 + 8 + 报价 121.52 + 8 + 汉堡 44 = 358.99 px，加左右内边距各 20 = 398.99 px，即视口 ≥399 才放得进「20 px 边距」；≤398 档 EN 汉堡越界（360 档 18.98、375 档 3.98，ZH 360 档 2.25）。实现为 `src/styles/site-d.css` 里**两条各自限域的 hide 规则**：`@media (max-width: 400px) { html:not([lang^="zh"]) .site-d .site-header .btn-quote { display: none !important } }` 与 `@media (max-width: 380px) { html[lang^="zh"] .site-d .site-header .btn-quote { display: none !important } }`。ZH 页 `html lang="zh-CN"`、EN 页 `lang="en"`，381–400 的 ZH 落在两条规则范围之外、直接回落到基线 `inline-flex` 可见态，因此**没有新增任何 `display:inline-flex !important` 反向例外**。基线 `.site-d .btn…{display:inline-flex !important}` 只能在同等 important 下覆盖，非特异性绕过；全站 `.btn-quote` 唯一 1 个（仅 `Header.astro` 渲染，首页 HomeV3 无此元素、`body` 无 `.site-d`）（2026-12-22 作用域复核：构建产物中 380 个页面各含 1 个 `btn-quote`、这些页面 `body` 类名均含 `site-d`，无 JS 动态注入该类，抽屉 CTA 是 `.btn.btn-primary` 不带 `btn-quote` —— 即**不存在落在 `.site-d .site-header` 作用域之外的实例**，规则没有漏网）。**401 档起两语都保留**（实测右边距 20.2 px、`href` 仍为 `/xx/contact/#quote-form`、页级溢出 0）；桌面窄窗带 15 px 经典滚动条时 401–412 档边距压到 7–8 px，仍不裁。≤400 隐藏后汉堡右缘 = 视口 −20、盒 44×44、页级 `scrollWidth == clientWidth`。**≤400 时语言胶囊命中区提到 44×44**：`.site-header .lang-switch::after` 绝对定位扩面（`left/top: 50%` + `translate(-50%,-50%)`、44×44），胶囊视觉尺寸仍 30 px 高、内距 `0 11px` 未改，顶栏高度 76 px 与汉堡右缘零变化；判据是 `document.elementFromPoint` 在命中区四角打点均返回胶囊本身。**报价入口只保留在抽屉 `#mobile-nav`**（内页每页 1 条 `contact/#quote-form`）；底部 `.d-mobile-cta` 只有 WhatsApp 与 Email、**无报价链接**，不能算第二个兜底。
+3. **内页顶栏报价按钮按语种分档隐藏（EN ≤400 / ZH ≤380）**：EN 顶栏内容预算 = 品牌 128.56 + 8 + 语言 40.91 + 8 + 报价 121.52 + 8 + 汉堡 44 = 358.99 px，加左右内边距各 20 = 398.99 px，即视口 ≥399 才放得进「20 px 边距」；≤398 档 EN 汉堡越界（360 档 18.98、375 档 3.98，ZH 360 档 2.25）。实现为 `src/styles/site-d.css` 里**两条各自限域的 hide 规则**：`@media (max-width: 400px) { html:not([lang^="zh"]) .site-d .site-header .btn-quote { display: none !important } }` 与 `@media (max-width: 380px) { html[lang^="zh"] .site-d .site-header .btn-quote { display: none !important } }`。ZH 页 `html lang="zh-CN"`、EN 页 `lang="en"`，381–400 的 ZH 落在两条规则范围之外、直接回落到基线 `inline-flex` 可见态，因此**没有新增任何 `display:inline-flex !important` 反向例外**。基线 `.site-d .btn…{display:inline-flex !important}` 只能在同等 important 下覆盖，非特异性绕过；全站 `.btn-quote` 唯一 1 个（仅 `Header.astro` 渲染，首页 HomeV3 无此元素、`body` 无 `.site-d`）（2026-12-22 作用域复核：构建产物中 380 个页面各含 1 个 `btn-quote`、这些页面 `body` 类名均含 `site-d`，无 JS 动态注入该类，抽屉 CTA 是 `.btn.btn-primary` 不带 `btn-quote` —— 即**不存在落在 `.site-d .site-header` 作用域之外的实例**，规则没有漏网）。**401 档起两语都保留**（实测右边距 20.2 px、`href` 仍为 `/xx/contact/#quote-form`、页级溢出 0）；桌面窄窗带 15 px 经典滚动条时 401–412 档边距压到 7–8 px，仍不裁。≤400 隐藏后汉堡右缘 = 视口 −20、盒 44×44、`.site-header` 自身 `scrollWidth == clientWidth` **且** `.header-inner` 自身 `scrollWidth == clientWidth` **且** 上述两层相邻可见子元素无重叠。**≤400 时语言胶囊命中区提到 44×44**：`.site-header .lang-switch::after` 绝对定位扩面（`left/top: 50%` + `translate(-50%,-50%)`、44×44），胶囊视觉尺寸仍 30 px 高、内距 `0 11px` 未改，顶栏高度 76 px 与汉堡右缘零变化；判据是 `document.elementFromPoint` 在命中区四角打点均返回胶囊本身。**报价入口只保留在抽屉 `#mobile-nav`**（内页每页 1 条 `contact/#quote-form`）；底部 `.d-mobile-cta` 只有 WhatsApp 与 Email、**无报价链接**，不能算第二个兜底。
 
 4. **`/c12/` 止血规则待改 410 + 精确路径**：现状为前缀 301 → `/zh/configurator/`，响应**无 `Cache-Control`**，浏览器按启发式缓存，「删规则即可复原」只在源侧成立；且规则是**前缀匹配**，`/c12/styles.css`、`/c12/loader.js`、`/c12/foo` 会被一并吞成中文落地页（站内引用 0 处，暂不承重）。backlog：改为 **410 Gone + 精确路径匹配**。
 
-5. **站内支持下限 320 px（红线，四条不许退）**：① 汉堡 `#mobile-menu-toggle` 盒 44×44 且右缘 ≥ 视口 −20 px；② 页级 `scrollWidth == clientWidth`；③ 抽屉可开且 `/xx/contact/#quote-form` 可达（320×568 矮屏同样成立）；④ 首页 `/zh|en/` 与内页同口径。**验收方法**：这类缺陷是「元素溢出视口但页级无滚动条」（`header` 为 `overflow-x: visible`），页级溢出判据天然抓不到，窄屏一律按**元素右缘**判。实测（320、真机口径 cw = vw）：内页 EN/ZH 汉堡右缘 300 = 视口 −20、44×44、溢出 0；首页 `#navToggle` 同值；320 抽屉面板 0→320 通栏、`scrollWidth − clientWidth = 0`、19 条可见链接、询价 CTA 272×48 @ x24→296。**320 档缺陷已实测修复（2026-12-22 部署 `d88d2f12` 后由质检独立复测，46 个读数）**：内页 12 档 × 中英、两面首页 11 档，每档汉堡 44×44、右缘 = 视口 −20（320 档为 256→300、点击中心 x=278；修复前该中心落在 x=357，已在视口外）、`scrollWidth == clientWidth`、顶栏内无元素越过右沿；抽屉内 `#quote-form` 仍在面板内（宽 = 面板宽 −48）。**唯一记录例外（复测勿再标 FAIL）**：ZH 381 / 382 两档右缘余量 18.75 / 19.75 px（383 起回到 20.00），成因是中文右簇 `.header-actions` 内宽固定 205.69 px、381 档正好内容饱和（需求 213.69 = 可用 213.69）、382 只多 1 px；把隐藏线推到 382 会让 381 失去 CTA，代价大于 1.25 px 边距，故按现状记录为红线唯一例外。**这组数的口径**：18.75 / 19.75 是 Chromium + Noto Sans CJK 系统字体下的读数；本站零 webfont，按钮宽随目标设备实际解析到的系统字体浮动，实测环境差约 1.8 px，故 381 档在真机上可能读到 约 16.95–20.55 px —— 落在这个区间属正常，**勿判 FAIL**；要真溢出（`scrollWidth > clientWidth`）需再宽 18.75 px，约是该环境差的 10 倍，故不做防御性改动，也不为它引入 webfont（现在零字体资产是优点，引入会新增请求并带进 FOIT）。**落地页 `/zh|en/` 用另一套 legacy 抽屉**，其报价 CTA 是 `.btn.btn-brass`（ZH 162.4×44 / EN 213×44，right 232.2 / 282.8，横向不出界）；红线只要求「报价入口可达且不出界」，272×48 是内页抽屉的基准尺寸、不是普适判据。**抽查路径提示**：`/en/manufacturing/` 是 404（Astro 404 页同样渲染顶栏，扫错 URL 会静默「全通过」），真页是 `/en/manufacturing-quality/`。
+5. **站内支持下限 320 px（红线，四条不许退）**：① 汉堡 `#mobile-menu-toggle` 盒 44×44 且右缘 ≥ 视口 −20 px；② `.site-header` 自身 `scrollWidth == clientWidth` **且** `.header-inner` 自身 `scrollWidth == clientWidth` **且** 上述两层相邻可见子元素无重叠；③ 抽屉可开且 `/xx/contact/#quote-form` 可达（320×568 矮屏同样成立）；④ 首页 `/zh|en/` 与内页同口径。**验收方法**：这类缺陷是「元素溢出视口但页级无滚动条」（`header` 为 `overflow-x: visible`），页级溢出判据天然抓不到，窄屏一律按**元素右缘**判。实测（320、真机口径 cw = vw）：内页 EN/ZH 汉堡右缘 300 = 视口 −20、44×44、溢出 0；首页 `#navToggle` 同值；320 抽屉面板 0→320 通栏、`scrollWidth − clientWidth = 0`、19 条可见链接、询价 CTA 272×48 @ x24→296。**320 档缺陷已实测修复（2026-12-22 部署 `d88d2f12` 后由质检独立复测，46 个读数）**：内页 12 档 × 中英、两面首页 11 档，每档汉堡 44×44、右缘 = 视口 −20（320 档为 256→300、点击中心 x=278；修复前该中心落在 x=357，已在视口外）、`scrollWidth == clientWidth`、顶栏内无元素越过右沿；抽屉内 `#quote-form` 仍在面板内（宽 = 面板宽 −48）。**唯一记录例外（复测勿再标 FAIL）**：ZH 381 / 382 两档右缘余量 18.75 / 19.75 px（383 起回到 20.00），成因是中文右簇 `.header-actions` 内宽固定 205.69 px、381 档正好内容饱和（需求 213.69 = 可用 213.69）、382 只多 1 px；把隐藏线推到 382 会让 381 失去 CTA，代价大于 1.25 px 边距，故按现状记录为红线唯一例外。**这组数的口径**：18.75 / 19.75 是 Chromium + Noto Sans CJK 系统字体下的读数；本站零 webfont，按钮宽随目标设备实际解析到的系统字体浮动，实测环境差约 1.8 px，故 381 档在真机上可能读到 约 16.95–20.55 px —— 落在这个区间属正常，**勿判 FAIL**；要真溢出（`scrollWidth > clientWidth`）需再宽 18.75 px，约是该环境差的 10 倍，故不做防御性改动，也不为它引入 webfont（现在零字体资产是优点，引入会新增请求并带进 FOIT）。**落地页 `/zh|en/` 用另一套 legacy 抽屉**，其报价 CTA 是 `.btn.btn-brass`（ZH 162.4×44 / EN 213×44，right 232.2 / 282.8，横向不出界）；红线只要求「报价入口可达且不出界」，272×48 是内页抽屉的基准尺寸、不是普适判据。**抽查路径提示**：`/en/manufacturing/` 是 404（Astro 404 页同样渲染顶栏，扫错 URL 会静默「全通过」），真页是 `/en/manufacturing-quality/`。**判据限定**：单看 `documentElement.scrollWidth == clientWidth` 只覆盖 body 级，不可作为顶栏验收项——顶栏内部溢出会被 `overflow-x:hidden` 吃掉，只有 `.site-header` / `.header-inner` 自身 `scrollWidth` 看得见（依据：质检官 r40 §一 注入复现）。
 6. **开公开访问的门禁（开开关的同一动作里执行）**：匿名无 cookie、iPhone UA 打 `src/data/configurator-link.ts:18` 写死的常量全串 `https://4khhkt1g5tyg4-app_17m60z4q0vg-1884829919497435.aiforce.run/app/app_17m60z4q0vg/workbench`，**期望 200；非 200 不翻开关**。当前实测是 302 → `miaoda.feishu.cn/…/account/sso/derive_cookie`（登录墙），即新应用尚未公开，落地页 CTA 在开启后会落到登录墙而不是配置器。注意主机口径：`4khhkt1g5tyg4.feishu.cn` 是另一个主机、`/app/…/workbench` 在那台返回 404，不代表常量坏了；判门禁只认上面这条全串。
 
 7. **语种分档的阈值与理由（EN ≤400 / ZH ≤380）**：EN 内容 358.99 → 398.99 才有 20 px 边距，故 EN 隐藏线取 400；ZH 内容 342.25（品牌 128.56 + 8 + 语言 35.11 + 8 + 报价 110.58 + 8 + 汉堡 44；≤400 档字号 9 px、内距 10/10，报价按钮实测 110.58 = 文本 88.58 + 内距 20 + 边框 2，381 / 382 / 383 / 390 / 400 全档同值、未发生 flex 压缩，文字未裁 `scrollWidth == clientWidth == 109`；129.33 属 ≥431 档（字号 10 px、内距 16/16），跨档数字不可互相当「自然宽」解释）→ 加左右内边距各 20 = 382.25 才有 20 px 边距（实测 381 档 18.75、382 档 19.75、383 起 20.0），但**阈值取 380 不是 381**：381 档右边距实测 18.75 px（比 20 px 目标少 1.25），是站内记录的最小可容纳宽度。按钮宽度没有固定值——本站零 webfont（27 个 CSS 包内 `@font-face` 0 条、无字体文件、无 font preload，运行时 `document.fonts.size = 0`），宽度由文案长度与目标设备实际解析到的系统字体决定：实测同档替换字体族，ZH 390 档 106.19–110.58、ZH 481 档 125.03–129.41、EN 481 档 137.05–148.97；ZH 481 档把文案改成 2 / 4 / 6 / 10 字分别为 84.61 / 107.02 / 129.41 / 174.2 px。同一设备同一浏览器内该值稳定，换一台系统字体更宽或更窄的设备会整档平移，所以 1 px 级余量不能当保证：380 及以下隐藏，381 保留为唯一例外记录。**早期「字体加载态下 EN 报价 121.5↔123.3 有 1.8 px 漂移」一句作废**：本站没有可加载的 webfont，不存在字体未就绪的中间态；当时读到的 108.78 与本沙箱把字体族换成 `system-ui` 时的 ZH 390 档实测值一致，属字体解析差异，不是加载态。这条分档的全部意义是 **390 档（iPhone 13/14/15 主宽）中文保住铜色 CTA**——381–400 中文报价按钮可见、`href` 仍为 `/xx/contact/#quote-form`。320 站内支持下限的四条红线不变；381 / 382 两档的 18.75 / 19.75 px 属第 5 条记录的唯一例外，复测按例外处理、不标 FAIL。
@@ -298,3 +298,87 @@ r38 §0.1 那半句「字节数相同，内容仅差 CSS 资产名」说得不�
 证据（组长 2026-12-23 部署复核实测：r38 提交 `c93f7f3864`、CF 部署 `d61e8a84`）：六页字节数与上线前逐个相同（62,287 / 63,436 / 141,732 / 144,062 / 42,286 / 42,973），但 `/zh/about/`、`/en/about/`、`/zh/projects/`、`/en/projects/` 四页 sha 变了；逐字节 diff 只差一处 8 位 token，`/_astro/hoisted.DhGtm-hM.js` → `/_astro/hoisted.CNJ2Xx3k.js`。两份包装各 61 B，内容是把同样两个 chunk 的 `import` 顺序翻转（旧 `CuSKp-FD`→`Dw7c8MHK`，新 `Dw7c8MHK`→`CuSKp-FD`），被引的两个 chunk 未变（1,607 B / `8ee53c09…`、8,007 B / `ed2c6e37…`）；执行序不受影响——`CuSKp-FD` 自身静态 `import` 了 `Dw7c8MHK`，依赖边保证后者先求值。首页与两语 configurator 的 hoisted 名这次没变（`CtomjHg0` / `J6ro_e3D`），这几页 sha 也未变——哪些页会变，取决于该页有几个客户端 chunk。
 
 结论：这是构建期生成物的名轮换，语义等价、功能无变化；**页面 sha 不是稳定不变量，字节数才是**。发布核对与「构建产物是否被改」的判定按字节数比对，sha 变了不等于内容变了。（本轮只做字节 / token / chunk 内容的静态比对，浏览器侧运行时行为未验。）
+
+## r40 记录段：判据替换 / 断点定性 / 构建产物二态（文档-only）
+
+基线：r39 应用后 `a22256c0`（73,165 B，main `7787c11a`）。本批只改文档，不改代码；代码批次 `3ef74bcb`（父 `7787c11a`），CF 部署 `e24dd7c6-4dc6-4121-baad-c22f866458f6`（21:38:57Z→21:39:10Z，deploy/success，apex 别名正常）。本段有**两处是替换**（不是追加），见 §1、§2。
+
+### 1 判据替换（条目 3、条目 5 各一处）
+
+「页级 `scrollWidth == clientWidth`」在该节共 2 处，两处各自限域，逐处替换，未用 replace_all。下面每处的替换前 / 替换后均为整段原文（反引号原样保留）：
+
+**条目 3 尾句**
+
+```text
+替换前：≤400 隐藏后汉堡右缘 = 视口 −20、盒 44×44、页级 `scrollWidth == clientWidth`。
+替换后：≤400 隐藏后汉堡右缘 = 视口 −20、盒 44×44、`.site-header` 自身 `scrollWidth == clientWidth` **且** `.header-inner` 自身 `scrollWidth == clientWidth` **且** 上述两层相邻可见子元素无重叠。
+```
+
+**条目 5 红线四条之 ②**
+
+```text
+替换前：② 页级 `scrollWidth == clientWidth`；
+替换后：② `.site-header` 自身 `scrollWidth == clientWidth` **且** `.header-inner` 自身 `scrollWidth == clientWidth` **且** 上述两层相邻可见子元素无重叠；
+```
+
+替换后顶栏验收判据是三段合取，不再单看页级。
+
+### 2 判据限定（条目 5 末尾新增一句）
+
+新增原文如下：
+
+```text
+**判据限定**：单看 `documentElement.scrollWidth == clientWidth` 只覆盖 body 级，不可作为顶栏验收项——顶栏内部溢出会被 `overflow-x:hidden` 吃掉，只有 `.site-header` / `.header-inner` 自身 `scrollWidth` 看得见（依据：质检官 r40 §一 注入复现）。
+```
+
+依据是质检官 r40 §一 的三处注入：内页 html + body 双层 `overflow-x:hidden`、首页只有 body hidden，但顶栏内部溢出两种页面都只能从 `.site-header` / `.header-inner` 自身读到；页级 `documentElement.scrollWidth == clientWidth` 对这一层结构性返绿。
+
+### 3 断点定性：两语断点按视口定，不按内层可用宽
+
+- EN 1256–1279 内层已封顶 1144 px，仍走汉堡；内联导航在 1144 内只需约 1015 px，净空 128.56 px。
+- 这是**有意设计**：切换点留 ≥72–128 px 净空，避免「放得下但挤」。**禁止以后按「其实放得下」把切换点优化到刚好放下**——那会把 72–128 px 的余量吃成 0。
+- 要让导航更早出现（把切换点前移）属**产品决策**，不是缺陷，工程侧不自行改判。
+- 与本节条目 2 的既有读数同一方向、核算基准不同：条目 2 按视口宽记「1280 档余 113.7 px、1200 档 33.7 px」，本条按内层封顶 1144 与内联所需约 1015 记净空 128.56 px。两组数不复算、也不要求相等，各自按其来源读。
+
+### 4 构建产物二态：`hoisted.*.js` 包装名往复，页面 sha 随之翻，字节数不变
+
+| 批次 | about / projects 四页 hoisted 包装名 |
+| --- | --- |
+| r38 部署（提交 `c93f7f38`） | `CNJ2Xx3k` |
+| r39 部署（提交 `7787c11a`） | `DhGtm-hM` |
+| r40 部署（提交 `3ef74bcb`） | `CNJ2Xx3k` |
+
+三次部署两个方向都见过，**二态往复已坐实，不是单调改名**。两份包装各 61 B，逐字节只差两条 `import` 的顺序（`hoisted.DhGtm-hM.js` 是 `CuSKp-FD`→`Dw7c8MHK`，`hoisted.CNJ2Xx3k.js` 是反序），被引两个 chunk 内容未变（1,607 B / `8ee53c09…`、8,007 B / `ed2c6e37…`）。判定口径不变：**出版本核对按字节数比，页面 sha 变化不构成内容变更的证据**；只有字节数或正文 token 变了才算内容改动。
+
+### 5 r40 线上读数（2026-12-23 05:44 +0800 自取，curl 只读）
+
+| 目标 | 字节数 | sha256 前 8 位 | 相对 r39 |
+| --- | --- | --- | --- |
+| `/zh/` | 62,378 | `2b4e034d` | +91（S8T 说明段补第二句 + 站内链接） |
+| `/en/` | 63,533 | `1eb5ebdc` | +97 |
+| `/zh/about/` | 141,732 | `67c57dc9` | 字节未变、sha 翻 |
+| `/en/about/` | 144,062 | `88e0d84e` | 字节未变、sha 翻 |
+| `/zh/projects/` | 133,045 | `0eef4305` | 字节未变、sha 翻 |
+| `/en/projects/` | 133,085 | `f231a6a7` | 字节未变、sha 翻 |
+| `/zh/configurator/` | 42,286 | `ea392e17` | 未变 |
+| `/en/configurator/` | 42,973 | `38769bed` | 未变 |
+| `/sitemap.xml` | 243,483 | `7c03628d` | 未变，374 条 `<loc>` |
+| 内页 CSS `/_astro/index.BgCEF-AF.css` | 118,253 | `91970d3a` | 未变 |
+| 首页 CSS `/_astro/index.CRUojAVv.css` | 50,303 | `2e126797` | 换名：原 `index.CcbtaqpL.css` 50,175 / `a7d5f34b` |
+
+首页两页 +91 / +97 是有意的内容变更（新增一句与站内链接），别按「字节未变」判回归；首页 CSS 50,175 → 50,303 是新增 `.head-note a` 下划线规则所致。
+
+### 6 S8T 说明段与落地页 lead 逐字相等（两语自验）
+
+| 语种 | 首页 S8T `p.head-note` 字数 | 落地页 `p.cfg-landing-lead` 字数 | textContent 相等 | 链接 | 片段内 `target` |
+| --- | --- | --- | --- | --- | --- |
+| ZH | 41 | 41 | 是 | `/zh/contact/` | 无 |
+| EN | 176 | 176 | 是 | `/en/contact/` | 无 |
+
+`/zh/contact/`、`/en/contact/` 均 200；禁用按钮仍是「无 `href` + `aria-disabled`」，hint「暂未开放」未动，关闭态事实未改。
+
+### 7 边界与未验
+
+- 数值分两个来源：§5 的 r40 线上逐项读数是我 05:44 自取（与组长 05:39–05:41 一次取样那组数逐项一致）；§4 的 r38 名取组长上线回执、r39 名取我 05:18 自取、r40 名取我 05:44 自取。
+- §3 的「内联导航在 1144 内只需约 1015 px」是组长给出的评估值，**本段未复算**；§1/§2 的判据替换按质检官 r40 §四原文落地。
+- 未验照旧：真机（iOS Safari / Android Chrome）、iOS 软键盘、逐像素视觉回归；EN 首页 1025–1279 动作组几何本轮只有工程师本地读数、线上待质检官按修正判据复测；ZH 1015–1119 与 EN 1025–1279 非采样宽仍未逐档跑。
