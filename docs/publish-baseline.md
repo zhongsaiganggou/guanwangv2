@@ -98,7 +98,7 @@
 
 ## r37 移动端抽屉验收记录 · P2 / P3（文档-only）
 
-基线：r36 `dc67f861`（CF `2aa3c4b8`，CSS `index.BgCEF-AF.css` 118,253 B）。本批次只改文档，无代码变更。
+基线：r36 `dc67f861`（CF `2aa3c4b8`）。本批次只改文档，无代码变更；构建产物只签「字节数相同，内容仅差 CSS 资产名」，不签逐字节相同（内页 CSS `/_astro/index.BgCEF-AF.css` 118,253 B，首页另用 `/_astro/index.CcbtaqpL.css` 50,175 B，见 r38 §7）。
 
 结论：P2、P3 均为**已采样档通过**。本文不写「全档通过」，未逐档跑的宽度列在文末「未验证范围」。
 
@@ -165,3 +165,128 @@ P2 指内页抽屉底部语言胶囊的命中区，P3 指内页抽屉与底部�
 - 真机未验（iOS Safari / Android Chrome）；iOS `visualViewport` 软键盘路径未验。
 - 已采样的宽度：320 / 390 / 401 / 480 / 667×375 / 768 / 768×1024 / 812×375 / 980 / 980×800 / 1023 / 1024 / 1025 / 1120 / 1279 / 1280 / 1440。其中 1023 / 1024 / 1025 / 1279 / 1280 与 320×700 / 320×380 / 812×375 由组长本轮在线上补测（同口径 `elementFromPoint` + `getBoundingClientRect`）。**1025–1279 之间（EN）、1025 以上（ZH）、以及 405–1022 的非采样宽未逐档跑**，故只写「已采样档通过」。
 - 本篇 §2 与 §3 的抽屉/底栏动态读数，一部分取自 r36 上线当轮的线上探针（`p2live.js` / `sweep.js`，`elementFromPoint` 网格扫描），一部分为组长本轮线上复测；静态 CSS 结论于本轮重新拉取 `index.BgCEF-AF.css`（118,253 B / sha256 `91970d3a…`）复算确认：`.site-d .mobile-lang-switch:after` 在顶层（无 `@media`），`.site-d .site-header .lang-switch:after`（44×44）在 `@media (max-width: 400px)` 内，`content:none` 全文仅 1 处（`.breadcrumb li:last-child:after`），`is-keyboard` 规则为 `translateY(calc(100% + 8px))`。
+
+## r38 发布门禁复核 · 关闭态逐字与可达性（文档-only）
+
+抓取时间：**2026-12-23 02:44:29–02:52 +0800**。方法：`curl` 直取（无 cookie、无 JS 执行，故不含 CF beacon 注入字节）+ 静态解析（`html.parser` 建树 + 正则）；本轮浏览器会话不可用（DNS `ERR_NAME_NOT_RESOLVED`），动态读数未重测。基线仍为 r36 `dc67f861`（CF `2aa3c4b8`），本批次只改文档，站点与部署未动。
+
+本文只写本轮能自证的读数：每个数都出自本轮直取的文件或响应头，附字节数与 sha256 前缀，可复算。
+
+### 0 对 r37 段的两处口径更正（以本节为准）
+
+**0.1 构建产物同一性：只签字节数，不签「逐字节相同」。**
+
+r37 段「本批次只改文档，无代码变更」的支撑口径，改为**字节数相同、内容仅差 CSS 资产名**（六个页面与内页 CSS 的字节数经本轮复核未变，见 §7）。依据是四个内页文件的 sha256 与 r32 快照不同，差异集中在页面内 CSS 资产名这一处：`index.DgDo3a80.css` → `index.BgCEF-AF.css`，两个名字各 8 字符、逐位比对 7 个字节位不同 —— 长度不变，所以字节数不变、sha256 变；首页 sha256 未变（质检官 r32 快照比对、组长复核）。**字节数不能当包指纹**：等长改名这类改动在字节数上是完全隐形的，拿字节数冒充内容指纹会漏掉真实改动。
+
+**0.2 关闭态槽位：ZH 落地段是一段两句，不是两处。**
+
+r37 段之前的关闭态清单把 ZH 落地段的两句记成两个槽位。本轮核实：ZH / EN 落地页各只有 **1 个** `<p class="cfg-landing-lead">` 和 **1 个** `<p class="cfg-landing-hint">`（`cfg-landing-lead` 字符串在每页出现 3 次，另 2 次是 `<style>` 里的选择器，不是元素）。ZH 两句在段内以句号分隔；EN 两句以**分号**并联、**全段只有一个句号**，逐字比对不能按句号切句。故落地段每语各占 1 槽，槽位按下表重排，旧编号作废。
+
+### 1 关闭态六槽（逐字）
+
+落地页即 `/zh/configurator/`（200，42,286 B）与 `/en/configurator/`（200，42,973 B）。
+
+**槽 1 · ZH 落地段**　选择器 `p.cfg-landing-lead`（唯一），段内含一条活链 `<a href="/zh/contact/">`「联系页面」：
+
+> 旧版配置器已停用，新版在线配置器尚未对外开放。报价与技术支持仍可通过联系页面获取。
+
+**槽 2 · ZH 标识**　选择器 `p.cfg-landing-hint`（唯一）：
+
+> 暂未开放
+
+**槽 3 · EN 落地段**　选择器 `p.cfg-landing-lead`（唯一），段内含一条活链 `<a href="/en/contact/">`"contact page"，**分号并联、单一整句句号**：
+
+> The previous configurator has been discontinued; the new online configurator is not yet publicly available. Pricing and technical support remain available via the contact page.
+
+**槽 4 · EN 标识**　选择器 `p.cfg-landing-hint`（唯一）：
+
+> Not yet available
+
+注意：EN 标识是 `Not yet available`，不是 `Not yet open`；`p.cfg-landing-hint` 与槽 2 是同构两语，措辞不可互换。
+
+**槽 5 · 落地页三处入口**（同一页三处，均 `<a>`、均无 `href`）：`nav.desktop-nav a.is-disabled`、`a.mobile-nav-link.is-disabled`、`a.btn.btn-primary.is-disabled`。文案 ZH 三处均「在线配置器」；EN 为 `Configurator` / `Configurator` / `Online Configurator`（按钮那处带 `Online`）。
+
+**槽 6 · 首页三处入口**（`/zh/` 与 `/en/` 同样各有三处，均无 `href`）：`a.nav-link.is-disabled`、`a.btn.btn-brass.cfg-guide-btn.is-disabled`（首页指引区按钮）、`a.drawer-link.is-disabled`（抽屉）。EN 文案 `Configurator` / `Online Configurator` / `Configurator`。
+
+故关闭态入口**共六处、分居两页**（质检官报的三处是落地页侧，首页侧另有同构三处）。六处的公共属性一致：无 `href`、`aria-disabled="true"`、带 `target="_blank"` 与 `rel="noopener noreferrer"`。**没有 `href` 的 `<a>` 上，`target` 与 `rel` 是死属性**——它们不产生任何导航语义。
+
+### 2 关闭态判据：不能按「链接存在」判
+
+六处入口都还是 `<a>` 元素，按「链接存在 / 元素存在」判会**空过**：元素一直在，只是没有落点。本轮采用的判据是四条同时成立，缺一不算通过：
+
+1. 元素仍在原位（选择器命中，见槽 5 / 槽 6）；
+2. 无 `href`（`href=None`，不是 `href="#"`、不是空串）；
+3. `aria-disabled="true"`；
+4. 文案逐字等于槽 5 / 槽 6 所列（ZH「在线配置器」、EN `Configurator` / `Online Configurator`）。
+
+另加一条「点击不跳转」，本轮**未验**：静态抓取无法产生点击事件，需运行时；留给下面的未验清单。
+
+### 3 导航项次与计数（两语、两页一致）
+
+口径已定：**顶层 7 项、在线配置器第 5 项**（组长 2026-12-23 03:00 裁定，按 `nav.desktop-nav` 逐节点结构读数）。质检官早前读作「顶层 8 项 / 第 6 项」，差异出在把下拉内的分组标签「构件与围护系统」当成了顶层项——它是 `div.dropdown-section-label`（抽屉里是 `div.mobile-nav-group-label`）、不带 `href`，属菜单内分组标签；含「构件」字样的 `a` 只有那 4 个子项，本节按 7 / 第 5 记录，该读法不再使用。
+
+桌面导航 `nav.desktop-nav`：`a` 共 **18** = 1 个 `a.nav-dropdown-trigger`（「解决方案」，`href="#"`）+ 11 个下拉项 `a`（7 个方案页 + 4 个构件页）+ 6 个顶层 `a`（制造与质量 / 项目案例 / 资源中心 / 在线配置器 / 关于中赛 / 联系我们）。
+
+- 顶层**可见**项 **7** 个，**在线配置器是第 5 项**；
+- 「构件与围护系统」在桌面是 `div.dropdown-section-label`、在移动抽屉是 `div.mobile-nav-group-label`，属下拉/抽屉内的分组标签，**不是顶层项**，也不带 `href`。
+
+移动抽屉 `nav.mobile-nav`：`a` 共 **19** = 11 个下拉项 + 6 个 `a.mobile-nav-link` + 1 个 `a.mobile-lang-switch`（语言开关）+ 1 个报价按钮。顶层行 = 7 个导航行 + 1 个语言行 = 8 行，在线配置器是第 5 行。
+
+### 4 sitemap 条数口径
+
+`sitemap.xml`（243,483 B / `7c03628d…`，本轮直取）：`<loc>` **374** 条，去重后 374 条（**重复 0**）；ZH 184 条、EN 190 条；含 `/configurator/` 2 条（两语各一）；含 `/projects/` 42 条；含 `/cases/` **0** 条；两语首页、两语 about、两语 configurator 均在册。
+
+**374 条不等于「全站无失效链接」**。sitemap 只声明「应当被索引的 URL」，不声明这些 URL 可达、也不声明站内链接无死链。本轮只抽检了 10 条 URL 的状态码（六页 200、`/zh/projects/` `/en/projects/` 200、`/zh/cases/` `/en/cases/` 404），不是全站爬取。
+
+### 5 匿名可达（开关注记）
+
+无 cookie 直取新应用，链路要求登录：
+
+- `https://4khhkt1g5tyg4.feishu.cn/app/app_17m60z4q0vg` → **HTTP/2 302**，`location: https://accounts.feishu.cn/accounts/page/login?app_id=2&query_scope=all&redirect_uri=…`（**直接跳登录页**，不是先跳 `derive_cookie`）；
+- `…/af/api/v1/account/sso/derive_cookie?app_id=app_17m60z4q0vg&redirect_url=…`（`miaoda.feishu.cn`）→ **302** → `login.feishu.cn/accounts/page/login?app_id=169&…`，即 `derive_cookie` 自身也落到登录页；
+- `…/app/app_17m60z4q0vg/workbench?locale=zh_CN` → **404**（首打一次 502，复打 404，取 404）。
+
+**开关打开后的判据**：对站点入口常量所指的那条应用地址做**匿名 GET，取状态码 200**；不按「跳转链形状」判——现在的 302 只是登录墙的表现，链路怎么绕都不构成可用性。入口常量的具体取值本轮未从代码读到，验收时按代码里写死的那条地址原样打一次。
+
+### 6 两条观测（复核后不作缺陷）
+
+**6.1 根路径恒 301 → `/en/`，与 `x-default` 一致。** `https://zhongsai-steelstructure.com/` 在无 `Accept-Language`、`zh-CN`、`en-US` 三种条件下均返回 **HTTP/2 301**、`location: /en/`、`content-length: 0`（`cache-control: public, max-age=3600`）。两语页面的 `hreflang` 声明为 `en` = `/en/`、`zh-CN` = `/zh/`、**`x-default` = `/en/`**。根路径把 x-default 落点直接吐给访客，属**按声明执行**，不是语言协商缺陷。
+
+**6.2 `/cases/` 404 是正确省略，不是断链。** `/zh/cases/` 与 `/en/cases/` 均 **404**，返回同一张 404 页（各 40,190 B / `939c89de…`，两语字节与 sha 完全相同）；真项目页是 `/zh/projects/`（200，133,045 B）与 `/en/projects/`（200，133,085 B）。站内导航与 sitemap 指向的都是 `/projects/`，`/cases/` 未进 sitemap（见 §4）——属**有意省略的旧路径**，不是断链，不进 sitemap 是对的。
+
+### 7 本轮数值表（全部本轮直取）
+
+| 页面 / 资产 | 状态码 | 字节数 | sha256 前 8 位 |
+| --- | --- | --- | --- |
+| `/zh/` | 200 | 62,287 | `ad0dab27` |
+| `/en/` | 200 | 63,436 | `6c982e89` |
+| `/zh/about/` | 200 | 141,732 | `89be1b91` |
+| `/en/about/` | 200 | 144,062 | `96b04d7c` |
+| `/zh/configurator/` | 200 | 42,286 | `ea392e17` |
+| `/en/configurator/` | 200 | 42,973 | `38769bed` |
+| `/_astro/index.BgCEF-AF.css`（内页 CSS） | 200 | 118,253 | `91970d3a` |
+| `/_astro/index.CcbtaqpL.css`（首页 CSS） | 200 | 50,175 | `a7d5f34b` |
+| `sitemap.xml` | 200 | 243,483 | `7c03628d` |
+| `/zh/projects/` | 200 | 133,045 | `5c2a50b3` |
+| `/en/projects/` | 200 | 133,085 | `45f9f76d` |
+| `/zh/cases/` | 404 | 40,190 | `939c89de` |
+| `/en/cases/` | 404 | 40,190 | `939c89de` |
+
+`/_astro/index.BgCEF-AF.css` 与本地档案逐字节相同（`cmp` 无差异），118,253 B / `91970d3a6cff2c65107bb4f60f34120a50cfd8a47165c127c8a8fbf39aabae04`。
+
+**取 CSS 时别取错文件**：内页（含两语落地页、about、projects）引用 `/_astro/index.BgCEF-AF.css`（118,253 B），**首页引用的是另一份** `/_astro/index.CcbtaqpL.css`（50,175 B）。按「整站一份 CSS」去首页抓，会拿到 50,175 B 而对不上 118,253 B——这不是产物变化，是抓错了资产。
+
+### 8 边界（沿用质检官口径，逐条照抄不改写）
+
+- **374 条 sitemap 不等于「全站无失效链接」**：本轮只抽检 10 条 URL 状态码，无全站爬取。
+- **关闭态只比渲染前 DOM 文本**：只做源码级元素/属性/文案比对，**未做视觉核对**（未看图、未看点位的可见性、未点「点击无跳转」）。
+- **真机与 iOS 软键盘未验**；**非采样宽未验**：ZH 1015–1119、EN 1025–1279 这两段**不得写成通过**。
+- 本轮浏览器会话不可用，故所有动态读数（命中区网格、`elementFromPoint`、滚动量、净空）**未重测**，仍取 r36 上线当轮探针值，不构成本轮新证据。
+
+### 9 本轮未验清单（需运行时读数）
+
+1. 六处入口「点击不跳转」（需真实点击事件）；
+2. 关闭态视觉核对（首页与落地页 × 两语：入口是否可见、是否被灰化可辨、是否真的不可点）；
+3. ZH 1015–1119、EN 1025–1279 两段的逐档行为；
+4. 真机（iOS Safari / Android Chrome）与 iOS `visualViewport` 软键盘路径；
+5. 入口常量所指的应用地址在开关打开后的匿名 200（见 §5）。
