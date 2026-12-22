@@ -528,7 +528,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             ))}
           </div>
         </div>
-        {plainNav.map(item => (<a class="nav-link" href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined}>{item.label}</a>))}
+        {plainNav.map(item => (<a class:list={['nav-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}</a>))}
       </nav>
       <div class="header-actions">
         <a class="btn btn-brass" href={quoteHref} data-quote-link>
@@ -1060,20 +1060,26 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
         <div class="section-head">
           <div>
             <p class="sec-label"><span>{cfg.homeLabel}</span></p>
-            <h2 class="h2">{cfg.homeH2.map(line => <span class="cl">{line}</span>)}</h2>
+            <h2 class="h2">{cfg.homeH2}</h2>
           </div>
           <p class="head-note">{cfg.homeNote}</p>
         </div>
 
         <div class="cfg-guide">
-          <a class="btn btn-brass cfg-guide-btn" href={cfgHref} target="_blank" rel="noopener noreferrer">
+          <a
+            class:list={['btn btn-brass cfg-guide-btn', { 'is-disabled': !cfgHref }]}
+            href={cfgHref || undefined}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-disabled={!cfgHref ? 'true' : undefined}
+          >
             <span>{cfg.cta}</span><span class="arrow" aria-hidden="true">↗</span>
           </a>
           <p class="cfg-guide-hint">{cfg.homeHint}</p>
         </div>
 
         <noscript>
-          <p class="cfg-noscript">{cfg.noscript}<a class="tlink" href={cfgHref}>{cfg.cta}</a></p>
+          <p class="cfg-noscript">{cfg.noscript}<a class:list={['tlink', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} aria-disabled={!cfgHref ? 'true' : undefined}>{cfg.cta}</a></p>
         </noscript>
       </div>
     </section>
@@ -1232,7 +1238,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
     <nav class="drawer-nav" aria-label="移动导航">
       <a class="drawer-link" href={u('solutions/')}>{solutionsItem.label}</a>
-      {plainNav.map(item => (<a class="drawer-link" href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined}>{item.label}</a>))}
+      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && <span class="ext-arrow" role="img" aria-label={c ? '新窗口打开' : 'Opens in a new window'}>↗</span>}</a>))}
     </nav>
           <div class="drawer-foot">
         <div class="drawer-lang">

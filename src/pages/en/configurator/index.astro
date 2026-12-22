@@ -15,21 +15,28 @@ import { CONFIGURATOR_COPY, configuratorHref } from '../../../data/configurator-
 const lang = 'en' as const;
 const copy = CONFIGURATOR_COPY[lang];
 const href = configuratorHref(lang);
-const title = `${copy.landingH1} | ZhongSai Steel Structure`;
-const description = 'Our online configurator has been upgraded. Open the latest version in a new window — it runs in the browser, nothing to install.';
+const disabled = !href;
+const title = 'Online Configurator | ZhongSai Steel Structure';
+const description = 'Our online configurator has been upgraded. Open it in a new window. It runs in your browser, with nothing to download or install.';
 ---
 
 <BaseLayout title={title} description={description} lang={lang}>
   <section class="cfg-landing">
     <div class="container">
       <div class="hub-breadcrumb">
-        <a href="/en/">Home</a><span>/</span><span>{copy.landingH1}</span>
+        <a href="/en/">Home</a><span>/</span><span>{copy.nav}</span>
       </div>
-      <p class="eyebrow">Online configurator</p>
+      <p class="eyebrow">{copy.nav}</p>
       <h1>{copy.landingH1}</h1>
       <p class="cfg-landing-lead">{copy.landingBody}</p>
       <div class="cfg-landing-actions">
-        <a class="btn btn-primary" href={href} target="_blank" rel="noopener noreferrer">
+        <a
+          class:list={['btn btn-primary', { 'is-disabled': disabled }]}
+          href={href || undefined}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-disabled={disabled ? 'true' : undefined}
+        >
           <span>{copy.cta}</span><span class="arrow" aria-hidden="true">↗</span>
         </a>
         <p class="cfg-landing-hint">{copy.homeHint}</p>

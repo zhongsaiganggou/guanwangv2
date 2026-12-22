@@ -44,12 +44,13 @@ const a11y = lang === 'zh' ? '移动导航' : 'Mobile navigation';
 
   {plain.map(item => (
     <a
-      href={item.href}
-      class:list={['mobile-nav-link', { active: isCurrent(item.href, currentPath, lang) }]}
+      href={item.href || undefined}
+      class:list={['mobile-nav-link', { active: isCurrent(item.href, currentPath, lang), 'is-disabled': item.external && !item.href }]}
       target={item.external ? '_blank' : undefined}
       rel={item.external ? 'noopener noreferrer' : undefined}
+      aria-disabled={item.external && !item.href ? 'true' : undefined}
       data-mobile-link
-    >{item.label}</a>
+    >{item.label}{item.external && <span class="ext-arrow" role="img" aria-label={lang === 'zh' ? '新窗口打开' : 'Opens in a new window'}>↗</span>}</a>
   ))}
 
   {!singleLanguage && <a href={otherLangPath} class="mobile-lang-switch" data-mobile-link>{lang === 'zh' ? 'EN' : '中文'}</a>}
@@ -126,6 +127,10 @@ if (toggle && mobileNav) {
   padding: 14px 16px 6px 32px; font-size: 9px; font-weight: 600;
   letter-spacing: .16em; text-transform: uppercase; color: #d2a55f;
 }
+/* 抽屉外链标识（设计师 P1-1）：↗ 12px、铜亮色、左移 8px */
+.ext-arrow { font-size: 12px; margin-left: 8px; color: var(--color-brass-light, var(--zs-brass-light)); }
+/* 关闭态（账号站在登录墙后的外链）：不跳转、不可聚焦 */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }
 .mobile-cta .btn-primary { color: #fff !important; }
 @media (min-width: 1025px) { .mobile-nav { display: none !important; } }
 </style>

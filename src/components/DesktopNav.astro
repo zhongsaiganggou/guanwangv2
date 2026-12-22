@@ -42,10 +42,11 @@ const a11y = lang === 'zh' ? '主导航' : 'Main navigation';
     </div>
   ) : (
     <a
-      href={item.href}
-      class:list={{ active: isCurrent(item.href, currentPath, lang) }}
+      href={item.href || undefined}
+      class:list={[{ active: isCurrent(item.href, currentPath, lang) }, { 'is-disabled': item.external && !item.href }]}
       target={item.external ? '_blank' : undefined}
       rel={item.external ? 'noopener noreferrer' : undefined}
+      aria-disabled={item.external && !item.href ? 'true' : undefined}
     >{item.label}</a>
   ))}
 </nav>
@@ -108,5 +109,7 @@ const a11y = lang === 'zh' ? '主导航' : 'Main navigation';
 .nav-dropdown-menu a:hover, .nav-dropdown-menu a.active {
   color: #fff; background: rgba(184,134,59,.18);
 }
+/* 关闭态（账号站在登录墙后时的外链）：不跳转、不可聚焦 */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }
 @media (max-width: 1024px) { .desktop-nav { display: none !important; } }
 </style>

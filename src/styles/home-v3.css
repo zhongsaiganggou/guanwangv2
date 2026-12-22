@@ -371,11 +371,11 @@ html[lang="en"] .brand-main { letter-spacing: .08em; }
   gap: 5px;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: .09em;
+  letter-spacing: .05em;
   text-transform: uppercase;
   color: rgba(255,255,255,.74);
   text-decoration: none;
-  padding: 10px 13px;
+  padding: 10px 9px;
   white-space: nowrap;
   transition: color var(--zs-dur-2) var(--zs-ease-out);
 }
@@ -391,6 +391,8 @@ html[lang="en"] .brand-main { letter-spacing: .08em; }
   transform-origin: left center;
   transition: transform var(--zs-dur-2) var(--zs-ease-out);
 }
+/* 关闭态（账号站在登录墙后时的外链）：pointer-events:none + 降透明度；无 href 的 <a> 天然不可聚焦，不加 tabindex */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }
 .nav-link:hover, .nav-link[aria-current="true"] { color: var(--zs-brass-hi); }
 .nav-link:hover::after,
 .nav-link:focus-visible::after,
@@ -1589,6 +1591,8 @@ html[lang="en"] .hero-sublink { letter-spacing: 0; }
   padding: 0;
   cursor: pointer;
 }
+/* 抽屉外链标识（设计师 P1-1，与内页 MobileNav 同一口径）：↗ 12px、铜亮色、左移 8px */
+.drawer-link .ext-arrow { font-size: 12px; margin-left: 8px; color: var(--color-brass-light, var(--zs-brass-light)); }
 .drawer-panel {
   position: absolute;
   top: 0;
@@ -1965,19 +1969,22 @@ html[data-rm="1"] { scroll-behavior: auto; }
 .cfg-band {
   background: var(--zs-ink);
   border-top: 1px solid var(--zs-on-dark-line-2);
+  /* 设计师 P1-2：区块留白与最小高度改用 clamp，窄屏不再被撑成一大块空 */
+  padding: clamp(24px, 4vw, 48px) clamp(16px, 3vw, 32px);
+  min-height: clamp(200px, 30vw, 320px);
 }
 .cfg-band .section-head { margin-bottom: clamp(24px, 3vw, 40px); }
 .cfg-guide {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--zs-space-3) var(--zs-space-5);
+  gap: var(--zs-space-2) var(--zs-space-4);
   padding: clamp(20px, 2.6vw, 32px) clamp(20px, 2.6vw, 36px);
   background: #0e2135;
   border-top: 2px solid var(--zs-brass);
   border-bottom: 1px solid var(--zs-on-dark-line-2);
 }
-.cfg-guide-btn { min-width: 15rem; }
+
 .cfg-guide-hint {
   font-size: var(--zs-fs-13);
   line-height: var(--zs-lh-body);
