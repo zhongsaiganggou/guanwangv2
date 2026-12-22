@@ -248,6 +248,13 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
   /* 设计师 P2-1（2026-12-22）：站内固定三按钮条 64px 会盖住抽屉自己的 CTA —— 列表底部留白 ≥88px
      （64 + 24 呼吸），含 iOS 安全区；判据：最后一项 bottom ≤ 底栏 top − 8。 */
   padding-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
+  /* 2026-12-23 P3（原型设计师派单）：层级统一为「抽屉压过底条」。
+     实测基线：抽屉 z-index 99（global.css .mobile-nav），站内底栏 .d-mobile-cta z-index 120
+     （design-d.css 894–905），底栏 64px 固定 → 抽屉打开时底栏仍画在抽屉之上、盖住抽屉底部 CTA。
+     首页参照态：.drawer 200 > .mobile-bar 96，本就正确，无需改。
+     取 200：高于底栏 120、低于顶栏 .site-header 1000（抽屉起点在顶栏下沿，互不遮挡）。
+     作用域 .site-d：首页 body 无 .site-d 且用 .drawer，天然不受影响。 */
+  z-index: 200 !important;
 }
 
 .site-d .mobile-nav > a,
@@ -290,6 +297,29 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
   line-height: 1;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+  /* 2026-12-23 P2（原型设计师派单）：命中区 44 px，视觉尺寸不动。 */
+  position: relative;
+}
+
+/* 2026-12-23 P2（原型设计师派单）：抽屉语言胶囊命中区提到 44×44，视觉不变。
+   实测基线（/zh/about/ 320 宽、抽屉打开）：胶囊 30 px 高、ZH 宽 44.02 / EN 宽 52.56；
+   上方与上一项 .mobile-nav-link 间距 0，下方到抽屉 CTA 24 px
+   → 打点「上 8 px」落到 .mobile-nav-link、「下 6 px」落到抽屉空白，两者都判不合格。
+   实现同 r34 顶栏胶囊：::after 绝对定位扩面层，脱离布局流，只吃命中不占空间。
+   几何：胶囊 30 px 高，向上 9 / 向下 7 → 高 46（top:-9px、高 46 时下沿 = 30+7）。
+   两侧各多留 1 px 是必要的：打点取 top−8 / bottom+6，若扩面层正好只覆盖 8 / 6，
+   该点会落在扩面层的边界线上，elementFromPoint 按「边界归下层」返回上一项链接，实测就是这样判 NO。
+   宽 52 ≥ 44，左右各溢出 4 px（胶囊左对齐 x=24，不会造成横向溢出）。
+   代价（已披露、接受）：上一项 .mobile-nav-link 底部的 8 px 命中区归胶囊——
+   该 8 px 是链接内距而非文字，链接剩余命中高度仍 >44 px。 */
+.site-d .mobile-lang-switch::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -9px;
+  width: 52px;
+  height: 46px;
+  transform: translateX(-50%);
 }
 
 .site-d .mobile-cta {
