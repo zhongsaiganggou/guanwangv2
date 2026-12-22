@@ -50,7 +50,7 @@ const a11y = lang === 'zh' ? '移动导航' : 'Mobile navigation';
       rel={item.external ? 'noopener noreferrer' : undefined}
       aria-disabled={item.external && !item.href ? 'true' : undefined}
       data-mobile-link
-    >{item.label}{item.external && <span class="ext-arrow" aria-hidden={!item.href ? 'true' : undefined} role={item.href ? 'img' : undefined} aria-label={item.href ? (lang === 'zh' ? '新窗口打开' : 'Opens in a new window') : undefined}>↗</span>}</a>
+    >{item.label}{item.external && item.href ? <span class="ext-arrow" role="img" aria-label={lang === 'zh' ? '新窗口打开' : 'Opens in a new window'}>↗</span> : null}</a>
   ))}
 
   {!singleLanguage && <a href={otherLangPath} class="mobile-lang-switch" data-mobile-link>{lang === 'zh' ? 'EN' : '中文'}</a>}

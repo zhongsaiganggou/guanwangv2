@@ -58,6 +58,49 @@ export interface ConfiguratorCopy {
   landingBody: string;
 }
 
+/**
+ * 关闭态覆盖（2026-12-22 产品经理五槽定稿，组长逐字派发）：只在 CONFIGURATOR_ENABLED=false 时生效。
+ * 五槽对位：槽1=按钮(cta)、槽2=落地页正文(landingBody)、槽3=首页 S8T 说明(homeNote)、
+ * 槽4=提示(homeHint)、槽5=noscript；另含 H1(landingH1)。开启态同名字段一律不改。
+ * 首页 S8T 的 label(homeLabel) 与 H2(homeH2) 按组长裁定不动。
+ * 导航词条(nav) 不在这里：EN 的 'Configurator' 缩词属版面杠杆、与开关状态无关，
+ * 已落在基座 CONFIGURATOR_COPY.en.nav（2026-12-22 组长复核后归位）。
+ */
+export interface ConfiguratorOffCopy extends Partial<ConfiguratorCopy> {
+  /** 落地页正文尾部转化句（句中「联系页面 / the contact page」链站内联系页），仅关闭态出现 */
+  landingContact?: { before: string; link: string; after: string; href: string };
+}
+
+export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy> = {
+  zh: {
+    cta: '在线配置器',
+    landingBody: '旧版配置器已停用，新版在线配置器尚未对外开放。',
+    homeNote: '旧版已停用，新版在线配置器尚未对外开放。',
+    homeHint: '暂未开放',
+    noscript: '在线配置器尚未对外开放。',
+    landingH1: '在线配置器',
+    landingContact: { before: '报价与技术支持仍可通过', link: '联系页面', after: '获取。', href: '/zh/contact/' },
+  },
+  en: {
+    cta: 'Online Configurator',
+    landingBody: 'The previous configurator has been discontinued; the new online configurator is not yet publicly available.',
+    homeNote: 'The previous configurator has been discontinued; the new online configurator is not yet publicly available.',
+    homeHint: 'Not yet available',
+    noscript: 'The online configurator is not yet publicly available.',
+    landingH1: 'Online Configurator',
+    landingContact: { before: ' Pricing and technical support remain available via the ', link: 'contact page', after: '.', href: '/en/contact/' },
+  },
+};
+
+export type ConfiguratorCopyResolved = ConfiguratorCopy & { landingContact?: ConfiguratorOffCopy['landingContact'] };
+
+/** 唯一取文案入口：开启态原样返回；关闭态按五槽覆盖。所有入口都读这里，不再直接读 CONFIGURATOR_COPY。 */
+export function configuratorCopy(lang: ConfiguratorLang): ConfiguratorCopyResolved {
+  const base = CONFIGURATOR_COPY[lang];
+  if (CONFIGURATOR_ENABLED) return { ...base };
+  return { ...base, ...CONFIGURATOR_OFF_COPY[lang] };
+}
+
 export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
   zh: {
     nav: '在线配置器',
@@ -71,7 +114,10 @@ export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
     landingBody: '旧版配置器已停用。点下方按钮，在新窗口打开新的在线配置器；在浏览器里直接用，无需安装。',
   },
   en: {
-    nav: 'Online Configurator',
+    // EN 导航词条缩到 12 字符（组长 2026-12-22 裁定）：缩词是版面杠杆、与开关状态无关，
+    // 必须落在基座而不是关闭态覆盖里，否则开关一打开就长回 17 字符、顶栏溢出；
+    // 桌面与抽屉同源取 copy.nav，homeLabel / homeH2 仍不跟随。
+    nav: 'Configurator',
     homeLabel: 'Online Configurator',
     homeH2: 'Configure first. Quote second.',
     homeNote:

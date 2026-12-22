@@ -9,7 +9,7 @@
 // 「在线配置器 / Online Configurator」指向站外新应用 —— 属上条 href 红线的显式豁免（来源：老板 2026-12-21 指令）。
 // 该条 href 是外链（见下方 CONFIGURATOR_COPY / configuratorHref），不参与站内当前页判定。
 
-import { CONFIGURATOR_COPY, configuratorHref } from './configurator-link';
+import { configuratorCopy, configuratorHref } from './configurator-link';
 
 export type NavLeaf = {
   label: string;
@@ -121,7 +121,7 @@ export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
     // 第 7 项（2026-12-21 老板指令）：新在线配置器是站外应用 —— 外链、新窗口打开、locale 跟随当前语言
     {
       kind: 'link',
-      label: CONFIGURATOR_COPY[lang].nav,
+      label: configuratorCopy(lang).nav,
       href: configuratorHref(lang),
       external: true,
     },

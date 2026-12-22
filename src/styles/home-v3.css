@@ -328,6 +328,7 @@ html[data-rm="1"] .header-inner { transition: none; }
   position: relative;
   text-decoration: none;
   white-space: nowrap;
+  flex: 0 0 auto; /* 顶栏 logo 定宽：不被 7 项导航挤压（EN 内页曾压到 57.7 / 0） */
 }
 .brand-logo-pic { display: block; line-height: 0; }
 .brand-logo-img { display: block; width: auto; height: 30px; object-fit: contain; }
@@ -1708,6 +1709,10 @@ html[data-rm="1"] { scroll-behavior: auto; }
   .contact-rail { display: flex; }
   /* 审阅浮层抬到数据轨（96px）上方，不压 GLOBAL 那一格 */
   .rm-panel { bottom: calc(96px + 16px); }
+}
+/* EN 顶栏断点抬到 1280：≤1279 走抽屉（导航 7 项词条更长，1280 以下放不下） */
+@media (min-width: 1025px) and (max-width: 1279px) {html[lang="en"] .site-nav { display: none; }
+html[lang="en"] .nav-toggle { display: inline-flex; }
 }
 @media (max-width: 1024px) {.site-nav { display: none; }
 .header-actions { margin-left: auto; }

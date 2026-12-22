@@ -8,10 +8,10 @@
 //      本次不动 middleware，所以目标必须存在。
 // 页面内容：一句话 + 一个「打开新配置器」外链按钮；canonical 自指、hreflang 由 SEOHead 生成。
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { CONFIGURATOR_COPY, configuratorHref } from '../../../data/configurator-link';
+import { configuratorCopy, configuratorHref } from '../../../data/configurator-link';
 
 const lang = 'zh' as const;
-const copy = CONFIGURATOR_COPY[lang];
+const copy = configuratorCopy(lang);
 const href = configuratorHref(lang);
 const disabled = !href;
 const title = '在线配置器｜中赛钢构';
@@ -26,7 +26,7 @@ const description = '中赛钢构在线配置器已升级。在浏览器里直�
       </div>
       <p class="eyebrow">{copy.nav}</p>
       <h1>{copy.landingH1}</h1>
-      <p class="cfg-landing-lead">{copy.landingBody}</p>
+      <p class="cfg-landing-lead">{copy.landingBody}{copy.landingContact && <> {copy.landingContact.before}<a href={copy.landingContact.href}>{copy.landingContact.link}</a>{copy.landingContact.after}</>}</p>
       <div class="cfg-landing-actions">
         <a
           class:list={['btn btn-primary', { 'is-disabled': disabled }]}
@@ -35,7 +35,7 @@ const description = '中赛钢构在线配置器已升级。在浏览器里直�
           rel="noopener noreferrer"
           aria-disabled={disabled ? 'true' : undefined}
         >
-          <span>{copy.cta}</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>{copy.cta}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
         </a>
         <p class="cfg-landing-hint">{copy.homeHint}</p>
       </div>
@@ -66,6 +66,11 @@ const description = '中赛钢构在线配置器已升级。在浏览器里直�
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 20px;
+}
+.cfg-landing-lead a {
+  color: var(--d-brass-deep, #8a6626);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .cfg-landing-hint {
   margin: 0;

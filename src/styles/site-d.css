@@ -144,6 +144,20 @@
   background: transparent !important;
 }
 
+/* EN 内页空间回补（brand 定宽后，EN 导航需要 1215 > 容器 1144，缺口恒 71px）。
+   2026-12-22 组长口径：字距不动（EN 内页保留 .09em，全站只有首页 .05em / 内页 .09em 两个值），
+   只靠「项内 padding 13→10」（7 项 ×6 = 42）+「导航第 7 项缩词 Online Configurator→Configurator」
+   （7 字符 × 7.15 ≈ 50）+「顶栏列间距 22→14」（2 个 gap ×8 = 16）。ZH 不受影响。 */
+html[lang="en"] .site-d .desktop-nav > a,
+html[lang="en"] .site-d .nav-dropdown-trigger {
+  padding: 10px 10px !important;
+}
+
+html[lang="en"] .site-d .header-inner,
+html[lang="en"] .site-d .site-header.scrolled .header-inner {
+  gap: 14px;
+}
+
 .site-d .desktop-nav > a:hover,
 .site-d .nav-dropdown-trigger:hover,
 .site-d .desktop-nav > a.active,
@@ -231,6 +245,9 @@
 .site-d .mobile-nav {
   background: var(--d-ink) !important;
   color: #fff !important;
+  /* 设计师 P2-1（2026-12-22）：站内固定三按钮条 64px 会盖住抽屉自己的 CTA —— 列表底部留白 ≥88px
+     （64 + 24 呼吸），含 iOS 安全区；判据：最后一项 bottom ≤ 底栏 top − 8。 */
+  padding-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
 }
 
 .site-d .mobile-nav > a,
@@ -2068,6 +2085,31 @@
    12 — RESPONSIVE
    ========================================================================== */
 
+/* 设计师 P2-2（2026-12-22）：开关命中区恒 44×44（≤1024 与 EN 1025–1279 两段都可见），只扩盒，字形不变 */
+.site-d .mobile-menu-toggle {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* EN 顶栏断点抬到 1280：1025–1279 走抽屉（ZH 仍 1024） */
+@media (min-width: 1025px) and (max-width: 1279px) {
+  html[lang="en"] .site-d .desktop-nav {
+    display: none !important;
+  }
+
+  html[lang="en"] .site-d .mobile-menu-toggle {
+    display: flex !important;
+  }
+
+  html[lang="en"] .site-d .mobile-nav {
+    display: block !important;
+  }
+}
+
 @media (max-width: 1024px) {
   .site-d {
     --d-header: 76px;
@@ -2294,11 +2336,7 @@
     white-space: nowrap;
   }
 
-  .site-d .mobile-menu-toggle {
-    flex: 0 0 30px;
-    width: 30px;
-    height: 30px;
-  }
+  /* 设计师 P2-2（2026-12-22）：30×30 命中区低于 44px 最小触控建议 —— 只扩盒，字形（24×2 三横）不变；规则已提到全局 .site-d 作用域，覆盖 ≤1024 与 EN 1025–1279 */
 
   .site-d .filter-btn,
   .site-d .filter-current {
@@ -2697,6 +2735,21 @@
   }
 
   .site-d .quote-hero .badge {
+    font-size: 12px !important;
+  }
+}
+
+/* 关闭态按钮字号（与文案解耦）：桌面 11px、≤480 满宽 12px；只对 aria-disabled 按钮生效 */
+@media (min-width: 1025px) {
+  .site-d a[aria-disabled="true"].btn-primary,
+  .site-d a[aria-disabled="true"].btn-brass {
+    font-size: 11px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-d a[aria-disabled="true"].btn-primary,
+  .site-d a[aria-disabled="true"].btn-brass {
     font-size: 12px !important;
   }
 }

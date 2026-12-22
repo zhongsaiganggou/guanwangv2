@@ -11,7 +11,7 @@ import WorkshopPhoto from '../components/WorkshopPhoto.astro';
 import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import { mainNav, type NavItem } from '../data/nav-items';
-import { CONFIGURATOR_COPY, configuratorHref } from '../data/configurator-link';
+import { configuratorCopy, configuratorHref } from '../data/configurator-link';
 
 interface Props { lang: 'en' | 'zh'; }
 const { lang } = Astro.props;
@@ -23,7 +23,7 @@ const altLangHref = c ? '/en/' : '/zh/';
 const quoteHref = u('steel-structure-quote/');
 /* S8T 在线配置器（2026-12-21）：旧站内 iframe 配置器整套下线，改为指向站外新应用的指引区。
    地址与文案统一来自 data/configurator-link.ts（单一事实源，换地址只改一处） */
-const cfg = CONFIGURATOR_COPY[lang];
+const cfg = configuratorCopy(lang);
 const cfgHref = configuratorHref(lang);
 /* 导航词条与内页共用同一份清单（data/nav-items.ts），不再各写一套 */
 const navItems = mainNav(lang, '#solutions');
@@ -1073,13 +1073,13 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             rel="noopener noreferrer"
             aria-disabled={!cfgHref ? 'true' : undefined}
           >
-            <span>{cfg.cta}</span><span class="arrow" aria-hidden="true">↗</span>
+            <span>{cfg.cta}</span>{cfgHref && <span class="arrow" aria-hidden="true">↗</span>}
           </a>
           <p class="cfg-guide-hint">{cfg.homeHint}</p>
         </div>
 
         <noscript>
-          <p class="cfg-noscript">{cfg.noscript}<a class:list={['tlink', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} aria-disabled={!cfgHref ? 'true' : undefined}>{cfg.cta}</a></p>
+          <p class="cfg-noscript">{cfg.noscript}{cfgHref && <a class="tlink" href={cfgHref}>{cfg.cta}</a>}</p>
         </noscript>
       </div>
     </section>
@@ -1238,7 +1238,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
     <nav class="drawer-nav" aria-label="移动导航">
       <a class="drawer-link" href={u('solutions/')}>{solutionsItem.label}</a>
-      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && <span class="ext-arrow" aria-hidden={!item.href ? 'true' : undefined} role={item.href ? 'img' : undefined} aria-label={item.href ? (c ? '新窗口打开' : 'Opens in a new window') : undefined}>↗</span>}</a>))}
+      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && item.href ? <span class="ext-arrow" role="img" aria-label={c ? '新窗口打开' : 'Opens in a new window'}>↗</span> : null}</a>))}
     </nav>
           <div class="drawer-foot">
         <div class="drawer-lang">
