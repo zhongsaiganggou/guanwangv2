@@ -132,6 +132,7 @@ export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
 
 /** 当前页判定：用于铜色下划线（首页本身不在 7 项内，因此不会误标） */
 export function isCurrent(href: string, currentPath: string, lang: 'zh' | 'en'): boolean {
+  if (!href) return false;   // 关闭态 href 是空串，空串 startsWith 恒真
   // 站外链（http(s)/协议相对，如新在线配置器）永远不是「当前页」：
   // 否则 startsWith 会把外链和任何路径误判成命中，导航就会给外链挂上当前页下划线。
   if (/^https?:|^\/\//i.test(href)) return false;

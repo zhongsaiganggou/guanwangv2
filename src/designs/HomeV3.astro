@@ -1238,7 +1238,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
     <nav class="drawer-nav" aria-label="移动导航">
       <a class="drawer-link" href={u('solutions/')}>{solutionsItem.label}</a>
-      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && <span class="ext-arrow" role="img" aria-label={c ? '新窗口打开' : 'Opens in a new window'}>↗</span>}</a>))}
+      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && <span class="ext-arrow" aria-hidden={!item.href ? 'true' : undefined} role={item.href ? 'img' : undefined} aria-label={item.href ? (c ? '新窗口打开' : 'Opens in a new window') : undefined}>↗</span>}</a>))}
     </nav>
           <div class="drawer-foot">
         <div class="drawer-lang">
