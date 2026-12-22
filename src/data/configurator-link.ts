@@ -80,7 +80,9 @@ export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy
   zh: {
     cta: '在线配置器',
     landingBody: '旧版配置器已停用，新版在线配置器尚未对外开放。',
-    homeNote: '旧版已停用，新版在线配置器尚未对外开放。',
+    // 2026-12-23 产品经理定稿（组长转派）：首页 S8T 说明段首句与落地页 lead 逐字相等 ——
+    // ZH 原为「旧版已停用」，比落地页少「配置器」三字，说句脱离小标题读不通；此处对齐。
+    homeNote: '旧版配置器已停用，新版在线配置器尚未对外开放。',
     homeHint: '暂未开放',
     noscript: '在线配置器尚未对外开放。',
     landingH1: '在线配置器',
@@ -100,13 +102,23 @@ export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy
   },
 };
 
-export type ConfiguratorCopyResolved = ConfiguratorCopy & { landingContact?: ConfiguratorOffCopy['landingContact'] };
+export type ConfiguratorCopyResolved = ConfiguratorCopy & {
+  landingContact?: ConfiguratorOffCopy['landingContact'];
+  /**
+   * 首页 S8T 说明段的联系兜底句（2026-12-23 产品经理定稿）。
+   * 与落地页 lead 用同一份文案：只写一次（`CONFIGURATOR_OFF_COPY[lang].landingContact`），
+   * 这里按语言取同一个对象 —— 首页与落地页从此不可能再分叉出两个版本。
+   * 仅关闭态有；开启态为 undefined，调用方据此省略整句。
+   */
+  homeContact?: ConfiguratorOffCopy['landingContact'];
+};
 
 /** 唯一取文案入口：开启态原样返回；关闭态按五槽覆盖。所有入口都读这里，不再直接读 CONFIGURATOR_COPY。 */
 export function configuratorCopy(lang: ConfiguratorLang): ConfiguratorCopyResolved {
   const base = CONFIGURATOR_COPY[lang];
   if (CONFIGURATOR_ENABLED) return { ...base };
-  return { ...base, ...CONFIGURATOR_OFF_COPY[lang] };
+  const off = CONFIGURATOR_OFF_COPY[lang];
+  return { ...base, ...off, homeContact: off.landingContact };
 }
 
 export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {

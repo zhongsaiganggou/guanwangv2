@@ -1062,7 +1062,11 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             <p class="sec-label"><span>{cfg.homeLabel}</span></p>
             <h2 class="h2">{cfg.homeH2}</h2>
           </div>
-          <p class="head-note">{cfg.homeNote}</p>
+          {/* 2026-12-23 产品经理定稿：说明段补联系兜底句，且与落地页 lead 逐字相等。
+              句子只写一份（cfg.homeContact 取自 CONFIGURATOR_OFF_COPY 的 landingContact），
+              标记结构照抄两语落地页的 .cfg-landing-lead，保证两处渲染出的文本一致；
+              站内链接不带 target（不在新窗口打开）。 */}
+          <p class="head-note">{cfg.homeNote}{cfg.homeContact && <> {cfg.homeContact.before}<a href={cfg.homeContact.href}>{cfg.homeContact.link}</a>{cfg.homeContact.after}</>}</p>
         </div>
 
         <div class="cfg-guide">

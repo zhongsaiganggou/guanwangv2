@@ -118,6 +118,10 @@ button { font: inherit; color: inherit; }
   margin-bottom: 6px;
 }
 .s-paper .head-note, .s-paper-deep .head-note { color: var(--zs-text); }
+/* 2026-12-23 产品经理定稿：head-note 新增站内联系链接（S8T 说明段）。
+   基础 `a{color:inherit}` 会让链接与正文同色同形、看不出可点；这里只加下划线、不改色，
+   s-paper 浅底与暗底两种底色都安全。 */
+.section-head .head-note a { text-decoration: underline; text-underline-offset: .18em; }
 .section-head .head-link { justify-self: end; margin-bottom: 6px; }
 html[lang="en"] .section-head .h2 { max-width: 15em; }
 /* 04 左栏车间小图（3:2，随栏宽收缩，永不放大） */
@@ -1713,6 +1717,11 @@ html[data-rm="1"] { scroll-behavior: auto; }
 /* EN 顶栏断点抬到 1280：≤1279 走抽屉（导航 7 项词条更长，1280 以下放不下） */
 @media (min-width: 1025px) and (max-width: 1279px) {html[lang="en"] .site-nav { display: none; }
 html[lang="en"] .nav-toggle { display: inline-flex; }
+/* 2026-12-23 P1（全栈代码质检官实测，仅首页壳）：这段夹缝里自带 margin-left:auto 的 .site-nav
+   被 display:none 关掉，而下面 @media(max-width:1024px) 里的 .header-actions{auto} 又只到 1024
+   → 动作组 margin-left 实测 0px、左贴（x 201.56→208.56，右侧留白 530–792px 随宽单调增）。
+   补一行 auto 给这 13 档（1025–1279）；仅 EN（html[lang="en"]），ZH 该档导航仍在场、不受影响。 */
+html[lang="en"] .header-actions { margin-left: auto; }
 }
 @media (max-width: 1024px) {.site-nav { display: none; }
 .header-actions { margin-left: auto; }
