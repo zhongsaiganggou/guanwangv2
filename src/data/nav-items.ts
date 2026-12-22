@@ -5,6 +5,11 @@
 // 避免四处各写一套以后再次分叉。
 //
 // 红线：href 一律沿用既有路由，不新增、不改写任何 URL。
+// 豁免（2026-12-21）：老板指令「把新在线配置器单独开一个导航栏页面」，主导航新增第 7 项
+// 「在线配置器 / Online Configurator」指向站外新应用 —— 属上条 href 红线的显式豁免（来源：老板 2026-12-21 指令）。
+// 该条 href 是外链（见下方 CONFIGURATOR_COPY / configuratorHref），不参与站内当前页判定。
+
+import { CONFIGURATOR_COPY, configuratorHref } from './configurator-link';
 
 export type NavLeaf = {
   label: string;
@@ -31,6 +36,11 @@ export type NavLink = {
   kind: 'link';
   label: string;
   href: string;
+  /**
+   * 站外链接（如新在线配置器）：渲染时新窗口打开并断 opener，
+   * 且永远不参与「当前页高亮」判定（isCurrent 对外链恒为 false）。
+   */
+  external?: boolean;
 };
 
 export type NavItem = NavDropdown | NavLink;
@@ -78,7 +88,11 @@ const COMPONENT_LABELS: Record<'zh' | 'en', string[]> = {
   en: ['Fabricated Beams & Columns', 'Steel Trusses', 'Steel Purlins', 'Roof & Wall Cladding'],
 };
 
-/** 6 项主导航，顺序即设计定稿顺序：解决方案 / 制造与质量 / 项目案例 / 资源中心 / 关于中赛 / 联系我们 */
+/** 主导航，顺序即设计定稿顺序：解决方案 / 制造与质量 / 项目案例 / 资源中心 / 在线配置器 / 关于中赛 / 联系我们
+ *
+ * 6 项 → 7 项（2026-12-21 老板指令）：第 5 位插入「在线配置器」外链，插在「资源中心」之后、
+ * 「关于中赛」之前（其余 6 项相对顺序不变）。
+ */
 export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
   const base = `/${lang}/`;
   const categories: NavLeaf[] = CATEGORY_LABELS[lang].map((label, i) => ({
@@ -104,13 +118,24 @@ export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
     { kind: 'link', label: lang === 'zh' ? '制造与质量' : 'Manufacturing & Quality', href: base + 'manufacturing-quality/' },
     { kind: 'link', label: lang === 'zh' ? '项目案例' : 'Projects', href: base + 'projects/' },
     { kind: 'link', label: lang === 'zh' ? '资源中心' : 'Resources', href: base + 'resources/' },
+    // 第 7 项（2026-12-21 老板指令）：新在线配置器是站外应用 —— 外链、新窗口打开、locale 跟随当前语言
+    {
+      kind: 'link',
+      label: CONFIGURATOR_COPY[lang].nav,
+      href: configuratorHref(lang),
+      external: true,
+    },
     { kind: 'link', label: lang === 'zh' ? '关于中赛' : 'About', href: base + 'about/' },
     { kind: 'link', label: lang === 'zh' ? '联系我们' : 'Contact', href: base + 'contact/' },
   ];
 }
 
-/** 当前页判定：用于铜色下划线（首页本身不在 6 项内，因此不会误标） */
+/** 当前页判定：用于铜色下划线（首页本身不在 7 项内，因此不会误标） */
 export function isCurrent(href: string, currentPath: string, lang: 'zh' | 'en'): boolean {
+  if (!href) return false;   // 关闭态 href 是空串，空串 startsWith 恒真
+  // 站外链（http(s)/协议相对，如新在线配置器）永远不是「当前页」：
+  // 否则 startsWith 会把外链和任何路径误判成命中，导航就会给外链挂上当前页下划线。
+  if (/^https?:|^\/\//i.test(href)) return false;
   const home = `/${lang}/`;
   if (href === home) return currentPath === home;
   const noHash = currentPath.split('#')[0];

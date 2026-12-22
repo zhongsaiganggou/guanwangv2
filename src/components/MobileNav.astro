@@ -1,5 +1,5 @@
 ---
-// MobileNav.astro — 移动端抽屉导航（走查 P0-1：与桌面同一组 6 项，词条同源 nav-items.ts）
+// MobileNav.astro — 移动端抽屉导航（与桌面同一组 7 项：2026-12-16 的 6 项 + 2026-12-21 老板新增「在线配置器」外链，词条同源 nav-items.ts）
 import { alternateLanguagePath } from '../data/language-pairs';
 import { mainNav, isCurrent, type NavItem } from '../data/nav-items';
 
@@ -43,7 +43,14 @@ const a11y = lang === 'zh' ? '移动导航' : 'Mobile navigation';
   )}
 
   {plain.map(item => (
-    <a href={item.href} class:list={['mobile-nav-link', { active: isCurrent(item.href, currentPath, lang) }]} data-mobile-link>{item.label}</a>
+    <a
+      href={item.href || undefined}
+      class:list={['mobile-nav-link', { active: isCurrent(item.href, currentPath, lang), 'is-disabled': item.external && !item.href }]}
+      target={item.external ? '_blank' : undefined}
+      rel={item.external ? 'noopener noreferrer' : undefined}
+      aria-disabled={item.external && !item.href ? 'true' : undefined}
+      data-mobile-link
+    >{item.label}{item.external && <span class="ext-arrow" aria-hidden={!item.href ? 'true' : undefined} role={item.href ? 'img' : undefined} aria-label={item.href ? (lang === 'zh' ? '新窗口打开' : 'Opens in a new window') : undefined}>↗</span>}</a>
   ))}
 
   {!singleLanguage && <a href={otherLangPath} class="mobile-lang-switch" data-mobile-link>{lang === 'zh' ? 'EN' : '中文'}</a>}
@@ -120,6 +127,10 @@ if (toggle && mobileNav) {
   padding: 14px 16px 6px 32px; font-size: 9px; font-weight: 600;
   letter-spacing: .16em; text-transform: uppercase; color: #d2a55f;
 }
+/* 抽屉外链标识（设计师 P1-1）：↗ 12px、铜亮色、左移 8px */
+.ext-arrow { font-size: 12px; margin-left: 8px; color: var(--d-brass-light, #d2a55f); }
+/* 关闭态（账号站在登录墙后的外链）：不跳转、不可聚焦 */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }
 .mobile-cta .btn-primary { color: #fff !important; }
 @media (min-width: 1025px) { .mobile-nav { display: none !important; } }
 </style>

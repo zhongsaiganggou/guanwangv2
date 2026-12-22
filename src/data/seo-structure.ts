@@ -14,9 +14,10 @@ type Lang = 'zh' | 'en';
 
 // 静态内容页面包屑（文字必须与页面可见面包屑完全一致）
 const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
-  // 2026-12-18 配置器页上线：可见面包屑由 ConfiguratorShell 的顶部导流条渲染，文字与此处逐字一致
+  // 2026-12-21：旧站内配置器下线，/zh|/en/configurator/ 改为轻量落地页（一句话 + 外链按钮），
+  // 面包屑文字与落地页可见面包屑逐字一致（两边都读 data/configurator-link 的 copy.nav —— 面包屑即链接文字）
   configurator: {
-    en: [{ name: 'Home', href: '/en/' }, { name: 'Configurator' }],
+    en: [{ name: 'Home', href: '/en/' }, { name: 'Online Configurator' }],
     zh: [{ name: '首页', href: '/zh/' }, { name: '在线配置器' }],
   },
   'project-planning': {
@@ -677,6 +678,7 @@ const SITEMAP_SECTIONS = [
   // 2026-12-12 P1 获客改造：项目前期方案落地页（zh/en 各一条，由 SITEMAP_SECTIONS 双语循环生成）
   'project-planning',
   // 2026-12-18 配置器页：/zh/configurator/ 与 /en/configurator/ 各一条，同样由双语循环生成
+  // 2026-12-21：旧配置器下线后这两条 URL 仍保留为落地页（已收录、middleware 历史 301 仍指向此处），继续留在 sitemap
   'configurator',
 ];
 

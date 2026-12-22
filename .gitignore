@@ -35,9 +35,6 @@ tools/image-audit/source-thumbs/
 # Build-time generated responsive homepage images (recreated on every build)
 /public/images/optimized/
 
-# Build-time vendored configurator bundle (copied from src/c12/v7/bundle.js by tools/vendor-configurator.mjs)
-/public/c12/
-
 # Build-time generated blog cover variants + their manifest (recreated on every build)
 /src/data/blog-cover-manifest.json
 

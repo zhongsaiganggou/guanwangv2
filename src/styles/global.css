@@ -914,3 +914,8 @@ main {
     gap: 16px;
   }
 }
+
+/* 关闭态：配置器外链开关关闭时不可点、视觉降权。
+   DesktopNav/MobileNav 的同名规则是组件作用域，够不到落地页页面文件里的按钮；
+   home-v3.css:395 那条只作用于首页。故补一条全站规则。 */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }

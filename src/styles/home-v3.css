@@ -371,11 +371,11 @@ html[lang="en"] .brand-main { letter-spacing: .08em; }
   gap: 5px;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: .09em;
+  letter-spacing: .05em;
   text-transform: uppercase;
   color: rgba(255,255,255,.74);
   text-decoration: none;
-  padding: 10px 13px;
+  padding: 10px 9px;
   white-space: nowrap;
   transition: color var(--zs-dur-2) var(--zs-ease-out);
 }
@@ -391,6 +391,8 @@ html[lang="en"] .brand-main { letter-spacing: .08em; }
   transform-origin: left center;
   transition: transform var(--zs-dur-2) var(--zs-ease-out);
 }
+/* 关闭态（账号站在登录墙后时的外链）：pointer-events:none + 降透明度；无 href 的 <a> 天然不可聚焦，不加 tabindex */
+[aria-disabled="true"] { pointer-events: none; opacity: .6; }
 .nav-link:hover, .nav-link[aria-current="true"] { color: var(--zs-brass-hi); }
 .nav-link:hover::after,
 .nav-link:focus-visible::after,
@@ -1589,6 +1591,8 @@ html[lang="en"] .hero-sublink { letter-spacing: 0; }
   padding: 0;
   cursor: pointer;
 }
+/* 抽屉外链标识（设计师 P1-1，与内页 MobileNav 同一口径）：↗ 12px、铜亮色、左移 8px */
+.drawer-link .ext-arrow { font-size: 12px; margin-left: 8px; color: var(--color-brass-light, var(--zs-brass-light)); }
 .drawer-panel {
   position: absolute;
   top: 0;
@@ -1958,86 +1962,33 @@ html[data-rm="1"] { scroll-behavior: auto; }
 .mb-cell:hover, .mb-cell:focus-visible { opacity: 1; }
 
 /* ==========================================================================
-   S8T 在线配置器（2026-12-18）
-   完整配置器以 iframe 隔离承载：v7 内部有 position:fixed 的侧栏/遮罩、并会改
-   body.class，直接内联会穿到首页层叠。此处只负责"屏幕"：高度按断点写死、
-   facade 覆盖占位、进视口才写 src —— 首屏 LCP 元素不动，也没有 CLS。
+   S8T 在线配置器（2026-12-21）
+   旧站内 iframe 配置器整套下线：这里只剩「文案 + 主按钮」指引区 —— 一个外链按钮
+   加一行「将在新窗口打开」提示。没有 iframe、没有懒加载、没有写死高度。
    ========================================================================== */
 .cfg-band {
   background: var(--zs-ink);
   border-top: 1px solid var(--zs-on-dark-line-2);
+  /* 设计师 P1-2：区块留白与最小高度改用 clamp，窄屏不再被撑成一大块空 */
+  padding: clamp(24px, 4vw, 48px) clamp(16px, 3vw, 32px);
+  min-height: clamp(200px, 30vw, 320px);
 }
 .cfg-band .section-head { margin-bottom: clamp(24px, 3vw, 40px); }
-.cfg-frame {
-  position: relative;
-  margin-inline: calc(-1 * var(--zs-gutter));
-  /* 高度写死（不随内容变化）＝ 零 CLS；宽度 100% 满到视口/1280，保 1181 桌面断点 */
-  height: clamp(700px, 92vh, 900px);
+.cfg-guide {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--zs-space-2) var(--zs-space-4);
+  padding: clamp(20px, 2.6vw, 32px) clamp(20px, 2.6vw, 36px);
   background: #0e2135;
   border-top: 2px solid var(--zs-brass);
   border-bottom: 1px solid var(--zs-on-dark-line-2);
-  overflow: hidden;
 }
-.cfg-iframe {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  background: #f2f5f8;
-}
-/* 加载中的黄铜进度条：只在顶部一条，不影响布局 */
-.cfg-frame[data-cfg-state="loading"]::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 2;
-  width: 34%;
-  height: 2px;
-  background: var(--zs-brass-hi);
-  animation: cfg-progress 1.5s var(--zs-ease-in-out) infinite;
-}
-@keyframes cfg-progress {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(294%); }
-}
-.cfg-facade {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--zs-space-6) var(--zs-gutter);
-  text-align: center;
-  background: var(--zs-blueprint-dark), #0e2135;
-  transition: opacity var(--zs-dur-3) var(--zs-ease-out),
-              visibility var(--zs-dur-3) linear;
-}
-.cfg-facade-inner {
-  display: grid;
-  justify-items: center;
-  gap: var(--zs-space-4);
-  max-width: 34rem;
-}
-.cfg-facade-title {
-  font-size: var(--zs-fs-20);
-  font-weight: 700;
-  line-height: var(--zs-lh-snug);
-  color: var(--zs-on-dark);
-  text-wrap: balance;
-}
-.cfg-facade-btn { min-width: 15rem; }
-.cfg-facade-note {
+
+.cfg-guide-hint {
   font-size: var(--zs-fs-13);
   line-height: var(--zs-lh-body);
   color: var(--zs-on-dark-muted);
-  max-width: 38ch;
-}
-.cfg-facade-alt { display: none; }
-.cfg-band-foot {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: var(--zs-space-5);
 }
 .cfg-noscript {
   margin-top: var(--zs-space-4);
@@ -2045,28 +1996,6 @@ html[data-rm="1"] { scroll-behavior: auto; }
   color: var(--zs-on-dark-muted);
 }
 .cfg-noscript .tlink { margin-left: 6px; font-size: var(--zs-fs-13); }
-/* 状态：ready 淡出 facade；loading 时不让人重复点；slow 才露出备用入口 */
-.cfg-frame[data-cfg-state="ready"] .cfg-facade {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-.cfg-frame[data-cfg-state="loading"] .cfg-facade-btn {
-  opacity: .55;
-  cursor: progress;
-}
-.cfg-frame[data-cfg-state="slow"] .cfg-facade-alt { display: inline-flex; }
-@media (prefers-reduced-motion: reduce) {
-  .cfg-frame[data-cfg-state="loading"]::after { animation: none; width: 100%; opacity: .5; }
-}
-/* 平板及以下：app 内部切到侧栏浮层（<1180），屏幕高度相应收一档 */
-@media (max-width: 1180px) {
-  .cfg-frame { height: clamp(680px, 88vh, 780px); }
-}
 @media (max-width: 860px) {
-  .cfg-frame { height: clamp(700px, 90vh, 820px); }
-  .cfg-band-foot { justify-content: flex-start; margin-top: var(--zs-space-4); }
-  .cfg-facade { padding: var(--zs-space-5) var(--zs-space-5); }
-  .cfg-facade-title { font-size: var(--zs-fs-18); }
-  .cfg-facade-btn { min-width: 0; width: 100%; }
+  .cfg-guide-btn { width: 100%; min-width: 0; }
 }

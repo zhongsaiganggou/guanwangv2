@@ -11,6 +11,7 @@ import WorkshopPhoto from '../components/WorkshopPhoto.astro';
 import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import { mainNav, type NavItem } from '../data/nav-items';
+import { CONFIGURATOR_COPY, configuratorHref } from '../data/configurator-link';
 
 interface Props { lang: 'en' | 'zh'; }
 const { lang } = Astro.props;
@@ -20,10 +21,11 @@ const u = (p: string) => base + p;
 const langHref = base;
 const altLangHref = c ? '/en/' : '/zh/';
 const quoteHref = u('steel-structure-quote/');
-/* S8T 在线配置器：独立页与首页板块共用同一份页面，iframe 里带 ?embed=1 收起站点级 chrome */
-const cfgPageHref = u('configurator/');
-const cfgEmbedSrc = u('configurator/?embed=1');
-/* 走查 P0-1：首页导航与内页共用同一份 6 项（data/nav-items.ts），不再各写一套 */
+/* S8T 在线配置器（2026-12-21）：旧站内 iframe 配置器整套下线，改为指向站外新应用的指引区。
+   地址与文案统一来自 data/configurator-link.ts（单一事实源，换地址只改一处） */
+const cfg = CONFIGURATOR_COPY[lang];
+const cfgHref = configuratorHref(lang);
+/* 导航词条与内页共用同一份清单（data/nav-items.ts），不再各写一套 */
 const navItems = mainNav(lang, '#solutions');
 const solutionsItem = navItems.find((i): i is Extract<NavItem, { kind: 'dropdown' }> => i.kind === 'dropdown')!;
 const plainNav = navItems.filter((i): i is Extract<NavItem, { kind: 'link' }> => i.kind === 'link');
@@ -40,17 +42,7 @@ const description = c
   : 'Integrated structural steel design, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong.';
 
 const zhT = {
-  // S8T 在线配置器板块（2026-12-18）：文案红线按获客文档 12.7 —— 不写"免费"，图纸一律"方案级初步图纸"
-  "cfg.label": "在线配置器",
-  "cfg.h2": "<span class=\"cl\">先按尺寸配一版，</span><span class=\"cl\">再谈报价。</span>",
-  "cfg.note": "在三维视图里调整跨度、檐高与吊车吨位，参数、方案级初步图纸与材料清单同源更新。结果可交工程师复核，也可按清单询价。",
-  "cfg.facadeTitle": "三维配置器 · 参数、图纸、材料清单同源",
-  "cfg.facadeNote": "滚动到此处才开始加载，不影响本页其余内容的打开速度。",
-  "cfg.load": "加载配置器",
-  "cfg.iframeTitle": "中赛钢构参数化钢结构配置器：三维视图、方案级初步图纸与材料清单",
-  "cfg.open": "在新页面打开完整配置器",
-  "cfg.noscript": "配置器需要启用 JavaScript。可",
-  "cfg.noscriptLink": "直接打开完整配置器",
+  // S8T 在线配置器文案已迁到 src/data/configurator-link.ts（CONFIGURATOR_COPY.zh，产品经理口径替换点）
   "hero.h1": "从图纸<br>到施工现场。",
   "hero.lead": "钢板进厂，集装箱出厂。<span class=\"nw\">深化</span>、<span class=\"nw\">切割</span>、<span class=\"nw\">组立</span>、<span class=\"nw\">焊接</span>、<span class=\"nw\">涂装</span>、<span class=\"nw\">质检</span>、<span class=\"nw\">装柜</span>，一条链路在东莞、惠州两个制造基地里走完。",
   "s2.h2": "<span class=\"cl\">两个基地，</span><span class=\"cl\">一条受控链路。</span>",
@@ -257,16 +249,7 @@ const zhT = {
   "a11y.close": "关闭菜单"
 };
 const enT = {
-  "cfg.label": "Online configurator",
-  "cfg.h2": "<span class=\"cl\">Configure to size first,</span><span class=\"cl\">quote second.</span>",
-  "cfg.note": "Set span, eave height and crane capacity in a 3D view; parameters, scheme-level preliminary drawings and the bill of materials update from one source. Send the result for engineering review, or request pricing from the list.",
-  "cfg.facadeTitle": "3D configurator · one source for parameters, drawings and BOM",
-  "cfg.facadeNote": "It loads only when you scroll here, so the rest of this page stays fast.",
-  "cfg.load": "Load the configurator",
-  "cfg.iframeTitle": "ZhongSai parametric steel structure configurator: 3D view, scheme-level preliminary drawings and bill of materials",
-  "cfg.open": "Open the full configurator in a new page",
-  "cfg.noscript": "The configurator needs JavaScript enabled. You can ",
-  "cfg.noscriptLink": "open the full configurator directly",
+  // S8T 在线配置器文案已迁到 src/data/configurator-link.ts（CONFIGURATOR_COPY.en）
   "rail.2": "years exporting",
   "s0b.wx": "WeChat",
   "s0b.wxOpen": "Open WeChat QR codes",
@@ -511,7 +494,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
 
 
-  <!-- S0 导航（走查 P0-1：与内页同一版——图片 logo、6 项导航、胶囊切换器、40px 铜色 CTA） -->
+  <!-- S0 导航（与内页同一版——图片 logo、7 项导航（2026-12-21 起）、胶囊切换器、40px 铜色 CTA） -->
   <header class="site-header" id="siteHeader" data-screen-label="S0 导航">
     <div class="container header-inner">
       <a class="brand" href={base} aria-label={brandLabel}>
@@ -545,7 +528,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             ))}
           </div>
         </div>
-        {plainNav.map(item => (<a class="nav-link" href={item.href}>{item.label}</a>))}
+        {plainNav.map(item => (<a class:list={['nav-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}</a>))}
       </nav>
       <div class="header-actions">
         <a class="btn btn-brass" href={quoteHref} data-quote-link>
@@ -1071,50 +1054,32 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
       </div>
     </section>
 
-    <!-- S8T 在线配置器（2026-12-18）：iframe 隔离承载 v7 完整配置器，进视口才写 src；高度固定，零 CLS -->
+    <!-- S8T 在线配置器（2026-12-21）：旧站内 iframe 配置器整套下线，改为指向站外新应用的指引区 -->
     <section class="section cfg-band" id="configurator" data-screen-label="S8T 在线配置器">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="sec-label"><span>{t['cfg.label']}</span></p>
-            <h2 class="h2" set:html={t['cfg.h2']}></h2>
+            <p class="sec-label"><span>{cfg.homeLabel}</span></p>
+            <h2 class="h2">{cfg.homeH2}</h2>
           </div>
-          <p class="head-note">{t['cfg.note']}</p>
+          <p class="head-note">{cfg.homeNote}</p>
         </div>
 
-        <div class="cfg-frame" data-cfg-frame>
-          <iframe
-            class="cfg-iframe"
-            id="cfgIframe"
-            data-src={cfgEmbedSrc}
-            title={t['cfg.iframeTitle']}
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="fullscreen"
-          ></iframe>
-          <div class="cfg-facade" data-cfg-facade>
-            <div class="cfg-facade-inner">
-              <p class="cfg-facade-title">{t['cfg.facadeTitle']}</p>
-              <button class="btn btn-brass cfg-facade-btn" type="button" data-cfg-load>
-                <span>{t['cfg.load']}</span><span class="arrow" aria-hidden="true">↗</span>
-              </button>
-              <p class="cfg-facade-note">{t['cfg.facadeNote']}</p>
-              <a class="cfg-facade-alt tlink" href={cfgPageHref} data-cfg-alt>
-                <span>{t['cfg.open']}</span><span class="arrow" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="cfg-band-foot">
-          <a class="tlink" href={cfgPageHref}>
-            <span>{t['cfg.open']}</span><span class="arrow" aria-hidden="true">→</span>
+        <div class="cfg-guide">
+          <a
+            class:list={['btn btn-brass cfg-guide-btn', { 'is-disabled': !cfgHref }]}
+            href={cfgHref || undefined}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-disabled={!cfgHref ? 'true' : undefined}
+          >
+            <span>{cfg.cta}</span><span class="arrow" aria-hidden="true">↗</span>
           </a>
+          <p class="cfg-guide-hint">{cfg.homeHint}</p>
         </div>
 
         <noscript>
-          <p class="cfg-noscript">
-            {t['cfg.noscript']}<a class="tlink" href={cfgPageHref}>{t['cfg.noscriptLink']}</a>
-          </p>
+          <p class="cfg-noscript">{cfg.noscript}<a class:list={['tlink', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} aria-disabled={!cfgHref ? 'true' : undefined}>{cfg.cta}</a></p>
         </noscript>
       </div>
     </section>
@@ -1273,7 +1238,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
     <nav class="drawer-nav" aria-label="移动导航">
       <a class="drawer-link" href={u('solutions/')}>{solutionsItem.label}</a>
-      {plainNav.map(item => (<a class="drawer-link" href={item.href}>{item.label}</a>))}
+      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && <span class="ext-arrow" aria-hidden={!item.href ? 'true' : undefined} role={item.href ? 'img' : undefined} aria-label={item.href ? (c ? '新窗口打开' : 'Opens in a new window') : undefined}>↗</span>}</a>))}
     </nav>
           <div class="drawer-foot">
         <div class="drawer-lang">
@@ -1288,7 +1253,6 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
 
 
-  <script src="../scripts/cfg-lazy.js"></script>
   <script src="../scripts/home-v3.js"></script>
 </body>
 </html>
