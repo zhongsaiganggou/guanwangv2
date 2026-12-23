@@ -9,6 +9,16 @@ function escapeXml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+// 站点时区（北京/Asia-Shanghai）的"当天"日期，格式 YYYY-MM-DD。
+// sitemap 的 lastmod 语义是"站点内容更新日"，必须按站点所在时区取日界；
+// 用 new Date().toISOString().slice(0,10) 取的是 UTC 日期，北京 00:00–08:00
+// 构建时会写成前一天（对爬虫是假的"昨天更新"，且每次构建都漂）。
+function beijingDate(at: Date = new Date()): string {
+  // en-CA 的短日期格式恰为 YYYY-MM-DD，且与 toISOString().slice(0,10) 同为 10 字节，
+  // sitemap 总体字节数不因该处替换而改变。
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(at);
+}
+
 export const prerender = true;
 
 export const GET: APIRoute = async () => {
@@ -45,7 +55,7 @@ export const GET: APIRoute = async () => {
   const cmsUrls = validBlogPosts.map((post) => ({
     path: `/${post.data.language}/blog/${post.slug}/`,
     language: post.data.language,
-    lastmod: post.data.updatedAt || post.data.publishedAt || new Date().toISOString().slice(0, 10),
+    lastmod: post.data.updatedAt || post.data.publishedAt || beijingDate(),
     coverImage: post.data.coverImage || null,
   }));
   
@@ -65,7 +75,7 @@ export const GET: APIRoute = async () => {
     };
   };
   
-  const today = new Date().toISOString().slice(0, 10);
+  const today = beijingDate();
   
   // 5. 生成固定页面XML
   // 存在性感知（existence-aware）：仅当对应语言版本真实存在于本 sitemap 的路径集时，

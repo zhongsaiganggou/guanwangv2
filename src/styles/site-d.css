@@ -299,6 +299,15 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
   text-transform: uppercase;
   /* 2026-12-23 P2（原型设计师派单）：命中区 44 px，视觉尺寸不动。 */
   position: relative;
+  /* 2026-12-23 r42（组长派单 P2 收口，方案 A）：胶囊视觉高度不动（30 px），
+     只在胶囊与上一项 .mobile-nav-link 之间腾出 12 px 间距。
+     依据：::after 扩面层上沿 = 胶囊顶 −9 px，而胶囊与 Contact 行原本间距 0 →
+     扩面层上沿侵入 Contact 行底部 9 px。实测（/en/about/ 390、抽屉展开、x=胶囊中心 50.28）：
+     Contact 的命中在 y=420.0 结束，行下沿是 429.34；行底内 2 px / 1 px 两点
+     落到 /zh/about/（EN 侧）、/en/about/（ZH 侧），即语言切换而非 Contact。
+     取 12 > 9：扩面层上沿落到 Contact 行下沿 +3 px，行内最后 1 px 仍归 Contact。
+     视觉间距 12 px ≥ 派单要求 10 px；胶囊与抽屉 CTA 的相对间距（::after 下沿到 CTA 顶 ≈16.5 px）不变。 */
+  margin-top: 12px;
 }
 
 /* 2026-12-23 P2（原型设计师派单）：抽屉语言胶囊命中区提到 44×44，视觉不变。
@@ -310,8 +319,8 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
    两侧各多留 1 px 是必要的：打点取 top−8 / bottom+6，若扩面层正好只覆盖 8 / 6，
    该点会落在扩面层的边界线上，elementFromPoint 按「边界归下层」返回上一项链接，实测就是这样判 NO。
    宽 52 ≥ 44，左右各溢出 4 px（胶囊左对齐 x=24，不会造成横向溢出）。
-   代价（已披露、接受）：上一项 .mobile-nav-link 底部的 8 px 命中区归胶囊——
-   该 8 px 是链接内距而非文字，链接剩余命中高度仍 >44 px。 */
+   代价（r42 已消除）：上一项 .mobile-nav-link 底部的 9 px 命中区曾归胶囊（r36 披露、接受）；
+   r42 用 margin-top: 12px 把胶囊整体下移后，扩面层上沿落到行下沿 +3 px，该代价不再存在。 */
 .site-d .mobile-lang-switch::after {
   content: "";
   position: absolute;
