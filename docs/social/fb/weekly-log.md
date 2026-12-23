@@ -40,3 +40,4 @@
 | 2026-12-20 | 存量优化（周日） | 钢结构高强螺栓安装：开头改为判定式直答，新增三类螺栓作业分流表（把柱脚锚栓/螺栓vs焊接两簇意图显式导流，6 条内链），新增「采购方要准备什么」6 项询价清单与 4 个 GEO 问答，5 张表统一压到 3 列适配移动端；EN 同构（Part 1–9 对齐），沿用既有 5 图 + 封面 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-bolt-installation-guide/ |
 | 2026-12-21 | 存量优化 | 钢管廊结构：按「管道布置先定」重建——三尺寸决策表（层数/刚架间距/宽度）、荷载传力表（含热位移）、管道应力分析与支架表分界、管廊 vs 厂房对照、防火与防腐分离、模块化断点与拼装顺序、8 项询价清单、责任边界表；4 个 GEO、7 条 FAQ、6 条内链；图片 4→3 张 | https://zhongsai-steelstructure.com/zh/blog/steel-pipe-rack-structure/ |
 | 2026-12-22 | 存量优化 | 钢结构支撑系统：按「支撑系统怎么布置」重建——六类支撑位置表、支撑开间 vs 门式刚架选择表、设计输入表（风/地震/吊车/洞口）、杆件形式表、5 个 GEO、8 条 FAQ、6 条深化加工要点、6 步安装顺序、责任边界表、6 条常见错误、7 条内链；图片 5→3 张 | https://zhongsai-steelstructure.com/zh/blog/steel-building-bracing-systems/ |
+| 2026-12-23 | 存量优化（周三） | 钢结构临时支撑（缆风绳、斜撑与撑杆怎么选）：重建为「安装期临时支撑」决策页——4 张 3 列表（临时/永久分工、6 种形式对比、设计输入、责任边界）、5 个 GEO、6 条 FAQ、8 步安装/拆除顺序、6 类现场错误、8 项询价清单、7 条内链；图片 5→3 张 | https://zhongsai-steelstructure.com/zh/blog/steel-structure-temporary-bracing-guide/ |
