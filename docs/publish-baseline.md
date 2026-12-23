@@ -520,5 +520,77 @@ r38 §0.1 那半句「字节数相同，内容仅差 CSS 资产名」说得不�
 - **overlay 一侧是等价条件**（`--hide-scrollbars` 或注入 `overflow:hidden`），不是真 macOS / Windows 浏览器；经典口径一侧才是原生 15 px 滚动条环境。
 - 十八档只覆盖 `/en/about/`、`/zh/about/` 两页；首页与配置器的页头未逐档扫。
 - 提交号、源文件两点字节与改动量是本段自取复算；**部署号 `3b134cd8` 只有组长回执，未复算**；18 档表是质检官实测、整表并入，本段未复跑。
-- **待确认（本段未改、未复测）**：第 139 段之后那段「已披露代价」——相邻 `Contact` 链接底部 1–8 px 被胶囊接管、第 9 px 起回链接——原按 ≤400 记录；r41 之后同一几何在 ≥401 也成立，但本轮没在 ≥401 复测这段垂直接管带，**是否同口径延伸到全档、算不算新增代价，待确认**。复核方式：≥401 档在链接底缘向上 1–8 px 打点看 `elementFromPoint` 落点。
+- **抽屉胶囊接管 `Contact` 链接底部（原记待确认，现已实测；pre-existing，不是 r41 引入）**：内页抽屉展开后，`Contact` 链接（行高 47.39）底部与 `.site-d .mobile-lang-switch:after` 的**纵向交集恒 9.00 px**，横向交集 ZH **48.01** / EN **52.00 px**（占链接面积 0.93%–2.80%）；抽屉能打开的**每一档几何相同**——ZH ≤1024、EN ≤1279（首页壳抽屉无胶囊、不受影响）。自链接底部 0.5 px 起行扫：b-1…b-8 命中 `a.mobile-lang-switch`、b-9 起回落 `a.mobile-nav-link`，与本记录「底部 1–8 px」的整 px 记法不冲突。**后果不是「看着挨着」**：同高度只差横向 190 px 就分到两个页面（ZH @430 实测：(34, 431.34) → `/en/about/`，(224, 431.34) → `/zh/contact/`）。来源是抽屉胶囊 `top:-9px; width:52px; height:46px`，该规则 r41 前后**逐字节相同**（130 B / `b5c39b279c69`、花括号深度 0）⇒ 与 r41 无关。**处置**：判 P2 收口，且不许靠缩小 46 热区换取不误触；候选 A（胶囊与 Contact 行之间腾 ≥10 px 间距）或 B（在流命中盒 ≥44 px），由工程与设计选，验收按点击坐标矩阵（Contact 行四段全落 `/xx/contact/`、`.mobile-cta` 四段全落 `/#quote-form`、胶囊九点 9/9）。以上读数来自 2026-12-23 08:24–08:40 的线上实测（同一几何的探针包与原始读数随那一轮交付），**本段未复跑**；只在 `/about/` 一个内页的抽屉上测过（六个内页共用同一组件，未逐页复测），真机触摸未测。**该条已按候选 A 收口**（`margin-top:12px`，2026-12-23 上线，读数见「r42 记录段」§4；勿再按「待选 A/B」读本条）。
 - 仍挂在老板那张决策卡上的（配置器公开访问范围 / 导出 / 英文品牌名）与 `/c12/` → 410 的时机，不在本段范围。
+
+## r42 记录段：sitemap lastmod 改北京日 + 抽屉胶囊按方案 A（代码批次 · 一次构建一次部署）
+
+### 0 基线与本段的记法
+
+- 输入基座是内容机器人 `225a22df` 推过之后的 `docs/publish-baseline.md`：**100,824 B / 524 行**（我从仓库直取复算，blob `5dfeae27`，sha256 `17ce8034…`）。r41b 那条单行 delta 原来是在 97,086 上量的，本段按这个新基座重算，不套旧数。
+- 本段是**记录段**，读数分两类、分别标来源：**线上可 curl 自取的（sitemap / robots / CSS 资产 / HTML 结构）是我本轮自取复算**；**两臂几何**来自组长实测、**24 档几何与页头九点**来自质检官实测、**16 点真点击**来自研发工程师包内 `clicks-before-after.csv`（修复前 4 条落错页、修复后 16/16），三方的探针**我均未复跑**。
+- 提交 `357415f1`、部署 `b0130ad2`（五阶全 success）、apex 别名正常——均为组长回执，**我未复算部署状态**。
+
+### 1 sitemap lastmod：两处 UTC 表达式改北京日，且「修复前 = UTC 日期」
+
+- 改前两处都是 `new Date().toISOString().slice(0,10)`：`src/pages/sitemap.xml.ts` **第 48 行**（博客 `lastmod` 兜底）与**第 68 行**（`const today`）。改后统一用 `beijingDate()`，分别落到**第 58 / 78 行**，helper 在第 16 行。
+- 我按仓库 main 直取逐行核对：`sitemap.xml.ts` **151 行 / blob `f0643780`**——第 58 行 `lastmod: post.data.updatedAt || post.data.publishedAt || beijingDate()`、第 78 行 `const today = beijingDate()`、第 16 行 `function beijingDate(at: Date = new Date()): string`。三处位置与上面一致。
+- **口径**：修复前 `lastmod` 取的是 **UTC 日期**，在北京时间 00:00–08:00 构建就会落到前一天；修复后与构建时刻的时区无关。
+- **新基线 sha `cfbe026c`**（未改基线 `7c03628d`；假钟钉在北京 12-23 07:40 与真钟同值）= 工程师三组同源两臂构建，**我未复跑构建**。
+
+### 2 13 条漂移的机理：68 行负责即时漂移、48 行是预防
+
+- **纠正「13 条在吃第 48 行 fallback」这个说法**：那 13 条来自 `src/data/seo-structure.ts` 的 `SITEMAP_EN_ONLY`（**686–698**，10 条 = 9 条博客 + `markets/saudi-arabia` 一条固定页）与 `SITEMAP_ZH_ONLY`（**701–707**，4 条），经 `buildSitemapPaths()`（**720–741**）**只 push 路径、不带日期**，于是并入**固定页集合**，统一取第 68 行 `today`（改后第 78 行）。
+- **第 48 行兜底（改后第 58 行）本次构建触发 0 次**（工程师两臂构建回执：242 篇 CMS 文章都有 `updatedAt`/`publishedAt`）。它负责的是**未来无日期稿的预防**，不是这 13 条的成因。
+- 我自取核对：`seo-structure.ts` **744 行 / blob `e943abf5`**，`SITEMAP_EN_ONLY` 起于 686、`SITEMAP_ZH_ONLY` 起于 701、`buildSitemapPaths` 起于 720，两个 for 循环在 736 / 739。数组条数与上句一致。
+
+### 3 线上 sitemap 读数（我 2026-12-23 11:0x +0800 curl 自取）
+
+| 项 | 读数 |
+|---|---|
+| `/sitemap.xml` | 200，**243,483 B**，sha256 前 8 **`5f2b87aa`** |
+| url 块 / `<loc>` / `<lastmod>` / alternate | **374 / 374 / 374 / 1,112** |
+| 缺 `lastmod` | **0** |
+| 固定页（非博客侧）条数 / 其中 lastmod = 2026-12-23 | **119 / 119**，非当日 **0** 条 |
+| 博客侧 @ 12-23 | **15 条**（13 条 legacy + `bracing-guide` 中英 2） |
+| 博客侧 @ 12-22 | **2 条**，逐条是 `steel-building-bracing-systems` 的 en / zh，两语都守 12-22 |
+
+- **验收口径**：sitemap 的字节与 sha 这次**没变是对的**，不是没生效——构建落在北京 10:30，UTC 日与北京日同为 12-23，改前改后输出本来就一样。「sha 必变」只在**北京 00:00–08:00 构建**时成立。所以别拿死 sha 当验收，改看日期：**119 条固定页 lastmod = 部署当天北京日期，且 13 条 legacy blog 同日**。
+- 顺带两条：`robots.txt` **81 B**，一条 `Sitemap: https://zhongsai-steelstructure.com/sitemap.xml`，无 SEO 断链；`/sitemap-index.xml` 是 **404**，探针别按 index 去找子 sitemap。
+
+### 4 抽屉胶囊：选方案 A（`margin-top: 12px`），§8 那条已测项在本批收口
+
+- **根因**（组长两臂实测，390 EN）：Contact 行下沿 = 胶囊顶（间距 **0.00**），`::after` 上沿 = 胶囊顶 −9，于是侵入 Contact 行末 **9.00 px**；行底内 2 px / 1 px 在**胶囊中心 x** 打点落的是语言开关——只在行中心 x 打点看不出来。
+- **修法**：给 `.site-d .mobile-lang-switch` 加 `margin-top: 12px`（12 > 9），扩面层上沿因此落到行下沿 **+3.00**；命中盒仍 **52×46**、**46 未缩**，胶囊视觉仍 **30 高**，`::after` 下沿到 `.mobile-cta` 顶 **17.00 不变**。
+- **否掉的两条**：裁下沿只剩 46 − 7 = **39 < 44**；往下腾会盖住 `.mobile-cta` 报价入口。**不选 B** 的理由：行盒抬到 ≥44 会连带改胶囊视觉位移与 nav 高度，A 用最小位移拿到同样验收。
+
+| 项 | 修复前 | 方案 A 之后 |
+|---|---|---|
+| Contact 行下沿 → 胶囊视觉 | 0.00 | **12.00**（≥10） |
+| `::after` 上沿（相对行下沿） | **−9.00** | **+3.00** |
+| Contact 行底内 2 px / 1 px @ 胶囊中心 x | **12/12 全误落语言切换** | **24/24 落 `/xx/contact/`** |
+| 胶囊九点 | 9/9 | **24/24 档全 9/9** |
+| `.mobile-cta` 四点 | 4/4 | **24/24 档全 4/4** |
+| 胶囊视觉高 / 命中盒 | 30 / 52×46 | **30 / 52×46（未缩）** |
+| 命中层下沿 → `.mobile-cta` 顶 | 17.00 | **17.00 不变**（视觉下沿到 CTA 顶 24.00，差 7 = 46 − 30 的下侧余量） |
+| `docSW == docCW` | — | 12 档全相等（含 320） |
+
+- 真点击 16 点：修复前 4 FAIL → 修复后 **16/16 PASS**；320×568 抽屉 `scrollHeight 559 / clientHeight 496`，CTA 仍可点、无遮挡。
+- **字节闭合（我复算）**：内页主包 `/_astro/index.CNmt5S_A.css` **118,242 B / `0952c604`**（curl 自取），比 r41 的 118,226 / `7d9a1807` **+16 B**，恰好是新增 `margin-top:12px` 的 15 字符加 1 个分号。三条规则（页头 44×44、本条 `margin-top:12px`、抽屉 `52×46 top −9`）花括号深度全 **0**，仍在样式顶层。
+- 我自取的 CSS 原文（逐字）：`.site-d .mobile-lang-switch{…position:relative;margin-top:12px}` 与 `.site-d .mobile-lang-switch:after{content:"";position:absolute;left:50%;top:-9px;width:52px;height:46px;transform:translate(-50%)}`。r41 的页头语言开关 44×44 未被这次换包带走。
+
+### 5 选择器坑（记录，不是缺陷）
+
+- **首页壳与内页抽屉不是同一个开关**：首页是 `#navToggle`，内页是 `#mobile-menu-toggle` + `nav#mobile-nav`。我自取 HTML 核对：`/en/` 里 `id="navToggle"` 出现 1 次，`#mobile-menu-toggle` / `#mobile-nav` 各 0 次；`/en/about/` 与 `/zh/about/` 各 `#mobile-menu-toggle` 1 次、`#mobile-nav` 1 次、`#navToggle` 0 次。
+- **操作含义**：探针写死 `#navToggle` 在内页会静默无效（元素根本不在），写死 `#mobile-menu-toggle` 在首页同样无效；两种页面各用各的选择器，并且要点开抽屉后同时核 `inert=false` / `aria-hidden=false`，否则量到的是关闭态几何。
+- **真实 slug 也不是简称**：`manufacturing` → `/en/manufacturing-quality/`，`quote` → `/en/steel-structure-quote/`；按字面拼 `/en/manufacturing/`、`/en/quote/` 会 404。
+
+### 6 部署状态的一处易误读
+
+- main 的 HEAD 现在是 `98cf8364`——内容机器人 10:37 的 `[CF-Pages-Skip]` 提交，只动 `docs/link-building/` 三文件；它的部署停在 queued / idle 且**永不构建**。这不是卡死，是跳过构建标记，生产仍在服 r42 那次产物。以后判「部署是不是卡了」，先看提交消息里有没有这个标记。
+
+### 7 边界与未验
+
+- 本段线上读数（sitemap / robots / CSS / HTML / 源码行号）由我 2026-12-23 11:0x +0800 自取；两臂几何来自组长实测、24 档几何与页头九点来自质检官实测、16 点真点击来自研发工程师包内 `clicks-before-after.csv`；**我均未复跑**；`cfbe026c` 的构建、部署号 `b0130ad2` 与五阶 success 是回执，**我未复算**。
+- 未验：真机 iOS Safari / Android Chrome、iOS 软键盘；抽屉只覆盖六内页 × 中英 × 390/320 两档，其它宽度与 ≥1279 未逐档；sitemap 只核 `lastmod` 与计数，未逐条验每个 URL 的 200 与 hreflang 对位（374 条 URL 的全扫是质检官 r41 那轮的事）。
+- 仍挂在老板那张决策卡上的（配置器公开访问范围 / 导出 / 英文品牌名，`7722151111724895175`）与 `/c12/` → 410 的时点，不在本段范围。
