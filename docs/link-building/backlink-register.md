@@ -53,6 +53,7 @@
 | 40 | 2026-12-17 | BMAAK（拟，肯尼亚建材协会） | A | EN | 会员资格确认邮件（Corporate Membership 问询，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-bmaak-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-17 回读 bmaak.or.ke/membership 200：明确欢迎国际企业，Corporate Member Ksh 20,000/年；官网未见公开会员名录，是否给链接在邮件中询问；发送前需本人确认会费与署名；不自动提交表单/邮件 |
 | 41 | 2026-12-18 | LinkedIn（拟，2026-12-28 周一） | B | EN + ZH | 钢结构出口单据（steel-structure-export-documents-guide） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-export-documents-guide/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-export-documents-guide/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-export-documents-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,644 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-18 均 200；排 2026-12-28（12-21 已排报价单帖，LinkedIn ≤1 帖/周）；无新增事实数字 |
 | 42 | 2026-12-19 | LinkedIn（拟，2027-01-04 周一） | B | EN + ZH | 中国钢结构工厂验厂清单（steel-structure-factory-audit-checklist） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-factory-audit-checklist/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-factory-audit-checklist/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-factory-audit-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,995 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-19 均 200；排 2027-01-04（12-21 报价单帖、12-28 出口单据帖之后，LinkedIn ≤1 帖/周）；无新增事实数字 |
+| 43 | 2026-12-23 | SSSS（拟，新加坡结构钢学会） | A | EN | 会员资格与名录问询邮件（Corporate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-ssss-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-23 回读会员页 200 与 2025 Corporate Application Form（PDF）：Corporate Member 面向「associated with structural steel production, design, fabrication or construction」的组织；会费 Entrance S$100 + 年费 S$1,000；需 Proposer + Seconder 各一名（含 Membership No.）；订阅年度固定 3 月 1 日–次年 2 月底；理事会审批；收件 info@ssss.org.sg 抄送 ssss_registry@cma.sg；不自动提交表单/邮件 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -366,4 +367,20 @@
 - 渠道分级：不调整。本轮不变更任何「自动/人工/blocked」标记；LinkedIn 维持 blocked: login。
 - 连续无可投递：12-15 至 12-22 共 **八轮** 0 新增（12-14 #39 之后无新链接）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，不自行降频、不换低质平台。
 - 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② MSSA 邮件确认发送与署名/职务；③ BMAAK 会费 Ksh 20,000/年 是否接受；④ TheConstructor 投稿包是否提交；⑤ 简书 #36 草稿本人复核后点发布；⑥ BuildMost 是否值得本人注册（验证码属本人操作）。
+- Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。
+
+## 十六、2026-12-23 周三 Tier A 外联准备（SSSS）
+
+- 单位类型：周三 Tier A 外联准备（Guest post 媒体 / 商会名单维护 / 待投稿草稿）。本轮新增外链 **0 条**，未发送任何邮件、未提交任何表单、未注册账号、未付款。
+- 落地页复核（本轮实测，均 200，`index, follow`，canonical 自身）：`/en/about/`（144,062 字节，标题 `About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/`（63,533 字节）、`/zh/`（62,378 字节，标题 `中赛钢构｜钢结构设计、深化、制造与出口交付`）。
+- 选定渠道：**SSSS（Singapore Structural Steel Society，新加坡结构钢学会）**，V2 评分 88，TOP5 第 3。理由：Corporate Member 定义直接覆盖 structural steel production / design / fabrication / construction 的组织，与中赛业务匹配；新加坡是东南亚工程采购与承包商聚集地；前两轮已依次备好 BMAAK（12-17）与 MSSA（12-21）问询草稿，按 TOP5 顺序推进后续候选。
+- 本轮产出：`drafts/outreach-ssss-membership-inquiry-en.md` —— Corporate Membership 六点问询（资格、Proposer/Seconder、会费与订阅年度、材料、会员名录、审批流程），未发送。
+- 2026-12-23 回读核实：
+  - 会员页 `https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55` 200（14,185 字节）：会员分 Fellow / Member / Associate Member / Corporate Member / Affiliate Member；Corporate Member = "Any group or organisation that is associated with structural steel production, design, fabrication or construction, desirous of participating in the Society's aims and activities…"，可提名一名代表并代表组织投票。
+  - 2025 Corporate Application Form（PDF 200，221,033 字节，2 页）：注记 "Please attach company profile."；"Type of Work Involved" 勾选项含 Manufacturers、Fabricators；**References 栏要求 Proposer 与 Seconder 各一名（含签名与 Membership No.）**；会费 Corporate Entrance S$100 + Annual Subscription S$1,000（Affiliate S$50 + S$500）；付款为 SGD 汇票/支票（收款人 "Singapore Structural Steel Society"）或 DBS 转账（Account Name: Singapore Structural Steel Society，Account Number 009-003724-1），付款截图发 secretariat@ssss.org.sg；订阅年度固定 3 月 1 日至次年 2 月底，与申请时间无关；理事会会议审批。
+  - 秘书处：CMA International Consultants Pte Ltd，60 Albert Street, #10-06 OG Albert Complex, Singapore 189969；Tel +65 6337 0338；Fax +65 6336 2583；申请表收件 `ssss_registry@cma.sg`；联系页（`/memberlist/contactus.php` 200，2,670 字节）公布 `info@ssss.org.sg`。
+  - 未核实（邮件中询问，不预设）：中国注册企业（无新加坡实体）能否申请 Corporate Membership；无 SSSS 会员人脉时 Proposer/Seconder 可否豁免或由秘书处协助；2026 年现行会费及是否含 GST；是否公开会员名录及名录是否列官网链接。
+- 渠道分级：不调整（LinkedIn 维持 blocked: login；其余渠道同前）。
+- 连续无可投递：12-15 至 12-23 共 **九轮** 0 新增（12-14 #39 之后无新链接）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，由本人决定。
+- 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② SSSS 邮件是否发送（署名/职务；是否接受 Entrance S$100 + 年费 S$1,000；是否附公司简介/证书）；③ MSSA 邮件确认发送与署名/职务；④ BMAAK 会费 Ksh 20,000/年 是否接受；⑤ TheConstructor 投稿包是否提交；⑥ 简书 #36 草稿本人复核后点发布；⑦ BuildMost 是否值得本人注册（验证码属本人操作）。
 - Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。

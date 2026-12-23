@@ -58,7 +58,7 @@
 |---|---|---|---|---|---|
 | BMAAK | 肯尼亚建材协会 | https://bmaak.or.ke/membership/ | Corporate Ksh 20,000/年 | 本人确认是否加入 → 发送资格确认邮件草稿 `drafts/outreach-bmaak-membership-inquiry-en.md` → 填表 + 付款凭证 | 📝 已备草稿（待本人确认发送） |
 | TheConstructor | 全球工程知识平台 | https://www.theconstructor.org/write-for-us/ | 免费 | 确认选题 → 作者简介 + Google Doc 稿件 | 🔍 待确认 |
-| SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | S$100 + S$1,000/年 | 确认 proposer/seconder → 提交申请 | 🔍 待确认 |
+| SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | Entrance S$100 + 年费 S$1,000（2025 表口径） | 本人确认会费/署名 → 发送问询邮件（草稿已备）→ 如需 proposer/seconder 由对方答复后处理 → 提交申请 | 📝 已备草稿（待本人确认发送） |
 | MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | RM5,000 含前 2 年 | 确认境外供应商资格 → 申请表 + Statutory Declaration | 🔍 待确认 |
 | MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价（官网未公开） | 邮件询价 + 理事会审批 | 📝 已备草稿（`drafts/outreach-mssa-membership-inquiry-en.md`，待本人确认发送） |
 
@@ -93,3 +93,16 @@
 - 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：署名/职务、是否附公司简介或证书扫描件、是否接受对方回复的会费。
 - 队列其余：BMAAK（草稿已备，待本人确认会费与发送）；TheConstructor（投稿包已备）；SSSS / MSI 仍 🔍 待确认。
 
+## 九、2026-12-23 周三 外联准备记录（SSSS）
+
+- 背景：周三按轮换做 Tier A 外联准备（guest post 媒体 / 商会名单维护、pitch 或待投稿草稿；不自动提交外联表单或邮件）。本轮新增外链 **0 条**，未发送任何邮件、未提交任何表单、未付款。
+- 选定渠道：**SSSS**（Singapore Structural Steel Society，新加坡结构钢学会，V2 88 分，TOP5 第 3）。理由：Corporate Member 定义直接覆盖 structural steel production / design / fabrication / construction 的组织，与中赛业务匹配；新加坡是东南亚工程采购与承包商聚集地；12-17 BMAAK、12-21 MSSA 两份问询草稿已备，按 TOP5 顺序推进后续候选。
+- 本轮产出：`drafts/outreach-ssss-membership-inquiry-en.md` —— Corporate Membership 六点问询（资格、Proposer/Seconder、会费与订阅年度、材料、会员名录、审批流程），EN，未发送，待本人确认。
+- 2026-12-23 回读核实：
+  - 会员页 `https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55` 200（14,185 字节）：会员分 Fellow / Member / Associate Member / Corporate Member / Affiliate Member；Corporate Member = "Any group or organisation that is associated with structural steel production, design, fabrication or construction, desirous of participating in the Society's aims and activities. Can nominate one official or staff member to represent the organisation and to vote on its behalf."
+  - 2025 Corporate Application Form（会员页链接的 PDF，200，221,033 字节，2 页）：注记 "Please attach company profile."；Type of Work Involved 勾选项含 Manufacturers、Fabricators；**References 栏要求 Proposer 与 Seconder 各一名（含签名与 Membership No.）**；会费 Corporate Entrance S$100 + Annual Subscription S$1,000（Affiliate S$50 + S$500）；付款为 SGD 汇票/支票（收款人 "Singapore Structural Steel Society"）或 DBS Bank 转账（Account Name: Singapore Structural Steel Society，Account Number 009-003724-1），付款截图发 secretariat@ssss.org.sg；订阅年度固定 3 月 1 日至次年 2 月底，与申请时间无关；理事会会议审批（Application accepted/rejected at the Council Meeting）。
+  - 秘书处：CMA International Consultants Pte Ltd，60 Albert Street, #10-06 OG Albert Complex, Singapore 189969；Tel +65 6337 0338；Fax +65 6336 2583；申请表收件 `ssss_registry@cma.sg`；联系页（`/memberlist/contactus.php` 200，2,670 字节）公布 `info@ssss.org.sg`。
+  - 未核实（邮件中询问，不预设）：中国注册企业（无新加坡实体）能否申请 Corporate Membership；无 SSSS 会员人脉时 Proposer/Seconder 可否豁免或由秘书处协助；2026 年现行会费及是否含 GST；是否公开会员名录及名录是否列官网链接。
+- 落地页复核（2026-12-23，均 200，`index, follow`，canonical 自身）：`https://zhongsai-steelstructure.com/en/about/`（144,062 字节，`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/`（63,533 字节）、`/zh/`（62,378 字节）。
+- 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Entrance S$100 + 年费 S$1,000（以对方回复为准）；发件人署名/职务；是否已有 SSSS 会员可作 Proposer/Seconder；是否附公司简介/证书扫描件。
+- 队列其余：BMAAK（12-17 草稿已备，待本人确认会费与发送）；MSSA（12-21 草稿已备，待本人确认发送）；TheConstructor（投稿包已备，待本人确认提交）；MSI 仍 🔍 待确认；HomeSquareCraft pitch（12-02 发出）仍待编辑回复。
