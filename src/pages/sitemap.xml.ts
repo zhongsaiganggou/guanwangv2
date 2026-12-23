@@ -75,8 +75,6 @@ export const GET: APIRoute = async () => {
     };
   };
   
-  const today = beijingDate();
-  
   // 5. 生成固定页面XML
   // 存在性感知（existence-aware）：仅当对应语言版本真实存在于本 sitemap 的路径集时，
   // 才输出跨语言 alternate，避免对 EN-only / ZH-only 页面机械生成指向
@@ -101,7 +99,9 @@ export const GET: APIRoute = async () => {
       }
       const defaultPath = enPath ?? path;
       lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${SITE_URL}${defaultPath}`)}"/>`);
-      lines.push(`    <lastmod>${today}</lastmod>`);
+      // 固定页停发 <lastmod>（2026-12-23 裁定）：固定页没有可靠的修改时间来源
+      // （无 frontmatter 日期，git mtime 在构建环境不可靠），原先一律写构建日，
+      // 等于每天宣称「今天更新过」，是不一致的 lastmod 信号；博客侧真实日期不变。
       lines.push('  </url>');
       return lines.join('\n');
     })
