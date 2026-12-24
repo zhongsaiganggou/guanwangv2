@@ -54,6 +54,8 @@
 | 41 | 2026-12-18 | LinkedIn（拟，2026-12-28 周一） | B | EN + ZH | 钢结构出口单据（steel-structure-export-documents-guide） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-export-documents-guide/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-export-documents-guide/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-export-documents-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,644 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-18 均 200；排 2026-12-28（12-21 已排报价单帖，LinkedIn ≤1 帖/周）；无新增事实数字 |
 | 42 | 2026-12-19 | LinkedIn（拟，2027-01-04 周一） | B | EN + ZH | 中国钢结构工厂验厂清单（steel-structure-factory-audit-checklist） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-factory-audit-checklist/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-factory-audit-checklist/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-steel-structure-factory-audit-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，0 新链接） | 自动（发布时无需人工点发布） | 未发布，无观测 | 2,995 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-19 均 200；排 2027-01-04（12-21 报价单帖、12-28 出口单据帖之后，LinkedIn ≤1 帖/周）；无新增事实数字 |
 | 43 | 2026-12-23 | SSSS（拟，新加坡结构钢学会） | A | EN | 会员资格与名录问询邮件（Corporate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-ssss-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-23 回读会员页 200 与 2025 Corporate Application Form（PDF）：Corporate Member 面向「associated with structural steel production, design, fabrication or construction」的组织；会费 Entrance S$100 + 年费 S$1,000；需 Proposer + Seconder 各一名（含 Membership No.）；订阅年度固定 3 月 1 日–次年 2 月底；理事会审批；收件 info@ssss.org.sg 抄送 ssss_registry@cma.sg；不自动提交表单/邮件 |
+| 44 | 2026-12-21 | MSSA（拟，马来西亚结构钢协会） | A | EN | 会员资格与名录问询邮件（Institutional Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-mssa-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | **2026-12-24 补登**（12-21 轮草稿仅记于第十四节与 tracker，主表漏行，按原日期补入）：2026-12-21 回读 https://www.mssa.org.my/beamember.php 200：MSSA 1996 年 3 月成立、非营利；会员分 Honorary / Ordinary / Institutional / Associate / Student 五类；Institutional Membership 面向 legally constituted 的 firm / company / organisation；秘书处 Selayang, Selangor，Tel 03-6136 3333，Email resources@mssa.org.my；官网未公开会费与会员名录政策，邮件中询问；不自动提交表单/邮件 |
+| 45 | 2026-12-24 | MSI（拟，马来西亚钢铁学会） | A | EN | 会员资格与名录问询邮件（Associate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/manufacturing-quality/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-msi-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-24 回读会员页 200（34,721 字节）：会员分 Term Life / Ordinary / Associate 三类；Associate RM5,000 含前 2 年、后续 RM1,500/年；制造商须 MITI Manufacturing Licence（ML）；申请 = Application Form → Statutory Declaration → Board of Directors 审批 → Membership Payment；会员无投票权；会员咨询 shalini@malaysiasteelinstitute.com / +60 03-6208 4656；公开 Member Directory（40,389 字节）列 Term Life 15 / Ordinary 3 / Associate 17 家，含公司名、网站链接、产品、地址、入会日期；落地页以 /en/manufacturing-quality/ 为主（V2 报告建议页，2026-12-24 复核 200，/en/about/ 亦 200）；不自动提交表单/邮件 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -383,4 +385,32 @@
 - 渠道分级：不调整（LinkedIn 维持 blocked: login；其余渠道同前）。
 - 连续无可投递：12-15 至 12-23 共 **九轮** 0 新增（12-14 #39 之后无新链接）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，由本人决定。
 - 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② SSSS 邮件是否发送（署名/职务；是否接受 Entrance S$100 + 年费 S$1,000；是否附公司简介/证书）；③ MSSA 邮件确认发送与署名/职务；④ BMAAK 会费 Ksh 20,000/年 是否接受；⑤ TheConstructor 投稿包是否提交；⑥ 简书 #36 草稿本人复核后点发布；⑦ BuildMost 是否值得本人注册（验证码属本人操作）。
+- Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。
+
+## 十七、2026-12-24 周四 Tier B 门禁 → Tier A 外联准备（MSI）
+
+- 单位类型：周四 Tier B 内容补发（换与周一不同平台、不同主题）。门禁检查后无可用渠道，按 SOP §8.1 转 Tier A 外联准备；本轮新增外链 **0 条**，未发送任何邮件、未提交任何表单、未注册账号、未付款。
+- Tier B 门禁（2026-12-24 复核）：
+
+| 渠道 | 本轮状态 | 依据 |
+|---|---|---|
+| LinkedIn 个人号 | blocked: login（维持） | 域名层仍 302 → linkedin.cn（`curl` 桌面 UA，`/feed/` 与 #39 永久链接均 302；短链 `lnkd.in/gZXupjDg` 仍 200）；可直读的 3 个配置（您的 Chrome / 玉兰 / bo）Cookie 库无任何 linkedin 记录；Default / Profile 1 / Profile 2 的 Cookie 库被运行中 Chrome 独占，未能直读；未重做 GUI 登录核验 → 维持 12-21 blocked: login 结论 |
+| 简书 | 人工授权，待本人 | #36（note 147291810）仍为草稿等本人点发布；授权=人工，只存草稿不代点发布；本轮未登录 |
+| CSDN | 卡点未解 | 博客等级不足三级不能建自定义标签、封面缺图（见第二节） |
+| 知乎 | 暂停第二篇 | 观测解除前不再投 |
+| Scribd | 暂停 | #1 文档 410 删除，未获本人确认前不重传 |
+| Telegraph | 仅保留 | SOP §9：仅保留现有条目，不再新增 |
+
+- 落地页复核（本轮实测，均 200，`index, follow`，canonical 自身）：`/en/about/`（144,062 字节，`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/`（189,046 字节，`Steel Fabrication & Quality Control | ZhongSai`）、`/en/`（63,533 字节）、`/zh/`（62,378 字节）、`/zh/about/`（141,732 字节）。
+- 选定渠道：**MSI（Malaysia Steel Institute，马来西亚钢铁学会）**，V2 评分 87，TOP5 第 4，是 TOP5 中最后一个未备稿候选。理由：Associate Member 覆盖 structural engineering / iron and steel detailing / project management 与设备、耗材、服务供应商；马来西亚是重点市场（CIDB 主线）；公开 Member Directory 逐条列出会员网站链接（Term Life 15 / Ordinary 3 / Associate 17 家，含公司名、网站、产品、地址、入会日期）。
+- 本轮产出：`drafts/outreach-msi-membership-inquiry-en.md` —— Associate Membership 六点问询（资格与类别、申请表与 Statutory Declaration、会费与税费、Board 审批时效、Member Directory 收录形态、境外申请人材料），EN，未发送。
+- 2026-12-24 回读核实：
+  - 会员信息页 `https://www.malaysiasteelinstitute.com/membership-information` 200（34,721 字节，`Membership Information - MSI- Malaysian Steel Institute`）：Term Life Member（Malaysian manufacturers / 相关公司 / 协会，20 年）／Ordinary Member（Malaysian manufacturers，首期 2 年，其后逐年）／Associate Member（iron and steel service centre 与 appointed distributors；供货/服务商；结构工程、iron and steel detailing、建筑、工料测量与/或项目管理机构；对钢铁行业有兴趣的公司；高校；行业协会；其他 case-by-case）；会费 Term Life RM50,000、Ordinary RM10,000 含前 2 年（后续 RM3,000/年）、Associate RM5,000 含前 2 年（后续 RM1,500/年）；注记 "Manufacturers must have a Manufacturing Licence (ML) issued by MITI"、"The new membership criteria are effective from 1 January 2024"、MSI 为 MITI 下属法定机构、会员无投票权；入会流程 = Application Form → Statutory Declaration → Approval by the Board of Directors → Membership Payment；页面未提供表单下载链接。
+  - 会员名录 `https://www.malaysiasteelinstitute.com/member-directory` 200（40,389 字节）：公开名录三表（Term Life Members 15 家、Ordinary Members 3 家、Associate Members 17 家），每行列为 No / Name of Company / Website（超链接）/ Products / Address / Date Entered as Member；Associate 名单含钢结构工程企业 Guanglei Steel Structure Engineering Malaysia Sdn. Bhd.（glsteelstructure.com）；名录内未见中国境内主体。
+  - 联系页 `https://www.malaysiasteelinstitute.com/contact-us` 200（31,036 字节）：Level 26, Menara MITI, No. 7, Jalan Sultan Haji Ahmad Shah, Kompleks Kerajaan, 50480 Kuala Lumpur；一般咨询 admin@malaysiasteelinstitute.com；会员咨询 shalini@malaysiasteelinstitute.com / +60 03-6208 4656；反馈处理：3 个工作日内确认、3–14 个工作日答复、复杂事项最长 30 个工作日；页面有 Enquiry Form（含 Captcha，未触碰）。
+  - 未核实（邮件中询问，不预设）：中国注册企业（无马来西亚实体）能否申请 Associate Membership；哪一类 Associate 最贴合钢结构制造/出口商；MITI ML 是否只约束 Ordinary / Term Life 制造商；会费是否另加税费；申请表与 Statutory Declaration 的获取与签署/公证方式；Board 审批周期；入会后名录收录形态。
+- 台账：`tier-a-outreach-tracker.md` 第六节 MSI 行更新为「📝 已备草稿（待本人确认发送）」并新增第十节；主表补登 #44（MSSA，12-21 轮遗漏行，按原日期补入）与 #45（MSI）；同步修正 `drafts/outreach-mssa-membership-inquiry-en.md` 的条目编号引用。
+- 渠道分级：不调整（LinkedIn 维持 blocked: login；其余渠道同前）。
+- 连续无可投递：12-15 至 12-24 共 **十轮** 0 新增（12-14 #39 之后无新链接）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，由本人决定。
+- 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② MSI 邮件是否发送（署名/职务；是否接受 Associate 会费 RM5,000 含前 2 年 + 后续 RM1,500/年；是否愿意办 Statutory Declaration；是否附公司简介/证书扫描件）；③ SSSS 邮件是否发送（署名/职务；是否接受 Entrance S$100 + 年费 S$1,000；是否有 SSSS 会员可作 Proposer/Seconder）；④ MSSA 邮件确认发送与署名/职务；⑤ BMAAK 会费 Ksh 20,000/年 是否接受；⑥ TheConstructor 投稿包是否提交；⑦ 简书 #36 草稿本人复核后点发布；⑧ BuildMost 是否值得本人注册（验证码属本人操作）。
 - Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。

@@ -1,7 +1,7 @@
 # MSSA Institutional Membership — 资格与名录问询邮件（EN，未发送）
 
 > 目标渠道：Malaysian Structural Steel Association (MSSA)，Tier A 协会名录
-> 对应条目：`backlink-register.md` 表一 #43 / `tier-a-outreach-tracker.md` 第六节 MSSA 行
+> 对应条目：`backlink-register.md` 表一 #44（2026-12-24 补登）/ `tier-a-outreach-tracker.md` 第六节 MSSA 行
 > 状态：📝 草稿待本人确认发送（不自动发送、不自动填表、不付款）
 > 核实来源（2026-12-21 实读）：https://www.mssa.org.my/beamember.php
 > 核实到的公开事实：MSSA 1996 年 3 月成立、非营利；会员分 Honorary / Ordinary / Institutional / Associate / Student 五类；Institutional Membership 面向 "A legally constituted professional institution, association, firm, company or organisation ... whose activities include or concern the structural steel construction industry"；秘书处 Wisma Bina Puri, 88, Jalan Bukit Idaman 8/1, Bukit Idaman, 68100 Selayang, Selangor；Tel 03-6136 3333；Email resources@mssa.org.my；页面未公开会费金额、未公开会员名录页与链接政策 → 邮件里按问询处理，不预设。

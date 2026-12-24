@@ -59,7 +59,7 @@
 | BMAAK | 肯尼亚建材协会 | https://bmaak.or.ke/membership/ | Corporate Ksh 20,000/年 | 本人确认是否加入 → 发送资格确认邮件草稿 `drafts/outreach-bmaak-membership-inquiry-en.md` → 填表 + 付款凭证 | 📝 已备草稿（待本人确认发送） |
 | TheConstructor | 全球工程知识平台 | https://www.theconstructor.org/write-for-us/ | 免费 | 确认选题 → 作者简介 + Google Doc 稿件 | 🔍 待确认 |
 | SSSS | 新加坡结构钢学会 | https://ssss.org.sg/index.php?option=com_content&view=article&id=49&Itemid=55 | Entrance S$100 + 年费 S$1,000（2025 表口径） | 本人确认会费/署名 → 发送问询邮件（草稿已备）→ 如需 proposer/seconder 由对方答复后处理 → 提交申请 | 📝 已备草稿（待本人确认发送） |
-| MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | RM5,000 含前 2 年 | 确认境外供应商资格 → 申请表 + Statutory Declaration | 🔍 待确认 |
+| MSI | 马来西亚钢铁学会 | https://www.malaysiasteelinstitute.com/membership-information | Associate：RM5,000 含前 2 年，其后 RM1,500/年 | 本人确认会费/署名 → 发送问询邮件（草稿已备）→ 索取 Application Form 与 Statutory Declaration → 提交并等 Board of Directors 审批 | 📝 已备草稿（待本人确认发送） |
 | MSSA | 马来西亚结构钢协会 | https://www.mssa.org.my/beamember.php | 待询价（官网未公开） | 邮件询价 + 理事会审批 | 📝 已备草稿（`drafts/outreach-mssa-membership-inquiry-en.md`，待本人确认发送） |
 
 ## 七、2026-12-17 周四 外联准备记录（BMAAK；补 12-16 周三轮）
@@ -106,3 +106,16 @@
 - 落地页复核（2026-12-23，均 200，`index, follow`，canonical 自身）：`https://zhongsai-steelstructure.com/en/about/`（144,062 字节，`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/`（63,533 字节）、`/zh/`（62,378 字节）。
 - 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Entrance S$100 + 年费 S$1,000（以对方回复为准）；发件人署名/职务；是否已有 SSSS 会员可作 Proposer/Seconder；是否附公司简介/证书扫描件。
 - 队列其余：BMAAK（12-17 草稿已备，待本人确认会费与发送）；MSSA（12-21 草稿已备，待本人确认发送）；TheConstructor（投稿包已备，待本人确认提交）；MSI 仍 🔍 待确认；HomeSquareCraft pitch（12-02 发出）仍待编辑回复。
+## 十、2026-12-24 周四 外联准备记录（MSI）
+
+- 背景：周四按轮换做 Tier B 内容补发（换与周一不同平台、不同主题）。门禁检查无可用渠道：LinkedIn 维持 blocked: login（12-21 全配置核验无会话；12-24 复核域名层仍 302 跳 linkedin.cn，可直读的 3 个配置 Cookie 库无 linkedin 记录，Default / Profile 1 / Profile 2 的 Cookie 库被运行中 Chrome 独占未能直读；未重做 GUI 登录核验）；简书为人工授权渠道且 #36 仍待本人点发布；CSDN 等级/标签/封面卡点未解；知乎暂停第二篇；Scribd 暂停；SOP §9 对 Telegraph 为仅保留现有条目。按 SOP §8.1「没有合格渠道时转为资料准备或外联跟进」改做 Tier A 外联准备。本轮新增外链 **0 条**，未发送任何邮件、未提交任何表单、未付款。
+- 选定渠道：**MSI**（Malaysia Steel Institute，马来西亚钢铁学会，V2 87 分，TOP5 第 4，TOP5 中最后一个未备稿候选）。理由：Associate Member 明确覆盖 "Entities engaged in structural engineering, iron and steel detailing, architecture, quantity surveying and/or project management" 与 "Companies supplying equipment, consumables and/or services to Ordinary Members of the Institute"；马来西亚是重点市场（CIDB 主线）；公开 Member Directory 逐条列出会员网站链接。
+- 本轮产出：`drafts/outreach-msi-membership-inquiry-en.md` —— Associate Membership 六点问询（资格与类别、申请表与 Statutory Declaration、会费与税费、Board 审批时效、Member Directory 收录形态、境外申请人材料），EN，未发送，待本人确认。
+- 2026-12-24 回读核实：
+  - 会员信息页 `https://www.malaysiasteelinstitute.com/membership-information` 200（34,721 字节，`Membership Information - MSI- Malaysian Steel Institute`）：会员分 Term Life Member（20 年）/ Ordinary Member（Malaysian manufacturers，首期 2 年，其后逐年）/ Associate Member（iron and steel service centre 与 appointed distributors；供货/服务商；结构工程、iron and steel detailing、建筑、工料测量与/或项目管理机构；对钢铁行业有兴趣的公司；高校；行业协会；其他 case-by-case）；会费 Term Life RM50,000（Renewable after 20 years）、Ordinary RM10,000 含前 2 年（后续 RM3,000/年）、Associate RM5,000 含前 2 年（后续 RM1,500/年）；注记 "Manufacturers must have a Manufacturing Licence (ML) issued by MITI"、"The new membership criteria are effective from 1 January 2024"、MSI 为 MITI 下属法定机构且会员无投票权；入会流程 = Application Form → Statutory Declaration → Approval by the Board of Directors → Membership Payment；页面未提供表格下载链接（Application Form / Statutory Declaration 为纯文字列表项）。
+  - 会员名录 `https://www.malaysiasteelinstitute.com/member-directory` 200（40,389 字节）：公开三表 — Term Life Members 15 家 / Ordinary Members 3 家 / Associate Members 17 家；每行列为 No / Name of Company / Website（指向会员官网的超链接）/ Products / Address / Date Entered as Member；Associate 名单含钢结构工程企业 Guanglei Steel Structure Engineering Malaysia Sdn. Bhd.（glsteelstructure.com）；名录内未见中国境内主体。
+  - 联系页 `https://www.malaysiasteelinstitute.com/contact-us` 200（31,036 字节）：Malaysia Steel Institute (MSI), Level 26, Menara MITI, No. 7, Jalan Sultan Haji Ahmad Shah, Kompleks Kerajaan, 50480 Kuala Lumpur；一般咨询 admin@malaysiasteelinstitute.com；会员咨询 shalini@malaysiasteelinstitute.com / +60 03-6208 4656；反馈处理：3 个工作日内确认、3–14 个工作日答复、复杂事项最长 30 个工作日；页面有 Enquiry Form（含 Captcha，未触碰）。
+  - 未核实（邮件中询问，不预设）：中国注册企业（无马来西亚实体）能否申请 Associate Membership；哪一类 Associate 最贴合钢结构制造/出口商；MITI ML 是否只约束 Ordinary / Term Life 制造商；会费是否另加税费（如 SST）及缴费时点；申请表与 Statutory Declaration 的获取与签署/公证方式；Board of Directors 审批周期；入会后名录收录时间与格式；境外申请人需附哪些材料。
+- 落地页复核（2026-12-24，均 200，`index, follow`，canonical 自身）：`https://zhongsai-steelstructure.com/en/about/`（144,062 字节，`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/`（189,046 字节，`Steel Fabrication & Quality Control | ZhongSai`，V2 报告为 MSI 建议落地页）、`/en/`（63,533 字节）、`/zh/`（62,378 字节）、`/zh/about/`（141,732 字节）。
+- 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Associate 会费 RM5,000（含前 2 年）+ 后续 RM1,500/年；发件人署名/职务；是否愿意按对方要求办理 Statutory Declaration；是否附公司简介/证书扫描件。
+- 队列其余：BMAAK（12-17 草稿已备，待本人确认会费与发送）；MSSA（12-21 草稿已备，待本人确认发送）；SSSS（12-23 草稿已备，待本人确认发送）；TheConstructor（投稿包已备，待本人确认提交）；HomeSquareCraft pitch（12-02 发出）仍待编辑回复。
