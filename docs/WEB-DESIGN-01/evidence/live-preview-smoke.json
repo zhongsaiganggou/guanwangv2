@@ -1,0 +1,104 @@
+{
+  "base": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev",
+  "checkedAt": "2026-12-24T12:08:31.867Z",
+  "totalChecks": 24,
+  "failures": [],
+  "checks": [
+    {
+      "msg": "zh desktop overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop noindex meta noindex, follow",
+      "ok": true
+    },
+    {
+      "msg": "zh hero href https://design.zhongsai-steelstructure.com/workbench",
+      "ok": true
+    },
+    {
+      "msg": "zh hero target/rel _blank/noopener noreferrer",
+      "ok": true
+    },
+    {
+      "msg": "preview must not load GTM/GA network resources",
+      "ok": true
+    },
+    {
+      "msg": "zh home module/footer entries missing",
+      "ok": true
+    },
+    {
+      "msg": "zh home gallery images [{\"alt\":\"智能设计台实时生成的钢结构厂房完整建筑三维效果图\",\"nw\":404,\"complete\":true,\"src\":\"e-v2.pages.dev/images/design-tool/building-exterior-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条\",\"nw\":404,\"complete\":true,\"src\":\"website-v2.pages.dev/images/design-tool/steel-frame-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构\",\"nw\":404,\"complete\":true,\"src\":\"i-website-v2.pages.dev/images/design-tool/xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "zh hero click dataLayer {\"hit\":{\"event\":\"configurator_click\",\"configurator_source\":\"hero\",\"cta_text\":\"免费3D设计我的建筑 ↗\",\"link_url\":\"https://design.zhongsai-steelstructure.com/workbench\",\"page_path\":\"/zh/\",\"page_language\":\"zh-CN\"},\"lead\":false}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile overflow 0",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero CTA not in first viewport {\"overflow\":0,\"heroVisible\":true,\"heroHref\":\"https://design.zhongsai-steelstructure.com/workbench\",\"rel\":\"noopener noreferrer\",\"hasDrawer\":true}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero link attrs",
+      "ok": true
+    },
+    {
+      "msg": "en mobile gallery images [{\"alt\":\"Real-time 3D view of a complete steel factory building generated in the design tool\",\"nw\":319,\"complete\":true,\"src\":\"e-v2.pages.dev/images/design-tool/building-exterior-800.avif\"},{\"alt\":\"3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins\",\"nw\":319,\"complete\":true,\"src\":\"website-v2.pages.dev/images/design-tool/steel-frame-800.avif\"},{\"alt\":\"3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together\",\"nw\":319,\"complete\":true,\"src\":\"i-website-v2.pages.dev/images/design-tool/xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "en workshop desktop overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en workshop promo/images [{\"nw\":190,\"complete\":true},{\"nw\":190,\"complete\":true},{\"nw\":190,\"complete\":true}]",
+      "ok": true
+    },
+    {
+      "msg": "en workshop cta https://design.zhongsai-steelstructure.com/workbench/product",
+      "ok": true
+    },
+    {
+      "msg": "en contact overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en contact compact CTA height 46",
+      "ok": true
+    },
+    {
+      "msg": "en contact cta attrs",
+      "ok": true
+    },
+    {
+      "msg": "zh landing mobile overflow 0",
+      "ok": true
+    },
+    {
+      "msg": "zh landing title/h1 3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构/免费在线设计您的钢结构建筑",
+      "ok": true
+    },
+    {
+      "msg": "zh landing noindex noindex, follow",
+      "ok": true
+    },
+    {
+      "msg": "zh landing cta attrs",
+      "ok": true
+    },
+    {
+      "msg": "zh landing gallery images missing",
+      "ok": true
+    },
+    {
+      "msg": "zh landing loaded imgs [{\"alt\":\"智能设计台实时生成的钢结构厂房完整建筑三维效果图\",\"nw\":319,\"complete\":true,\"src\":\"e-v2.pages.dev/images/design-tool/building-exterior-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条\",\"nw\":319,\"complete\":true,\"src\":\"website-v2.pages.dev/images/design-tool/steel-frame-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构\",\"nw\":319,\"complete\":true,\"src\":\"i-website-v2.pages.dev/images/design-tool/xray-view-800.avif\"}]",
+      "ok": true
+    }
+  ]
+}
