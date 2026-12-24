@@ -2,6 +2,7 @@
 // Steel Structure Project Quote Landing Page (Google Ads)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteFormLight from '../../../components/QuoteFormLight.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'en';
@@ -155,6 +156,9 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
       <QuoteFormLight lang="en" />
     </div>
   </section>
+
+  <!-- 3D online design: after the quote form, a low-weight strip for visitors who have not fixed dimensions yet -->
+  <DesignToolPromo lang="en" context="quote" source="contact" variant="compact" />
 
   <!-- What to prepare -->
   <section class="hub-section hub-section-alt">

@@ -147,15 +147,19 @@
 /* EN 内页空间回补（brand 定宽后，EN 导航需要 1215 > 容器 1144，缺口恒 71px）。
    2026-12-22 组长口径：字距不动（EN 内页保留 .09em，全站只有首页 .05em / 内页 .09em 两个值），
    只靠「项内 padding 13→10」（7 项 ×6 = 42）+「导航第 7 项缩词 Online Configurator→Configurator」
-   （7 字符 × 7.15 ≈ 50）+「顶栏列间距 22→14」（2 个 gap ×8 = 16）。ZH 不受影响。 */
+   （7 字符 × 7.15 ≈ 50）+「顶栏列间距 22→14」（2 个 gap ×8 = 16）。ZH 不受影响。
+   2026-12-24 WEB-DESIGN-01：第 5 项改为「3D Building Designer」（比 Configurator 长约 68px），
+   内页容器最大 1144 不随视口变宽，故 EN 在既有回补上再收：项内 padding 10→8（-28）、
+   列间距 14→10（-8）、字距 .09em→.07em（约 -15），ZH 仍完全不受影响。 */
 html[lang="en"] .site-d .desktop-nav > a,
 html[lang="en"] .site-d .nav-dropdown-trigger {
-  padding: 10px 10px !important;
+  padding: 10px 8px !important;
+  letter-spacing: 0.07em;
 }
 
 html[lang="en"] .site-d .header-inner,
 html[lang="en"] .site-d .site-header.scrolled .header-inner {
-  gap: 14px;
+  gap: 10px;
 }
 
 .site-d .desktop-nav > a:hover,

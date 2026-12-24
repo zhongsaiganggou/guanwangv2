@@ -37,10 +37,15 @@ export type NavLink = {
   label: string;
   href: string;
   /**
-   * 站外链接（如新在线配置器）：渲染时新窗口打开并断 opener，
+   * 站外链接（如智能设计台）：渲染时新窗口打开并断 opener，
    * 且永远不参与「当前页高亮」判定（isCurrent 对外链恒为 false）。
    */
   external?: boolean;
+  /**
+   * 设置后渲染为 data-configurator-link + data-configurator-source（configurator_click 事件来源）。
+   * 目前只有顶部导航的智能设计台入口使用 'nav'。
+   */
+  configuratorSource?: string;
 };
 
 export type NavItem = NavDropdown | NavLink;
@@ -88,10 +93,11 @@ const COMPONENT_LABELS: Record<'zh' | 'en', string[]> = {
   en: ['Fabricated Beams & Columns', 'Steel Trusses', 'Steel Purlins', 'Roof & Wall Cladding'],
 };
 
-/** 主导航，顺序即设计定稿顺序：解决方案 / 制造与质量 / 项目案例 / 资源中心 / 在线配置器 / 关于中赛 / 联系我们
+/** 主导航，顺序即设计定稿顺序：解决方案 / 制造与质量 / 项目案例 / 资源中心 / 在线设计 / 关于中赛 / 联系我们
  *
- * 6 项 → 7 项（2026-12-21 老板指令）：第 5 位插入「在线配置器」外链，插在「资源中心」之后、
- * 「关于中赛」之前（其余 6 项相对顺序不变）。
+ * 6 项 → 7 项（2026-12-21）：第 5 位插入在线设计入口（2026-12-24 WEB-DESIGN-01 改为独立子域名智能设计台，
+ * 中文「在线设计」/ 英文「3D Building Designer」），插在「资源中心」之后、「关于中赛」之前。
+ * 开关关闭时 href 为空串（外部标记仍在），渲染为无 href、aria-disabled 的关闭态。
  */
 export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
   const base = `/${lang}/`;
@@ -118,12 +124,13 @@ export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
     { kind: 'link', label: lang === 'zh' ? '制造与质量' : 'Manufacturing & Quality', href: base + 'manufacturing-quality/' },
     { kind: 'link', label: lang === 'zh' ? '项目案例' : 'Projects', href: base + 'projects/' },
     { kind: 'link', label: lang === 'zh' ? '资源中心' : 'Resources', href: base + 'resources/' },
-    // 第 7 项（2026-12-21 老板指令）：新在线配置器是站外应用 —— 外链、新窗口打开、locale 跟随当前语言
+    // 第 5 项（2026-12-24 WEB-DESIGN-01）：智能设计台外链 —— 新窗口打开、不拼语言参数、点击只记 configurator_click
     {
       kind: 'link',
       label: configuratorCopy(lang).nav,
       href: configuratorHref(lang),
       external: true,
+      configuratorSource: 'nav',
     },
     { kind: 'link', label: lang === 'zh' ? '关于中赛' : 'About', href: base + 'about/' },
     { kind: 'link', label: lang === 'zh' ? '联系我们' : 'Contact', href: base + 'contact/' },

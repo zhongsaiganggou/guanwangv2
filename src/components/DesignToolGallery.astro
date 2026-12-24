@@ -1,0 +1,255 @@
+---
+// DesignToolGallery.astro — 同一栋示例厂房的三种真实设计台视图（完整建筑 / 钢结构骨架 / X 光透视）
+// 三张素材均来自公开设计台（https://design.zhongsai-steelstructure.com/workbench）真实画布截图，
+// 路径与说明文字统一在 src/data/configurator-link.ts 的 DESIGN_TOOL_IMAGES 中维护。
+// 预留短视频：DESIGN_TOOL_VIDEO.src 非空时，首图在符合条件（非省流/非慢网/非减动效/非低配）的浏览器
+// 自动渐进增强为静音循环视频；否则永远只显示静态 AVIF/WebP 图。
+import { DESIGN_TOOL_IMAGES, DESIGN_TOOL_VIDEO, type ConfiguratorLang } from '../data/configurator-link';
+
+interface Props {
+  lang: ConfiguratorLang;
+  /** 响应式 sizes，按所在版位传入 */
+  sizes?: string;
+  variant?: 'showcase' | 'compact';
+  className?: string;
+}
+
+const {
+  lang,
+  sizes = '(max-width: 760px) 82vw, (max-width: 1200px) 30vw, 400px',
+  variant = 'showcase',
+  className = '',
+} = Astro.props;
+const tiles = [DESIGN_TOOL_IMAGES.exterior, DESIGN_TOOL_IMAGES.frame, DESIGN_TOOL_IMAGES.xray];
+const hasVideo = Boolean(DESIGN_TOOL_VIDEO.src);
+---
+
+<div class:list={['dt-gallery', `dt-gallery--${variant}`, className]} data-dt-gallery>
+  {tiles.map((tile, i) => (
+    <figure class="dt-tile" data-dt-tile={tile.key}>
+      <div class="dt-media">
+        <picture>
+          <source type="image/avif" srcset={tile.avifSet} sizes={sizes} />
+          <source type="image/webp" srcset={tile.webpSet} sizes={sizes} />
+          <img
+            src={tile.src}
+            width={tile.width}
+            height={tile.height}
+            loading="lazy"
+            decoding="async"
+            alt={tile.alt[lang]}
+          />
+        </picture>
+        {i === 0 && hasVideo && (
+          <video
+            class="dt-video"
+            data-dt-video
+            data-src={DESIGN_TOOL_VIDEO.src}
+            poster={DESIGN_TOOL_VIDEO.poster}
+            muted
+            loop
+            playsinline
+            preload="none"
+            aria-hidden="true"
+            hidden
+          ></video>
+        )}
+        <span class="dt-mode" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+      </div>
+      <figcaption class="dt-cap">
+        <span class="dt-title">{tile.title[lang]}</span>
+        <span class="dt-note">{tile.note[lang]}</span>
+      </figcaption>
+    </figure>
+  ))}
+</div>
+
+<script>
+  // 预留视频的渐进增强：仅在网络/设备/动效偏好都合适时加载；任何失败都回退为静态图片。
+  type ConnLike = { saveData?: boolean; effectiveType?: string };
+  const galleries = document.querySelectorAll<HTMLElement>('[data-dt-gallery]');
+  galleries.forEach((gallery) => {
+    const video = gallery.querySelector<HTMLVideoElement>('[data-dt-video]');
+    if (!video) return;
+    const conn: ConnLike = (navigator as Navigator & { connection?: ConnLike }).connection || {};
+    const slowNet = conn.saveData === true || /(^|-)2g$|(^|-)3g$/.test(conn.effectiveType || '');
+    const lowPower =
+      ((navigator as Navigator & { hardwareConcurrency?: number }).hardwareConcurrency || 8) <= 2 ||
+      ((navigator as Navigator & { deviceMemory?: number }).deviceMemory || 8) <= 2;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (slowNet || lowPower || reduced) return;
+
+    let started = false;
+    let failed = false;
+    const start = () => {
+      if (started || failed) return;
+      started = true;
+      video.preload = 'metadata';
+      video.src = video.dataset.src || '';
+      video.hidden = false;
+      const p = video.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          failed = true;
+          video.hidden = true;
+        });
+      }
+    };
+    video.addEventListener('error', () => {
+      failed = true;
+      video.hidden = true;
+      video.removeAttribute('src');
+    });
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) start();
+            else if (started && !failed) video.pause();
+          });
+        },
+        { threshold: 0.25 }
+      );
+      io.observe(gallery);
+    } else {
+      start();
+    }
+  });
+</script>
+
+<style>
+  .dt-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0;
+    min-width: 0;
+  }
+  .dt-tile {
+    margin: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: #0e2135;
+    border: 1px solid rgba(245, 242, 234, 0.14);
+  }
+  .dt-media {
+    position: relative;
+    aspect-ratio: 1200 / 594;
+    overflow: hidden;
+    background: #091725;
+  }
+  .dt-media picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .dt-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .dt-tile:hover .dt-media img {
+    transform: scale(1.025);
+  }
+  .dt-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .dt-mode {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    z-index: 2;
+    padding: 4px 7px;
+    background: rgba(11, 26, 40, 0.82);
+    border: 1px solid rgba(210, 165, 95, 0.45);
+    color: #e3c48c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .dt-cap {
+    display: grid;
+    gap: 4px;
+    padding: 12px 14px 13px;
+    border-top: 1px solid rgba(245, 242, 234, 0.12);
+  }
+  .dt-title {
+    color: #f5f2ea;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+  }
+  .dt-note {
+    color: rgba(245, 242, 234, 0.64);
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .dt-gallery--compact {
+    gap: 8px;
+  }
+  .dt-gallery--compact .dt-cap {
+    padding: 9px 10px 10px;
+    gap: 3px;
+  }
+  .dt-gallery--compact .dt-title {
+    font-size: 12px;
+  }
+  .dt-gallery--compact .dt-note {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .dt-gallery--compact .dt-mode {
+    left: 7px;
+    top: 7px;
+    padding: 3px 5px;
+    font-size: 9px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dt-media img {
+      transition: none;
+    }
+    .dt-tile:hover .dt-media img {
+      transform: none;
+    }
+  }
+  /* 手机：三张卡片改为可横向滑动的多宫格条，保留完整图注并大幅降低页面纵向长度 */
+  @media (max-width: 760px) {
+    .dt-gallery,
+    .dt-gallery--compact {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: min(82vw, 330px);
+      gap: 10px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(210, 165, 95, 0.5) transparent;
+      padding-bottom: 4px;
+    }
+    .dt-tile {
+      scroll-snap-align: start;
+      width: 100%;
+    }
+    .dt-note,
+    .dt-gallery--compact .dt-note {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .dt-title,
+    .dt-gallery--compact .dt-title {
+      font-size: 13px;
+    }
+  }
+</style>

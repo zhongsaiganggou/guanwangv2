@@ -1,20 +1,20 @@
 ---
-// /zh/configurator/ — 轻量落地页（2026-12-21）
+// /zh/configurator/ — 3D 在线设计落地页（2026-12-24 WEB-DESIGN-01 改版）
 //
-// 旧站内配置器（原三维/BOM 那一版）已整套下线，这里不再承载任何 iframe / 三维视图 / BOM。
-// 保留本路由而不是删掉或再 301 的原因有两条：
+// 路由保留原因：
 //   1. 该 URL 已被搜索引擎收录，直接 404 会丢历史权重；
-//   2. functions/_middleware.js 的历史 301（旧版产物路径与未本地化的 /configurator/）仍然指向这里，
-//      本次不动 middleware，所以目标必须存在。
-// 页面内容：一句话 + 一个「打开新配置器」外链按钮；canonical 自指、hreflang 由 SEOHead 生成。
+//   2. functions/_middleware.js 的历史 301（旧版产物路径与未本地化的 /configurator/）仍指向这里，本次不动 middleware。
+// 页面内容：标题/正文 + 唯一 CTA（新窗口打开独立设计台）+ 同一栋示例厂房的三种真实视图；不嵌入 iframe / Three.js。
+// canonical 自指、hreflang 由 SEOHead 生成；点击只触发 configurator_click，不计入询盘。
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { configuratorCopy, configuratorHref } from '../../../data/configurator-link';
+import DesignToolGallery from '../../../components/DesignToolGallery.astro';
+import { CONFIGURATOR_LINK_ATTRS, configuratorCopy, configuratorHref } from '../../../data/configurator-link';
 
 const lang = 'zh' as const;
 const copy = configuratorCopy(lang);
 const href = configuratorHref(lang);
 const disabled = !href;
-const title = '在线配置器｜中赛钢构';
+const title = '3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构';
 const description = copy.metaDescription;
 ---
 
@@ -24,22 +24,34 @@ const description = copy.metaDescription;
       <div class="hub-breadcrumb">
         <a href="/zh/">首页</a><span>/</span><span>{copy.nav}</span>
       </div>
-      <p class="eyebrow">{copy.nav}</p>
+      <p class="eyebrow">{copy.homeLabel}</p>
       <h1>{copy.landingH1}</h1>
-      <p class="cfg-landing-lead">{copy.landingBody}{copy.landingContact && <> {copy.landingContact.before}<a href={copy.landingContact.href}>{copy.landingContact.link}</a>{copy.landingContact.after}</>}</p>
+      <p class="cfg-landing-lead">{copy.landingBody}</p>
       <div class="cfg-landing-actions">
         <a
           class:list={['btn btn-primary', { 'is-disabled': disabled }]}
           href={href || undefined}
-          target="_blank"
-          rel="noopener noreferrer"
+          {...CONFIGURATOR_LINK_ATTRS}
+          data-configurator-link="true"
+          data-configurator-source="landing"
           aria-disabled={disabled ? 'true' : undefined}
         >
           <span>{copy.cta}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
         </a>
-        <p class="cfg-landing-hint">{copy.homeHint}</p>
+        {copy.hint && <p class="cfg-landing-hint">{copy.hint}</p>}
       </div>
     </div>
+    {!disabled && (
+      <div class="container">
+        <div class="cfg-landing-visual">
+          <DesignToolGallery
+            lang={lang}
+            variant="showcase"
+            sizes="(max-width: 760px) 82vw, (max-width: 1200px) 31vw, 380px"
+          />
+        </div>
+      </div>
+    )}
   </section>
 </BaseLayout>
 
@@ -48,15 +60,37 @@ const description = copy.metaDescription;
   padding: 56px 0 clamp(56px, 8vw, 96px);
   background: var(--d-paper, #f4f1ec);
 }
+/* 浅底落地页：覆盖 site-d.css 给深色 Hero 设置的面包屑浅色规则，保证浅底可读 */
+:global(.site-d) .cfg-landing .hub-breadcrumb {
+  color: #5a646c !important;
+  font-size: 11px !important;
+  letter-spacing: 0.06em;
+  margin-bottom: 18px !important;
+}
+:global(.site-d) .cfg-landing .hub-breadcrumb a {
+  color: #35485c !important;
+  text-decoration: none;
+}
+:global(.site-d) .cfg-landing .hub-breadcrumb a:hover {
+  color: #7a5418 !important;
+}
+:global(.site-d) .cfg-landing .hub-breadcrumb span {
+  color: #8b949b !important;
+}
+:global(.site-d) .cfg-landing .hub-breadcrumb span:last-child {
+  color: #35485c !important;
+}
 .cfg-landing h1 {
   margin: 10px 0 18px;
+  max-width: 18em;
   font-size: clamp(1.6rem, 4vw, 2.4rem);
   line-height: 1.2;
   color: var(--d-ink, #0b1a28);
+  text-wrap: balance;
 }
 .cfg-landing-lead {
-  max-width: 46rem;
-  margin: 0 0 32px;
+  max-width: 52rem;
+  margin: 0 0 28px;
   font-size: 1rem;
   line-height: 1.75;
   color: var(--d-ink-2, #35485c);
@@ -67,18 +101,27 @@ const description = copy.metaDescription;
   align-items: center;
   gap: 12px 20px;
 }
-.cfg-landing-lead a {
-  color: var(--d-brass-deep, #8a6626);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
 .cfg-landing-hint {
   margin: 0;
   font-size: 0.82rem;
   letter-spacing: 0.02em;
-  color: var(--d-ink-3, #6b7c8d);
+  color: var(--d-muted, #5a646c);
+}
+.cfg-landing-visual {
+  margin-top: clamp(28px, 4vw, 44px);
+  padding: clamp(10px, 1.4vw, 16px);
+  background: #0b1a28;
+  border: 1px solid rgba(245, 242, 234, 0.14);
+}
+.cfg-landing-actions a:focus-visible {
+  outline: 2px solid var(--d-brass, #b8863b);
+  outline-offset: 3px;
 }
 @media (max-width: 560px) {
-  .cfg-landing-actions > .btn { width: 100%; }
+  .cfg-landing-actions > a { width: 100%; }
+  .cfg-landing-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
 </style>

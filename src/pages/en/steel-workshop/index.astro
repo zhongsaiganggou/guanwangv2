@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 
 const title = 'Steel Structure Workshop | Industrial Steel Buildings';
@@ -305,6 +306,9 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-workshop/';
       <p class="quote-note">* Initial proposal and quotation require needs assessment based on project use and basic parameters. Final proposal and pricing are subject to drawing and technical requirement confirmation.</p>
     </div>
   </section>
+
+  <!-- 3D online design: follows the "No Complete Drawings Yet" card, a natural starting point for visitors without drawings -->
+  <DesignToolPromo lang="en" context="workshop" source="product" variant="banner" />
 
   <!-- 06 From Drawings to Delivery Process -->
   <section class="detail-section alt">

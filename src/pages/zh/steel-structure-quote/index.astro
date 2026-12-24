@@ -2,6 +2,7 @@
 // 钢结构项目报价落地页（Google Ads）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteFormLight from '../../../components/QuoteFormLight.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'zh';
@@ -155,6 +156,9 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
       <QuoteFormLight lang="zh" />
     </div>
   </section>
+
+  <!-- 3D 在线设计：报价表单之后，用低权重横条给尚未确定尺寸的访客一个估算起点 -->
+  <DesignToolPromo lang="zh" context="quote" source="contact" variant="compact" />
 
   <!-- What to prepare -->
   <section class="hub-section hub-section-alt">

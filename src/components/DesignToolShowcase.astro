@@ -1,0 +1,317 @@
+---
+// DesignToolShowcase.astro — 首页独立展示模块（WEB-DESIGN-01）
+// 暗色蓝图风格展示区：左侧标题 + 右侧说明与 CTA，下方同一栋示例厂房的三种真实设计台视图（多宫格小图 + 简短说明）。
+// 不嵌入 Three.js 设计台；首期静态响应式图（AVIF/WebP），预留 DESIGN_TOOL_VIDEO 渐进增强。
+// 所有链接、开关、文案来自 src/data/configurator-link.ts；点击只触发 configurator_click，不计入询盘转化。
+import DesignToolGallery from './DesignToolGallery.astro';
+import {
+  CONFIGURATOR_LINK_ATTRS,
+  configuratorCopy,
+  configuratorHref,
+  type ConfiguratorLang,
+} from '../data/configurator-link';
+
+interface Props {
+  lang: ConfiguratorLang;
+}
+const { lang } = Astro.props;
+const cfg = configuratorCopy(lang);
+const href = configuratorHref(lang);
+const enabled = Boolean(href);
+const headingId = 'design-tool-showcase-title';
+---
+
+<section
+  class:list={['dt-showcase', { 'is-off': !enabled }]}
+  id="configurator"
+  data-screen-label={lang === 'zh' ? '3D 在线设计' : '3D Online Design'}
+  aria-labelledby={headingId}
+>
+  <div class="container dt-showcase-inner">
+    <div class="dt-head">
+      <div class="dt-head-main">
+        <p class="dt-eyebrow">
+          <span class="dt-eyebrow-line" aria-hidden="true"></span>
+          <span>{cfg.homeLabel}</span>
+        </p>
+        <h2 class="dt-title" id={headingId}>{cfg.homeH2}</h2>
+      </div>
+      <div class="dt-intro">
+        <p class="dt-desc">{cfg.homeDesc}</p>
+        <div class="dt-actions">
+          <a
+            class:list={['btn', 'btn-brass', 'dt-cta', { 'is-disabled': !enabled }]}
+            href={href || undefined}
+            {...CONFIGURATOR_LINK_ATTRS}
+            data-configurator-link="true"
+            data-configurator-source="home_module"
+            aria-disabled={enabled ? undefined : 'true'}
+          >
+            <span>{cfg.cta}</span>
+            {enabled && <span class="arrow" aria-hidden="true">↗</span>}
+          </a>
+          {cfg.hint && <p class="dt-hint">{cfg.hint}</p>}
+        </div>
+      </div>
+    </div>
+
+    {enabled && (
+      <div class="dt-visual">
+        <div class="dt-visual-bar">
+          <span class="dt-visual-label">
+            <span class="dt-dot" aria-hidden="true"></span>
+            {cfg.galleryLabel}
+          </span>
+          <span class="dt-visual-sample">{cfg.sampleNote}</span>
+        </div>
+        <DesignToolGallery
+          lang={lang}
+          variant="showcase"
+          sizes="(max-width: 760px) 82vw, (max-width: 1280px) 31vw, 404px"
+        />
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .dt-showcase {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: clamp(64px, 7vw, 104px) 0;
+    background: #0b1a28;
+    color: #f5f2ea;
+    border-top: 1px solid rgba(245, 242, 234, 0.14);
+    border-bottom: 1px solid rgba(245, 242, 234, 0.14);
+  }
+  /* 蓝图网格 + 右上铜色微光，低对比不抢模型图 */
+  .dt-showcase::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image:
+      linear-gradient(rgba(210, 165, 95, 0.075) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(210, 165, 95, 0.075) 1px, transparent 1px);
+    background-size: 64px 64px;
+    -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 55%, transparent 100%);
+    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 55%, transparent 100%);
+    pointer-events: none;
+  }
+  .dt-showcase::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -180px;
+    right: -120px;
+    width: 560px;
+    height: 560px;
+    background: radial-gradient(circle, rgba(184, 134, 59, 0.22) 0%, rgba(184, 134, 59, 0) 68%);
+    pointer-events: none;
+  }
+  .dt-showcase-inner {
+    position: relative;
+  }
+  .dt-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+    gap: clamp(24px, 5vw, 72px);
+    align-items: end;
+    margin-bottom: clamp(28px, 3.4vw, 44px);
+  }
+  .dt-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    color: #d2a55f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  .dt-eyebrow-line {
+    display: inline-block;
+    flex: none;
+    width: 28px;
+    height: 1px;
+    background: #b8863b;
+  }
+  .dt-title {
+    margin: 16px 0 0;
+    max-width: 13em;
+    color: #f5f2ea;
+    font-size: clamp(2rem, 3.4vw, 3.1rem);
+    font-weight: 700;
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  html[lang='en'] .dt-title {
+    letter-spacing: -0.025em;
+  }
+  .dt-desc {
+    margin: 0;
+    max-width: 56ch;
+    color: rgba(245, 242, 234, 0.78);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  html[lang='en'] .dt-desc {
+    line-height: 1.72;
+  }
+  .dt-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    margin-top: 24px;
+  }
+  .dt-cta {
+    min-height: 50px;
+    padding: 0 22px;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  html[lang='en'] .dt-cta {
+    font-size: 13px;
+    letter-spacing: 0.01em;
+  }
+  .dt-cta .arrow {
+    font-size: 13px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+  .dt-cta:hover .arrow {
+    transform: translate(2px, -2px);
+  }
+  .dt-cta:focus-visible {
+    outline: 2px solid #e3c48c;
+    outline-offset: 3px;
+  }
+  .dt-cta.is-disabled {
+    opacity: 0.55;
+    pointer-events: none;
+  }
+  .dt-hint {
+    margin: 0;
+    color: rgba(245, 242, 234, 0.6);
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+  }
+  .dt-visual {
+    position: relative;
+    padding: 14px;
+    background: rgba(7, 19, 31, 0.62);
+    border: 1px solid rgba(245, 242, 234, 0.14);
+  }
+  .dt-visual::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    width: 84px;
+    height: 2px;
+    background: #b8863b;
+  }
+  .dt-visual-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-bottom: 12px;
+    padding: 0 2px;
+  }
+  .dt-visual-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d2a55f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  html[lang='en'] .dt-visual-label {
+    letter-spacing: 0.07em;
+  }
+  .dt-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #d2a55f;
+    box-shadow: 0 0 0 3px rgba(210, 165, 95, 0.18);
+  }
+  .dt-visual-sample {
+    color: rgba(245, 242, 234, 0.54);
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 1024px) {
+    .dt-head {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .dt-title {
+      max-width: 16em;
+    }
+  }
+  @media (max-width: 760px) {
+    .dt-showcase {
+      padding: 56px 0 60px;
+    }
+    .dt-title {
+      margin-top: 12px;
+      max-width: none;
+      font-size: clamp(1.75rem, 7.6vw, 2.35rem);
+      line-height: 1.18;
+    }
+    .dt-desc {
+      font-size: 14px;
+      line-height: 1.72;
+    }
+    .dt-actions {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .dt-cta {
+      width: 100%;
+      justify-content: space-between;
+      padding: 0 18px;
+      font-size: 14px;
+    }
+    html[lang='en'] .dt-cta {
+      font-size: 13px;
+    }
+    .dt-hint {
+      font-size: 11px;
+    }
+    .dt-visual {
+      padding: 10px;
+    }
+    .dt-visual-bar {
+      margin-bottom: 9px;
+      padding: 0;
+    }
+    .dt-visual-label {
+      font-size: 10px;
+      letter-spacing: 0.07em;
+    }
+    .dt-visual-sample {
+      font-size: 10px;
+    }
+  }
+</style>

@@ -2,6 +2,7 @@
 // ZhongSai V2 - Chinese Contact / Project Inquiry Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'zh';
@@ -47,6 +48,9 @@ const supportItems = [
       <QuoteForm lang="zh" />
     </div>
   </section>
+
+  <!-- 3D 在线设计：询盘表单之后、支持范围之前，用低权重横条承接尚无图纸的访客 -->
+  <DesignToolPromo lang="zh" context="contact" source="contact" variant="compact" />
 
   <!-- Section 03: What ZhongSai Supports + Boundary + Contact Cards -->
   <section class="hub-section">

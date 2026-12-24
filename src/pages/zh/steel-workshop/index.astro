@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 
 const title = '钢结构厂房厂家｜工业厂房设计、制造与出口｜中赛钢构';
@@ -305,6 +306,9 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-workshop/';
       <p class="quote-note">* 初步方案与报价需基于项目用途和基本参数进行需求评估，最终方案与价格以图纸和技术要求确认为准。</p>
     </div>
   </section>
+
+  <!-- 3D 在线设计：紧接「暂无完整图纸」资料卡之后，给尚无图纸的访客一个自然的可视化起点 -->
+  <DesignToolPromo lang="zh" context="workshop" source="product" variant="banner" />
 
   <!-- 06 从图纸到交付流程 -->
   <section class="detail-section alt">

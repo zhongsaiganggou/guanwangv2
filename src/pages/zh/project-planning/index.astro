@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - 中文 项目前期方案页（有地没图纸阶段落地页）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 
 const lang = 'zh';
@@ -154,6 +155,9 @@ const audiences = [
       </div>
     </div>
   </section>
+
+  <!-- 3D 在线设计：阶段自检「有地，没图纸」之后，给尚无图纸的访客一个先做可视化方案的自然入口 -->
+  <DesignToolPromo lang="zh" context="planning" source="planning" variant="banner" />
 
   <!-- 03 / 从地块到可报价方案 -->
   <section class="detail-section alt">

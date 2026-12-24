@@ -2,6 +2,7 @@
 // ZhongSai V2 - 中文 工程设计与深化页面（UX / Evidence / CRO 优化版）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 
 const lang = 'zh';
@@ -185,6 +186,9 @@ const relatedLinks = [
       </div>
     </div>
   </section>
+
+  <!-- 3D 在线设计：紧接「暂无完整图纸」资料清单，方案初期先用三维明确建筑条件 -->
+  <DesignToolPromo lang="zh" context="engineering" source="planning" variant="banner" />
 
   <!-- 02 / 从项目图纸到可制造构件 — 真实工程证据 -->
   <section class="detail-section">

@@ -1,0 +1,5092 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "startedAt": "2026-12-24T11:57:19.674Z",
+  "pages": [
+    {
+      "key": "home-zh-desktop",
+      "path": "/zh/",
+      "lang": "zh-CN",
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "overflowX": -15,
+      "scrollH": 10321,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 870,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 934,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "hero",
+          "text": "免费3D设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 307,
+            "y": 558,
+            "w": 231,
+            "h": 44,
+            "right": 538,
+            "bottom": 602
+          }
+        },
+        {
+          "source": "home_module",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 662,
+            "y": 8750,
+            "w": 212,
+            "h": 50,
+            "right": 874,
+            "bottom": 8800
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 814,
+            "y": 10099,
+            "w": 166,
+            "h": 21,
+            "right": 980,
+            "bottom": 10121
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": null,
+      "showcase": {
+        "className": "dt-showcase",
+        "rect": {
+          "x": 0,
+          "y": 8556,
+          "w": 1425,
+          "h": 703,
+          "right": 1425,
+          "bottom": 9259
+        },
+        "links": [
+          {
+            "source": "home_module",
+            "text": "免费开始设计我的建筑 ↗",
+            "href": "https://design.zhongsai-steelstructure.com/workbench",
+            "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "ariaDisabled": null,
+            "quoteLink": false,
+            "rect": {
+              "x": 662,
+              "y": 8750,
+              "w": 212,
+              "h": 50,
+              "right": 874,
+              "bottom": 8800
+            }
+          }
+        ],
+        "imgCount": 3,
+        "galleryScrollW": {
+          "scrollW": 1154,
+          "clientW": 1154
+        }
+      },
+      "heroActions": {
+        "rect": {
+          "x": 121,
+          "y": 558,
+          "w": 422,
+          "h": 98,
+          "right": 542,
+          "bottom": 656
+        },
+        "children": [
+          {
+            "cls": "btn btn-brass",
+            "text": "获取项目报价↗",
+            "rect": {
+              "x": 121,
+              "y": 558,
+              "w": 162,
+              "h": 44,
+              "right": 283,
+              "bottom": 602
+            }
+          },
+          {
+            "cls": "btn hero-design-btn",
+            "text": "免费3D设计我的建筑 ↗",
+            "rect": {
+              "x": 307,
+              "y": 558,
+              "w": 231,
+              "h": 44,
+              "right": 538,
+              "bottom": 602
+            }
+          },
+          {
+            "cls": "tlink",
+            "text": "查看代表项目→",
+            "rect": {
+              "x": 121,
+              "y": 626,
+              "w": 110,
+              "h": 30,
+              "right": 231,
+              "bottom": 656
+            }
+          }
+        ]
+      },
+      "headerLinks": [
+        {
+          "text": "解决方案",
+          "rect": {
+            "x": 586,
+            "y": 19,
+            "w": 79,
+            "h": 38,
+            "right": 666,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "制造与质量",
+          "rect": {
+            "x": 666,
+            "y": 19,
+            "w": 76,
+            "h": 38,
+            "right": 741,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "项目案例",
+          "rect": {
+            "x": 741,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 806,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "资源中心",
+          "rect": {
+            "x": 806,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 870,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "在线设计",
+          "rect": {
+            "x": 870,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 934,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "关于中赛",
+          "rect": {
+            "x": 934,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 998,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "联系我们",
+          "rect": {
+            "x": 998,
+            "y": 19,
+            "w": 64,
+            "h": 38,
+            "right": 1062,
+            "bottom": 57
+          }
+        }
+      ],
+      "headerInner": {
+        "x": 73,
+        "y": 0,
+        "w": 1280,
+        "h": 76,
+        "right": 1353,
+        "bottom": 76
+      },
+      "viewport": "1440x900"
+    },
+    {
+      "key": "home-zh-mobile",
+      "path": "/zh/",
+      "lang": "zh-CN",
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "overflowX": 0,
+      "scrollH": 15678,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "hero",
+          "text": "免费3D设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 523,
+            "w": 350,
+            "h": 48,
+            "right": 370,
+            "bottom": 571
+          }
+        },
+        {
+          "source": "home_module",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 16,
+            "y": 13548,
+            "w": 350,
+            "h": 50,
+            "right": 366,
+            "bottom": 13598
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 15297,
+            "w": 350,
+            "h": 21,
+            "right": 370,
+            "bottom": 15319
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": null,
+      "showcase": {
+        "className": "dt-showcase",
+        "rect": {
+          "x": 0,
+          "y": 13308,
+          "w": 390,
+          "h": 702,
+          "right": 390,
+          "bottom": 14010
+        },
+        "links": [
+          {
+            "source": "home_module",
+            "text": "免费开始设计我的建筑 ↗",
+            "href": "https://design.zhongsai-steelstructure.com/workbench",
+            "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "ariaDisabled": null,
+            "quoteLink": false,
+            "rect": {
+              "x": 16,
+              "y": 13548,
+              "w": 350,
+              "h": 50,
+              "right": 366,
+              "bottom": 13598
+            }
+          }
+        ],
+        "imgCount": 3,
+        "galleryScrollW": {
+          "scrollW": 979,
+          "clientW": 328
+        }
+      },
+      "heroActions": {
+        "rect": {
+          "x": 20,
+          "y": 463,
+          "w": 350,
+          "h": 108,
+          "right": 370,
+          "bottom": 571
+        },
+        "children": [
+          {
+            "cls": "btn btn-brass",
+            "text": "获取项目报价↗",
+            "rect": {
+              "x": 20,
+              "y": 463,
+              "w": 169,
+              "h": 48,
+              "right": 189,
+              "bottom": 511
+            }
+          },
+          {
+            "cls": "btn hero-design-btn",
+            "text": "免费3D设计我的建筑 ↗",
+            "rect": {
+              "x": 20,
+              "y": 523,
+              "w": 350,
+              "h": 48,
+              "right": 370,
+              "bottom": 571
+            }
+          },
+          {
+            "cls": "tlink",
+            "text": "查看代表项目→",
+            "rect": {
+              "x": 201,
+              "y": 463,
+              "w": 169,
+              "h": 48,
+              "right": 370,
+              "bottom": 511
+            }
+          }
+        ]
+      },
+      "headerLinks": [
+        {
+          "text": "解决方案",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "制造与质量",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "项目案例",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "资源中心",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "在线设计",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "关于中赛",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "联系我们",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "headerInner": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 76,
+        "right": 390,
+        "bottom": 76
+      },
+      "viewport": "390x844"
+    },
+    {
+      "key": "home-zh-mobile-drawer",
+      "open": "true",
+      "ariaHidden": "false",
+      "text": "在线设计↗",
+      "href": "https://design.zhongsai-steelstructure.com/workbench",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasLink": true,
+      "rect": {
+        "x": 79.609375,
+        "y": 336.1875,
+        "w": 286.390625,
+        "h": 61.046875,
+        "right": 366
+      },
+      "overflowX": 0
+    },
+    {
+      "key": "home-en-desktop",
+      "path": "/en/",
+      "lang": "en",
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "overflowX": -15,
+      "scrollH": 11051,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 819,
+            "y": 19,
+            "w": 142,
+            "h": 38,
+            "right": 962,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "hero",
+          "text": "Design My Building in 3D ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 121,
+            "y": 581,
+            "w": 267,
+            "h": 44,
+            "right": 387,
+            "bottom": 625
+          }
+        },
+        {
+          "source": "home_module",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 662,
+            "y": 9364,
+            "w": 254,
+            "h": 50,
+            "right": 916,
+            "bottom": 9414
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 814,
+            "y": 10765,
+            "w": 166,
+            "h": 21,
+            "right": 980,
+            "bottom": 10787
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 404,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": null,
+      "showcase": {
+        "className": "dt-showcase",
+        "rect": {
+          "x": 0,
+          "y": 9161,
+          "w": 1425,
+          "h": 743,
+          "right": 1425,
+          "bottom": 9904
+        },
+        "links": [
+          {
+            "source": "home_module",
+            "text": "Start Designing Your Building ↗",
+            "href": "https://design.zhongsai-steelstructure.com/workbench",
+            "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "ariaDisabled": null,
+            "quoteLink": false,
+            "rect": {
+              "x": 662,
+              "y": 9364,
+              "w": 254,
+              "h": 50,
+              "right": 916,
+              "bottom": 9414
+            }
+          }
+        ],
+        "imgCount": 3,
+        "galleryScrollW": {
+          "scrollW": 1154,
+          "clientW": 1154
+        }
+      },
+      "heroActions": {
+        "rect": {
+          "x": 121,
+          "y": 513,
+          "w": 422,
+          "h": 166,
+          "right": 542,
+          "bottom": 679
+        },
+        "children": [
+          {
+            "cls": "btn btn-brass",
+            "text": "Get a project quote↗",
+            "rect": {
+              "x": 121,
+              "y": 513,
+              "w": 208,
+              "h": 44,
+              "right": 329,
+              "bottom": 557
+            }
+          },
+          {
+            "cls": "btn hero-design-btn",
+            "text": "Design My Building in 3D ↗",
+            "rect": {
+              "x": 121,
+              "y": 581,
+              "w": 267,
+              "h": 44,
+              "right": 387,
+              "bottom": 625
+            }
+          },
+          {
+            "cls": "tlink",
+            "text": "View selected projects→",
+            "rect": {
+              "x": 121,
+              "y": 649,
+              "w": 171,
+              "h": 30,
+              "right": 292,
+              "bottom": 679
+            }
+          }
+        ]
+      },
+      "headerLinks": [
+        {
+          "text": "Solutions",
+          "rect": {
+            "x": 412,
+            "y": 19,
+            "w": 91,
+            "h": 38,
+            "right": 503,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "rect": {
+            "x": 503,
+            "y": 19,
+            "w": 173,
+            "h": 38,
+            "right": 676,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "Projects",
+          "rect": {
+            "x": 676,
+            "y": 19,
+            "w": 67,
+            "h": 38,
+            "right": 743,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "Resources",
+          "rect": {
+            "x": 743,
+            "y": 19,
+            "w": 77,
+            "h": 38,
+            "right": 819,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "3D Building Designer",
+          "rect": {
+            "x": 819,
+            "y": 19,
+            "w": 142,
+            "h": 38,
+            "right": 962,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "About",
+          "rect": {
+            "x": 962,
+            "y": 19,
+            "w": 52,
+            "h": 38,
+            "right": 1014,
+            "bottom": 57
+          }
+        },
+        {
+          "text": "Contact",
+          "rect": {
+            "x": 1014,
+            "y": 19,
+            "w": 65,
+            "h": 38,
+            "right": 1079,
+            "bottom": 57
+          }
+        }
+      ],
+      "headerInner": {
+        "x": 73,
+        "y": 0,
+        "w": 1280,
+        "h": 76,
+        "right": 1353,
+        "bottom": 76
+      },
+      "viewport": "1440x900"
+    },
+    {
+      "key": "home-en-mobile",
+      "path": "/en/",
+      "lang": "en",
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "overflowX": 0,
+      "scrollH": 16991,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "hero",
+          "text": "Design My Building in 3D ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 523,
+            "w": 350,
+            "h": 48,
+            "right": 370,
+            "bottom": 571
+          }
+        },
+        {
+          "source": "home_module",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 16,
+            "y": 14653,
+            "w": 350,
+            "h": 50,
+            "right": 366,
+            "bottom": 14703
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 16570,
+            "w": 350,
+            "h": 21,
+            "right": 370,
+            "bottom": 16592
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": null,
+      "showcase": {
+        "className": "dt-showcase",
+        "rect": {
+          "x": 0,
+          "y": 14364,
+          "w": 390,
+          "h": 764,
+          "right": 390,
+          "bottom": 15128
+        },
+        "links": [
+          {
+            "source": "home_module",
+            "text": "Start Designing Your Building ↗",
+            "href": "https://design.zhongsai-steelstructure.com/workbench",
+            "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "ariaDisabled": null,
+            "quoteLink": false,
+            "rect": {
+              "x": 16,
+              "y": 14653,
+              "w": 350,
+              "h": 50,
+              "right": 366,
+              "bottom": 14703
+            }
+          }
+        ],
+        "imgCount": 3,
+        "galleryScrollW": {
+          "scrollW": 979,
+          "clientW": 328
+        }
+      },
+      "heroActions": {
+        "rect": {
+          "x": 20,
+          "y": 463,
+          "w": 350,
+          "h": 108,
+          "right": 370,
+          "bottom": 571
+        },
+        "children": [
+          {
+            "cls": "btn btn-brass",
+            "text": "Get a project quote↗",
+            "rect": {
+              "x": 20,
+              "y": 463,
+              "w": 169,
+              "h": 48,
+              "right": 189,
+              "bottom": 511
+            }
+          },
+          {
+            "cls": "btn hero-design-btn",
+            "text": "Design My Building in 3D ↗",
+            "rect": {
+              "x": 20,
+              "y": 523,
+              "w": 350,
+              "h": 48,
+              "right": 370,
+              "bottom": 571
+            }
+          },
+          {
+            "cls": "tlink",
+            "text": "View selected projects→",
+            "rect": {
+              "x": 201,
+              "y": 463,
+              "w": 169,
+              "h": 48,
+              "right": 370,
+              "bottom": 511
+            }
+          }
+        ]
+      },
+      "headerLinks": [
+        {
+          "text": "Solutions",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Projects",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Resources",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "3D Building Designer",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "About",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contact",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "headerInner": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 76,
+        "right": 390,
+        "bottom": 76
+      },
+      "viewport": "390x844"
+    },
+    {
+      "key": "home-en-mobile-drawer",
+      "open": "true",
+      "ariaHidden": "false",
+      "text": "3D Building Designer↗",
+      "href": "https://design.zhongsai-steelstructure.com/workbench",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "hasLink": true,
+      "rect": {
+        "x": 79.609375,
+        "y": 336.1875,
+        "w": 286.390625,
+        "h": 61.046875,
+        "right": 366
+      },
+      "overflowX": 0
+    },
+    {
+      "path": "/zh/steel-workshop/",
+      "lang": "zh-CN",
+      "title": "钢结构厂房厂家｜工业厂房设计、制造与出口｜中赛钢构",
+      "overflowX": -15,
+      "scrollH": 12518,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "product",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 5278,
+            "w": 202,
+            "h": 46,
+            "right": 381,
+            "bottom": 5324
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 12049,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 12066
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "workshop",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 5041,
+          "w": 1425,
+          "h": 400,
+          "right": 1425,
+          "bottom": 5442
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-workshop-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/steel-workshop/",
+      "lang": "zh-CN",
+      "title": "钢结构厂房厂家｜工业厂房设计、制造与出口｜中赛钢构",
+      "overflowX": 0,
+      "scrollH": 17894,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "product",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 6802,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 6850
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 17413,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 17430
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "workshop",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 6631,
+          "w": 390,
+          "h": 532,
+          "right": 390,
+          "bottom": 7163
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-workshop-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/steel-workshop/",
+      "lang": "en",
+      "title": "Steel Structure Workshop | Industrial Steel Buildings",
+      "overflowX": -15,
+      "scrollH": 14032,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "product",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 6026,
+            "w": 265,
+            "h": 46,
+            "right": 445,
+            "bottom": 6072
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 13427,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 13444
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "workshop",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 5725,
+          "w": 1425,
+          "h": 465,
+          "right": 1425,
+          "bottom": 6190
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-workshop-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/steel-workshop/",
+      "lang": "en",
+      "title": "Steel Structure Workshop | Industrial Steel Buildings",
+      "overflowX": 0,
+      "scrollH": 21231,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "product",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 8612,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 8660
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 20735,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 20752
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "workshop",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 8392,
+          "w": 390,
+          "h": 581,
+          "right": 390,
+          "bottom": 8973
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-workshop-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/steel-warehouse/",
+      "lang": "zh-CN",
+      "title": "钢结构仓库厂家｜物流仓储建筑设计、制造与出口｜中赛钢构",
+      "overflowX": -15,
+      "scrollH": 13715,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "product",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 7310,
+            "w": 202,
+            "h": 46,
+            "right": 381,
+            "bottom": 7356
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 13245,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 13262
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "warehouse",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 7074,
+          "w": 1425,
+          "h": 400,
+          "right": 1425,
+          "bottom": 7474
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-warehouse-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/steel-warehouse/",
+      "lang": "zh-CN",
+      "title": "钢结构仓库厂家｜物流仓储建筑设计、制造与出口｜中赛钢构",
+      "overflowX": 0,
+      "scrollH": 19381,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "product",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 9486,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 9534
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 18901,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 18918
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "warehouse",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 9315,
+          "w": 390,
+          "h": 532,
+          "right": 390,
+          "bottom": 9847
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-warehouse-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/steel-warehouse/",
+      "lang": "en",
+      "title": "Steel Structure Warehouse | Logistics & Storage Buildings",
+      "overflowX": -15,
+      "scrollH": 15565,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "product",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 8454,
+            "w": 265,
+            "h": 46,
+            "right": 445,
+            "bottom": 8500
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 14960,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 14977
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "warehouse",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 8154,
+          "w": 1425,
+          "h": 465,
+          "right": 1425,
+          "bottom": 8618
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-warehouse-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/steel-warehouse/",
+      "lang": "en",
+      "title": "Steel Structure Warehouse | Logistics & Storage Buildings",
+      "overflowX": 0,
+      "scrollH": 23482,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "product",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 12303,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 12351
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 22986,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 23003
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "warehouse",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 12083,
+          "w": 390,
+          "h": 581,
+          "right": 390,
+          "bottom": 12665
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-warehouse-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/project-planning/",
+      "lang": "zh-CN",
+      "title": "钢结构项目前期方案 ｜ 有地没图纸，从地块开始",
+      "overflowX": -15,
+      "scrollH": 7130,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "planning",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 1731,
+            "w": 202,
+            "h": 46,
+            "right": 381,
+            "bottom": 1777
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 6661,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 6678
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "planning",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 1455,
+          "w": 1425,
+          "h": 440,
+          "right": 1425,
+          "bottom": 1895
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-project-planning-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/project-planning/",
+      "lang": "zh-CN",
+      "title": "钢结构项目前期方案 ｜ 有地没图纸，从地块开始",
+      "overflowX": 0,
+      "scrollH": 9555,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "planning",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 2095,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 2143
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 9074,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 9091
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "planning",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 1897,
+          "w": 390,
+          "h": 559,
+          "right": 390,
+          "bottom": 2457
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-project-planning-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/project-planning/",
+      "lang": "en",
+      "title": "Steel Structure Project Planning | Start Without Drawings",
+      "overflowX": -15,
+      "scrollH": 7723,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "planning",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 1858,
+            "w": 265,
+            "h": 46,
+            "right": 445,
+            "bottom": 1904
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 7118,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 7135
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "planning",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 1558,
+          "w": 1425,
+          "h": 465,
+          "right": 1425,
+          "bottom": 2022
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-project-planning-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/project-planning/",
+      "lang": "en",
+      "title": "Steel Structure Project Planning | Start Without Drawings",
+      "overflowX": 0,
+      "scrollH": 10664,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "planning",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 2370,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 2418
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 10168,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 10185
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "planning",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 2128,
+          "w": 390,
+          "h": 603,
+          "right": 390,
+          "bottom": 2731
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-project-planning-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/engineering-design/",
+      "lang": "zh-CN",
+      "title": "钢结构设计与深化｜加工图、节点深化与工程技术支持｜中赛钢构",
+      "overflowX": -15,
+      "scrollH": 16997,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "planning",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 2007,
+            "w": 202,
+            "h": 46,
+            "right": 381,
+            "bottom": 2053
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 16528,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 16545
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "engineering",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 1771,
+          "w": 1425,
+          "h": 400,
+          "right": 1425,
+          "bottom": 2171
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-engineering-design-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/engineering-design/",
+      "lang": "zh-CN",
+      "title": "钢结构设计与深化｜加工图、节点深化与工程技术支持｜中赛钢构",
+      "overflowX": 0,
+      "scrollH": 20295,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "planning",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 2184,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 2232
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 19814,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 19831
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "engineering",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 2013,
+          "w": 390,
+          "h": 532,
+          "right": 390,
+          "bottom": 2545
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-engineering-design-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/engineering-design/",
+      "lang": "en",
+      "title": "Steel Structure Design & Detailing | ZhongSai",
+      "overflowX": -15,
+      "scrollH": 18303,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "planning",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 180,
+            "y": 2241,
+            "w": 265,
+            "h": 46,
+            "right": 445,
+            "bottom": 2287
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 17697,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 17714
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 190,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "engineering",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 1941,
+          "w": 1425,
+          "h": 465,
+          "right": 1425,
+          "bottom": 2405
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-engineering-design-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/engineering-design/",
+      "lang": "en",
+      "title": "Steel Structure Design & Detailing | ZhongSai",
+      "overflowX": 0,
+      "scrollH": 24118,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "planning",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 37,
+            "y": 2526,
+            "w": 316,
+            "h": 48,
+            "right": 353,
+            "bottom": 2574
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 23622,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 23639
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "loading": "lazy"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "loading": "lazy"
+        }
+      ],
+      "promo": {
+        "context": "engineering",
+        "className": "dt-promo dt-promo--banner",
+        "rect": {
+          "x": 0,
+          "y": 2306,
+          "w": 390,
+          "h": 581,
+          "right": 390,
+          "bottom": 2887
+        },
+        "imgCount": 3
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-engineering-design-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/contact/",
+      "lang": "zh-CN",
+      "title": "钢结构项目询盘｜提交图纸与工程需求｜中赛钢构",
+      "overflowX": -15,
+      "scrollH": 6146,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "contact",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 1056,
+            "y": 2533,
+            "w": 202,
+            "h": 46,
+            "right": 1258,
+            "bottom": 2579
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 5676,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 5693
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "contact",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 2456,
+          "w": 1425,
+          "h": 226,
+          "right": 1425,
+          "bottom": 2682
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-contact-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/contact/",
+      "lang": "zh-CN",
+      "title": "钢结构项目询盘｜提交图纸与工程需求｜中赛钢构",
+      "overflowX": 0,
+      "scrollH": 9600,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "contact",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 39,
+            "y": 3304,
+            "w": 314,
+            "h": 48,
+            "right": 353,
+            "bottom": 3352
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 9119,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 9136
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "contact",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 3149,
+          "w": 390,
+          "h": 270,
+          "right": 390,
+          "bottom": 3419
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-contact-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/contact/",
+      "lang": "en",
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "overflowX": -15,
+      "scrollH": 6717,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "contact",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 987,
+            "y": 2638,
+            "w": 265,
+            "h": 46,
+            "right": 1252,
+            "bottom": 2684
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 6112,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 6129
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "contact",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 2560,
+          "w": 1425,
+          "h": 226,
+          "right": 1425,
+          "bottom": 2786
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-contact-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/contact/",
+      "lang": "en",
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "overflowX": 0,
+      "scrollH": 10591,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "contact",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 39,
+            "y": 3521,
+            "w": 314,
+            "h": 48,
+            "right": 353,
+            "bottom": 3569
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 10095,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 10112
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "contact",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 3320,
+          "w": 390,
+          "h": 316,
+          "right": 390,
+          "bottom": 3636
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-contact-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/steel-structure-quote/",
+      "lang": "zh-CN",
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "overflowX": -15,
+      "scrollH": 6091,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 859,
+            "y": 19,
+            "w": 74,
+            "h": 38,
+            "right": 933,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "contact",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 1056,
+            "y": 1832,
+            "w": 202,
+            "h": 46,
+            "right": 1258,
+            "bottom": 1878
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 5621,
+            "w": 63,
+            "h": 17,
+            "right": 983,
+            "bottom": 5638
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "quote",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 1755,
+          "w": 1425,
+          "h": 226,
+          "right": 1425,
+          "bottom": 1981
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-structure-quote-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/zh/steel-structure-quote/",
+      "lang": "zh-CN",
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "overflowX": 0,
+      "scrollH": 9379,
+      "links": [
+        {
+          "source": "nav",
+          "text": "在线设计",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 291,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 339
+          }
+        },
+        {
+          "source": "contact",
+          "text": "免费开始设计我的建筑 ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 39,
+            "y": 2164,
+            "w": 314,
+            "h": 48,
+            "right": 353,
+            "bottom": 2212
+          }
+        },
+        {
+          "source": "footer",
+          "text": "在线设计↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 8899,
+            "w": 63,
+            "h": 17,
+            "right": 83,
+            "bottom": 8916
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "quote",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 2009,
+          "w": 390,
+          "h": 270,
+          "right": 390,
+          "bottom": 2279
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-zh-steel-structure-quote-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/en/steel-structure-quote/",
+      "lang": "en",
+      "title": "Steel Structure Quote | Factory-Direct in 24h",
+      "overflowX": -15,
+      "scrollH": 6604,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 786,
+            "y": 19,
+            "w": 160,
+            "h": 38,
+            "right": 945,
+            "bottom": 57
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "contact",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 987,
+            "y": 1977,
+            "w": 265,
+            "h": 46,
+            "right": 1252,
+            "bottom": 2023
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 920,
+            "y": 5999,
+            "w": 131,
+            "h": 17,
+            "right": 1051,
+            "bottom": 6016
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "quote",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 1899,
+          "w": 1425,
+          "h": 226,
+          "right": 1425,
+          "bottom": 2126
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 141,
+        "y": 0,
+        "w": 1144,
+        "h": 76,
+        "right": 1285,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-structure-quote-desktop",
+      "viewport": "1440x900"
+    },
+    {
+      "path": "/en/steel-structure-quote/",
+      "lang": "en",
+      "title": "Steel Structure Quote | Factory-Direct in 24h",
+      "overflowX": 0,
+      "scrollH": 10389,
+      "links": [
+        {
+          "source": "nav",
+          "text": "3D Building Designer",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "source": "nav",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 414,
+            "y": 287,
+            "w": 342,
+            "h": 47,
+            "right": 756,
+            "bottom": 335
+          }
+        },
+        {
+          "source": "contact",
+          "text": "Start Designing Your Building ↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 39,
+            "y": 2332,
+            "w": 314,
+            "h": 48,
+            "right": 353,
+            "bottom": 2380
+          }
+        },
+        {
+          "source": "footer",
+          "text": "3D Building Designer↗",
+          "href": "https://design.zhongsai-steelstructure.com/workbench",
+          "absHref": "https://design.zhongsai-steelstructure.com/workbench",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "ariaDisabled": null,
+          "quoteLink": false,
+          "rect": {
+            "x": 20,
+            "y": 9893,
+            "w": 131,
+            "h": 17,
+            "right": 151,
+            "bottom": 9910
+          }
+        }
+      ],
+      "imgs": [],
+      "promo": {
+        "context": "quote",
+        "className": "dt-promo dt-promo--compact",
+        "rect": {
+          "x": 0,
+          "y": 2131,
+          "w": 390,
+          "h": 316,
+          "right": 390,
+          "bottom": 2447
+        },
+        "imgCount": 0
+      },
+      "showcase": null,
+      "heroActions": null,
+      "headerLinks": [],
+      "headerInner": {
+        "x": 20,
+        "y": 0,
+        "w": 350,
+        "h": 76,
+        "right": 370,
+        "bottom": 76
+      },
+      "key": "inner-en-steel-structure-quote-mobile",
+      "viewport": "390x844"
+    },
+    {
+      "path": "/zh/configurator/",
+      "lang": "zh-CN",
+      "title": "3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "h1": "免费在线设计您的钢结构建筑",
+      "breadcrumb": "首页/在线设计",
+      "breadcrumbColor": "rgb(53, 72, 92)",
+      "canonical": "https://zhongsai-steelstructure.com/zh/configurator/",
+      "alternates": [
+        [
+          "en",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ],
+        [
+          "zh-CN",
+          "https://zhongsai-steelstructure.com/zh/configurator/"
+        ],
+        [
+          "x-default",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ]
+      ],
+      "robots": "index, follow",
+      "overflowX": -15,
+      "link": {
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "免费开始设计我的建筑↗",
+        "source": "landing",
+        "rect": {
+          "x": 140.5,
+          "right": 321.875,
+          "w": 181.375
+        }
+      },
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构"
+        }
+      ],
+      "key": "landing-zh-desktop"
+    },
+    {
+      "path": "/zh/configurator/",
+      "lang": "zh-CN",
+      "title": "3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "h1": "免费在线设计您的钢结构建筑",
+      "breadcrumb": "首页/在线设计",
+      "breadcrumbColor": "rgb(53, 72, 92)",
+      "canonical": "https://zhongsai-steelstructure.com/zh/configurator/",
+      "alternates": [
+        [
+          "en",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ],
+        [
+          "zh-CN",
+          "https://zhongsai-steelstructure.com/zh/configurator/"
+        ],
+        [
+          "x-default",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ]
+      ],
+      "robots": "index, follow",
+      "overflowX": 0,
+      "link": {
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "免费开始设计我的建筑↗",
+        "source": "landing",
+        "rect": {
+          "x": 20,
+          "right": 370,
+          "w": 350
+        }
+      },
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构"
+        }
+      ],
+      "key": "landing-zh-mobile"
+    },
+    {
+      "path": "/en/configurator/",
+      "lang": "en",
+      "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+      "h1": "Design Your Steel Building in 3D — Free Online Tool",
+      "breadcrumb": "Home/3D Building Designer",
+      "breadcrumbColor": "rgb(53, 72, 92)",
+      "canonical": "https://zhongsai-steelstructure.com/en/configurator/",
+      "alternates": [
+        [
+          "en",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ],
+        [
+          "zh-CN",
+          "https://zhongsai-steelstructure.com/zh/configurator/"
+        ],
+        [
+          "x-default",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ]
+      ],
+      "robots": "index, follow",
+      "overflowX": -15,
+      "link": {
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "Start Designing Your Building↗",
+        "source": "landing",
+        "rect": {
+          "x": 140.5,
+          "right": 418.484375,
+          "w": 277.984375
+        }
+      },
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 380,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together"
+        }
+      ],
+      "key": "landing-en-desktop"
+    },
+    {
+      "path": "/en/configurator/",
+      "lang": "en",
+      "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+      "h1": "Design Your Steel Building in 3D — Free Online Tool",
+      "breadcrumb": "Home/3D Building Designer",
+      "breadcrumbColor": "rgb(53, 72, 92)",
+      "canonical": "https://zhongsai-steelstructure.com/en/configurator/",
+      "alternates": [
+        [
+          "en",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ],
+        [
+          "zh-CN",
+          "https://zhongsai-steelstructure.com/zh/configurator/"
+        ],
+        [
+          "x-default",
+          "https://zhongsai-steelstructure.com/en/configurator/"
+        ]
+      ],
+      "robots": "index, follow",
+      "overflowX": 0,
+      "link": {
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "text": "Start Designing Your Building↗",
+        "source": "landing",
+        "rect": {
+          "x": 20,
+          "right": 370,
+          "w": 350
+        }
+      },
+      "imgs": [
+        {
+          "src": "/images/design-tool/building-exterior-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/building-exterior-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool"
+        },
+        {
+          "src": "/images/design-tool/steel-frame-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/steel-frame-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins"
+        },
+        {
+          "src": "/images/design-tool/xray-view-1200.webp",
+          "currentSrc": "http://127.0.0.1:4321/images/design-tool/xray-view-800.avif",
+          "complete": true,
+          "naturalWidth": 319,
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together"
+        }
+      ],
+      "key": "landing-en-mobile"
+    }
+  ],
+  "navWidthChecks": [
+    {
+      "width": 1280,
+      "path": "/en/",
+      "overflowX": -15,
+      "links": [
+        {
+          "text": "Solutions",
+          "x": 324.421875,
+          "right": 415.640625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 91.21875
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "x": 415.640625,
+          "right": 588.15625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 172.515625
+        },
+        {
+          "text": "Projects",
+          "x": 588.15625,
+          "right": 655.15625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 67
+        },
+        {
+          "text": "Resources",
+          "x": 655.15625,
+          "right": 731.9375,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 76.78125
+        },
+        {
+          "text": "3D Building Designer",
+          "x": 731.9375,
+          "right": 874.1875,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 142.25
+        },
+        {
+          "text": "About",
+          "x": 874.1875,
+          "right": 926,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 51.8125
+        },
+        {
+          "text": "Contact",
+          "x": 926,
+          "right": 991.15625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 65.15625
+        }
+      ],
+      "overlap": [],
+      "hi": {
+        "x": 0,
+        "right": 1265
+      }
+    },
+    {
+      "width": 1280,
+      "path": "/en/contact/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 60.5,
+        "right": 1204.5
+      }
+    },
+    {
+      "width": 1280,
+      "path": "/en/steel-workshop/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 60.5,
+        "right": 1204.5
+      }
+    },
+    {
+      "width": 1280,
+      "path": "/en/configurator/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 60.5,
+        "right": 1204.5
+      }
+    },
+    {
+      "width": 1366,
+      "path": "/en/",
+      "overflowX": -15,
+      "links": [
+        {
+          "text": "Solutions",
+          "x": 374.921875,
+          "right": 466.140625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 91.21875
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "x": 466.140625,
+          "right": 638.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 172.515625
+        },
+        {
+          "text": "Projects",
+          "x": 638.65625,
+          "right": 705.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 67
+        },
+        {
+          "text": "Resources",
+          "x": 705.65625,
+          "right": 782.4375,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 76.78125
+        },
+        {
+          "text": "3D Building Designer",
+          "x": 782.4375,
+          "right": 924.6875,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 142.25
+        },
+        {
+          "text": "About",
+          "x": 924.6875,
+          "right": 976.5,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 51.8125
+        },
+        {
+          "text": "Contact",
+          "x": 976.5,
+          "right": 1041.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 65.15625
+        }
+      ],
+      "overlap": [],
+      "hi": {
+        "x": 35.5,
+        "right": 1315.5
+      }
+    },
+    {
+      "width": 1366,
+      "path": "/en/contact/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 103.5,
+        "right": 1247.5
+      }
+    },
+    {
+      "width": 1366,
+      "path": "/en/steel-workshop/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 103.5,
+        "right": 1247.5
+      }
+    },
+    {
+      "width": 1366,
+      "path": "/en/configurator/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 103.5,
+        "right": 1247.5
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/en/",
+      "overflowX": -15,
+      "links": [
+        {
+          "text": "Solutions",
+          "x": 411.921875,
+          "right": 503.140625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 91.21875
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "x": 503.140625,
+          "right": 675.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 172.515625
+        },
+        {
+          "text": "Projects",
+          "x": 675.65625,
+          "right": 742.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 67
+        },
+        {
+          "text": "Resources",
+          "x": 742.65625,
+          "right": 819.4375,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 76.78125
+        },
+        {
+          "text": "3D Building Designer",
+          "x": 819.4375,
+          "right": 961.6875,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 142.25
+        },
+        {
+          "text": "About",
+          "x": 961.6875,
+          "right": 1013.5,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 51.8125
+        },
+        {
+          "text": "Contact",
+          "x": 1013.5,
+          "right": 1078.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 65.15625
+        }
+      ],
+      "overlap": [],
+      "hi": {
+        "x": 72.5,
+        "right": 1352.5
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/en/contact/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 140.5,
+        "right": 1284.5
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/en/steel-workshop/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 140.5,
+        "right": 1284.5
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/en/configurator/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 140.5,
+        "right": 1284.5
+      }
+    },
+    {
+      "width": 1536,
+      "path": "/en/",
+      "overflowX": -15,
+      "links": [
+        {
+          "text": "Solutions",
+          "x": 459.921875,
+          "right": 551.140625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 91.21875
+        },
+        {
+          "text": "Manufacturing & Quality",
+          "x": 551.140625,
+          "right": 723.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 172.515625
+        },
+        {
+          "text": "Projects",
+          "x": 723.65625,
+          "right": 790.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 67
+        },
+        {
+          "text": "Resources",
+          "x": 790.65625,
+          "right": 867.4375,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 76.78125
+        },
+        {
+          "text": "3D Building Designer",
+          "x": 867.4375,
+          "right": 1009.6875,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 142.25
+        },
+        {
+          "text": "About",
+          "x": 1009.6875,
+          "right": 1061.5,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 51.8125
+        },
+        {
+          "text": "Contact",
+          "x": 1061.5,
+          "right": 1126.65625,
+          "y": 18.921875,
+          "bottom": 57.0625,
+          "w": 65.15625
+        }
+      ],
+      "overlap": [],
+      "hi": {
+        "x": 120.5,
+        "right": 1400.5
+      }
+    },
+    {
+      "width": 1536,
+      "path": "/en/contact/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 188.5,
+        "right": 1332.5
+      }
+    },
+    {
+      "width": 1536,
+      "path": "/en/steel-workshop/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 188.5,
+        "right": 1332.5
+      }
+    },
+    {
+      "width": 1536,
+      "path": "/en/configurator/",
+      "overflowX": -15,
+      "links": [],
+      "overlap": [],
+      "hi": {
+        "x": 188.5,
+        "right": 1332.5
+      }
+    }
+  ],
+  "clicks": [
+    {
+      "lang": "zh",
+      "clicks": [
+        {
+          "src": "hero",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "hero",
+            "cta_text": "免费3D设计我的建筑 ↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/zh/",
+            "page_language": "zh-CN",
+            "gtm.uniqueEventId": 13
+          },
+          "hasLead": false,
+          "count": 2
+        },
+        {
+          "src": "home_module",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "home_module",
+            "cta_text": "免费开始设计我的建筑 ↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/zh/",
+            "page_language": "zh-CN",
+            "gtm.uniqueEventId": 15
+          },
+          "hasLead": false,
+          "count": 4
+        },
+        {
+          "src": "nav",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "nav",
+            "cta_text": "在线设计",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/zh/",
+            "page_language": "zh-CN",
+            "gtm.uniqueEventId": 17
+          },
+          "hasLead": false,
+          "count": 6
+        },
+        {
+          "src": "footer",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "footer",
+            "cta_text": "在线设计↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/zh/",
+            "page_language": "zh-CN",
+            "gtm.uniqueEventId": 19
+          },
+          "hasLead": false,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "clicks": [
+        {
+          "src": "hero",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "hero",
+            "cta_text": "Design My Building in 3D ↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/en/",
+            "page_language": "en",
+            "gtm.uniqueEventId": 13
+          },
+          "hasLead": false,
+          "count": 2
+        },
+        {
+          "src": "home_module",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "home_module",
+            "cta_text": "Start Designing Your Building ↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/en/",
+            "page_language": "en",
+            "gtm.uniqueEventId": 15
+          },
+          "hasLead": false,
+          "count": 4
+        },
+        {
+          "src": "nav",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "nav",
+            "cta_text": "3D Building Designer",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/en/",
+            "page_language": "en",
+            "gtm.uniqueEventId": 17
+          },
+          "hasLead": false,
+          "count": 6
+        },
+        {
+          "src": "footer",
+          "event": {
+            "event": "configurator_click",
+            "configurator_source": "footer",
+            "cta_text": "3D Building Designer↗",
+            "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+            "page_path": "/en/",
+            "page_language": "en",
+            "gtm.uniqueEventId": 19
+          },
+          "hasLead": false,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "lang": "zh",
+      "slug": "steel-workshop",
+      "ev": {
+        "event": "configurator_click",
+        "configurator_source": "product",
+        "cta_text": "免费开始设计我的建筑 ↗",
+        "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+        "page_path": "/zh/steel-workshop/",
+        "page_language": "zh-CN",
+        "gtm.uniqueEventId": 13
+      },
+      "hasLead": false,
+      "path": "/zh/steel-workshop/"
+    },
+    {
+      "lang": "en",
+      "slug": "contact",
+      "ev": {
+        "event": "configurator_click",
+        "configurator_source": "contact",
+        "cta_text": "Start Designing Your Building ↗",
+        "link_url": "https://design.zhongsai-steelstructure.com/workbench",
+        "page_path": "/en/contact/",
+        "page_language": "en",
+        "gtm.uniqueEventId": 13
+      },
+      "hasLead": false,
+      "path": "/en/contact/"
+    }
+  ],
+  "failures": [],
+  "htmlChecks": [
+    {
+      "file": "zh/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "en/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "zh/steel-workshop/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "en/steel-warehouse/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "zh/project-planning/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "en/engineering-design/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "zh/contact/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "en/steel-structure-quote/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "zh/configurator/index.html",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "file": "en/configurator/index.html",
+      "ok": true,
+      "missing": []
+    }
+  ],
+  "finishedAt": "2026-12-24T12:00:39.041Z",
+  "summary": {
+    "pages": 34,
+    "failures": 0
+  }
+}

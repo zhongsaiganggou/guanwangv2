@@ -14,11 +14,11 @@ type Lang = 'zh' | 'en';
 
 // 静态内容页面包屑（文字必须与页面可见面包屑完全一致）
 const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
-  // 2026-12-21：旧站内配置器下线，/zh|/en/configurator/ 改为轻量落地页（一句话 + 外链按钮），
-  // 面包屑文字与落地页可见面包屑逐字一致（两边都读 data/configurator-link 的 copy.nav —— 面包屑即链接文字）
+  // 2026-12-24 WEB-DESIGN-01：/zh|/en/configurator/ 为智能设计台（3D 在线设计）落地页，
+  // 面包屑文字与落地页可见面包屑逐字一致（两边都读 data/configurator-link 的 copy.nav）
   configurator: {
-    en: [{ name: 'Home', href: '/en/' }, { name: 'Online Configurator' }],
-    zh: [{ name: '首页', href: '/zh/' }, { name: '在线配置器' }],
+    en: [{ name: 'Home', href: '/en/' }, { name: '3D Building Designer' }],
+    zh: [{ name: '首页', href: '/zh/' }, { name: '在线设计' }],
   },
   'project-planning': {
     en: [{ name: 'Home', href: '/en/' }, { name: 'Project Planning' }],

@@ -1,5 +1,5 @@
 ---
-// DesktopNav.astro — 桌面主导航（7 项定稿：2026-12-16 6 项 + 2026-12-21 老板新增「在线配置器」外链；词条来自 nav-items.ts 单一事实源）
+// DesktopNav.astro — 桌面主导航（7 项定稿：2026-12-16 6 项 + 2026-12-24 智能设计台在线设计入口；词条来自 nav-items.ts 单一事实源）
 import { mainNav, isCurrent, type NavItem } from '../data/nav-items';
 
 interface Props {
@@ -47,6 +47,8 @@ const a11y = lang === 'zh' ? '主导航' : 'Main navigation';
       target={item.external ? '_blank' : undefined}
       rel={item.external ? 'noopener noreferrer' : undefined}
       aria-disabled={item.external && !item.href ? 'true' : undefined}
+      data-configurator-link={item.configuratorSource ? 'true' : undefined}
+      data-configurator-source={item.configuratorSource}
     >{item.label}</a>
   ))}
 </nav>

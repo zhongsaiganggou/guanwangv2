@@ -11,7 +11,8 @@ import WorkshopPhoto from '../components/WorkshopPhoto.astro';
 import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import { mainNav, type NavItem } from '../data/nav-items';
-import { configuratorCopy, configuratorHref } from '../data/configurator-link';
+import DesignToolShowcase from '../components/DesignToolShowcase.astro';
+import { configuratorCopy, configuratorHref, CONFIGURATOR_LINK_ATTRS } from '../data/configurator-link';
 
 interface Props { lang: 'en' | 'zh'; }
 const { lang } = Astro.props;
@@ -21,8 +22,9 @@ const u = (p: string) => base + p;
 const langHref = base;
 const altLangHref = c ? '/en/' : '/zh/';
 const quoteHref = u('steel-structure-quote/');
-/* S8T 在线配置器（2026-12-21）：旧站内 iframe 配置器整套下线，改为指向站外新应用的指引区。
-   地址与文案统一来自 data/configurator-link.ts（单一事实源，换地址只改一处） */
+/* 3D 在线设计（2026-12-24 WEB-DESIGN-01）：智能设计台独立子域名公开版。
+   地址、开关、开启/关闭态文案统一来自 data/configurator-link.ts（单一事实源，换地址只改一处）。
+   所有入口只带 data-configurator-link / data-configurator-source，不挂 data-quote-link，不计入 generate_lead。 */
 const cfg = configuratorCopy(lang);
 const cfgHref = configuratorHref(lang);
 /* 导航词条与内页共用同一份清单（data/nav-items.ts），不再各写一套 */
@@ -528,7 +530,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             ))}
           </div>
         </div>
-        {plainNav.map(item => (<a class:list={['nav-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}</a>))}
+        {plainNav.map(item => (<a class:list={['nav-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined} data-configurator-link={item.configuratorSource ? 'true' : undefined} data-configurator-source={item.configuratorSource}>{item.label}</a>))}
       </nav>
       <div class="header-actions">
         <a class="btn btn-brass" href={quoteHref} data-quote-link>
@@ -561,6 +563,19 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
           <div class="hero-actions hero-line" style="--d:240ms">
             <a class="btn btn-brass" href={quoteHref} data-quote-link>
               <span>{t['cta.quote']}</span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            {/* 首屏次级 CTA：3D 在线设计（WEB-DESIGN-01）。次级描边按钮，不替代主询盘按钮；关闭态无 href 不可点 */}
+            <a
+              class:list={['btn', 'hero-design-btn', { 'is-disabled': !cfgHref }]}
+              href={cfgHref || undefined}
+              {...CONFIGURATOR_LINK_ATTRS}
+              data-configurator-link="true"
+              data-configurator-source="hero"
+              aria-disabled={cfgHref ? undefined : 'true'}
+            >
+              <svg class="hero-design-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20.5 7.4v9.2L12 21.2 3.5 16.6V7.4L12 2.8Z"></path><path d="M3.5 7.4 12 12l8.5-4.6M12 12v9.2"></path></svg>
+              <span>{cfg.heroCta}</span>
+              {cfgHref && <span class="arrow" aria-hidden="true">↗</span>}
             </a>
             <a class="tlink" href={u('projects/')}>
               <span>{t['hero.cta2']}</span><span class="arrow" aria-hidden="true">→</span>
@@ -1054,39 +1069,8 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
       </div>
     </section>
 
-    <!-- S8T 在线配置器（2026-12-21）：旧站内 iframe 配置器整套下线，改为指向站外新应用的指引区 -->
-    <section class="section cfg-band" id="configurator" data-screen-label="S8T 在线配置器">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="sec-label"><span>{cfg.homeLabel}</span></p>
-            <h2 class="h2">{cfg.homeH2}</h2>
-          </div>
-          {/* 2026-12-23 产品经理定稿：说明段补联系兜底句，且与落地页 lead 逐字相等。
-              句子只写一份（cfg.homeContact 取自 CONFIGURATOR_OFF_COPY 的 landingContact），
-              标记结构照抄两语落地页的 .cfg-landing-lead，保证两处渲染出的文本一致；
-              站内链接不带 target（不在新窗口打开）。 */}
-          <p class="head-note">{cfg.homeNote}{cfg.homeContact && <> {cfg.homeContact.before}<a href={cfg.homeContact.href}>{cfg.homeContact.link}</a>{cfg.homeContact.after}</>}</p>
-        </div>
-
-        <div class="cfg-guide">
-          <a
-            class:list={['btn btn-brass cfg-guide-btn', { 'is-disabled': !cfgHref }]}
-            href={cfgHref || undefined}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-disabled={!cfgHref ? 'true' : undefined}
-          >
-            <span>{cfg.cta}</span>{cfgHref && <span class="arrow" aria-hidden="true">↗</span>}
-          </a>
-          <p class="cfg-guide-hint">{cfg.homeHint}</p>
-        </div>
-
-        <noscript>
-          <p class="cfg-noscript">{cfg.noscript}{cfgHref && <a class="tlink" href={cfgHref}>{cfg.cta}</a>}</p>
-        </noscript>
-      </div>
-    </section>
+    <!-- S8T 3D 在线设计（2026-12-24 WEB-DESIGN-01）：首页独立展示模块，真实设计台多宫格素材 + 单一 CTA -->
+    <DesignToolShowcase lang={lang} />
 
     <!-- S9 询价 -->
     <section class="cta" id="rfq" data-screen-label="S9 询价">
@@ -1155,6 +1139,14 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
         <a href={u('solutions/')}>{t['nav.solutions']}</a>
         <a href={u('manufacturing-quality/')}>{t['nav.mfg']}</a>
         <a href={u('projects/')}>{t['nav.projects']}</a>
+        <a
+          class:list={[{ 'is-disabled': !cfgHref }]}
+          href={cfgHref || undefined}
+          {...CONFIGURATOR_LINK_ATTRS}
+          data-configurator-link="true"
+          data-configurator-source="footer"
+          aria-disabled={cfgHref ? undefined : 'true'}
+        >{cfg.nav}{cfgHref && <span class="footer-ext-arrow" aria-hidden="true">↗</span>}</a>
         <a href={u('about/')}>{t['nav.about']}</a>
         <a href={u('contact/')}>{c ? '联系我们' : 'Contact us'}</a>
         <a href={u('steel-structure-quote/')}>{t['cta.quote']}</a>
@@ -1242,7 +1234,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
     </div>
     <nav class="drawer-nav" aria-label="移动导航">
       <a class="drawer-link" href={u('solutions/')}>{solutionsItem.label}</a>
-      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined}>{item.label}{item.external && item.href ? <span class="ext-arrow" role="img" aria-label={c ? '新窗口打开' : 'Opens in a new window'}>↗</span> : null}</a>))}
+      {plainNav.map(item => (<a class:list={['drawer-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} aria-disabled={item.external && !item.href ? 'true' : undefined} data-configurator-link={item.configuratorSource ? 'true' : undefined} data-configurator-source={item.configuratorSource}>{item.label}{item.external && item.href ? <span class="ext-arrow" role="img" aria-label={c ? '新窗口打开' : 'Opens in a new window'}>↗</span> : null}</a>))}
     </nav>
           <div class="drawer-foot">
         <div class="drawer-lang">
@@ -1258,5 +1250,8 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
 
   <script src="../scripts/home-v3.js"></script>
+  <script>
+    import '../scripts/configurator-track.js';
+  </script>
 </body>
 </html>

@@ -1,154 +1,287 @@
-// configurator-link.ts — 新在线配置器的唯一地址 + 文案常量（2026-12-21 老板指令）
+// configurator-link.ts — 中赛钢构智能设计台（3D 在线设计）唯一配置源
 //
-// 背景：旧站内配置器（原 /zh/configurator/ 与 /en/configurator/ 上的三维/BOM 那一版）
-// 整套下线，新配置器是独立应用，按老板指令「单独开一个导航栏页面」以新窗口外链接入。
-// 全站任何指向新配置器的入口 —— 主导航第 7 项、首页 S8T 指引区、旧 URL 的落地页 ——
-// 都从这里取地址与文案，避免多处各写一份以后再次分叉。
+// 2026-12-24 WEB-DESIGN-01：
+//   1. 设计台已改为独立子域名公开版：https://design.zhongsai-steelstructure.com/workbench
+//   2. 全站入口（顶部导航 / 首页展示模块 / 首屏次级 CTA / 产品与规划页面 / 联系与询盘页 / 页脚 /
+//      /zh|en/configurator/ 落地页）统一从本文件取地址、开关与文案，不在各页面写死。
+//   3. 功能开关由构建环境变量 PUBLIC_DESIGN_TOOL_ENABLED 控制：
+//      未设置或为 'true' → 开启；设为 'false' → 全站入口降级为不可点击的关闭态（便于回滚）。
 //
-// 换公开地址只改 CONFIGURATOR_BASE 这一行；locale 参数由 configuratorHref 拼。
-// 已知事实（不要绕过、不要改造）：该应用对未登录访客会 302 到飞书账号登录页，
-// 本站只负责把链接接对。
-//
-// 文案替换点：产品经理统一口径到位后，只改本文件 COPY 里对应语言的字符串即可
-// （导航词条、首页 S8T 的 label / H2 / note / 按钮 / 提示、落地页的 H1 / 正文 / 按钮）。
-//
-// 新应用能力当前尚未核实 —— 所有文案刻意不描述具体功能（三维 / BOM / 图纸等）。
+// 链接参数核实（2026-12-24 实测公开版源码 D:\zhongsai-deploy\release\rc2-src\client\src\pages\WorkbenchPage：
+//   WorkbenchPage 只读取 searchParams.get('tab')；语言只读本地存储 savedRef.lang；全仓未读取 locale / lang / utm_*）。
+//   因此这里不拼 ?locale= 或任何伪造参数，中英文均使用纯 `/workbench` 地址。
+//   设计台界面语言由其内部记忆决定（首次默认中文），英文站访客的语言跟随属设计台侧后续能力，不在官网侧伪造。
 
-export const CONFIGURATOR_BASE =
-  'https://4khhkt1g5tyg4-app_17m60z4q0vg-1884829919497435.aiforce.run/app/app_17m60z4q0vg/workbench';
+export const CONFIGURATOR_BASE = 'https://design.zhongsai-steelstructure.com/workbench';
 
 export type ConfiguratorLang = 'zh' | 'en';
 
-/** 语言参数：中文 zh_CN、英文 en_US（与全站 /zh/、/en/ 前缀逐一对齐） */
-const LOCALE: Record<ConfiguratorLang, string> = { zh: 'zh_CN', en: 'en_US' };
+/** 分析事件 configurator_click 的来源分类（与 tests 及 GTM 规划共用，不随页面文案改动） */
+export type ConfiguratorSource =
+  | 'home_module'
+  | 'hero'
+  | 'nav'
+  | 'footer'
+  | 'product'
+  | 'planning'
+  | 'contact'
+  | 'landing'
+  | 'other';
 
-// 真源开关（2026-12-21 组长裁定）：新应用对匿名访客仍 302 到飞书登录页，老板尚未设为公开访问。
-// false 时全站入口一律渲染为关闭态 —— 不返回 '#'，返回空字符串；调用方一律用 `href={href || undefined}`
-// 落地（无 href 的 <a> 天然不可聚焦，不加 tabindex），并挂 aria-disabled="true" + is-disabled。
-// 打开只需把这一行改成 true —— 三个入口（导航第 7 项 / 首页 S8T / 两个落地页按钮）同源生效。
-export const CONFIGURATOR_ENABLED = false;
-
-/** 带 locale 的完整外链地址；开关关闭时返回空字符串 */
-export function configuratorHref(lang: ConfiguratorLang): string {
-  if (!CONFIGURATOR_ENABLED) return '';
-  return `${CONFIGURATOR_BASE}?locale=${LOCALE[lang]}`;
-}
-
-/** 外链统一打开方式：新窗口 + 断开 opener 引用（导航 / 首页 / 落地页共用一套属性） */
-export const CONFIGURATOR_LINK_ATTRS = { target: '_blank', rel: 'noopener noreferrer' } as const;
-
-export interface ConfiguratorCopy {
-  /** 导航词条 */
-  nav: string;
-  /** 首页 S8T 小标签 */
-  homeLabel: string;
-  /** 首页 S8T 标题（单行字符串，自然折行；不再按 .cl 强制两行） */
-  homeH2: string;
-  /** 首页 S8T 说明 */
-  homeNote: string;
-  /** 首页 S8T 主按钮 / 落地页按钮 / 站内链接文字 */
-  cta: string;
-  /** 首页 S8T 按钮下方提示 */
-  homeHint: string;
-  /** 首页 S8T noscript 前置句（后接链接） */
-  noscript: string;
-  /** 落地页 H1 */
-  landingH1: string;
-  /** 落地页正文一句话 */
-  landingBody: string;
-  /** 落地页 meta description（<meta name="description"> 与 og:description / twitter:description 同源，只此一处） */
-  metaDescription: string;
-}
+/** 集中功能开关：只认 PUBLIC_DESIGN_TOOL_ENABLED=false 为关闭，其余（含未设置）默认开启 */
+const enabledFlag = import.meta.env.PUBLIC_DESIGN_TOOL_ENABLED;
+export const CONFIGURATOR_ENABLED = String(enabledFlag) !== 'false';
 
 /**
- * 关闭态覆盖（2026-12-22 产品经理五槽定稿，组长逐字派发）：只在 CONFIGURATOR_ENABLED=false 时生效。
- * 五槽对位：槽1=按钮(cta)、槽2=落地页正文(landingBody)、槽3=首页 S8T 说明(homeNote)、
- * 槽4=提示(homeHint)、槽5=noscript；另含 H1(landingH1)。
- * 槽6=落地页 meta description(metaDescription) —— 2026-12-22 组长裁定按第六槽收口：
- * 该串原本写死在两个落地页 astro 里（开启态措辞），开关一开就得改回，故与五槽同源管理。
- * 开启态同名字段一律不改。
- * 首页 S8T 的 label(homeLabel) 与 H2(homeH2) 按组长裁定不动。
- * 导航词条(nav) 不在这里：EN 的 'Configurator' 缩词属版面杠杆、与开关状态无关，
- * 已落在基座 CONFIGURATOR_COPY.en.nav（2026-12-22 组长复核后归位）。
+ * 设计台外链地址；开关关闭时返回空字符串。
+ * 调用方一律用 `href={href || undefined}` 落地，关闭态无 href 天然不可聚焦，并挂 aria-disabled="true"。
  */
-export interface ConfiguratorOffCopy extends Partial<ConfiguratorCopy> {
-  /** 落地页正文尾部转化句（句中「联系页面 / the contact page」链站内联系页），仅关闭态出现 */
-  landingContact?: { before: string; link: string; after: string; href: string };
+export function configuratorHref(lang: ConfiguratorLang): string {
+  if (!CONFIGURATOR_ENABLED) return '';
+  void lang; // 设计台暂不支持 URL 语言参数，中英文共用同一入口
+  return CONFIGURATOR_BASE;
 }
 
-export const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, ConfiguratorOffCopy> = {
+/** 外链统一打开方式：新窗口 + 断开 opener 引用 */
+export const CONFIGURATOR_LINK_ATTRS = { target: '_blank', rel: 'noopener noreferrer' } as const;
+
+/** 三张真实设计台素材：同一栋示例厂房（60 × 30 × 8 m）的完整建筑 / 钢结构骨架 / X 光透视 */
+export const DESIGN_TOOL_IMAGES = {
+  exterior: {
+    key: 'exterior',
+    src: '/images/design-tool/building-exterior-1200.webp',
+    avifSet:
+      '/images/design-tool/building-exterior-800.avif 800w, /images/design-tool/building-exterior-1200.avif 1200w',
+    webpSet:
+      '/images/design-tool/building-exterior-800.webp 800w, /images/design-tool/building-exterior-1200.webp 1200w',
+    width: 1200,
+    height: 594,
+    title: { zh: '完整建筑', en: 'Full Building' },
+    alt: {
+      zh: '智能设计台实时生成的钢结构厂房完整建筑三维效果图',
+      en: 'Real-time 3D view of a complete steel factory building generated in the design tool',
+    },
+    note: { zh: '屋面、墙面、门窗与雨棚同步预览', en: 'Roof, walls, openings and canopies in one view' },
+  },
+  frame: {
+    key: 'frame',
+    src: '/images/design-tool/steel-frame-1200.webp',
+    avifSet:
+      '/images/design-tool/steel-frame-800.avif 800w, /images/design-tool/steel-frame-1200.avif 1200w',
+    webpSet:
+      '/images/design-tool/steel-frame-800.webp 800w, /images/design-tool/steel-frame-1200.webp 1200w',
+    width: 1200,
+    height: 594,
+    title: { zh: '钢结构骨架', en: 'Structural Frame' },
+    alt: {
+      zh: '同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条',
+      en: '3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins',
+    },
+    note: { zh: '柱、梁、檩条与支撑一眼看清', en: 'Columns, beams, purlins and bracing at a glance' },
+  },
+  xray: {
+    key: 'xray',
+    src: '/images/design-tool/xray-view-1200.webp',
+    avifSet:
+      '/images/design-tool/xray-view-800.avif 800w, /images/design-tool/xray-view-1200.avif 1200w',
+    webpSet:
+      '/images/design-tool/xray-view-800.webp 800w, /images/design-tool/xray-view-1200.webp 1200w',
+    width: 1200,
+    height: 594,
+    title: { zh: 'X 光透视', en: 'X-Ray View' },
+    alt: {
+      zh: '同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构',
+      en: '3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together',
+    },
+    note: { zh: '同时核对建筑外观与内部结构', en: 'Check the envelope and structure together' },
+  },
+} as const;
+
+export type DesignToolImageKey = keyof typeof DESIGN_TOOL_IMAGES;
+
+/** 预留短视频能力：填入 src 后首图自动渐进增强为静音循环视频，静态图/低性能/省流/减动效自动回退 */
+export const DESIGN_TOOL_VIDEO: { src: string; poster: string } = {
+  src: '',
+  poster: DESIGN_TOOL_IMAGES.exterior.src,
+};
+
+export interface ConfiguratorCopy {
+  /** 顶部导航词条（中文「在线设计」/ 英文「3D Building Designer」） */
+  nav: string;
+  /** 首页展示模块 eyebrow */
+  homeLabel: string;
+  /** 首页展示模块标题 */
+  homeH2: string;
+  /** 首页展示模块说明 */
+  homeDesc: string;
+  /** 首页展示模块 / 页面主 CTA */
+  cta: string;
+  /** 首页展示模块辅助说明（三项能力用 · 分隔） */
+  hint: string;
+  /** 首屏次级 CTA 文案 */
+  heroCta: string;
+  /** 展示素材下方的真实示例说明 */
+  sampleNote: string;
+  /** 首页展示模块三张图的栏目标签 */
+  galleryLabel: string;
+  /** 落地页 H1 / 正文 / meta */
+  landingH1: string;
+  landingBody: string;
+  metaDescription: string;
+  /** 功能关闭时统一降级文案 */
+  offCta: string;
+  offNote: string;
+}
+
+const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
   zh: {
-    cta: '在线配置器',
-    landingBody: '旧版配置器已停用，新版在线配置器尚未对外开放。',
-    // 2026-12-23 产品经理定稿（组长转派）：首页 S8T 说明段首句与落地页 lead 逐字相等 ——
-    // ZH 原为「旧版已停用」，比落地页少「配置器」三字，说句脱离小标题读不通；此处对齐。
-    homeNote: '旧版配置器已停用，新版在线配置器尚未对外开放。',
-    homeHint: '暂未开放',
-    noscript: '在线配置器尚未对外开放。',
-    landingH1: '在线配置器',
-    metaDescription: '中赛钢构在线配置器：旧版已停用，新版尚未对外开放。',
-    landingContact: { before: '报价与技术支持仍可通过', link: '联系页面', after: '获取。', href: '/zh/contact/' },
+    nav: '在线设计',
+    homeLabel: '3D 在线设计',
+    homeH2: '没有图纸？先设计您的钢结构建筑',
+    homeDesc:
+      '自由调整建筑尺寸、门窗、夹层、吊车及雨棚，实时查看建筑三维效果，让您的建设想法变成可视化建筑方案。',
+    cta: '免费开始设计我的建筑',
+    hint: '无需注册 · 无需登录 · 实时三维设计',
+    heroCta: '免费3D设计我的建筑',
+    sampleNote: '真实设计台界面 · 示例方案 60 × 30 × 8 m · 1,800 m²',
+    galleryLabel: '同一栋示例厂房的三种真实视图',
+    landingH1: '免费在线设计您的钢结构建筑',
+    landingBody:
+      '在浏览器中调整建筑尺寸、门窗、夹层、吊车及雨棚，实时查看钢结构建筑三维效果；无需注册，无需登录。',
+    metaDescription:
+      '中赛钢构 3D 在线设计工具：无需注册或登录，在浏览器中调整钢结构建筑尺寸、门窗、夹层、吊车及雨棚，实时查看三维效果。',
+    offCta: '暂未开放',
+    offNote: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
   },
   en: {
-    cta: 'Online Configurator',
-    landingBody: 'The previous configurator has been discontinued; the new online configurator is not yet publicly available.',
-    homeNote: 'The previous configurator has been discontinued; the new online configurator is not yet publicly available.',
-    homeHint: 'Not yet available',
-    noscript: 'The online configurator is not yet publicly available.',
-    landingH1: 'Online Configurator',
+    nav: '3D Building Designer',
+    homeLabel: '3D ONLINE DESIGN',
+    homeH2: 'Design Your Steel Building in 3D',
+    homeDesc:
+      'Customize your building dimensions, doors, windows, mezzanines, cranes and canopies. Explore your preliminary building concept in an interactive 3D configurator.',
+    cta: 'Start Designing Your Building',
+    hint: 'No Registration · No Login · Real-Time 3D Design',
+    heroCta: 'Design My Building in 3D',
+    sampleNote: 'Real design-tool view · Sample 60 × 30 × 8 m · 1,800 m²',
+    galleryLabel: 'Three real views of the same sample factory building',
+    landingH1: 'Design Your Steel Building in 3D — Free Online Tool',
+    landingBody:
+      'Adjust building dimensions, doors, windows, mezzanines, cranes and canopies in your browser and explore your steel building concept in real time. No registration, no login.',
     metaDescription:
-      'ZhongSai Steel Structure online configurator: the previous version has been discontinued; the new one is not yet publicly available.',
-    landingContact: { before: ' Pricing and technical support remain available via the ', link: 'contact page', after: '.', href: '/en/contact/' },
+      'ZhongSai Steel Structure 3D online designer: no registration or login. Adjust building dimensions, doors, windows, mezzanines, cranes and canopies and preview the building in real time.',
+    offCta: 'Not yet available',
+    offNote: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
   },
 };
 
-export type ConfiguratorCopyResolved = ConfiguratorCopy & {
-  landingContact?: ConfiguratorOffCopy['landingContact'];
-  /**
-   * 首页 S8T 说明段的联系兜底句（2026-12-23 产品经理定稿）。
-   * 与落地页 lead 用同一份文案：只写一次（`CONFIGURATOR_OFF_COPY[lang].landingContact`），
-   * 这里按语言取同一个对象 —— 首页与落地页从此不可能再分叉出两个版本。
-   * 仅关闭态有；开启态为 undefined，调用方据此省略整句。
-   */
-  homeContact?: ConfiguratorOffCopy['landingContact'];
+/** 关闭态覆盖：只覆盖需要呈现“暂未开放”的位置；导航词条仍保持「在线设计 / 3D Building Designer」 */
+const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, Partial<ConfiguratorCopy>> = {
+  zh: {
+    homeH2: '3D 在线设计暂未开放',
+    homeDesc: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+    cta: '暂未开放',
+    heroCta: '3D 在线设计暂未开放',
+    hint: '',
+    landingH1: '3D 在线设计暂未开放',
+    landingBody: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+    metaDescription: '中赛钢构 3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+  },
+  en: {
+    homeH2: '3D Building Designer — Coming Soon',
+    homeDesc: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
+    cta: 'Not yet available',
+    heroCta: '3D Designer Coming Soon',
+    hint: '',
+    landingH1: '3D Building Designer — Coming Soon',
+    landingBody: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
+    metaDescription:
+      'ZhongSai Steel Structure 3D online designer is not yet publicly available. Please use the contact page for project support.',
+  },
 };
 
-/** 唯一取文案入口：开启态原样返回；关闭态按五槽覆盖。所有入口都读这里，不再直接读 CONFIGURATOR_COPY。 */
+export type ConfiguratorCopyResolved = ConfiguratorCopy;
+
+/** 唯一取文案入口：开启态原样返回；关闭态按关闭文案覆盖 */
 export function configuratorCopy(lang: ConfiguratorLang): ConfiguratorCopyResolved {
   const base = CONFIGURATOR_COPY[lang];
   if (CONFIGURATOR_ENABLED) return { ...base };
-  const off = CONFIGURATOR_OFF_COPY[lang];
-  return { ...base, ...off, homeContact: off.landingContact };
+  return { ...base, ...CONFIGURATOR_OFF_COPY[lang] };
 }
 
-export const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
-  zh: {
-    nav: '在线配置器',
-    homeLabel: '在线配置器',
-    homeH2: '先在线配一版，再谈报价。',
-    homeNote: '点下方按钮，在新窗口打开我们的在线配置器。在浏览器里直接用，无需下载或安装。',
-    cta: '打开在线配置器',
-    homeHint: '将在新窗口打开',
-    noscript: '在线配置器在新窗口打开，需要启用 JavaScript。',
-    landingH1: '在线配置器已升级',
-    landingBody: '旧版配置器已停用。点下方按钮，在新窗口打开新的在线配置器；在浏览器里直接用，无需安装。',
-    metaDescription: '中赛钢构在线配置器已升级。在浏览器里直接打开，无需下载或安装。',
+/** 页面场景化文案（集中管理，各页面按 key 取用，避免散落硬编码） */
+export type DesignToolPromoKey = 'workshop' | 'warehouse' | 'planning' | 'engineering' | 'contact' | 'quote';
+
+export interface DesignToolPromoCopy {
+  title: string;
+  desc: string;
+}
+
+const DESIGN_TOOL_PROMO_COPY: Record<DesignToolPromoKey, Record<ConfiguratorLang, DesignToolPromoCopy>> = {
+  workshop: {
+    zh: {
+      title: '先设计厂房尺寸，再发送询价',
+      desc: '在浏览器中调整跨度、檐高、门窗等主要参数，实时查看三维效果；把方案作为项目沟通的起点。',
+    },
+    en: {
+      title: 'Size your factory in 3D, then request a quote',
+      desc: 'Adjust span, eaves height, openings and other main options in your browser, preview the building in real time, and use it to start the conversation.',
+    },
   },
-  en: {
-    // EN 导航词条缩到 12 字符（组长 2026-12-22 裁定）：缩词是版面杠杆、与开关状态无关，
-    // 必须落在基座而不是关闭态覆盖里，否则开关一打开就长回 17 字符、顶栏溢出；
-    // 桌面与抽屉同源取 copy.nav，homeLabel / homeH2 仍不跟随。
-    nav: 'Configurator',
-    homeLabel: 'Online Configurator',
-    homeH2: 'Configure first. Quote second.',
-    homeNote:
-      'Click the button below to open our online configurator in a new window. It runs in your browser, with nothing to download or install.',
-    cta: 'Open Online Configurator',
-    homeHint: 'Opens in a new window',
-    noscript: 'The online configurator opens in a new window and needs JavaScript enabled.',
-    landingH1: 'Our Online Configurator Has Been Upgraded',
-    landingBody: 'The previous configurator is no longer available. Click the button below to open the new one in a new window. It runs in your browser, with nothing to download or install.',
-    metaDescription:
-      'Our online configurator has been upgraded. Open it in a new window. It runs in your browser, with nothing to download or install.',
+  warehouse: {
+    zh: {
+      title: '先模拟仓库布局，再确认方案',
+      desc: '调整仓库长度、宽度、檐高与门窗，实时查看三维建筑效果，让仓储项目需求更容易说清。',
+    },
+    en: {
+      title: 'Model your warehouse layout in 3D first',
+      desc: 'Adjust length, width, eaves height and openings and preview the warehouse in real time, making storage requirements easier to communicate.',
+    },
+  },
+  planning: {
+    zh: {
+      title: '还没有图纸？先用 3D 把想法画出来',
+      desc: '在浏览器里设置建筑尺寸与主要配置，先得到可讨论的三维建筑方案，再和我们确认结构选型与报价条件。',
+    },
+    en: {
+      title: 'No drawings yet? Start with a 3D concept',
+      desc: 'Set building dimensions and main options in your browser to create a discussion-ready 3D concept before we confirm structural scope and quotation inputs.',
+    },
+  },
+  engineering: {
+    zh: {
+      title: '方案初期，先用 3D 明确建筑条件',
+      desc: '进入深化设计前，用可视化三维方案确认建筑尺寸、门窗与内部配置，减少前期沟通反复。',
+    },
+    en: {
+      title: 'Clarify the building brief in 3D before detailing',
+      desc: 'Before detailed design begins, use a visual 3D concept to align on dimensions, openings and internal options, reducing back-and-forth.',
+    },
+  },
+  contact: {
+    zh: {
+      title: '还没有图纸？先做一版 3D 方案',
+      desc: '提交询盘前，可在浏览器里直接设计钢结构建筑，实时查看三维效果，再把方案或想法发给我们。',
+    },
+    en: {
+      title: 'No drawings yet? Create a quick 3D concept',
+      desc: 'Before sending your enquiry, design a steel building in your browser, preview it in 3D and share the concept with our team.',
+    },
+  },
+  quote: {
+    zh: {
+      title: '提交询价前，先试试 3D 设计',
+      desc: '用真实设计台快速调整建筑尺寸与配置，查看三维效果；已有图纸或初步想法都欢迎继续提交询价。',
+    },
+    en: {
+      title: 'Try the 3D designer before requesting a quote',
+      desc: 'Adjust building dimensions and options in the real design tool and preview the result in 3D; drawings and preliminary ideas are both welcome.',
+    },
   },
 };
+
+export function designToolPromoCopy(key: DesignToolPromoKey, lang: ConfiguratorLang): DesignToolPromoCopy {
+  if (!CONFIGURATOR_ENABLED) {
+    return { title: configuratorCopy(lang).offCta, desc: configuratorCopy(lang).offNote };
+  }
+  return DESIGN_TOOL_PROMO_COPY[key][lang];
+}

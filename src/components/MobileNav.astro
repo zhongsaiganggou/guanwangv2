@@ -1,5 +1,5 @@
 ---
-// MobileNav.astro — 移动端抽屉导航（与桌面同一组 7 项：2026-12-16 的 6 项 + 2026-12-21 老板新增「在线配置器」外链，词条同源 nav-items.ts）
+// MobileNav.astro — 移动端抽屉导航（与桌面同一组 7 项：2026-12-16 的 6 项 + 2026-12-24 智能设计台在线设计入口，词条同源 nav-items.ts）
 import { alternateLanguagePath } from '../data/language-pairs';
 import { mainNav, isCurrent, type NavItem } from '../data/nav-items';
 
@@ -49,6 +49,8 @@ const a11y = lang === 'zh' ? '移动导航' : 'Mobile navigation';
       target={item.external ? '_blank' : undefined}
       rel={item.external ? 'noopener noreferrer' : undefined}
       aria-disabled={item.external && !item.href ? 'true' : undefined}
+      data-configurator-link={item.configuratorSource ? 'true' : undefined}
+      data-configurator-source={item.configuratorSource}
       data-mobile-link
     >{item.label}{item.external && item.href ? <span class="ext-arrow" role="img" aria-label={lang === 'zh' ? '新窗口打开' : 'Opens in a new window'}>↗</span> : null}</a>
   ))}

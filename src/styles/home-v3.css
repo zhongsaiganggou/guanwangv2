@@ -674,6 +674,31 @@ html[data-rm="1"] .cr-label { transform: translate(0, -50%); transition: opacity
   background: transparent;
 }
 .btn-line:hover { border-color: var(--zs-brass-light); color: var(--zs-brass-light); }
+/* 首屏次级 CTA：3D 在线设计（2026-12-24 WEB-DESIGN-01）。铜色描边 + 立方体图标，低于主询盘实心按钮 */
+.hero-design-btn {
+  border-color: rgba(210, 165, 95, .62);
+  background: rgba(11, 26, 40, .42);
+  color: var(--zs-brass-light);
+  gap: 8px;
+  letter-spacing: .01em;
+}
+.hero-design-btn:hover {
+  border-color: var(--zs-brass);
+  background: var(--zs-brass);
+  color: var(--zs-ink);
+}
+.hero-design-btn .arrow { font-size: 12px; line-height: 1; }
+.hero-design-ico {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hero-design-btn.is-disabled { opacity: .55; pointer-events: none; }
 .s-paper .btn-brass:hover { background: var(--zs-brass-light); }
 .tlink {
   position: relative;
@@ -1723,6 +1748,12 @@ html[lang="en"] .nav-toggle { display: inline-flex; }
    补一行 auto 给这 13 档（1025–1279）；仅 EN（html[lang="en"]），ZH 该档导航仍在场、不受影响。 */
 html[lang="en"] .header-actions { margin-left: auto; }
 }
+/* 2026-12-24 WEB-DESIGN-01：EN 导航第 5 项缩词 Configurator → 3D Building Designer（+8 字符）。
+   仅 EN 收窄项内 padding、顶栏列间距与字距，保证 ≥1280 时 7 项仍能放进同一容器（不改词条）。 */
+@media (min-width: 1280px) {
+  html[lang="en"] .header-inner { gap: 16px; }
+  html[lang="en"] .nav-link { padding: 10px 7px; letter-spacing: .03em; }
+}
 @media (max-width: 1024px) {.site-nav { display: none; }
 .header-actions { margin-left: auto; }
 .nav-toggle { display: inline-flex; }
@@ -1845,10 +1876,25 @@ html[lang="en"] .header-actions { margin-left: auto; }
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-.hero-actions { gap: var(--zs-space-3); }
-.hero-actions .btn { width: calc(50% - var(--zs-space-3) / 2); padding: 0 10px; gap: 6px; font-size: var(--zs-fs-13); min-height: 48px; }
+/* 移动端首屏动作区：主询盘 + 代表项目保持同一行原样，3D 在线设计作为次级按钮整行放在第二行 */
+.hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--zs-space-3);
+  }
+.hero-actions .btn { width: 100%; padding: 0 10px; gap: 6px; font-size: var(--zs-fs-13); min-height: 48px; }
+.hero-actions .hero-design-btn {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 14px;
+    letter-spacing: .01em;
+  }
 .hero-actions .tlink {
-    width: calc(50% - var(--zs-space-3) / 2);
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
     min-height: 48px;
     justify-content: center;
     border: 1px solid var(--zs-on-dark-line-2);
@@ -1975,41 +2021,16 @@ html[lang="en"] .header-actions { margin-left: auto; }
 }
 .mb-cell:hover, .mb-cell:focus-visible { opacity: 1; }
 
+.footer-nav a.is-disabled { opacity: .55; pointer-events: none; }
+.footer-ext-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--zs-brass-light);
+  font-size: 11px;
+  line-height: 1;
+}
 /* ==========================================================================
-   S8T 在线配置器（2026-12-21）
-   旧站内 iframe 配置器整套下线：这里只剩「文案 + 主按钮」指引区 —— 一个外链按钮
-   加一行「将在新窗口打开」提示。没有 iframe、没有懒加载、没有写死高度。
+   3D 在线设计首页展示模块（2026-12-24 WEB-DESIGN-01）
+   已抽离为 src/components/DesignToolShowcase.astro + DesignToolGallery.astro（含作用域样式）；
+   旧 S8T .cfg-band 关闭态样式已随旧指引区一并移除。
    ========================================================================== */
-.cfg-band {
-  background: var(--zs-ink);
-  border-top: 1px solid var(--zs-on-dark-line-2);
-  /* 设计师 P1-2：区块留白与最小高度改用 clamp，窄屏不再被撑成一大块空 */
-  padding: clamp(24px, 4vw, 48px) clamp(16px, 3vw, 32px);
-  min-height: clamp(200px, 30vw, 320px);
-}
-.cfg-band .section-head { margin-bottom: clamp(24px, 3vw, 40px); }
-.cfg-guide {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--zs-space-2) var(--zs-space-4);
-  padding: clamp(20px, 2.6vw, 32px) clamp(20px, 2.6vw, 36px);
-  background: #0e2135;
-  border-top: 2px solid var(--zs-brass);
-  border-bottom: 1px solid var(--zs-on-dark-line-2);
-}
-
-.cfg-guide-hint {
-  font-size: var(--zs-fs-13);
-  line-height: var(--zs-lh-body);
-  color: var(--zs-on-dark-muted);
-}
-.cfg-noscript {
-  margin-top: var(--zs-space-4);
-  font-size: var(--zs-fs-13);
-  color: var(--zs-on-dark-muted);
-}
-.cfg-noscript .tlink { margin-left: 6px; font-size: var(--zs-fs-13); }
-@media (max-width: 860px) {
-  .cfg-guide-btn { width: 100%; min-width: 0; }
-}

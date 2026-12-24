@@ -1,10 +1,21 @@
 ---
 // Footer.astro - 统一Footer组件（全站只维护一份）
+import { CONFIGURATOR_LINK_ATTRS, configuratorCopy, configuratorHref } from '../data/configurator-link';
+
 interface Props {
   lang: 'zh' | 'en';
 }
 
 const { lang } = Astro.props;
+const cfg = configuratorCopy(lang);
+const cfgHref = configuratorHref(lang);
+type FooterLink = { label: string; href: string; external?: boolean; configuratorSource?: string };
+const configuratorFooterLink: FooterLink = {
+  label: cfg.nav,
+  href: cfgHref,
+  external: true,
+  configuratorSource: 'footer',
+};
 
 const socialLinks = [
   { name: 'Facebook', href: 'https://www.facebook.com/ZhongSaiSteelStructure/reels/', icon: 'M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z' },
@@ -13,7 +24,7 @@ const socialLinks = [
   { name: 'YouTube', href: 'https://www.youtube.com/@ZhongSaiSteel', icon: 'M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z M9.75 15.02l5.75-3.27-5.75-3.27z' },
 ];
 
-const footerCols = lang === 'zh' ? [
+const footerCols: { title: string; links: FooterLink[] }[] = lang === 'zh' ? [
   {
     title: '产品与应用',
     links: [
@@ -40,6 +51,7 @@ const footerCols = lang === 'zh' ? [
   {
     title: '技术资源',
     links: [
+      configuratorFooterLink,
       { label: '技术资料中心', href: '/zh/resources/' },
       { label: '钢结构厂房', href: '/zh/steel-workshop/' },
       { label: '钢结构仓库', href: '/zh/steel-warehouse/' },
@@ -84,6 +96,7 @@ const footerCols = lang === 'zh' ? [
   {
     title: 'Technical Resources',
     links: [
+      configuratorFooterLink,
       { label: 'Technical Resources Hub', href: '/en/resources/' },
       { label: 'Import from China Guide', href: '/en/blog/how-to-import-steel-structure-from-china-complete-guide/' },
       { label: 'Steel Warehouse Cost', href: '/en/blog/steel-warehouse-cost-complete-guide/' },
@@ -146,7 +159,22 @@ const footerCols = lang === 'zh' ? [
           <h4>{col.title}</h4>
           <ul>
             {col.links.map(link => (
-              <li><a href={link.href}>{link.label}</a></li>
+              <li>
+                {link.external ? (
+                  <a
+                    href={link.href || undefined}
+                    class:list={[{ 'is-disabled': !link.href }]}
+                    {...CONFIGURATOR_LINK_ATTRS}
+                    data-configurator-link="true"
+                    data-configurator-source={link.configuratorSource}
+                    aria-disabled={link.href ? undefined : 'true'}
+                  >
+                    {link.label}{link.href && <span class="footer-ext-arrow" aria-hidden="true">↗</span>}
+                  </a>
+                ) : (
+                  <a href={link.href}>{link.label}</a>
+                )}
+              </li>
             ))}
           </ul>
         </div>
@@ -168,6 +196,17 @@ const footerCols = lang === 'zh' ? [
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
+}
+.footer-col a.is-disabled {
+  opacity: 0.55;
+  pointer-events: none;
+}
+.footer-ext-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  color: var(--d-brass-light, #d2a55f);
+  font-size: 11px;
+  line-height: 1;
 }
 .footer-email-link {
   word-break: break-all;
