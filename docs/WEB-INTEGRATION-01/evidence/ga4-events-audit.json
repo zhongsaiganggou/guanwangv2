@@ -1,0 +1,772 @@
+{
+ "property": "553028259",
+ "generated_at": "2026-12-25T14:15:51.210001",
+ "ranges": {
+  "7d": {
+   "start": "2026-12-17",
+   "end": "2026-12-23",
+   "events": {
+    "generate_lead": 0,
+    "project_form_submit": 0,
+    "project_form_start": 0,
+    "form_start": 8,
+    "form_submit": 0,
+    "form_error": 0,
+    "drawing_upload": 0,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 0,
+    "contact_wechat_click": 0,
+    "contact_email_click": 0,
+    "phone_click": 0,
+    "page_view": 2485,
+    "session_start": 990
+   },
+   "daily": []
+  },
+  "prev7d": {
+   "start": "2026-12-10",
+   "end": "2026-12-16",
+   "events": {
+    "generate_lead": 0,
+    "project_form_submit": 0,
+    "project_form_start": 0,
+    "form_start": 1,
+    "form_submit": 0,
+    "form_error": 0,
+    "drawing_upload": 0,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 0,
+    "contact_wechat_click": 1,
+    "contact_email_click": 0,
+    "phone_click": 0,
+    "page_view": 1297,
+    "session_start": 909
+   },
+   "daily": []
+  },
+  "28d": {
+   "start": "2026-11-26",
+   "end": "2026-12-23",
+   "events": {
+    "generate_lead": 1,
+    "project_form_submit": 1,
+    "project_form_start": 20,
+    "form_start": 13,
+    "form_submit": 0,
+    "form_error": 1,
+    "drawing_upload": 1,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 17,
+    "contact_wechat_click": 15,
+    "contact_email_click": 7,
+    "phone_click": 0,
+    "page_view": 5011,
+    "session_start": 2865
+   },
+   "daily": [
+    {
+     "event": "project_form_start",
+     "date": "20261126",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261129",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261130",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261201",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261202",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261204",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261206",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261207",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261207",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261207",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261208",
+     "eventCount": 3
+    }
+   ]
+  },
+  "prev28d": {
+   "start": "2026-10-29",
+   "end": "2026-11-25",
+   "events": {
+    "generate_lead": 9,
+    "project_form_submit": 9,
+    "project_form_start": 71,
+    "form_start": 31,
+    "form_submit": 5,
+    "form_error": 6,
+    "drawing_upload": 7,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 20,
+    "contact_wechat_click": 23,
+    "contact_email_click": 2,
+    "phone_click": 10,
+    "page_view": 1799,
+    "session_start": 1191
+   },
+   "daily": [
+    {
+     "event": "generate_lead",
+     "date": "20261029",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261029",
+     "eventCount": 6
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261029",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261030",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261030",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261030",
+     "eventCount": 2
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261031",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261031",
+     "eventCount": 11
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261031",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261102",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261103",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261105",
+     "eventCount": 9
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261107",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261109",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261110",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261111",
+     "eventCount": 5
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261114",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261114",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261114",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261116",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261116",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261116",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261118",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261120",
+     "eventCount": 2
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261121",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261121",
+     "eventCount": 9
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261121",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261125",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261125",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261125",
+     "eventCount": 1
+    }
+   ]
+  },
+  "90d": {
+   "start": "2026-09-25",
+   "end": "2026-12-23",
+   "events": {
+    "generate_lead": 18,
+    "project_form_submit": 18,
+    "project_form_start": 174,
+    "form_start": 77,
+    "form_submit": 5,
+    "form_error": 7,
+    "drawing_upload": 8,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 50,
+    "contact_wechat_click": 38,
+    "contact_email_click": 11,
+    "phone_click": 28,
+    "page_view": 8182,
+    "session_start": 4791
+   },
+   "daily": [
+    {
+     "event": "project_form_start",
+     "date": "20260926",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260927",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260928",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261001",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261004",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261005",
+     "eventCount": 3
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261006",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261006",
+     "eventCount": 18
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261006",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261007",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261008",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261009",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261010",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261012",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261013",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261015",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261016",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261017",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261019",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261023",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261024",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261025",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261026",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261027",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261027",
+     "eventCount": 6
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261027",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261028",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261029",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261029",
+     "eventCount": 6
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261029",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261030",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261030",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261030",
+     "eventCount": 2
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261031",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261031",
+     "eventCount": 11
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261031",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261102",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261103",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261105",
+     "eventCount": 9
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261107",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261109",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261110",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261111",
+     "eventCount": 5
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261114",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261114",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261114",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261116",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261116",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261116",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261117",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261118",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261120",
+     "eventCount": 2
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261121",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261121",
+     "eventCount": 9
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261121",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261125",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261125",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261125",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261126",
+     "eventCount": 7
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261129",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261130",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261201",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261202",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261204",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261206",
+     "eventCount": 1
+    },
+    {
+     "event": "generate_lead",
+     "date": "20261207",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261207",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20261207",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20261208",
+     "eventCount": 3
+    }
+   ]
+  },
+  "prev90d": {
+   "start": "2026-06-27",
+   "end": "2026-09-24",
+   "events": {
+    "generate_lead": 4,
+    "project_form_submit": 2,
+    "project_form_start": 37,
+    "form_start": 42,
+    "form_submit": 0,
+    "form_error": 0,
+    "drawing_upload": 0,
+    "lead_success": 0,
+    "configurator_click": 0,
+    "contact_whatsapp_click": 0,
+    "contact_wechat_click": 0,
+    "contact_email_click": 0,
+    "phone_click": 0,
+    "page_view": 1531,
+    "session_start": 480
+   },
+   "daily": [
+    {
+     "event": "generate_lead",
+     "date": "20260916",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260916",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_submit",
+     "date": "20260916",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260917",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260918",
+     "eventCount": 2
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260919",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260920",
+     "eventCount": 4
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260921",
+     "eventCount": 3
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260922",
+     "eventCount": 1
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260923",
+     "eventCount": 5
+    },
+    {
+     "event": "project_form_start",
+     "date": "20260924",
+     "eventCount": 13
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+  "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/contact/?e2e=web-integration-01-1798182840507",
+  "startedAt": "2026-12-25T07:14:01.057Z",
+  "steps": [
+    {
+      "step": "form_loaded",
+      "state": {
+        "ready": true,
+        "lang": "en",
+        "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry"
+      }
+    },
+    {
+      "step": "filled",
+      "fill": {
+        "projectType": "Industrial Factory & Workshop",
+        "customerType": "Project Owner / Investor",
+        "projectStage": "planning",
+        "country": "Malaysia",
+        "countryOpt": {
+          "v": "Malaysia",
+          "t": "Malaysia"
+        },
+        "name": "v2 qa test WEB-INTEGRATION-01 preview",
+        "email": "qa-preview@zhongsai-steelstructure.com",
+        "phone": "123456789",
+        "hasCrane": "Yes",
+        "length": "20",
+        "width": "10",
+        "height": "8",
+        "intendedUse": "Warehouse concept - automated preview QA test only",
+        "message": "Automated form E2E test from isolated Preview (WEB-INTEGRATION-01, 2026-12-25). Synthetic test record. No real project. Please ignore.",
+        "active_path": "nodrawings",
+        "website": "",
+        "turnstile": {
+          "token": 0
+        }
+      }
+    },
+    {
+      "step": "turnstile_wait",
+      "elapsedSec": 61,
+      "final": {
+        "dataset": 0,
+        "input": 0,
+        "iframes": 0,
+        "rendered": "true",
+        "widget": "cf-chl-widget-tylbc"
+      },
+      "timeline": [
+        {
+          "t": 1,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 6,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 11,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 16,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 21,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 26,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 31,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 36,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 41,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 47,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 52,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        },
+        {
+          "t": 57,
+          "dataset": 0,
+          "input": 0,
+          "iframes": 0,
+          "rendered": "true",
+          "widget": "cf-chl-widget-tylbc"
+        }
+      ]
+    },
+    {
+      "step": "blocked",
+      "reason": "TURNSTILE_TOKEN_NOT_ISSUED_IN_HEADLESS_BROWSER",
+      "note": "No submit click executed. Check Turnstile/headless challenge; requires manual browser verification."
+    }
+  ],
+  "apiResponses": [],
+  "finishedAt": "2026-12-25T07:15:09.187Z"
+}

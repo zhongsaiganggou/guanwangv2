@@ -1,0 +1,1090 @@
+{
+  "base": "https://80456a97.zhongsai-website-v2.pages.dev",
+  "generatedAt": "2026-12-25T07:04:48.363Z",
+  "blockedExternal": [
+    "googletagmanager",
+    "google-analytics",
+    "challenges.cloudflare(turnstile)",
+    "facebook",
+    "clarity",
+    "doubleclick",
+    "gstatic"
+  ],
+  "showcase": {
+    "before": {
+      "scrollY": 0,
+      "frames": [
+        {
+          "k": "exterior",
+          "loaded": "true",
+          "src": "/images/design-tool/v2/exterior-1000.webp",
+          "dataSrc": null,
+          "nw": 358,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": true,
+              "data": false
+            },
+            {
+              "t": "image/webp",
+              "src": true,
+              "data": false
+            }
+          ]
+        },
+        {
+          "k": "frame",
+          "loaded": null,
+          "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAA",
+          "dataSrc": "/images/design-tool/v2/frame-1000.webp",
+          "nw": 1,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": false,
+              "data": true
+            },
+            {
+              "t": "image/webp",
+              "src": false,
+              "data": true
+            }
+          ]
+        },
+        {
+          "k": "xray",
+          "loaded": null,
+          "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAA",
+          "dataSrc": "/images/design-tool/v2/xray-1000.webp",
+          "nw": 1,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": false,
+              "data": true
+            },
+            {
+              "t": "image/webp",
+              "src": false,
+              "data": true
+            }
+          ]
+        }
+      ]
+    },
+    "prewarmMs": 216,
+    "afterScroll": {
+      "scrollY": 726,
+      "y": 80,
+      "frames": [
+        {
+          "k": "exterior",
+          "loaded": "true",
+          "cur": "exterior-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        },
+        {
+          "k": "frame",
+          "loaded": "true",
+          "cur": "frame-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        },
+        {
+          "k": "xray",
+          "loaded": "true",
+          "cur": "xray-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    "switchFrameMs": 107,
+    "afterClick": {
+      "mode": "frame",
+      "loading": null,
+      "activeFrameClass": "dt-frame is-active",
+      "cur": "frame-640.avif",
+      "nw": 358,
+      "loaded": "true"
+    },
+    "afterClick2": {
+      "mode": "xray",
+      "activeFrameClass": "dt-frame is-active",
+      "cur": "xray-640.avif",
+      "nw": 358
+    }
+  },
+  "home": {
+    "home-en-1920": {
+      "w": 1920,
+      "h": 1080,
+      "dpr": 1,
+      "cw": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-1440": {
+      "w": 1440,
+      "h": 900,
+      "dpr": 1,
+      "cw": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-1024": {
+      "w": 1024,
+      "h": 768,
+      "dpr": 1,
+      "cw": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1280.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-768": {
+      "w": 768,
+      "h": 1024,
+      "dpr": 1,
+      "cw": 768,
+      "sw": 768,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-960.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-430": {
+      "w": 430,
+      "h": 932,
+      "dpr": 1,
+      "cw": 430,
+      "sw": 430,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-390": {
+      "w": 390,
+      "h": 844,
+      "dpr": 1,
+      "cw": 390,
+      "sw": 390,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-360": {
+      "w": 360,
+      "h": 780,
+      "dpr": 1,
+      "cw": 360,
+      "sw": 360,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    }
+  },
+  "matrix": [
+    {
+      "page": "/zh/",
+      "vp": 1920,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 1440,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 1024,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 768,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 430,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 390,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/zh/",
+      "vp": 360,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "从图纸到施工现场。",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 1920,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 1440,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 1024,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 768,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 430,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 390,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/about/",
+      "vp": 360,
+      "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturing for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 1920,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 1440,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 1024,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 768,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 430,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 390,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/zh/about/",
+      "vp": 360,
+      "title": "中赛钢构｜钢结构工程、制造与出口交付",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "面向海外项目的钢结构制造与出口",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 1920,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 1440,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 1024,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 768,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 430,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 390,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/manufacturing-quality/",
+      "vp": 360,
+      "title": "Steel Structure Manufacturing & Quality Control | ZhongSai",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Steel Structure Manufacturingand Quality Control for Overseas Projects",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 1920,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 1440,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 1024,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 768,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 430,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 390,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/zh/manufacturing-quality/",
+      "vp": 360,
+      "title": "钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "海外钢结构项目制造与质量控制",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 1920,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 1440,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 1024,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 768,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 430,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 390,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/en/projects/",
+      "vp": 360,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Selected Steel Structure Projects",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 1920,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 1440,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 1024,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 768,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 430,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 390,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/zh/projects/",
+      "vp": 360,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "精选钢结构项目案例",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 1920,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 1440,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 1024,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 768,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 430,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 390,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/en/contact/",
+      "vp": 360,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Discuss Your Steel Structure Project",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 1920,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 1440,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 1024,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 768,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 430,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 390,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/zh/steel-structure-quote/",
+      "vp": 360,
+      "title": "钢结构项目报价 | 24小时内工厂直供报价",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "24小时内获取您的钢结构项目报价",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 1920,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 1440,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 1024,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 768,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 430,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 390,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "vp": 360,
+      "title": "Eave Height & Clear Height Planning for Steel Buildings",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Steel Building Eave Height and Clear Height Planning",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 1920,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 1440,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 1024,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 768,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 430,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 390,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "vp": 360,
+      "title": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "钢结构厂房造价：7 个定价变量与报价对比清单 | 中赛钢构",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 1920,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 1440,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 1024,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 768,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 768,
+      "sw": 768,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 430,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 430,
+      "sw": 430,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 390,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 390,
+      "sw": 390,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    },
+    {
+      "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+      "vp": 360,
+      "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+      "w": 360,
+      "sw": 360,
+      "overflow": 0,
+      "h1": "Steel Workshop Cost: 7 Drivers & Quote Checklist",
+      "noindex": true
+    }
+  ],
+  "screenshots": {
+    "home-zh": 250276,
+    "about-en": 237238,
+    "manufacturing-zh": 1018111,
+    "projects-en": 510969,
+    "article-cost-zh": 112586,
+    "article-eave-en": 107961
+  }
+}

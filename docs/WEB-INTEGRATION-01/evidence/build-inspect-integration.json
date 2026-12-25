@@ -1,0 +1,825 @@
+{
+  "generatedAt": "2026-12-25T07:34:16.525Z",
+  "totalPages": 382,
+  "promo": {
+    "counts": {
+      "A": 8,
+      "B": 80,
+      "C": 21,
+      "D": 168,
+      "none": 105
+    },
+    "pages": {
+      "A": [
+        "en/engineering-design/index.html",
+        "en/project-planning/index.html",
+        "en/steel-warehouse/index.html",
+        "en/steel-workshop/index.html",
+        "zh/engineering-design/index.html",
+        "zh/project-planning/index.html",
+        "zh/steel-warehouse/index.html",
+        "zh/steel-workshop/index.html"
+      ],
+      "B": [
+        "en/blog/add-crane-existing-steel-building-retrofit-guide/index.html",
+        "en/blog/aircraft-hangar-steel-building-guide/index.html",
+        "en/blog/auto-showroom-service-centre-steel-building-guide/index.html",
+        "en/blog/automated-warehouse-steel-building-asrs-guide/index.html",
+        "en/blog/biomass-power-plant-steel-structure-guide/index.html",
+        "en/blog/cement-plant-steel-structure-guide/index.html",
+        "en/blog/cleanroom-steel-structure-guide/index.html",
+        "en/blog/cold-storage-steel-building-guide/index.html",
+        "en/blog/conveyor-gallery-steel-structure-design/index.html",
+        "en/blog/data-center-steel-structure-guide/index.html",
+        "en/blog/ev-charging-station-steel-canopy-guide/index.html",
+        "en/blog/heavy-industrial-steel-building-guide/index.html",
+        "en/blog/labour-camp-steel-structure-guide/index.html",
+        "en/blog/mezzanine-in-existing-steel-building-guide/index.html",
+        "en/blog/mining-equipment-steel-structure-guide/index.html",
+        "en/blog/multi-storey-car-park-steel-structure-guide/index.html",
+        "en/blog/multi-storey-steel-frame-buildings-guide/index.html",
+        "en/blog/overhead-crane-workshop-design-guide/index.html",
+        "en/blog/palm-oil-mill-steel-structure-design-guide/index.html",
+        "en/blog/petrol-station-steel-canopy-design-guide/index.html",
+        "en/blog/poultry-house-steel-structure-design/index.html",
+        "en/blog/relocatable-steel-building-dismantle-reerect-guide/index.html",
+        "en/blog/school-building-steel-structure-guide/index.html",
+        "en/blog/steel-building-extension-guide/index.html",
+        "en/blog/steel-pipe-rack-structure/index.html",
+        "en/blog/steel-platforms-mezzanines-equipment-support-guide/index.html",
+        "en/blog/steel-storage-silo-guide/index.html",
+        "en/blog/steel-structure-column-grid-bay-spacing-guide/index.html",
+        "en/blog/steel-structure-doors-openings-guide/index.html",
+        "en/blog/steel-structure-eave-height-clear-height-planning/index.html",
+        "en/blog/steel-structure-food-processing-plant-guide/index.html",
+        "en/blog/steel-structure-foundation-design-guide/index.html",
+        "en/blog/textile-mill-steel-structure-guide/index.html",
+        "en/blog/warehouse-loading-dock-design-guide/index.html",
+        "en/blog/waste-to-energy-plant-steel-structure-guide/index.html",
+        "en/blog/water-treatment-plant-steel-structure-guide/index.html",
+        "en/commercial-public-steel-buildings/index.html",
+        "en/markets/malaysia/index.html",
+        "en/special-custom-steel-structures/index.html",
+        "en/steel-mining-factory/index.html",
+        "zh/blog/add-crane-existing-steel-building-retrofit-guide/index.html",
+        "zh/blog/aircraft-hangar-steel-building-guide/index.html",
+        "zh/blog/auto-showroom-service-centre-steel-building-guide/index.html",
+        "zh/blog/automated-warehouse-steel-building-asrs-guide/index.html",
+        "zh/blog/biomass-power-plant-steel-structure-guide/index.html",
+        "zh/blog/cement-plant-steel-structure-guide/index.html",
+        "zh/blog/cleanroom-steel-structure-guide/index.html",
+        "zh/blog/cold-storage-steel-building-guide/index.html",
+        "zh/blog/conveyor-gallery-steel-structure-design/index.html",
+        "zh/blog/data-center-steel-structure-guide/index.html",
+        "zh/blog/ev-charging-station-steel-canopy-guide/index.html",
+        "zh/blog/heavy-industrial-steel-building-guide/index.html",
+        "zh/blog/labour-camp-steel-structure-guide/index.html",
+        "zh/blog/mezzanine-in-existing-steel-building-guide/index.html",
+        "zh/blog/mining-equipment-steel-structure-guide/index.html",
+        "zh/blog/multi-storey-car-park-steel-structure-guide/index.html",
+        "zh/blog/multi-storey-steel-frame-buildings-guide/index.html",
+        "zh/blog/overhead-crane-workshop-design-guide/index.html",
+        "zh/blog/palm-oil-mill-steel-structure-design-guide/index.html",
+        "zh/blog/petrol-station-steel-canopy-design-guide/index.html",
+        "zh/blog/poultry-house-steel-structure-design/index.html",
+        "zh/blog/relocatable-steel-building-dismantle-reerect-guide/index.html",
+        "zh/blog/school-building-steel-structure-guide/index.html",
+        "zh/blog/steel-building-extension-guide/index.html",
+        "zh/blog/steel-pipe-rack-structure/index.html",
+        "zh/blog/steel-platforms-mezzanines-equipment-support-guide/index.html",
+        "zh/blog/steel-storage-silo-guide/index.html",
+        "zh/blog/steel-structure-column-grid-bay-spacing-guide/index.html",
+        "zh/blog/steel-structure-doors-openings-guide/index.html",
+        "zh/blog/steel-structure-eave-height-clear-height-planning/index.html",
+        "zh/blog/steel-structure-food-processing-plant-guide/index.html",
+        "zh/blog/steel-structure-foundation-design-guide/index.html",
+        "zh/blog/textile-mill-steel-structure-guide/index.html",
+        "zh/blog/warehouse-loading-dock-design-guide/index.html",
+        "zh/blog/waste-to-energy-plant-steel-structure-guide/index.html",
+        "zh/blog/water-treatment-plant-steel-structure-guide/index.html",
+        "zh/commercial-public-steel-buildings/index.html",
+        "zh/markets/malaysia/index.html",
+        "zh/special-custom-steel-structures/index.html",
+        "zh/steel-mining-factory/index.html"
+      ],
+      "C": [
+        "en/blog/box-beam-vs-portal-frame-steel-buildings/index.html",
+        "en/blog/crane-runway-beam-guide/index.html",
+        "en/blog/how-to-read-steel-structure-drawings/index.html",
+        "en/blog/ibs-score-steel-building-malaysia/index.html",
+        "en/blog/malaysia-indonesia-steel-building-parameters-checklist/index.html",
+        "en/blog/portal-frame-vs-truss-steel-building/index.html",
+        "en/blog/steel-building-equipment-foundations-guide/index.html",
+        "en/blog/steel-structure-detailing-shop-drawings-guide/index.html",
+        "en/blog/steel-structure-metric-vs-imperial-drawings/index.html",
+        "en/blog/steel-structure-vs-concrete-comparison/index.html",
+        "en/projects/index.html",
+        "zh/blog/box-beam-vs-portal-frame-steel-buildings/index.html",
+        "zh/blog/crane-runway-beam-guide/index.html",
+        "zh/blog/how-to-read-steel-structure-drawings/index.html",
+        "zh/blog/ibs-score-steel-building-malaysia/index.html",
+        "zh/blog/malaysia-indonesia-steel-building-parameters-checklist/index.html",
+        "zh/blog/portal-frame-vs-truss-steel-building/index.html",
+        "zh/blog/steel-building-equipment-foundations-guide/index.html",
+        "zh/blog/steel-structure-detailing-shop-drawings-guide/index.html",
+        "zh/blog/steel-structure-metric-vs-imperial-drawings/index.html",
+        "zh/projects/index.html"
+      ],
+      "D": [
+        "en/blog/bolted-connections-vs-site-welding/index.html",
+        "en/blog/cidb-coa-imported-steel-structures/index.html",
+        "en/blog/cidb-contractor-registration-steel-building-malaysia/index.html",
+        "en/blog/common-mistakes-importing-steel-structures-china/index.html",
+        "en/blog/crane-rail-installation-grouting-guide/index.html",
+        "en/blog/how-steel-structures-packed-loaded-export/index.html",
+        "en/blog/how-to-choose-steel-structure-manufacturer-china/index.html",
+        "en/blog/how-to-choose-steel-structure-supplier/index.html",
+        "en/blog/how-to-import-steel-structure-from-china-complete-guide/index.html",
+        "en/blog/how-to-import-steel-structure-from-china-to-africa/index.html",
+        "en/blog/how-to-steel-structure-cost/index.html",
+        "en/blog/import-steel-building-vs-build-locally/index.html",
+        "en/blog/import-steel-from-china-cost/index.html",
+        "en/blog/purlin-selection-c-vs-z/index.html",
+        "en/blog/shipping-cost-steel-structure-from-china/index.html",
+        "en/blog/snow-load-steel-building-guide/index.html",
+        "en/blog/steel-assembly-marking-match-marks/index.html",
+        "en/blog/steel-building-bracing-systems/index.html",
+        "en/blog/steel-building-extension-expansion-joints/index.html",
+        "en/blog/steel-building-insulation-condensation-guide/index.html",
+        "en/blog/steel-building-lightning-protection/index.html",
+        "en/blog/steel-building-maintenance-guide/index.html",
+        "en/blog/steel-building-procurement-specification-guide/index.html",
+        "en/blog/steel-building-roof-wall-cladding-systems-guide/index.html",
+        "en/blog/steel-building-roof-waterproofing-guide/index.html",
+        "en/blog/steel-column-base-anchor-bolt-design-guide/index.html",
+        "en/blog/steel-deck-composite-floor-guide/index.html",
+        "en/blog/steel-floor-vibration-human-comfort/index.html",
+        "en/blog/steel-grades-explained-q235-q345/index.html",
+        "en/blog/steel-material-substitution-equivalent-approval/index.html",
+        "en/blog/steel-purlin-types-sizes-uses-guide/index.html",
+        "en/blog/steel-structure-anchor-bolt-installation-guide/index.html",
+        "en/blog/steel-structure-bolt-installation-guide/index.html",
+        "en/blog/steel-structure-building-lifespan-guide/index.html",
+        "en/blog/steel-structure-cargo-insurance-import-guide/index.html",
+        "en/blog/steel-structure-container-loading-guide/index.html",
+        "en/blog/steel-structure-corrosion-protection-coating-guide/index.html",
+        "en/blog/steel-structure-design-change-order-management/index.html",
+        "en/blog/steel-structure-design-codes-comparison/index.html",
+        "en/blog/steel-structure-erection-crane-selection/index.html",
+        "en/blog/steel-structure-erection-marks-guide/index.html",
+        "en/blog/steel-structure-erection-mistakes-guide/index.html",
+        "en/blog/steel-structure-export-documents-guide/index.html",
+        "en/blog/steel-structure-fabrication-drawings-documents-required/index.html",
+        "en/blog/steel-structure-fabrication-process-guide/index.html",
+        "en/blog/steel-structure-fabrication-tolerances-guide/index.html",
+        "en/blog/steel-structure-factory-audit-checklist/index.html",
+        "en/blog/steel-structure-fire-protection-coating-guide/index.html",
+        "en/blog/steel-structure-fire-protection-guide/index.html",
+        "en/blog/steel-structure-hs-code-classification/index.html",
+        "en/blog/steel-structure-import-payment-terms-milestones/index.html",
+        "en/blog/steel-structure-installation-guide/index.html",
+        "en/blog/steel-structure-installation-mistakes/index.html",
+        "en/blog/steel-structure-installation-process-guide/index.html",
+        "en/blog/steel-structure-mill-test-certificate-guide/index.html",
+        "en/blog/steel-structure-ndt-testing/index.html",
+        "en/blog/steel-structure-packing-list-container-loading-plan-guide/index.html",
+        "en/blog/steel-structure-partition-walls/index.html",
+        "en/blog/steel-structure-port-demurrage-detention/index.html",
+        "en/blog/steel-structure-pre-shipment-inspection-guide/index.html",
+        "en/blog/steel-structure-project-timeline-drawing-to-delivery/index.html",
+        "en/blog/steel-structure-quotation-reading-guide/index.html",
+        "en/blog/steel-structure-quotation-validity-price-changes/index.html",
+        "en/blog/steel-structure-receiving-unloading-guide/index.html",
+        "en/blog/steel-structure-rfq-quotation-checklist/index.html",
+        "en/blog/steel-structure-roof-access-safety-guide/index.html",
+        "en/blog/steel-structure-roof-drainage-guide/index.html",
+        "en/blog/steel-structure-roof-solar-panel-structural-load/index.html",
+        "en/blog/steel-structure-seismic-design-guide/index.html",
+        "en/blog/steel-structure-shipping-container-vs-breakbulk/index.html",
+        "en/blog/steel-structure-site-acceptance-punch-list-guide/index.html",
+        "en/blog/steel-structure-stairs-landings-guide/index.html",
+        "en/blog/steel-structure-steel-sections-guide/index.html",
+        "en/blog/steel-structure-surface-treatment-coating-guide/index.html",
+        "en/blog/steel-structure-sustainability-recyclability/index.html",
+        "en/blog/steel-structure-temporary-bracing-guide/index.html",
+        "en/blog/steel-structure-theoretical-vs-actual-weight-guide/index.html",
+        "en/blog/steel-structure-thermal-expansion-joints/index.html",
+        "en/blog/steel-structure-ventilation-daylighting-guide/index.html",
+        "en/blog/steel-structure-warranty-defect-liability/index.html",
+        "en/blog/steel-structure-welding-quality-control-guide/index.html",
+        "en/blog/steel-structure-wind-load-design-guide/index.html",
+        "en/blog/steel-warehouse-cost-complete-guide/index.html",
+        "en/blog/steel-workshop-cost-factory-building-price/index.html",
+        "en/contact/index.html",
+        "en/steel-structure-quote/index.html",
+        "zh/blog/bolted-connections-vs-site-welding/index.html",
+        "zh/blog/cidb-coa-imported-steel-structures/index.html",
+        "zh/blog/cidb-contractor-registration-steel-building-malaysia/index.html",
+        "zh/blog/common-mistakes-importing-steel-structures-china/index.html",
+        "zh/blog/crane-rail-installation-grouting-guide/index.html",
+        "zh/blog/gangjiegou-changfang-zaojia-zhinan/index.html",
+        "zh/blog/gangjiegou-gongchang-xuanze-zhinan/index.html",
+        "zh/blog/how-steel-structures-packed-loaded-export/index.html",
+        "zh/blog/how-to-choose-steel-structure-manufacturer-china/index.html",
+        "zh/blog/how-to-steel-structure-cost/index.html",
+        "zh/blog/import-steel-building-vs-build-locally/index.html",
+        "zh/blog/import-steel-from-china-cost/index.html",
+        "zh/blog/purlin-selection-c-vs-z/index.html",
+        "zh/blog/snow-load-steel-building-guide/index.html",
+        "zh/blog/steel-assembly-marking-match-marks/index.html",
+        "zh/blog/steel-building-bracing-systems/index.html",
+        "zh/blog/steel-building-extension-expansion-joints/index.html",
+        "zh/blog/steel-building-insulation-condensation-guide/index.html",
+        "zh/blog/steel-building-lightning-protection/index.html",
+        "zh/blog/steel-building-maintenance-guide/index.html",
+        "zh/blog/steel-building-procurement-specification-guide/index.html",
+        "zh/blog/steel-building-roof-wall-cladding-systems-guide/index.html",
+        "zh/blog/steel-building-roof-waterproofing-guide/index.html",
+        "zh/blog/steel-column-base-anchor-bolt-design-guide/index.html",
+        "zh/blog/steel-deck-composite-floor-guide/index.html",
+        "zh/blog/steel-floor-vibration-human-comfort/index.html",
+        "zh/blog/steel-grades-explained-q235-q345/index.html",
+        "zh/blog/steel-material-substitution-equivalent-approval/index.html",
+        "zh/blog/steel-purlin-types-sizes-uses-guide/index.html",
+        "zh/blog/steel-structure-anchor-bolt-installation-guide/index.html",
+        "zh/blog/steel-structure-bolt-installation-guide/index.html",
+        "zh/blog/steel-structure-building-lifespan-guide/index.html",
+        "zh/blog/steel-structure-cargo-insurance-import-guide/index.html",
+        "zh/blog/steel-structure-corrosion-protection-coating-guide/index.html",
+        "zh/blog/steel-structure-design-change-order-management/index.html",
+        "zh/blog/steel-structure-design-codes-comparison/index.html",
+        "zh/blog/steel-structure-erection-crane-selection/index.html",
+        "zh/blog/steel-structure-erection-marks-guide/index.html",
+        "zh/blog/steel-structure-erection-mistakes-guide/index.html",
+        "zh/blog/steel-structure-export-documents-guide/index.html",
+        "zh/blog/steel-structure-fabrication-drawings-documents-required/index.html",
+        "zh/blog/steel-structure-fabrication-process-guide/index.html",
+        "zh/blog/steel-structure-fabrication-tolerances-guide/index.html",
+        "zh/blog/steel-structure-factory-audit-checklist/index.html",
+        "zh/blog/steel-structure-fire-protection-coating-guide/index.html",
+        "zh/blog/steel-structure-fire-protection-guide/index.html",
+        "zh/blog/steel-structure-hs-code-classification/index.html",
+        "zh/blog/steel-structure-import-payment-terms-milestones/index.html",
+        "zh/blog/steel-structure-installation-guide/index.html",
+        "zh/blog/steel-structure-installation-mistakes/index.html",
+        "zh/blog/steel-structure-installation-process-guide/index.html",
+        "zh/blog/steel-structure-mill-test-certificate-guide/index.html",
+        "zh/blog/steel-structure-ndt-testing/index.html",
+        "zh/blog/steel-structure-packing-list-container-loading-plan-guide/index.html",
+        "zh/blog/steel-structure-partition-walls/index.html",
+        "zh/blog/steel-structure-port-demurrage-detention/index.html",
+        "zh/blog/steel-structure-pre-shipment-inspection-guide/index.html",
+        "zh/blog/steel-structure-project-timeline-drawing-to-delivery/index.html",
+        "zh/blog/steel-structure-quotation-reading-guide/index.html",
+        "zh/blog/steel-structure-quotation-validity-price-changes/index.html",
+        "zh/blog/steel-structure-receiving-unloading-guide/index.html",
+        "zh/blog/steel-structure-rfq-quotation-checklist/index.html",
+        "zh/blog/steel-structure-roof-access-safety-guide/index.html",
+        "zh/blog/steel-structure-roof-drainage-guide/index.html",
+        "zh/blog/steel-structure-roof-solar-panel-structural-load/index.html",
+        "zh/blog/steel-structure-seismic-design-guide/index.html",
+        "zh/blog/steel-structure-shipping-container-vs-breakbulk/index.html",
+        "zh/blog/steel-structure-site-acceptance-punch-list-guide/index.html",
+        "zh/blog/steel-structure-stairs-landings-guide/index.html",
+        "zh/blog/steel-structure-steel-sections-guide/index.html",
+        "zh/blog/steel-structure-surface-treatment-coating-guide/index.html",
+        "zh/blog/steel-structure-sustainability-recyclability/index.html",
+        "zh/blog/steel-structure-temporary-bracing-guide/index.html",
+        "zh/blog/steel-structure-theoretical-vs-actual-weight-guide/index.html",
+        "zh/blog/steel-structure-thermal-expansion-joints/index.html",
+        "zh/blog/steel-structure-ventilation-daylighting-guide/index.html",
+        "zh/blog/steel-structure-warranty-defect-liability/index.html",
+        "zh/blog/steel-structure-welding-quality-control-guide/index.html",
+        "zh/blog/steel-structure-wind-load-design-guide/index.html",
+        "zh/blog/steel-warehouse-cost-guide/index.html",
+        "zh/contact/index.html",
+        "zh/steel-structure-quote/index.html"
+      ],
+      "none": [
+        "admin/index.html",
+        "design/d/zh/index.html",
+        "en/about/index.html",
+        "en/agricultural-steel-buildings/index.html",
+        "en/components/fabricated-steel-beams-columns/index.html",
+        "en/components/index.html",
+        "en/components/roof-wall-cladding-systems/index.html",
+        "en/components/steel-purlins/index.html",
+        "en/components/steel-trusses/index.html",
+        "en/configurator/index.html",
+        "en/export-delivery/index.html",
+        "en/export-delivery/shipments/index.html",
+        "en/faq/index.html",
+        "en/index.html",
+        "en/installation-guidance/index.html",
+        "en/manufacturing-quality/index.html",
+        "en/markets/index.html",
+        "en/markets/indonesia/index.html",
+        "en/markets/saudi-arabia/index.html",
+        "en/markets/singapore/index.html",
+        "en/markets/tanzania/index.html",
+        "en/markets/thailand/index.html",
+        "en/markets/uae/index.html",
+        "en/privacy/index.html",
+        "en/products/custom-engineering/index.html",
+        "en/products/index.html",
+        "en/projects/cnooc-pr6-pipe-rack/index.html",
+        "en/projects/cnpc-cracking-furnace/index.html",
+        "en/projects/cnpc-liquid-furnace/index.html",
+        "en/projects/dongguan-huarun-center/index.html",
+        "en/projects/futian-bonded-zone-customs/index.html",
+        "en/projects/guangzhou-high-end-equipment-base/index.html",
+        "en/projects/luohu-mixc-skybridge/index.html",
+        "en/projects/macau-city-of-dreams-phase2/index.html",
+        "en/projects/macau-londoner/index.html",
+        "en/projects/qianhai-dreamfactory/index.html",
+        "en/projects/shantou-luxshare-electronics-center/index.html",
+        "en/projects/singapore-airport-t2-connect/index.html",
+        "en/projects/singapore-j102-mrt-station/index.html",
+        "en/projects/singapore-j107-mrt-station/index.html",
+        "en/projects/singapore-mcc-innocentre/index.html",
+        "en/projects/singapore-sats-bup-centre/index.html",
+        "en/projects/singapore/index.html",
+        "en/projects/xiegang-aviation-manufacturing/index.html",
+        "en/projects/yixian-biotech-manufacturing/index.html",
+        "en/projects/zhanjiang-logistics-port/index.html",
+        "en/resources/index.html",
+        "en/services/structural-steel-detailing/index.html",
+        "en/solutions/index.html",
+        "en/steel-supermarket-mall/index.html",
+        "en/terms/index.html",
+        "en/thank-you/index.html",
+        "en/transportation-infrastructure-steel/index.html",
+        "zh/404/index.html",
+        "zh/about/index.html",
+        "zh/agricultural-steel-buildings/index.html",
+        "zh/components/fabricated-steel-beams-columns/index.html",
+        "zh/components/index.html",
+        "zh/components/roof-wall-cladding-systems/index.html",
+        "zh/components/steel-purlins/index.html",
+        "zh/components/steel-trusses/index.html",
+        "zh/configurator/index.html",
+        "zh/export-delivery/index.html",
+        "zh/export-delivery/shipments/index.html",
+        "zh/faq/index.html",
+        "zh/index.html",
+        "zh/installation-guidance/index.html",
+        "zh/manufacturing-quality/index.html",
+        "zh/markets/index.html",
+        "zh/markets/indonesia/index.html",
+        "zh/markets/singapore/index.html",
+        "zh/markets/tanzania/index.html",
+        "zh/markets/thailand/index.html",
+        "zh/markets/uae/index.html",
+        "zh/privacy/index.html",
+        "zh/products/custom-engineering/index.html",
+        "zh/products/index.html",
+        "zh/projects/cnooc-pr6-pipe-rack/index.html",
+        "zh/projects/cnpc-cracking-furnace/index.html",
+        "zh/projects/cnpc-liquid-furnace/index.html",
+        "zh/projects/dongguan-huarun-center/index.html",
+        "zh/projects/futian-bonded-zone-customs/index.html",
+        "zh/projects/guangzhou-high-end-equipment-base/index.html",
+        "zh/projects/luohu-mixc-skybridge/index.html",
+        "zh/projects/macau-city-of-dreams-phase2/index.html",
+        "zh/projects/macau-londoner/index.html",
+        "zh/projects/qianhai-dreamfactory/index.html",
+        "zh/projects/shantou-luxshare-electronics-center/index.html",
+        "zh/projects/singapore-airport-t2-connect/index.html",
+        "zh/projects/singapore-j102-mrt-station/index.html",
+        "zh/projects/singapore-j107-mrt-station/index.html",
+        "zh/projects/singapore-mcc-innocentre/index.html",
+        "zh/projects/singapore-sats-bup-centre/index.html",
+        "zh/projects/singapore/index.html",
+        "zh/projects/xiegang-aviation-manufacturing/index.html",
+        "zh/projects/yixian-biotech-manufacturing/index.html",
+        "zh/projects/zhanjiang-logistics-port/index.html",
+        "zh/resources/index.html",
+        "zh/services/structural-steel-detailing/index.html",
+        "zh/solutions/index.html",
+        "zh/steel-supermarket-mall/index.html",
+        "zh/terms/index.html",
+        "zh/thank-you/index.html",
+        "zh/transportation-infrastructure-steel/index.html",
+        "zh/tx-quote/index.html"
+      ]
+    },
+    "violations": [],
+    "staticExpectations": {
+      "A": [
+        {
+          "page": "en/engineering-design/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/engineering-design/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/project-planning/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/project-planning/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/steel-warehouse/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/steel-warehouse/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/steel-workshop/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/steel-workshop/index.html",
+          "ok": true
+        }
+      ],
+      "B": [
+        {
+          "page": "en/commercial-public-steel-buildings/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/commercial-public-steel-buildings/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/steel-mining-factory/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/steel-mining-factory/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/markets/malaysia/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/markets/malaysia/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/special-custom-steel-structures/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/special-custom-steel-structures/index.html",
+          "ok": true
+        }
+      ],
+      "C": [
+        {
+          "page": "en/projects/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/projects/index.html",
+          "ok": true
+        }
+      ],
+      "D_none": [
+        {
+          "page": "en/contact/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/contact/index.html",
+          "ok": true
+        },
+        {
+          "page": "en/steel-structure-quote/index.html",
+          "ok": true
+        },
+        {
+          "page": "zh/steel-structure-quote/index.html",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "cert": {
+    "bannedHits": {
+      "EXC1": [
+        "en/blog/steel-structure-fabrication-tolerances-guide/index.html",
+        "en/blog/steel-structure-ndt-testing/index.html",
+        "en/blog/steel-structure-welding-quality-control-guide/index.html",
+        "zh/blog/steel-structure-fabrication-tolerances-guide/index.html",
+        "zh/blog/steel-structure-ndt-testing/index.html",
+        "zh/blog/steel-structure-welding-quality-control-guide/index.html"
+      ],
+      "EXC3": [],
+      "CSA CWB": [],
+      "Donghong": [],
+      "东弘": []
+    },
+    "factCheck": [
+      {
+        "page": "en/about/index.html",
+        "hasPeakkong": true,
+        "hasCfsTrading": true,
+        "hasEn1090No": true,
+        "hasIsoNo": true,
+        "hasCidbNo": true,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "zh/about/index.html",
+        "hasPeakkong": true,
+        "hasCfsTrading": true,
+        "hasEn1090No": true,
+        "hasIsoNo": true,
+        "hasCidbNo": true,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "en/manufacturing-quality/index.html",
+        "hasPeakkong": true,
+        "hasCfsTrading": true,
+        "hasEn1090No": true,
+        "hasIsoNo": true,
+        "hasCidbNo": true,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "zh/manufacturing-quality/index.html",
+        "hasPeakkong": true,
+        "hasCfsTrading": true,
+        "hasEn1090No": true,
+        "hasIsoNo": true,
+        "hasCidbNo": true,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "en/engineering-design/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": true,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": true,
+        "holderDisclaimer": false,
+        "excHits": 0
+      },
+      {
+        "page": "zh/engineering-design/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": true,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": true,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "en/project-planning/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "zh/project-planning/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": true,
+        "excHits": 0
+      },
+      {
+        "page": "en/steel-structure-quote/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": false,
+        "excHits": 0
+      },
+      {
+        "page": "zh/steel-structure-quote/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": false,
+        "excHits": 0
+      },
+      {
+        "page": "en/markets/uae/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": false,
+        "excHits": 0
+      },
+      {
+        "page": "zh/markets/uae/index.html",
+        "hasPeakkong": false,
+        "hasCfsTrading": false,
+        "hasEn1090No": false,
+        "hasIsoNo": false,
+        "hasCidbNo": false,
+        "holderDisclaimer": false,
+        "excHits": 0
+      }
+    ],
+    "exc1Whitelist": [
+      "en/blog/steel-structure-fabrication-tolerances-guide/index.html",
+      "en/blog/steel-structure-ndt-testing/index.html",
+      "en/blog/steel-structure-welding-quality-control-guide/index.html",
+      "zh/blog/steel-structure-fabrication-tolerances-guide/index.html",
+      "zh/blog/steel-structure-ndt-testing/index.html",
+      "zh/blog/steel-structure-welding-quality-control-guide/index.html"
+    ]
+  },
+  "hreflang": [
+    {
+      "page": "en/blog/how-to-choose-steel-structure-supplier/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/",
+      "langSwitch": "/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+    },
+    {
+      "page": "zh/blog/gangjiegou-gongchang-xuanze-zhinan/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/",
+      "langSwitch": "/en/blog/how-to-choose-steel-structure-supplier/"
+    },
+    {
+      "page": "en/blog/steel-workshop-cost-factory-building-price/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/",
+      "langSwitch": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+    },
+    {
+      "page": "zh/blog/gangjiegou-changfang-zaojia-zhinan/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "langSwitch": "/en/blog/steel-workshop-cost-factory-building-price/"
+    }
+  ],
+  "links": {
+    "fixed": [
+      {
+        "page": "en/blog/steel-structure-installation-process-guide/index.html",
+        "href": "/en/blog/how-steel-structures-packed-loaded-export/",
+        "present": true
+      },
+      {
+        "page": "zh/blog/steel-structure-installation-process-guide/index.html",
+        "href": "/zh/blog/how-steel-structures-packed-loaded-export/",
+        "present": true
+      },
+      {
+        "page": "en/blog/steel-structure-installation-process-guide/index.html",
+        "href": "/en/export-delivery/shipments/",
+        "present": true
+      },
+      {
+        "page": "zh/blog/steel-structure-installation-process-guide/index.html",
+        "href": "/zh/export-delivery/shipments/",
+        "present": true
+      },
+      {
+        "page": "en/blog/steel-structure-eave-height-clear-height-planning/index.html",
+        "href": "/en/configurator/",
+        "present": true
+      },
+      {
+        "page": "zh/blog/steel-structure-eave-height-clear-height-planning/index.html",
+        "href": "/zh/configurator/",
+        "present": true
+      }
+    ],
+    "internalAnchorCount": 26832,
+    "missingCount": 1,
+    "missing": [
+      {
+        "href": "/design/d/en/",
+        "samplePages": [
+          "design/d/zh/index.html",
+          "design/d/zh/index.html"
+        ]
+      }
+    ]
+  },
+  "home": {
+    "en": {
+      "hasHeroPicture": true,
+      "heroAvifSources": 8,
+      "preloadAvif": true,
+      "imagesrcset": 1,
+      "showcaseDataSrcset": 4,
+      "showcaseDataSrc": 2,
+      "transparentPlaceholder": 2,
+      "firstFrameLoaded": 1
+    },
+    "zh": {
+      "hasHeroPicture": true,
+      "heroAvifSources": 8,
+      "preloadAvif": true,
+      "imagesrcset": 1,
+      "showcaseDataSrcset": 4,
+      "showcaseDataSrc": 2,
+      "transparentPlaceholder": 2,
+      "firstFrameLoaded": 1
+    }
+  },
+  "schema": {
+    "/en/about/": {
+      "present": true,
+      "count": 9,
+      "mentionsPeakkong": true,
+      "mentionsNotOwn": false,
+      "excHits": 0
+    },
+    "/zh/about/": {
+      "present": true,
+      "count": 9,
+      "mentionsPeakkong": true,
+      "mentionsNotOwn": true,
+      "excHits": 0
+    }
+  },
+  "preview": {
+    "en": {
+      "gtmPresent": false,
+      "ga4MeasurementPresent": false,
+      "noindex": true
+    },
+    "zh": {
+      "gtmPresent": false,
+      "ga4MeasurementPresent": false,
+      "noindex": true
+    }
+  }
+}

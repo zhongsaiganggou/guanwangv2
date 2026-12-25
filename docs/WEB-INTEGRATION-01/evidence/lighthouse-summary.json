@@ -1,0 +1,782 @@
+{
+  "generatedAt": "2026-12-25T07:37:56.179Z",
+  "method": "Lighthouse 12.8.2, only-categories=performance, mobile simulate throttling; 3 runs per page; median reported. en-home desktop single run.",
+  "afterBase": "https://80456a97.zhongsai-website-v2.pages.dev",
+  "beforeBase": "https://0382c53a.zhongsai-website-v2.pages.dev",
+  "pages": {
+    "en-home": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/",
+      "perfMedian": 0.91,
+      "lcpMedianMs": 2058,
+      "clsMedian": 0,
+      "tbtMedianMs": 10,
+      "fcpMedianMs": 1686,
+      "siMedianMs": 4038,
+      "totalBytesMedian": 481099,
+      "imageBytesMedian": 396995,
+      "scriptBytesMedian": 5046,
+      "docBytesMedian": 16982,
+      "cssBytesMedian": 14288,
+      "fontBytesMedian": 0,
+      "requestsMedian": 19,
+      "ranges": {
+        "perf": [
+          0.99,
+          0.91,
+          0.91
+        ],
+        "lcpMs": [
+          1426,
+          2373,
+          2058
+        ],
+        "totalBytes": [
+          480971,
+          481099,
+          481121
+        ]
+      },
+      "lcpSelector": "main#main > section#top > picture.hero-bg > img",
+      "lcpSnippet": "<img src=\"https://80456a97.zhongsai-website-v2.pages.dev/images/optimized/hero-v3/he…\" srcset=\"/images/optimized/hero-v3/hero-640.jpg 640w, /images/optimized/hero-v3/her…\" sizes=\"100vw\" width=\"1536\" h",
+      "lcpPhases": [
+        "TTFB:969ms",
+        "Load Delay:0ms",
+        "Load Time:433ms",
+        "Render Delay:24ms"
+      ],
+      "topImages": [
+        {
+          "url": "eng-kingpost-1750.jpg",
+          "bytes": 127452
+        },
+        {
+          "url": "hero-960.avif",
+          "bytes": 56488
+        },
+        {
+          "url": "h-beam-assembly-machine-grid-800.avif",
+          "bytes": 39946
+        },
+        {
+          "url": "exterior-1000.avif",
+          "bytes": 33690
+        }
+      ]
+    },
+    "zh-home": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/zh/",
+      "perfMedian": 0.96,
+      "lcpMedianMs": 1650,
+      "clsMedian": 0,
+      "tbtMedianMs": 165,
+      "fcpMedianMs": 1505,
+      "siMedianMs": 3399,
+      "totalBytesMedian": 481543,
+      "imageBytesMedian": 397110,
+      "scriptBytesMedian": 4910,
+      "docBytesMedian": 17512,
+      "cssBytesMedian": 14261,
+      "fontBytesMedian": 0,
+      "requestsMedian": 19,
+      "ranges": {
+        "perf": [
+          0.98,
+          0.88,
+          0.96
+        ],
+        "lcpMs": [
+          1505,
+          1716,
+          1650
+        ],
+        "totalBytes": [
+          481527,
+          481543,
+          481564
+        ]
+      },
+      "lcpSelector": "main#main > section#top > picture.hero-bg > img",
+      "lcpSnippet": "<img src=\"https://80456a97.zhongsai-website-v2.pages.dev/images/optimized/hero-v3/he…\" srcset=\"/images/optimized/hero-v3/hero-640.jpg 640w, /images/optimized/hero-v3/her…\" sizes=\"100vw\" width=\"1536\" h",
+      "lcpPhases": [
+        "TTFB:1468ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:37ms"
+      ],
+      "topImages": [
+        {
+          "url": "eng-kingpost-1750.jpg",
+          "bytes": 127454
+        },
+        {
+          "url": "hero-960.avif",
+          "bytes": 56497
+        },
+        {
+          "url": "h-beam-assembly-machine-grid-800.avif",
+          "bytes": 39928
+        },
+        {
+          "url": "exterior-1000.avif",
+          "bytes": 33526
+        }
+      ]
+    },
+    "en-configurator": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/configurator/",
+      "perfMedian": 0.98,
+      "lcpMedianMs": 1348,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 1348,
+      "siMedianMs": 3810,
+      "totalBytesMedian": 173105,
+      "imageBytesMedian": 63177,
+      "scriptBytesMedian": 13692,
+      "docBytesMedian": 19002,
+      "cssBytesMedian": 29468,
+      "fontBytesMedian": 0,
+      "requestsMedian": 13,
+      "ranges": {
+        "perf": [
+          0.97,
+          0.99,
+          0.98
+        ],
+        "lcpMs": [
+          1814,
+          1187,
+          1348
+        ],
+        "totalBytes": [
+          173139,
+          173057,
+          173105
+        ]
+      },
+      "lcpSelector": "div.container > div.cfg-hero-grid > div.cfg-hero-copy > p.cfg-lead",
+      "lcpSnippet": "<p class=\"cfg-lead\" data-astro-cid-jhoc3uae=\"\">",
+      "lcpPhases": [
+        "TTFB:1247ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:567ms"
+      ],
+      "topImages": [
+        {
+          "url": "exterior-1000.avif",
+          "bytes": 33769
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29386
+        },
+        {
+          "url": "ywAAAAAAQABAAACAUwAOw==",
+          "bytes": 34
+        }
+      ]
+    },
+    "zh-configurator": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/zh/configurator/",
+      "perfMedian": 0.96,
+      "lcpMedianMs": 1591,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 1591,
+      "siMedianMs": 3893,
+      "totalBytesMedian": 173895,
+      "imageBytesMedian": 62976,
+      "scriptBytesMedian": 13838,
+      "docBytesMedian": 19833,
+      "cssBytesMedian": 29465,
+      "fontBytesMedian": 0,
+      "requestsMedian": 13,
+      "ranges": {
+        "perf": [
+          0.96,
+          0.96,
+          0.98
+        ],
+        "lcpMs": [
+          2000,
+          1468,
+          1591
+        ],
+        "totalBytes": [
+          173808,
+          173913,
+          173895
+        ]
+      },
+      "lcpSelector": "div.container > div.cfg-hero-grid > div.cfg-hero-copy > p.cfg-lead",
+      "lcpSnippet": "<p class=\"cfg-lead\" data-astro-cid-jhoc3uae=\"\">",
+      "lcpPhases": [
+        "TTFB:1098ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:902ms"
+      ],
+      "topImages": [
+        {
+          "url": "exterior-1000.avif",
+          "bytes": 33526
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29381
+        },
+        {
+          "url": "ywAAAAAAQABAAACAUwAOw==",
+          "bytes": 34
+        }
+      ]
+    },
+    "en-manufacturing": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/manufacturing-quality/",
+      "perfMedian": 0.58,
+      "lcpMedianMs": 13371,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 3824,
+      "siMedianMs": 11729,
+      "totalBytesMedian": 2738398,
+      "imageBytesMedian": 1876933,
+      "scriptBytesMedian": 42835,
+      "docBytesMedian": 347010,
+      "cssBytesMedian": 31098,
+      "fontBytesMedian": 0,
+      "requestsMedian": 21,
+      "ranges": {
+        "perf": [
+          0.58,
+          0.56,
+          0.67
+        ],
+        "lcpMs": [
+          13371,
+          14576,
+          11079
+        ],
+        "totalBytes": [
+          3280976,
+          2738398,
+          2672192
+        ]
+      },
+      "lcpSelector": "body.site-d > main#main > section.detail-hero > div.detail-hero-bg",
+      "lcpSnippet": "<div class=\"detail-hero-bg\" style=\"background-image: url(&quot;/images/manufacturing/real/factory-overview-9819.jp…&quot;);\" data-astro-cid-geo3jpby=\"\">",
+      "lcpPhases": [
+        "TTFB:942ms",
+        "Load Delay:6209ms",
+        "Load Time:6194ms",
+        "Render Delay:26ms"
+      ],
+      "topImages": [
+        {
+          "url": "factory-overview-9819.jpg",
+          "bytes": 743231
+        },
+        {
+          "url": "cutting-prep-9809.jpg",
+          "bytes": 527980
+        },
+        {
+          "url": "factory-yard-gantry-crane.jpg",
+          "bytes": 408282
+        },
+        {
+          "url": "design-office-drafting-chain.webp",
+          "bytes": 168067
+        }
+      ]
+    },
+    "en-engineering": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/engineering-design/",
+      "perfMedian": 0.61,
+      "lcpMedianMs": 7175,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 4650,
+      "siMedianMs": 6581,
+      "totalBytesMedian": 2343394,
+      "imageBytesMedian": 1436769,
+      "scriptBytesMedian": 43693,
+      "docBytesMedian": 346835,
+      "cssBytesMedian": 33036,
+      "fontBytesMedian": 0,
+      "requestsMedian": 25,
+      "ranges": {
+        "perf": [
+          0.64,
+          0.56,
+          0.61
+        ],
+        "lcpMs": [
+          5948,
+          13430,
+          7175
+        ],
+        "totalBytes": [
+          2343394,
+          2695752,
+          2317163
+        ]
+      },
+      "lcpSelector": "body.site-d > main#main > section.detail-hero > div.detail-hero-bg",
+      "lcpSnippet": "<div class=\"detail-hero-bg\" style=\"background-image: url('/images/company/factory-aerial-panorama.jpg');\" data-astro-cid-fazq5lwg=\"\">",
+      "lcpPhases": [
+        "TTFB:980ms",
+        "Load Delay:1526ms",
+        "Load Time:3414ms",
+        "Render Delay:28ms"
+      ],
+      "topImages": [
+        {
+          "url": "01-drawing-review.jpg",
+          "bytes": 591654
+        },
+        {
+          "url": "tekla-model.jpg",
+          "bytes": 417496
+        },
+        {
+          "url": "factory-aerial-panorama.jpg",
+          "bytes": 339675
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29381
+        }
+      ]
+    },
+    "en-workshop": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/steel-workshop/",
+      "perfMedian": 0.64,
+      "lcpMedianMs": 8393,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 3703,
+      "siMedianMs": 5427,
+      "totalBytesMedian": 1582375,
+      "imageBytesMedian": 717870,
+      "scriptBytesMedian": 43737,
+      "docBytesMedian": 343276,
+      "cssBytesMedian": 31116,
+      "fontBytesMedian": 0,
+      "requestsMedian": 19,
+      "ranges": {
+        "perf": [
+          0.59,
+          0.72,
+          0.64
+        ],
+        "lcpMs": [
+          9537,
+          6207,
+          8393
+        ],
+        "totalBytes": [
+          1722337,
+          1582375,
+          1501425
+        ]
+      },
+      "lcpSelector": "body.site-d > main#main > section.detail-hero > div.detail-hero-bg",
+      "lcpSnippet": "<div class=\"detail-hero-bg\" style=\"background-image: url('/images/products/app-industrial-workshop-hero.jpg');\" data-astro-cid-cev3amvf=\"\">",
+      "lcpPhases": [
+        "TTFB:1281ms",
+        "Load Delay:2141ms",
+        "Load Time:6064ms",
+        "Render Delay:51ms"
+      ],
+      "topImages": [
+        {
+          "url": "app-industrial-workshop-hero.jpg",
+          "bytes": 688484
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29386
+        }
+      ]
+    },
+    "en-warehouse": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/steel-warehouse/",
+      "perfMedian": 0.72,
+      "lcpMedianMs": 5908,
+      "clsMedian": 0,
+      "tbtMedianMs": 15,
+      "fcpMedianMs": 2156,
+      "siMedianMs": 5917,
+      "totalBytesMedian": 1532799,
+      "imageBytesMedian": 716282,
+      "scriptBytesMedian": 43782,
+      "docBytesMedian": 340378,
+      "cssBytesMedian": 31137,
+      "fontBytesMedian": 0,
+      "requestsMedian": 19,
+      "ranges": {
+        "perf": [
+          0.7,
+          0.74,
+          0.72
+        ],
+        "lcpMs": [
+          5908,
+          5939,
+          5632
+        ],
+        "totalBytes": [
+          1532799,
+          1506687,
+          1555254
+        ]
+      },
+      "lcpSelector": "body.site-d > main#main > section.detail-hero > div.detail-hero-bg",
+      "lcpSnippet": "<div class=\"detail-hero-bg\" style=\"background-image: url('/images/products/app-warehouse-logistics-hero.jpg');\" data-astro-cid-vvvhvjlu=\"\">",
+      "lcpPhases": [
+        "TTFB:1698ms",
+        "Load Delay:238ms",
+        "Load Time:3950ms",
+        "Render Delay:22ms"
+      ],
+      "topImages": [
+        {
+          "url": "app-warehouse-logistics-hero.jpg",
+          "bytes": 686824
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29622
+        }
+      ]
+    },
+    "en-thailand": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/markets/thailand/",
+      "perfMedian": 0.99,
+      "lcpMedianMs": 1340,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 1234,
+      "siMedianMs": 3156,
+      "totalBytesMedian": 125994,
+      "imageBytesMedian": 29382,
+      "scriptBytesMedian": 12186,
+      "docBytesMedian": 13556,
+      "cssBytesMedian": 22854,
+      "fontBytesMedian": 0,
+      "requestsMedian": 8,
+      "ranges": {
+        "perf": [
+          0.98,
+          0.99,
+          1
+        ],
+        "lcpMs": [
+          1551,
+          1340,
+          1080
+        ],
+        "totalBytes": [
+          126008,
+          125942,
+          125994
+        ]
+      },
+      "lcpSelector": "main#main > section.about-hero > div.container > p.about-hero-desc",
+      "lcpSnippet": "<p class=\"about-hero-desc\">",
+      "lcpPhases": [
+        "TTFB:1540ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:11ms"
+      ],
+      "topImages": [
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29382
+        }
+      ]
+    },
+    "en-contact": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/contact/",
+      "perfMedian": 0.7,
+      "lcpMedianMs": 5509,
+      "clsMedian": 0,
+      "tbtMedianMs": 45,
+      "fcpMedianMs": 1840,
+      "siMedianMs": 7024,
+      "totalBytesMedian": 1580454,
+      "imageBytesMedian": 772807,
+      "scriptBytesMedian": 42636,
+      "docBytesMedian": 339405,
+      "cssBytesMedian": 29977,
+      "fontBytesMedian": 0,
+      "requestsMedian": 18,
+      "ranges": {
+        "perf": [
+          0.76,
+          0.7,
+          0.59
+        ],
+        "lcpMs": [
+          5509,
+          5454,
+          9424
+        ],
+        "totalBytes": [
+          1580454,
+          1379759,
+          1770276
+        ]
+      },
+      "lcpSelector": "section.contact-hero > div.container > div.contact-hero-visual > img",
+      "lcpSnippet": "<img src=\"/images/manufacturing/real/factory-overview-9819.jpg\" alt=\"ZhongSai steel structure manufacturing facility\" width=\"600\" height=\"450\" loading=\"eager\" data-astro-cid-4irszvcr=\"\">",
+      "lcpPhases": [
+        "TTFB:1058ms",
+        "Load Delay:0ms",
+        "Load Time:4442ms",
+        "Render Delay:9ms"
+      ],
+      "topImages": [
+        {
+          "url": "factory-overview-9819.jpg",
+          "bytes": 743205
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29602
+        }
+      ]
+    },
+    "en-article-eave": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/blog/steel-structure-eave-height-clear-height-planning/",
+      "perfMedian": 0.94,
+      "lcpMedianMs": 1997,
+      "clsMedian": 0.0054,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 1929,
+      "siMedianMs": 4820,
+      "totalBytesMedian": 1842001,
+      "imageBytesMedian": 1737309,
+      "scriptBytesMedian": 14416,
+      "docBytesMedian": 17191,
+      "cssBytesMedian": 25291,
+      "fontBytesMedian": 0,
+      "requestsMedian": 14,
+      "ranges": {
+        "perf": [
+          0.94,
+          0.88,
+          0.97
+        ],
+        "lcpMs": [
+          1994,
+          2465,
+          1997
+        ],
+        "totalBytes": [
+          1842001,
+          1841941,
+          1842162
+        ]
+      },
+      "lcpSelector": "div.article-layout > article.article-content-wrapper > header.article-header > p.article-excerpt",
+      "lcpSnippet": "<p class=\"article-excerpt\" data-astro-cid-42eftrzy=\"\">",
+      "lcpPhases": [
+        "TTFB:1642ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:352ms"
+      ],
+      "topImages": [
+        {
+          "url": "mezzanine-height.jpg",
+          "bytes": 626506
+        },
+        {
+          "url": "crane-headroom.jpg",
+          "bytes": 611301
+        },
+        {
+          "url": "eave-section.jpg",
+          "bytes": 416181
+        },
+        {
+          "url": "cover-fb5e5809-800.avif",
+          "bytes": 54109
+        }
+      ]
+    },
+    "zh-article-cost": {
+      "runs": 3,
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "perfMedian": 0.94,
+      "lcpMedianMs": 2255,
+      "clsMedian": 0,
+      "tbtMedianMs": 9,
+      "fcpMedianMs": 2255,
+      "siMedianMs": 3839,
+      "totalBytesMedian": 1495584,
+      "imageBytesMedian": 451274,
+      "scriptBytesMedian": 43567,
+      "docBytesMedian": 344091,
+      "cssBytesMedian": 28844,
+      "fontBytesMedian": 0,
+      "requestsMedian": 19,
+      "ranges": {
+        "perf": [
+          0.94,
+          0.97,
+          0.79
+        ],
+        "lcpMs": [
+          2255,
+          1986,
+          3710
+        ],
+        "totalBytes": [
+          1495584,
+          1357343,
+          1733561
+        ]
+      },
+      "lcpSelector": "div.legacy-article-body > div.container > div.answer-block > p",
+      "lcpSnippet": "<p data-astro-cid-suqj42rw=\"\">",
+      "lcpPhases": [
+        "TTFB:1243ms",
+        "Load Delay:0ms",
+        "Load Time:0ms",
+        "Render Delay:1012ms"
+      ],
+      "topImages": [
+        {
+          "url": "application-industrial-workshop-frame.jpg",
+          "bytes": 421654
+        },
+        {
+          "url": "logo-horizontal-white-720.avif",
+          "bytes": 29620
+        }
+      ]
+    }
+  },
+  "before": {
+    "en-home": {
+      "runs": 3,
+      "url": "https://0382c53a.zhongsai-website-v2.pages.dev/en/",
+      "perfMedian": 0.9,
+      "lcpMedianMs": 2869,
+      "clsMedian": 0,
+      "tbtMedianMs": 0,
+      "fcpMedianMs": 1894,
+      "siMedianMs": 5760,
+      "totalBytesMedian": 801928,
+      "imageBytesMedian": 718637,
+      "scriptBytesMedian": 4529,
+      "docBytesMedian": 16759,
+      "cssBytesMedian": 14254,
+      "fontBytesMedian": 0,
+      "requestsMedian": 21,
+      "ranges": {
+        "perf": [
+          0.86,
+          0.9,
+          0.91
+        ],
+        "lcpMs": [
+          3261,
+          2471,
+          2869
+        ],
+        "totalBytes": [
+          802032,
+          801928,
+          801919
+        ]
+      },
+      "lcpSelector": "body > main#main > section#top > img.hero-bg",
+      "lcpSnippet": "<img class=\"hero-bg\" src=\"https://0382c53a.zhongsai-website-v2.pages.dev/images/home-v3/hero-960.jpg\" srcset=\"/images/home-v3/hero-960.jpg 960w, /images/home-v3/hero-1536.jpg 1536w\" sizes=\"100vw\" widt",
+      "lcpPhases": [
+        "TTFB:1533ms",
+        "Load Delay:0ms",
+        "Load Time:1636ms",
+        "Render Delay:93ms"
+      ],
+      "topImages": [
+        {
+          "url": "hero-1536.jpg",
+          "bytes": 201659
+        },
+        {
+          "url": "eng-kingpost-1750.jpg",
+          "bytes": 127452
+        },
+        {
+          "url": "hero-960.jpg",
+          "bytes": 85589
+        },
+        {
+          "url": "frame-1000.avif",
+          "bytes": 47915
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "enHome": {
+      "perf": 0.68,
+      "lcp": 2544.4645,
+      "cls": 0,
+      "tbt": 0,
+      "fcp": 2490.9645,
+      "si": 4577.86159999566,
+      "totalBytes": 481095,
+      "imageBytes": 396944,
+      "scriptBytes": 5105,
+      "docBytes": 16988,
+      "cssBytes": 14320,
+      "fontBytes": 0,
+      "requests": 19,
+      "lcpSelector": "main#main > section#top > picture.hero-bg > img",
+      "lcpSnippet": "<img src=\"https://80456a97.zhongsai-website-v2.pages.dev/images/optimized/hero-v3/he…\" srcset=\"/images/optimized/hero-v3/hero-640.jpg 640w, /images/optimized/hero-v3/her…\" sizes=\"100vw\" width=\"1536\" h",
+      "lcpPhases": [
+        "TTFB:1848ms",
+        "Load Delay:0ms",
+        "Load Time:476ms",
+        "Render Delay:221ms"
+      ],
+      "topImages": [
+        {
+          "url": "eng-kingpost-1750.jpg",
+          "bytes": 127450
+        },
+        {
+          "url": "hero-960.avif",
+          "bytes": 56482
+        },
+        {
+          "url": "h-beam-assembly-machine-grid-800.avif",
+          "bytes": 39986
+        },
+        {
+          "url": "exterior-1000.avif",
+          "bytes": 33549
+        }
+      ],
+      "url": "https://80456a97.zhongsai-website-v2.pages.dev/en/"
+    }
+  }
+}

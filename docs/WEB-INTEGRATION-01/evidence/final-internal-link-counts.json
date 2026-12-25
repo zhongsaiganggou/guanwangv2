@@ -1,0 +1,82 @@
+[
+  {
+    "page": "/en/contact/",
+    "internalLinksUnique": 3,
+    "links": [
+      "/en/",
+      "/en/configurator/",
+      "/en/blog/how-steel-structures-packed-loaded-export/"
+    ]
+  },
+  {
+    "page": "/zh/contact/",
+    "internalLinksUnique": 3,
+    "links": [
+      "/zh/",
+      "/zh/configurator/",
+      "/zh/blog/how-steel-structures-packed-loaded-export/"
+    ]
+  },
+  {
+    "page": "/en/export-delivery/shipments/",
+    "internalLinksUnique": 2,
+    "links": [
+      "/en/export-delivery/",
+      "/en/blog/how-steel-structures-packed-loaded-export/"
+    ]
+  },
+  {
+    "page": "/zh/export-delivery/shipments/",
+    "internalLinksUnique": 2,
+    "links": [
+      "/zh/export-delivery/",
+      "/zh/blog/how-steel-structures-packed-loaded-export/"
+    ]
+  },
+  {
+    "page": "/en/steel-structure-quote/",
+    "internalLinksUnique": 3,
+    "links": [
+      "/en/",
+      "/en/blog/steel-structure-quotation-reading-guide/",
+      "/en/engineering-design/"
+    ]
+  },
+  {
+    "page": "/zh/steel-structure-quote/",
+    "internalLinksUnique": 3,
+    "links": [
+      "/zh/",
+      "/zh/blog/steel-structure-quotation-reading-guide/",
+      "/zh/engineering-design/"
+    ]
+  },
+  {
+    "page": "/en/configurator/",
+    "internalLinksUnique": 8,
+    "links": [
+      "/en/",
+      "/en/steel-structure-quote/",
+      "/en/steel-workshop/",
+      "/en/steel-warehouse/",
+      "/en/agricultural-steel-buildings/",
+      "/en/commercial-public-steel-buildings/",
+      "/en/steel-mining-factory/",
+      "/en/special-custom-steel-structures/"
+    ]
+  },
+  {
+    "page": "/zh/configurator/",
+    "internalLinksUnique": 8,
+    "links": [
+      "/zh/",
+      "/zh/steel-structure-quote/",
+      "/zh/steel-workshop/",
+      "/zh/steel-warehouse/",
+      "/zh/agricultural-steel-buildings/",
+      "/zh/commercial-public-steel-buildings/",
+      "/zh/steel-mining-factory/",
+      "/zh/special-custom-steel-structures/"
+    ]
+  }
+]

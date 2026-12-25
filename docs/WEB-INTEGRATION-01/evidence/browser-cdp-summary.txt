@@ -1,0 +1,241 @@
+{
+  "showcase": {
+    "before": {
+      "scrollY": 0,
+      "frames": [
+        {
+          "k": "exterior",
+          "loaded": "true",
+          "src": "/images/design-tool/v2/exterior-1000.webp",
+          "dataSrc": null,
+          "nw": 358,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": true,
+              "data": false
+            },
+            {
+              "t": "image/webp",
+              "src": true,
+              "data": false
+            }
+          ]
+        },
+        {
+          "k": "frame",
+          "loaded": null,
+          "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAA",
+          "dataSrc": "/images/design-tool/v2/frame-1000.webp",
+          "nw": 1,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": false,
+              "data": true
+            },
+            {
+              "t": "image/webp",
+              "src": false,
+              "data": true
+            }
+          ]
+        },
+        {
+          "k": "xray",
+          "loaded": null,
+          "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAA",
+          "dataSrc": "/images/design-tool/v2/xray-1000.webp",
+          "nw": 1,
+          "sources": [
+            {
+              "t": "image/avif",
+              "src": false,
+              "data": true
+            },
+            {
+              "t": "image/webp",
+              "src": false,
+              "data": true
+            }
+          ]
+        }
+      ]
+    },
+    "prewarmMs": 216,
+    "afterScroll": {
+      "scrollY": 726,
+      "y": 80,
+      "frames": [
+        {
+          "k": "exterior",
+          "loaded": "true",
+          "cur": "exterior-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        },
+        {
+          "k": "frame",
+          "loaded": "true",
+          "cur": "frame-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        },
+        {
+          "k": "xray",
+          "loaded": "true",
+          "cur": "xray-640.avif",
+          "nw": 358,
+          "complete": true,
+          "dataSrc": null,
+          "sourcesStillData": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    "switchFrameMs": 107,
+    "afterClick": {
+      "mode": "frame",
+      "loading": null,
+      "activeFrameClass": "dt-frame is-active",
+      "cur": "frame-640.avif",
+      "nw": 358,
+      "loaded": "true"
+    },
+    "afterClick2": {
+      "mode": "xray",
+      "activeFrameClass": "dt-frame is-active",
+      "cur": "xray-640.avif",
+      "nw": 358
+    }
+  },
+  "home": {
+    "home-en-1920": {
+      "w": 1920,
+      "h": 1080,
+      "dpr": 1,
+      "cw": 1920,
+      "sw": 1920,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-1440": {
+      "w": 1440,
+      "h": 900,
+      "dpr": 1,
+      "cw": 1440,
+      "sw": 1440,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-1024": {
+      "w": 1024,
+      "h": 768,
+      "dpr": 1,
+      "cw": 1024,
+      "sw": 1024,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-1280.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-768": {
+      "w": 768,
+      "h": 1024,
+      "dpr": 1,
+      "cw": 768,
+      "sw": 768,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-960.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-430": {
+      "w": 430,
+      "h": 932,
+      "dpr": 1,
+      "cw": 430,
+      "sw": 430,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-390": {
+      "w": 390,
+      "h": 844,
+      "dpr": 1,
+      "cw": 390,
+      "sw": 390,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    },
+    "home-en-360": {
+      "w": 360,
+      "h": 780,
+      "dpr": 1,
+      "cw": 360,
+      "sw": 360,
+      "overflow": 0,
+      "hero": "hero-1536.avif",
+      "srcAttr": "hero-1536.jpg",
+      "sizes": "100vw",
+      "heroEntries": [
+        "hero-640.avif",
+        "hero-1536.avif"
+      ]
+    }
+  },
+  "matrixCount": 84,
+  "overflowFails": [],
+  "maxOverflow": 0,
+  "titles": 12,
+  "screenshots": {
+    "home-zh": 250276,
+    "about-en": 237238,
+    "manufacturing-zh": 1018111,
+    "projects-en": 510969,
+    "article-cost-zh": 112586,
+    "article-eave-en": 107961
+  }
+}
