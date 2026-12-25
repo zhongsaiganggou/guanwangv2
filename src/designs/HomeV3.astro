@@ -497,7 +497,9 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
   <SEOHead title={title} description={description} lang={lang} noindex={isPreview} />
   <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
   <script is:inline>document.documentElement.className += ' js';</script>
-  <link rel="preload" as="image" href="/images/home-v3/hero-1536.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif"
+        imagesrcset="/images/optimized/hero-v3/hero-640.avif 640w, /images/optimized/hero-v3/hero-960.avif 960w, /images/optimized/hero-v3/hero-1280.avif 1280w, /images/optimized/hero-v3/hero-1536.avif 1536w"
+        imagesizes="100vw" fetchpriority="high" />
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
@@ -566,10 +568,19 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
 
     <!-- S1 首屏 -->
     <section class="hero" id="top" data-screen-label="S1 首屏">
-      <img class="hero-bg" src="/images/home-v3/hero-1536.jpg"
-           srcset="/images/home-v3/hero-960.jpg 960w, /images/home-v3/hero-1536.jpg 1536w" sizes="100vw"
-           width="1536" height="864" fetchpriority="high" decoding="async"
-           alt={t['hero.alt']}>
+      <picture class="hero-bg">
+        <source type="image/avif"
+                srcset="/images/optimized/hero-v3/hero-640.avif 640w, /images/optimized/hero-v3/hero-960.avif 960w, /images/optimized/hero-v3/hero-1280.avif 1280w, /images/optimized/hero-v3/hero-1536.avif 1536w"
+                sizes="100vw" />
+        <source type="image/webp"
+                srcset="/images/optimized/hero-v3/hero-640.webp 640w, /images/optimized/hero-v3/hero-960.webp 960w, /images/optimized/hero-v3/hero-1280.webp 1280w, /images/optimized/hero-v3/hero-1536.webp 1536w"
+                sizes="100vw" />
+        <img src="/images/optimized/hero-v3/hero-1536.jpg"
+             srcset="/images/optimized/hero-v3/hero-640.jpg 640w, /images/optimized/hero-v3/hero-960.jpg 960w, /images/optimized/hero-v3/hero-1280.jpg 1280w, /images/optimized/hero-v3/hero-1536.jpg 1536w"
+             sizes="100vw"
+             width="1536" height="864" fetchpriority="high" decoding="async"
+             alt={t['hero.alt']}>
+      </picture>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
@@ -679,8 +690,9 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
             <div class="spec-row"><dt>{t['s2.process']}</dt><dd>{t['s2.processVal']}</dd></div>
           </dl>
           <div class="chips">
-            <span class="chip">CE EN 1090</span><span class="chip">CIDB</span><span class="chip">ISO 3834-2</span>
+            <span class="chip">CE EN 1090-1 EXC2</span><span class="chip">CIDB IBS</span><span class="chip">ISO 3834-2</span>
           </div>
+          <p style="margin:8px 0 0;font-size:11px;line-height:1.5;opacity:.82">{lang === 'zh' ? '证书由所列第三方持证人持有，非中赛自身证书，详见关于我们。' : 'Certificates are held by named third-party holders, not ZhongSai itself. Details on About.'}</p>
         </div>
       </div>
     </section>
@@ -1190,7 +1202,7 @@ const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dat
       </nav>
       <div class="footer-right">
         <div class="chips">
-          <span class="chip">CE EN 1090</span><span class="chip">CIDB</span><span class="chip">ISO 3834-2</span>
+          <span class="chip">CE EN 1090-1 EXC2</span><span class="chip">CIDB IBS</span><span class="chip">ISO 3834-2</span>
         </div>
         <div class="footer-tools">
           

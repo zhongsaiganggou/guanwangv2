@@ -118,9 +118,9 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'ISO 3834-2', desc: '熔焊质量综合要求', holder: '惠州市东弘钢构有限公司', valid: '2026-08-25 至 2029-08-24' },
-  { name: 'EN 1090 EXC1–EXC3', desc: '钢结构构件 CE/CPR 工厂生产控制', holder: '惠州市东弘钢构有限公司', valid: '2026-08-26 签发' },
-  { name: 'CIDB IBS', desc: '马来西亚工业化建筑系统注册（经销商类别）', holder: 'CFS Trading & Construction Sdn. Bhd. / 惠州汇景工厂', valid: '2026-01-23 至 2027-01-23' }
+  { name: 'EN 1090-1 CE（EXC2）', desc: '钢结构构件，EN 1090-1:2009+A1:2011，执行等级最高 EXC2', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD.（东莞谢岗）', no: '1381-CPR-902', valid: '有条件有效——在协调标准及制造/工厂生产控制条件未发生重大变化期间有效，并须接受监督审核' },
+  { name: 'ISO 3834-2', desc: '钢结构件熔焊，EN ISO 3834-2:2021', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD.（东莞谢岗）', no: '24/1028-3834', valid: '2024-01-10 至 2027-01-09' },
+  { name: 'CIDB IBS', desc: '金属框架体系——桥梁与钢结构构件（Distributor 类别）', holder: 'CFS TRADING & CONSTRUCTION SDN. BHD.（1582006-U）；登记工厂：HUIZHOU HUIJING STEEL STRUCTURE CO., LTD.（惠州博罗）', no: 'IBS231/039', valid: '2026-01-23 至 2027-01-23' }
 ];
 
 
@@ -345,7 +345,7 @@ const relatedLinks = [
         </figure>
       </div>
       <div style="margin-top: 24px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13.5px; line-height: 1.7;"><strong>重要说明：</strong>具体防腐保护体系根据项目环境、腐蚀等级、客户规范、当地标准和设计寿命要求确定。我们不对所有项目采用统一涂层方案，也不承诺未经项目工程分析的固定防腐寿命。</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>上述证书由所列第三方持证人持有，均非深圳市中赛钢结构进出口有限公司自身证书。持证人、证书编号、适用范围与有效期以证书原件核对为准；具体项目适用性在报价前确认。</p>
       </div>
     </div>
   </section>
@@ -389,7 +389,7 @@ const relatedLinks = [
           <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
             <h4>{cert.name}</h4>
             <p>{cert.desc}</p>
-            <span class="cert-meta">持证：{cert.holder} · {cert.valid}</span>
+            <span class="cert-meta">证书编号：{cert.no} · 持证人：{cert.holder} · 有效期：{cert.valid}</span>
           </div>
         ))}
       </div>

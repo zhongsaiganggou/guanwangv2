@@ -118,9 +118,9 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'ISO 3834-2', desc: 'Comprehensive quality requirements for fusion welding', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: '2026-08-25 – 2029-08-24' },
-  { name: 'EN 1090 EXC1–EXC3', desc: 'CE/CPR factory production control for structural steel components', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: 'Issued 2026-08-26' },
-  { name: 'CIDB IBS', desc: 'Malaysian Industrialised Building System registration (Distributor category)', holder: 'CFS Trading & Construction Sdn. Bhd. / Huizhou Huijing factory', valid: '2026-01-23 – 2027-01-23' }
+  { name: 'EN 1090-1 CE (EXC2)', desc: 'Structural steel components, EN 1090-1:2009+A1:2011, execution class up to EXC2', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)', no: '1381-CPR-902', valid: 'Conditional — valid while the harmonised standard and manufacturing/FPC conditions remain unchanged, subject to surveillance audits' },
+  { name: 'ISO 3834-2', desc: 'Fusion welding of steel structures, EN ISO 3834-2:2021', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)', no: '24/1028-3834', valid: '2024-01-10 – 2027-01-09' },
+  { name: 'CIDB IBS', desc: 'Metal Framing System – Bridge and Structural Steel Components (Distributor category)', holder: 'CFS TRADING & CONSTRUCTION SDN. BHD. (1582006-U); registered factory: HUIZHOU HUIJING STEEL STRUCTURE CO., LTD. (Boluo, Huizhou)', no: 'IBS231/039', valid: '2026-01-23 – 2027-01-23' }
 ];
 
 
@@ -345,7 +345,7 @@ const relatedLinks = [
         </figure>
       </div>
       <div style="margin-top: 24px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13.5px; line-height: 1.7;"><strong>Important:</strong> The specific corrosion protection system is determined based on project environment, corrosion category, client specification, local standards and design life requirements. We do not apply a one-size-fits-all coating system to all projects, and do not commit to a fixed protection life without project engineering analysis.</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>Note:</strong> These certificates are held by the third-party certificate holders named above and are not certificates issued to Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd. Holder, certificate number, scope and validity are confirmed against the original certificates; applicability to a specific project is confirmed before quotation.</p>
       </div>
     </div>
   </section>
@@ -389,7 +389,7 @@ const relatedLinks = [
           <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
             <h4>{cert.name}</h4>
             <p>{cert.desc}</p>
-            <span class="cert-meta">Holder: {cert.holder} · {cert.valid}</span>
+            <span class="cert-meta">Certificate No.: {cert.no} · Holder: {cert.holder} · Validity: {cert.valid}</span>
           </div>
         ))}
       </div>

@@ -747,6 +747,12 @@ html[data-rm="1"] .cr-label { transform: translate(0, -50%); transition: opacity
   position: absolute;
   inset: 0;
   z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero-bg img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;

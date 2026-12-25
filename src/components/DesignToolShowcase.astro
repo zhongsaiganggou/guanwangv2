@@ -79,16 +79,29 @@ const sizes = '(max-width: 1024px) 92vw, (max-width: 1360px) 60vw, 780px';
           <div class="dt-stage-media" data-dt-stage-media>
             {modes.map((mode, i) => {
               const tile = DESIGN_TOOL_IMAGES[mode.key];
+              const isFirst = i === 0;
               return (
                 <picture
-                  class:list={['dt-frame', { 'is-active': i === 0 }]}
+                  class:list={['dt-frame', { 'is-active': isFirst }]}
                   data-dt-frame={mode.key}
-                  aria-hidden={i === 0 ? 'false' : 'true'}
+                  data-dt-loaded={isFirst ? 'true' : undefined}
+                  aria-hidden={isFirst ? 'false' : 'true'}
                 >
-                  <source type="image/avif" srcset={tile.avifSet} sizes={sizes} />
-                  <source type="image/webp" srcset={tile.webpSet} sizes={sizes} />
+                  <source
+                    type="image/avif"
+                    srcset={isFirst ? tile.avifSet : undefined}
+                    data-srcset={isFirst ? undefined : tile.avifSet}
+                    sizes={sizes}
+                  />
+                  <source
+                    type="image/webp"
+                    srcset={isFirst ? tile.webpSet : undefined}
+                    data-srcset={isFirst ? undefined : tile.webpSet}
+                    sizes={sizes}
+                  />
                   <img
-                    src={tile.src}
+                    src={isFirst ? tile.src : 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=='}
+                    data-src={isFirst ? undefined : tile.src}
                     width={tile.width}
                     height={tile.height}
                     loading="lazy"
@@ -178,26 +191,81 @@ const sizes = '(max-width: 1024px) 92vw, (max-width: 1360px) 60vw, 780px';
     const nums = Array.from(root.querySelectorAll<HTMLElement>('[data-dt-mode-num]'));
     const titleEl = root.querySelector<HTMLElement>('[data-dt-mode-title]');
     const bodyEl = root.querySelector<HTMLElement>('[data-dt-mode-body]');
+    const frameLoads = new Map<HTMLPictureElement, Promise<void>>();
     let current = data[0].key;
+    let requestId = 0;
+
+    // 隐藏帧只输出 data-srcset / data-src，不参与首屏网络请求；切换或进入视口预加载时再真正加载。
+    const loadFrame = (frame: HTMLPictureElement): Promise<void> => {
+      if (frame.dataset.dtLoaded === 'true') return Promise.resolve();
+      const existing = frameLoads.get(frame);
+      if (existing) return existing;
+      const task = new Promise<void>((resolve) => {
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          frame.dataset.dtLoaded = 'true';
+          resolve();
+        };
+        frame.querySelectorAll<HTMLSourceElement>('source[data-srcset]').forEach((source) => {
+          const value = source.dataset.srcset;
+          if (value) source.srcset = value;
+          source.removeAttribute('data-srcset');
+        });
+        const img = frame.querySelector<HTMLImageElement>('img[data-src]');
+        if (!img) {
+          finish();
+          return;
+        }
+        const settleAfterDecode = () => {
+          if (typeof img.decode === 'function') img.decode().then(finish).catch(finish);
+          else finish();
+        };
+        img.addEventListener('load', settleAfterDecode, { once: true });
+        img.addEventListener('error', finish, { once: true });
+        const src = img.dataset.src;
+        if (src) {
+          img.src = src;
+          img.removeAttribute('data-src');
+        }
+        if (img.complete && img.naturalWidth > 0) settleAfterDecode();
+      });
+      frameLoads.set(frame, task);
+      return task;
+    };
 
     const applyMode = (key: string) => {
       const item = data.find((m) => m.key === key);
       if (!item) return;
-      current = item.key;
-      root.dataset.mode = item.key;
-      tabs.forEach((tab) => {
-        const on = tab.dataset.dtTab === item.key;
-        tab.classList.toggle('is-active', on);
-        tab.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      frames.forEach((frame) => {
-        const on = frame.dataset.dtFrame === item.key;
-        frame.classList.toggle('is-active', on);
-        frame.setAttribute('aria-hidden', on ? 'false' : 'true');
-      });
-      nums.forEach((n) => { n.textContent = item.num; });
-      if (titleEl) titleEl.textContent = item.title;
-      if (bodyEl) bodyEl.textContent = item.body;
+      const ticket = ++requestId;
+      const targetFrame = frames.find((frame) => frame.dataset.dtFrame === item.key);
+      const paint = () => {
+        if (ticket !== requestId) return;
+        current = item.key;
+        root.dataset.mode = item.key;
+        delete root.dataset.dtLoading;
+        tabs.forEach((tab) => {
+          const on = tab.dataset.dtTab === item.key;
+          tab.classList.toggle('is-active', on);
+          tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        frames.forEach((frame) => {
+          const on = frame.dataset.dtFrame === item.key;
+          frame.classList.toggle('is-active', on);
+          frame.setAttribute('aria-hidden', on ? 'false' : 'true');
+        });
+        nums.forEach((n) => { n.textContent = item.num; });
+        if (titleEl) titleEl.textContent = item.title;
+        if (bodyEl) bodyEl.textContent = item.body;
+      };
+
+      if (!targetFrame || targetFrame.dataset.dtLoaded === 'true') {
+        paint();
+        return;
+      }
+      root.dataset.dtLoading = item.key;
+      loadFrame(targetFrame).then(paint);
     };
 
     tabs.forEach((tab, index) => {
@@ -216,6 +284,22 @@ const sizes = '(max-width: 1024px) 92vw, (max-width: 1360px) 60vw, 780px';
     });
 
     applyMode(current);
+
+    // 进入视口后利用空闲时间预加载其余两帧；不阻塞首屏与 LCP，曝光后再切换时无需等待。
+    const stage = root.querySelector<HTMLElement>('[data-dt-stage-media]');
+    if (stage && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries, observer) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        const preload = () => frames.forEach((frame) => { loadFrame(frame); });
+        if ('requestIdleCallback' in window) {
+          window.requestIdleCallback(preload, { timeout: 1800 });
+        } else {
+          window.setTimeout(preload, 350);
+        }
+      }, { rootMargin: '240px 0px' });
+      io.observe(stage);
+    }
   });
 </script>
 

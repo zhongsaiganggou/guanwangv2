@@ -1,4 +1,4 @@
-﻿---
+---
 // BaseLayout.astro - 统一页面布局
 import SEOHead from '../components/SEOHead.astro';
 import Header from '../components/Header.astro';
@@ -7,6 +7,7 @@ import Analytics from '../components/Analytics.astro';
 import SiteContactD from '../components/SiteContactD.astro';
 import { buildOrganizationJsonLd, buildBreadcrumbJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import faqSchema from '../data/faq-schema.json';
+import { EXPLICIT_LANGUAGE_PAIRS } from '../data/language-pairs';
 import '../styles/global.css';
 import '../styles/site-d.css';
 import '../styles/motion-c9.css';
@@ -55,6 +56,8 @@ const orgLd = !noindex ? buildOrganizationJsonLd() : null;
 const crumbLd = !isHome && !noindex ? buildBreadcrumbJsonLd(currentPath) : null;
 const websiteLd = isHome && !noindex ? buildWebSiteJsonLd(lang) : null;
 const normalizedPath = currentPath.endsWith('/') ? currentPath : currentPath + '/';
+// WEB-INTEGRATION-01：真实双语页即使页面源码标了 singleLanguage，也按配对表恢复双语 hreflang 与语言切换
+const effectiveSingleLanguage = singleLanguage && !(normalizedPath in EXPLICIT_LANGUAGE_PAIRS);
 const pageFaq = (faqSchema as Record<string, Array<{ question: string; answer: string }>>)[normalizedPath];
 const faqLd = !effectiveNoindex && pageFaq?.length
   ? {
@@ -84,7 +87,7 @@ const faqLd = !effectiveNoindex && pageFaq?.length
     articlePublishedTime={articlePublishedTime}
     articleModifiedTime={articleModifiedTime}
     noindex={effectiveNoindex}
-    singleLanguage={singleLanguage}
+    singleLanguage={effectiveSingleLanguage}
   />
   <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
   <script is:inline set:html={gtmInit}></script>
@@ -102,7 +105,7 @@ const faqLd = !effectiveNoindex && pageFaq?.length
 <body class="site-d" data-phase="23-c">
   {!isPreview && (<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTPL3HPN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>)}
   <a class="skip-link" href="#main">{lang === 'zh' ? '跳到主要内容' : 'Skip to main content'}</a>
-  <Header lang={lang} currentPath={currentPath} singleLanguage={singleLanguage} />
+  <Header lang={lang} currentPath={currentPath} singleLanguage={effectiveSingleLanguage} />
   <main id="main">
     <slot />
   </main>

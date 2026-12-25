@@ -3,6 +3,8 @@
 // Used for P0 blog URLs that must keep their original path and return HTTP 200
 import BaseLayout from './BaseLayout.astro';
 import DesignToolPromo from '../components/DesignToolPromo.astro';
+import DesignToolInline from '../components/DesignToolInline.astro';
+import { articleDesignToolTier } from '../data/configurator-link';
 import QuoteForm from '../components/QuoteForm.astro';
 
 interface Props {
@@ -60,6 +62,8 @@ const articleJsonLd = {
   dateModified,
 };
 const resourcesLabel = isEN ? 'Resources' : '技术资源';
+const legacySlug = pathname.split('/').filter(Boolean).pop() || '';
+const promoArticleTier = articleDesignToolTier(legacySlug);
 ---
 
 <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
@@ -108,8 +112,13 @@ const resourcesLabel = isEN ? 'Resources' : '技术资源';
       </section>
     )}
 
-    <!-- Concept configurator entry (article context) -->
-    <DesignToolPromo lang={lang} context="article" source="article" variant="compact" />
+    <!-- Concept configurator entry (article context, tiered by WEB-INTEGRATION-01) -->
+    {promoArticleTier === 'B' && (
+      <DesignToolPromo lang={lang} context="article" source="article" variant="compact" tier="B" />
+    )}
+    {promoArticleTier === 'C' && (
+      <DesignToolInline lang={lang} source="article" />
+    )}
 
     <!-- Quote CTA -->
     <section class="legacy-cta">

@@ -19,8 +19,10 @@ interface Props {
   context: DesignToolPromoKey;
   source: ConfiguratorSource;
   variant?: 'banner' | 'compact';
+  /** 治理分级标记（A 主推 banner / B 辅助 compact），供构建审计与页面展示标注 */
+  tier?: 'A' | 'B';
 }
-const { lang, context, source, variant = 'banner' } = Astro.props;
+const { lang, context, source, variant = 'banner', tier = variant === 'banner' ? 'A' : 'B' } = Astro.props;
 const cfg = configuratorCopy(lang);
 const href = configuratorHref(lang);
 const enabled = Boolean(href);
@@ -35,6 +37,7 @@ const headingId = `design-tool-promo-${context}-title`;
   class:list={['dt-promo', `dt-promo--${variant}`, { 'is-off': !enabled }]}
   aria-labelledby={headingId}
   data-design-tool-promo={context}
+  data-design-tool-tier={tier}
 >
   <div class="container">
     {variant === 'banner' ? (

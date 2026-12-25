@@ -427,3 +427,25 @@ export function designToolPromoCopy(key: DesignToolPromoKey, lang: ConfiguratorL
   }
   return DESIGN_TOOL_PROMO_COPY[key][lang];
 }
+/**
+ * WEB-INTEGRATION-01：文章页设计台推广分级（按 slug 语义判断，不改变页面正文与主 CTA）。
+ * A 级不在文章中使用（A 级为主产品/规划页 banner）；文章仅 B / C / D：
+ * - B：建筑体量、布局、空间规划、建筑类型前期方案类文章 → compact 卡片；
+ * - D：采购/报价/运输/单证/检验/纯技术构件与标准资料 → 不主动推广；
+ * - C：其余一般技术/案例/制造类文章 → 轻量文字链接。
+ * 注意：规则顺序必须先 D 后 B，避免 "cost/layout" 等词被误分。
+ */
+export type ArticleDesignToolTier = 'B' | 'C' | 'D';
+
+const ARTICLE_D_TIER_RE =
+  /(supplier|manufacturer|procurement|specification|quotation|rfq|payment|hs-code|shipping|packing|container|export-document|export-doc|insurance|demurrage|cargo|import|export|cost|price|warranty|defect-liability|audit|inspection|ndt|non-destructive|welding|mill-test|pre-shipment|site-acceptance|punch-list|contract|timeline|change-order|material-substitution|theoretical-vs-actual|testing|cms-publishing|mistake|purlin|bolt|anchor|bracing|deck|floor|coating|corrosion|fire|seismic|wind-load|snow-load|steel-grades|steel-sections|temporary|marking|mark|waterproof|drainage|lightning|maintenance|lifespan|sustainability|recycl|stairs|partition|thermal-expansion|expansion-joints|solar|roof-access|surface-treatment|insulation|condensation|cladding|weight|mill-certificate|fabrication-drawings|documents-required|production-process|fabrication-process|fabrication-tolerance|erection-crane|erection-mark|installation|receiving|unloading|erection|site|design-codes|ventilation|kiln|zaojia|xuanze)/i;
+
+const ARTICLE_B_TIER_RE =
+  /(layout|planning|plan|design-guide|building-guide|column-grid|bay-spacing|eave-height|clear-height|mezzanine|canopy|extension|retrofit|expand|showroom|hangar|cleanroom|cold-storage|data-center|school|labour-camp|poultry|car-park|multi-storey|warehouse|workshop|factory|industrial|storage|silo|loading-dock|door|opening|aircraft|automated|palm-oil|biomass|cement|waste-to-energy|water-treatment|textile|food-processing|mining|conveyor|pipe-rack|platform|relocatable|labor-camp)/i;
+
+export function articleDesignToolTier(slug: string): ArticleDesignToolTier {
+  const s = slug.toLowerCase();
+  if (ARTICLE_D_TIER_RE.test(s)) return 'D';
+  if (ARTICLE_B_TIER_RE.test(s)) return 'B';
+  return 'C';
+}

@@ -2,7 +2,6 @@
 // Steel Structure Project Quote Landing Page (Google Ads)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteFormLight from '../../../components/QuoteFormLight.astro';
-import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'en';
@@ -112,7 +111,7 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
   { num: '20 years', label: 'Steel manufacturing' },
   { num: '40+', label: 'Countries served' },
   { num: '4', label: 'Core export regions' },
-  { num: '3', label: 'Certification systems', note: 'EN 1090 / ISO 3834-2 / CIDB' }
+  { num: '3', label: 'Partner-held certification systems', note: 'EN 1090-1 EXC2 / ISO 3834-2 / CIDB IBS' }
 ];
 ---
 
@@ -158,7 +157,8 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
   </section>
 
   <!-- 3D online design: after the quote form, a low-weight strip for visitors who have not fixed dimensions yet -->
-  <DesignToolPromo lang="en" context="quote" source="contact" variant="compact" />
+
+
 
   <!-- What to prepare -->
   <section class="hub-section hub-section-alt">
@@ -175,6 +175,7 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
           </div>
         ))}
       </div>
+      <p style="margin-top:1.25rem;font-size:.95rem;">Helpful reading: <a href="/en/blog/steel-structure-quotation-reading-guide/">how to read a steel structure quotation</a> and <a href="/en/engineering-design/">our engineering and detailing scope</a>.</p>
     </div>
   </section>
 

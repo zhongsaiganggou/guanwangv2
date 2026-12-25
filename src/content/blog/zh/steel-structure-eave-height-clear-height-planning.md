@@ -167,6 +167,8 @@ translationKey: "steel-structure-eave-height-clear-height-planning"
 
 ## 要规划合适的厂房高度？
 
+如果想先试算初步占地、檐口高度与柱网布置，可在[在线 3D 建筑配置工具](/zh/configurator/)中勾勒概念方案，再进行正式工程评审。
+
 提交设备清单、吊车或夹层方案和工艺布置，中赛可在报价前配合刚架与构件设计。
 
 [提交项目图纸](/zh/contact/#quote-form)
