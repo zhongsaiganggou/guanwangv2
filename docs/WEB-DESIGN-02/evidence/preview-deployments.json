@@ -1,6 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T04:24:28.258Z",
+  "fetchedAt": "2026-12-25T04:29:57.757Z",
   "deployments": [
+    {
+      "id": "0382c53a-9582-456e-af20-324e92d39f27",
+      "short": "0382c53a",
+      "environment": "preview",
+      "branch": "feat/web-design-02-design-entry",
+      "commit": "89c001a487",
+      "dirty": false,
+      "created_on": "2026-12-25T04:29:43.89559Z",
+      "url": "https://0382c53a.zhongsai-website-v2.pages.dev",
+      "aliases": [
+        "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev"
+      ],
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
     {
       "id": "7f4bcd8f-2c63-4d71-ac20-1f3b90b99f7a",
       "short": "7f4bcd8f",
@@ -10,9 +30,7 @@
       "dirty": true,
       "created_on": "2026-12-25T04:09:28.718163Z",
       "url": "https://7f4bcd8f.zhongsai-website-v2.pages.dev",
-      "aliases": [
-        "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev"
-      ],
+      "aliases": null,
       "stages": [
         "queued:active",
         "initialize:idle",
@@ -196,24 +214,6 @@
       "dirty": false,
       "created_on": "2026-12-25T01:14:46.156858Z",
       "url": "https://6783b8b9.zhongsai-website-v2.pages.dev",
-      "aliases": null,
-      "stages": [
-        "queued:active",
-        "initialize:idle",
-        "clone_repo:idle",
-        "build:idle",
-        "deploy:success"
-      ]
-    },
-    {
-      "id": "b0db9829-ed91-46d6-8ee4-8c0704177318",
-      "short": "b0db9829",
-      "environment": "production",
-      "branch": "main",
-      "commit": "1dba1b2547",
-      "dirty": false,
-      "created_on": "2026-12-25T01:11:43.77143Z",
-      "url": "https://b0db9829.zhongsai-website-v2.pages.dev",
       "aliases": null,
       "stages": [
         "queued:active",

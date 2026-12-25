@@ -1,12 +1,12 @@
 {
-  "verifiedAt": "2026-12-25T04:22:31.896Z",
+  "verifiedAt": "2026-12-25T04:29:57.856Z",
   "preview": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev",
   "prod": "https://zhongsai-steelstructure.com",
   "previewPages": {
     "/zh/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/",
       "status": 200,
-      "ms": 1216,
+      "ms": 660,
       "bytes": 63248,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -52,7 +52,7 @@
     "/en/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/",
       "status": 200,
-      "ms": 232,
+      "ms": 223,
       "bytes": 71457,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -98,7 +98,7 @@
     "/zh/configurator/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/configurator/",
       "status": 200,
-      "ms": 433,
+      "ms": 234,
       "bytes": 70806,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -170,7 +170,7 @@
     "/en/configurator/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/configurator/",
       "status": 200,
-      "ms": 235,
+      "ms": 228,
       "bytes": 84958,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -242,7 +242,7 @@
     "/en/steel-workshop/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/steel-workshop/",
       "status": 200,
-      "ms": 436,
+      "ms": 231,
       "bytes": 154140,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -291,7 +291,7 @@
     "/en/steel-warehouse/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/steel-warehouse/",
       "status": 200,
-      "ms": 240,
+      "ms": 262,
       "bytes": 157533,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -340,7 +340,7 @@
     "/zh/steel-workshop/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/steel-workshop/",
       "status": 200,
-      "ms": 285,
+      "ms": 235,
       "bytes": 137122,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -389,7 +389,7 @@
     "/zh/steel-warehouse/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/steel-warehouse/",
       "status": 200,
-      "ms": 355,
+      "ms": 263,
       "bytes": 138786,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -438,7 +438,7 @@
     "/zh/contact/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/contact/",
       "status": 200,
-      "ms": 245,
+      "ms": 264,
       "bytes": 114734,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -486,7 +486,7 @@
     "/en/contact/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/contact/",
       "status": 200,
-      "ms": 679,
+      "ms": 235,
       "bytes": 124159,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -534,7 +534,7 @@
     "/zh/blog/steel-structure-installation-process-guide/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/blog/steel-structure-installation-process-guide/",
       "status": 200,
-      "ms": 458,
+      "ms": 241,
       "bytes": 119075,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -593,7 +593,7 @@
     "/en/blog/steel-structure-installation-process-guide/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/blog/steel-structure-installation-process-guide/",
       "status": 200,
-      "ms": 389,
+      "ms": 234,
       "bytes": 141102,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -652,7 +652,7 @@
     "/zh/commercial-public-steel-buildings/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/commercial-public-steel-buildings/",
       "status": 200,
-      "ms": 576,
+      "ms": 222,
       "bytes": 133101,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -701,7 +701,7 @@
     "/en/commercial-public-steel-buildings/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/commercial-public-steel-buildings/",
       "status": 200,
-      "ms": 707,
+      "ms": 255,
       "bytes": 141806,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -750,7 +750,7 @@
     "/zh/markets/malaysia/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/markets/malaysia/",
       "status": 200,
-      "ms": 361,
+      "ms": 215,
       "bytes": 44546,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -797,7 +797,7 @@
     "/en/markets/malaysia/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/markets/malaysia/",
       "status": 200,
-      "ms": 558,
+      "ms": 243,
       "bytes": 50432,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -844,7 +844,7 @@
     "/zh/projects/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/projects/",
       "status": 200,
-      "ms": 801,
+      "ms": 403,
       "bytes": 127422,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -892,7 +892,7 @@
     "/en/projects/": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/projects/",
       "status": 200,
-      "ms": 723,
+      "ms": 239,
       "bytes": 136934,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": "noindex, nofollow",
@@ -940,7 +940,7 @@
     "/robots.txt": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/robots.txt",
       "status": 200,
-      "ms": 197,
+      "ms": 227,
       "bytes": 85,
       "contentType": "text/plain; charset=utf-8",
       "xRobotsTag": "noindex",
@@ -950,7 +950,7 @@
     "/sitemap-index.xml": {
       "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/sitemap-index.xml",
       "status": 404,
-      "ms": 479,
+      "ms": 218,
       "bytes": 40315,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": null,
@@ -991,7 +991,7 @@
     "/zh/": {
       "url": "https://zhongsai-steelstructure.com/zh/",
       "status": 200,
-      "ms": 720,
+      "ms": 753,
       "bytes": 63875,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": null,
@@ -1041,7 +1041,7 @@
     "/en/": {
       "url": "https://zhongsai-steelstructure.com/en/",
       "status": 200,
-      "ms": 274,
+      "ms": 304,
       "bytes": 71257,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": null,
@@ -1091,7 +1091,7 @@
     "/zh/configurator/": {
       "url": "https://zhongsai-steelstructure.com/zh/configurator/",
       "status": 200,
-      "ms": 522,
+      "ms": 293,
       "bytes": 48473,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": null,
@@ -1142,7 +1142,7 @@
     "/en/configurator/": {
       "url": "https://zhongsai-steelstructure.com/en/configurator/",
       "status": 200,
-      "ms": 260,
+      "ms": 553,
       "bytes": 51592,
       "contentType": "text/html; charset=utf-8",
       "xRobotsTag": null,
