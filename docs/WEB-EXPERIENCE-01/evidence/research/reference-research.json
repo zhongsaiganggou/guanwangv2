@@ -1,0 +1,1007 @@
+{
+ "generatedAt": "2026-12-25T08:54:03.735Z",
+ "results": [
+  {
+   "id": "pebsteel",
+   "url": "https://www.pebsteel.com/",
+   "cat": "steel-peer",
+   "deep": true,
+   "desktop": {
+    "title": "ERROR: The request could not be satisfied",
+    "h1": "403 ERROR",
+    "h1size": "32px",
+    "fonts": [
+     "\"Times New Roman\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 0,
+    "to": 0,
+    "smoothed": false
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 590
+  },
+  {
+   "id": "epackprefab",
+   "url": "https://epackprefab.com/",
+   "cat": "steel-peer",
+   "deep": true,
+   "desktop": {
+    "title": "EPACK Prefab IPO: EPACK Prefab Technologies Limited",
+    "h1": null,
+    "h1size": null,
+    "fonts": [
+     "Barlow"
+    ],
+    "sections": 8,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [
+     "Home",
+     "About us",
+     "Overview",
+     "Leadership",
+     "Independent Directors",
+     "Memberships",
+     "Key Verticals",
+     "Achievements",
+     "Services",
+     "Epack Prefab"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 1,
+    "docHeight": 3386,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": true,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 2149,
+    "to": 2406,
+    "smoothed": false
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 20
+  },
+  {
+   "id": "kirby",
+   "url": "https://www.kirbyinternational.com/",
+   "cat": "steel-peer",
+   "deep": true,
+   "error": "Error: WS_CLOSED"
+  },
+  {
+   "id": "zamilsteel",
+   "url": "https://www.zamilsteel.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "Zamil Steel Pre Engineered Steel Buildings, Specialized in Steel Buildings, Metal Buildings, Structural Steel Buildings, Pressure Vessels and Process Equipments",
+    "h1": null,
+    "h1size": null,
+    "fonts": [
+     "Geneva",
+     "-apple-system"
+    ],
+    "sections": 2,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [
+     "OUR FACILITIES",
+     "SA (You are here)",
+     "IN",
+     "EG",
+     "VN",
+     "SEARCH",
+     "ABOUT US",
+     "Overview",
+     "Vision and Mission",
+     "Executive Profile"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 2353,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "clicked-no-visible-panel",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "nucor",
+   "url": "https://www.nucor.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "error": "Error: WS_CLOSED"
+  },
+  {
+   "id": "bluescope",
+   "url": "https://www.bluescope.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "BlueScope.com - Home Page",
+    "h1": "Made by Australia",
+    "h1size": "60px",
+    "fonts": [
+     "MaisonNeueBook",
+     "MaisonNeueExtended"
+    ],
+    "sections": 14,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "News",
+     "Resource centre",
+     "Locations",
+     "Contact",
+     "News",
+     "Resource centre",
+     "Locations",
+     "Contact"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 5221,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "astral",
+   "url": "https://www.astralbuildings.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "www.astralbuildings.com",
+    "h1": "This site can’t be reached",
+    "h1size": "24px",
+    "fonts": [
+     "\"Segoe UI\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "linear",
+   "url": "https://linear.app/",
+   "cat": "modern-saas",
+   "deep": true,
+   "desktop": {
+    "title": "Linear – Plan, build, and review software",
+    "h1": "Where your teams plan, build, and review software",
+    "h1size": "44px",
+    "fonts": [
+     "\"Inter Variable\""
+    ],
+    "sections": 10,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Customers",
+     "Pricing",
+     "Now",
+     "Contact",
+     "Docs",
+     "Open app",
+     "Log in",
+     "Sign up"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 1,
+    "docHeight": 8819,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 5732,
+    "to": 6332,
+    "smoothed": true
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "stripe",
+   "url": "https://stripe.com/",
+   "cat": "modern-saas",
+   "deep": false,
+   "desktop": {
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "h1": "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue m",
+    "h1size": "48px",
+    "fonts": [
+     "sohne-var"
+    ],
+    "sections": 16,
+    "videos": [],
+    "canvas": 1,
+    "heroBg": "none",
+    "navLinks": [
+     "Pricing",
+     "Sign in",
+     "See all productsExplore our full product catalog",
+     "Start now",
+     "Contact sales",
+     "Sign inSign in",
+     "Contact sales"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 2,
+    "docHeight": 14375,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "error": "Error: {\"code\":-32000,\"message\":\"Inspected target navigated or closed\"}"
+  },
+  {
+   "id": "rivian",
+   "url": "https://www.rivian.com/",
+   "cat": "cinematic-brand",
+   "deep": true,
+   "desktop": {
+    "title": "Rivian: Electric Vehicles Designed For Adventure",
+    "h1": "Introducing R2 Premium RWD",
+    "h1size": "16px",
+    "fonts": [
+     "adventureFont"
+    ],
+    "sections": 13,
+    "videos": [
+     {
+      "src": "c_av1/v1/rivian-com/autonomy/2026-event/seazk0snythjzsn9fhbr",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "mit,w_1920/vc_av1/v1/rivian-com/rivos20/ugjdd3xpelgwtaaddhx8",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "mit,w_1920/vc_av1/v1/rivian-com/rivos20/hf0gnweifvluf6forvlx",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "n-com/home-page/tech-performance-design/vyco7bvblc9vzmdthmll",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "mit,w_1920/vc_av1/v1/rivian-com/rivos20/zhv0foruwqu91scw7tvd",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Demo drive"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 2,
+    "docHeight": 13509,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 8781,
+    "to": 9381,
+    "smoothed": true
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "polestar",
+   "url": "https://www.polestar.com/",
+   "cat": "cinematic-brand",
+   "deep": false,
+   "desktop": {
+    "title": "Polestar – Electric cars | Polestar US",
+    "h1": "Polestar 3",
+    "h1size": "30px",
+    "fonts": [
+     "\"Polestar Unica\""
+    ],
+    "sections": 13,
+    "videos": [
+     {
+      "src": "2/1747988123-polestar-home-moments-of-motion-polestar3-d.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Ownership"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 4045,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "tesla",
+   "url": "https://www.tesla.com/",
+   "cat": "cinematic-brand",
+   "deep": false,
+   "desktop": {
+    "title": "Access Denied",
+    "h1": "Access Denied",
+    "h1size": "32px",
+    "fonts": [
+     "\"Times New Roman\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 590
+  },
+  {
+   "id": "lusion",
+   "url": "https://lusion.co/",
+   "cat": "webgl-showcase",
+   "deep": false,
+   "desktop": {
+    "title": "Lusion - Award Winning 3D and Interactive Web Studio",
+    "h1": "We create 3D visual storytelling and interactive web experiences that help brands stand out",
+    "h1size": "36px",
+    "fonts": [
+     "Aeonik"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 3,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 1,
+    "runningAnimations": 6,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "clicked-no-visible-panel",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "activetheory",
+   "url": "https://activetheory.net/",
+   "cat": "webgl-showcase",
+   "deep": false,
+   "desktop": {
+    "title": "Not Supported",
+    "h1": "Your browser is not supported",
+    "h1size": "18px",
+    "fonts": [
+     "nbarchitekt"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "apple-airpods",
+   "url": "https://www.apple.com/airpods-pro/",
+   "cat": "scroll-narrative",
+   "deep": false,
+   "desktop": {
+    "title": "AirPods Pro 3 - Apple",
+    "h1": "AirPods Pro 3",
+    "h1size": "28px",
+    "fonts": [
+     "\"SF Pro Text\"",
+     "\"SF Pro Display\""
+    ],
+    "sections": 18,
+    "videos": [
+     {
+      "src": "025/7acffb13-4adb-40b1-9393-8f1c99bc6c90/anim/hero/large.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": true,
+      "loop": false
+     },
+     {
+      "src": "",
+      "autoplay": false,
+      "muted": false,
+      "loop": false
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Apple",
+     "Store",
+     "Shop the Latest",
+     "Mac",
+     "iPad",
+     "iPhone",
+     "Apple Watch",
+     "Apple Vision Pro",
+     "AirPods",
+     "Home"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 10,
+    "docHeight": 29320,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "snohetta",
+   "url": "https://www.snohetta.com/",
+   "cat": "architecture",
+   "deep": true,
+   "desktop": {
+    "title": "Snøhetta",
+    "h1": "Snøhetta is a global transdisciplinary practice, working on projects of all scales.",
+    "h1size": "60px",
+    "fonts": [
+     "Dovre"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "People",
+     "Process",
+     "Projects",
+     "News",
+     "About",
+     "Sustainability",
+     "Perspectives",
+     "Contact",
+     "Studios",
+     "Architecture"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 1,
+    "docHeight": 5462,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-change",
+    "before": "none|none|none",
+    "after": "none|none|none",
+    "imgTransform": "none",
+    "target": "col-span-full mp:col-span-4"
+   },
+   "scrollBehavior": {
+    "from": 3550,
+    "to": 4150,
+    "smoothed": true
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "big",
+   "url": "https://www.big.dk/",
+   "cat": "architecture",
+   "deep": false,
+   "desktop": {
+    "title": "BIG | Bjarke Ingels Group",
+    "h1": null,
+    "h1size": null,
+    "fonts": [
+     "everett"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [
+     "Projects",
+     "News",
+     "About",
+     "Sustainability",
+     "People",
+     "Careers"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 0,
+    "docHeight": 122118,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": true,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "foster",
+   "url": "https://www.fosterandpartners.com/",
+   "cat": "architecture",
+   "deep": false,
+   "desktop": {
+    "title": "Just a moment...",
+    "h1": "www.fosterandpartners.com",
+    "h1size": "40px",
+    "fonts": [
+     "system-ui"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "zaha",
+   "url": "https://www.zaha-hadid.com/",
+   "cat": "architecture",
+   "deep": false,
+   "desktop": {
+    "title": "Just a moment...",
+    "h1": "www.zha.com",
+    "h1size": "40px",
+    "fonts": [
+     "system-ui"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "gensler",
+   "url": "https://www.gensler.com/",
+   "cat": "architecture",
+   "deep": false,
+   "desktop": {
+    "title": "Gensler | Creating a Better World Through the Power of Design",
+    "h1": "How Sports and Civic Joy Reignite Cities",
+    "h1size": "65.4545px",
+    "fonts": [
+     "KievitWeb"
+    ],
+    "sections": 2,
+    "videos": [
+     {
+      "src": "r.com/uploads/video/770/1795629381783/DF27_Homepage_Reel.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "3c3e7c2f88b1c2a5194ec8a/F_260130_mp4/F_260130_videolarge.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "e_2026_hero_mp4/F_260519_city_pulse_2026_hero_videolarge.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "d209af2b8a01d1a/F_251118_pittsburgh_airport_web_edit_new.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "154dfdffd842f75373fba06/F_260324_mp4/F_260324_videolarge.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "t.com/3f741c2e/9ef5fb30060d1e6c5c519d189e19c4e9/F_260304.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "mp4/F_250305_GPS_GenslerSF_Materials_Library_videomedium.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "3da9ab73e11cc93d1/P_260127_N9_mov/P_260127_N9_videolarge.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Gensler",
+     "Research & Insights",
+     "Gensler Research InstituteUnlocking design solutions to navigate a changing world.  LEARN MORE",
+     "Latest Research & Insights",
+     "Overview",
+     "Latest Research & Insights",
+     "Office to Residential Conversions",
+     "Work & The Workplace",
+     "Future of Cities",
+     "Sustainability & Resilience"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 6660,
+    "libs": {
+     "gsap": true,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "clicked-no-visible-panel",
+   "mobileOverflow": 0
+  }
+ ]
+}

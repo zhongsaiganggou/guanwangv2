@@ -1,0 +1,14 @@
+[
+  {"id":"butlermfg","url":"https://www.butlermfg.com/","cat":"steel-peer","deep":false},
+  {"id":"varco-pruden","url":"https://www.varco-pruden.com/","cat":"steel-peer","deep":false},
+  {"id":"behlenmfg","url":"https://www.behlenmfg.com/","cat":"steel-peer","deep":false},
+  {"id":"mvrdv","url":"https://www.mvrdv.nl/","cat":"architecture","deep":true},
+  {"id":"heatherwick","url":"https://www.heatherwick.com/","cat":"architecture","deep":true},
+  {"id":"unstudio","url":"https://www.unstudio.com/","cat":"architecture","deep":false},
+  {"id":"dezeen","url":"https://www.dezeen.com/","cat":"architecture-editorial","deep":false},
+  {"id":"archdaily","url":"https://www.archdaily.com/","cat":"architecture-editorial","deep":false},
+  {"id":"threejs","url":"https://threejs.org/","cat":"webgl-showcase","deep":false},
+  {"id":"igloo","url":"https://igloo.inc/","cat":"webgl-showcase","deep":true},
+  {"id":"framer","url":"https://www.framer.com/","cat":"modern-saas","deep":true},
+  {"id":"vercel","url":"https://vercel.com/","cat":"modern-saas","deep":false}
+]

@@ -1,0 +1,2902 @@
+{
+ "generatedAt": "2026-12-25T08:26:46.056Z",
+ "results": [
+  {
+   "base": "prod",
+   "page": "/en/",
+   "desktop": {
+    "url": "/en/",
+    "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+    "docHeight": 11051,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 924,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 680,
+      "h2": "Two bases, one controlled chain.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 520,
+      "h2": "209 kingposts, densely studded ends.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1427,
+      "h2": "A steel package is only as good as the evidence behind it.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1227,
+      "h2": "From plate to container.",
+      "cards": 0,
+      "grids3plus": 3
+     },
+     {
+      "h": 1880,
+      "h2": "Three projects. Three different tolerances.",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1546,
+      "h2": "Start with the building, not the product list.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 957,
+      "h2": "Six stages, six deliverables.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 743,
+      "h2": "Design Your Steel Building in 3D",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 785,
+      "h2": "Send what you have. We will define the rest.",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 5,
+    "borderedEls": 75,
+    "mainImgs": 39,
+    "bigImgs": 3,
+    "imgSizes": [
+     "1440x924",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "1440x520",
+     "320x213",
+     "272x181",
+     "272x181",
+     "515x288",
+     "248x288",
+     "248x144",
+     "248x144",
+     "114x144",
+     "114x144",
+     "281x220",
+     "281x220",
+     "281x220",
+     "281x220",
+     "682x747",
+     "482x271",
+     "482x271",
+     "240x160"
+    ],
+    "h2Styles": [
+     "47.84px/700/start",
+     "40px/700/start",
+     "55.92px/700/start",
+     "48px/700/start",
+     "48.96px/700/start"
+    ],
+    "numberedBadges": 48,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 26
+   },
+   "mobile": {
+    "url": "/en/",
+    "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+    "docHeight": 16991,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 788,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 901,
+      "h2": "Two bases, one controlled chain.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 435,
+      "h2": "209 kingposts, densely studded ends.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2511,
+      "h2": "A steel package is only as good as the evidence behind it.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2279,
+      "h2": "From plate to container.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 2299,
+      "h2": "Three projects. Three different tolerances.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 3792,
+      "h2": "Start with the building, not the product list.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1358,
+      "h2": "Six stages, six deliverables.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 764,
+      "h2": "Design Your Steel Building in 3D",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1127,
+      "h2": "Send what you have. We will define the rest.",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 5,
+    "borderedEls": 76,
+    "mainImgs": 37,
+    "bigImgs": 0,
+    "imgSizes": [
+     "390x788",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "390x435",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "169x113",
+     "169x113",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x233",
+     "350x197",
+     "350x197",
+     "104x69",
+     "104x69",
+     "104x69"
+    ],
+    "h2Styles": [
+     "34px/700/start",
+     "32px/700/start",
+     "30.4px/700/start",
+     "29.64px/700/start"
+    ],
+    "numberedBadges": 48,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 26
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/zh/",
+   "desktop": {
+    "url": "/zh/",
+    "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+    "docHeight": 10321,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 900,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 680,
+      "h2": "两个基地，一条受控链路。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 520,
+      "h2": "209 根 Kingpost，端部栓钉密集。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1199,
+      "h2": "钢构包的好坏，看证据。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1160,
+      "h2": "从钢板，到集装箱。",
+      "cards": 0,
+      "grids3plus": 3
+     },
+     {
+      "h": 1861,
+      "h2": "三个项目，三种精度要求。",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1345,
+      "h2": "从建筑类型开始，不从产品清单开始。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 891,
+      "h2": "六个阶段，六项交付物。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 703,
+      "h2": "没有图纸？先设计您的钢结构建筑",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 764,
+      "h2": "把已有资料发来，我们来明确其余。",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 5,
+    "borderedEls": 75,
+    "mainImgs": 39,
+    "bigImgs": 3,
+    "imgSizes": [
+     "1440x900",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "1440x520",
+     "320x213",
+     "272x181",
+     "272x181",
+     "515x288",
+     "248x288",
+     "248x144",
+     "248x144",
+     "114x144",
+     "114x144",
+     "281x220",
+     "281x220",
+     "281x220",
+     "281x220",
+     "682x728",
+     "482x271",
+     "482x271",
+     "240x160"
+    ],
+    "h2Styles": [
+     "47.84px/700/start",
+     "40px/700/start",
+     "55.92px/700/start",
+     "48px/700/start",
+     "48.96px/700/start"
+    ],
+    "numberedBadges": 48,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 26
+   },
+   "mobile": {
+    "url": "/zh/",
+    "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+    "docHeight": 15678,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 788,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 883,
+      "h2": "两个基地，一条受控链路。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 395,
+      "h2": "209 根 Kingpost，端部栓钉密集。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2257,
+      "h2": "钢构包的好坏，看证据。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2186,
+      "h2": "从钢板，到集装箱。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 2140,
+      "h2": "三个项目，三种精度要求。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 3366,
+      "h2": "从建筑类型开始，不从产品清单开始。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1292,
+      "h2": "六个阶段，六项交付物。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 702,
+      "h2": "没有图纸？先设计您的钢结构建筑",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1017,
+      "h2": "把已有资料发来，我们来明确其余。",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 5,
+    "borderedEls": 76,
+    "mainImgs": 37,
+    "bigImgs": 0,
+    "imgSizes": [
+     "390x788",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "390x395",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "169x113",
+     "169x113",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x233",
+     "350x197",
+     "350x197",
+     "104x69",
+     "104x69",
+     "104x69"
+    ],
+    "h2Styles": [
+     "34px/700/start",
+     "32px/700/start",
+     "30.4px/700/start",
+     "29.64px/700/start"
+    ],
+    "numberedBadges": 48,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 26
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/products/",
+   "desktop": {
+    "url": "/en/products/",
+    "title": "Steel Structure Solutions by Application | ZhongSai",
+    "docHeight": 7065,
+    "sections": 7,
+    "secInfo": [
+     {
+      "h": 541,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1869,
+      "h2": "Steel Structure Solutions by Application",
+      "cards": 42,
+      "grids3plus": 1
+     },
+     {
+      "h": 709,
+      "h2": "Custom Engineering & Fabrication",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 664,
+      "h2": "Two Ways to Get Started",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 494,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2001,
+      "h2": "Send Your Project Parameters to Our Engineers",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1677,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 21,
+    "shadowEls": 14,
+    "borderedEls": 73,
+    "mainImgs": 9,
+    "bigImgs": 1,
+    "imgSizes": [
+     "1440x541",
+     "366x220",
+     "366x220",
+     "366x220",
+     "366x220",
+     "366x220",
+     "366x220",
+     "366x220",
+     "497x380"
+    ],
+    "h2Styles": [
+     "47.52px/700/start",
+     "47.52px/700/center",
+     "30px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobile": {
+    "url": "/en/products/",
+    "title": "Steel Structure Solutions by Application | ZhongSai",
+    "docHeight": 11082,
+    "sections": 7,
+    "secInfo": [
+     {
+      "h": 500,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 3467,
+      "h2": "Steel Structure Solutions by Application",
+      "cards": 42,
+      "grids3plus": 0
+     },
+     {
+      "h": 1087,
+      "h2": "Custom Engineering & Fabrication",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1098,
+      "h2": "Two Ways to Get Started",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 714,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2694,
+      "h2": "Send Your Project Parameters to Our Engineers",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2316,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 21,
+    "shadowEls": 14,
+    "borderedEls": 73,
+    "mainImgs": 9,
+    "bigImgs": 0,
+    "imgSizes": [
+     "390x500",
+     "348x190",
+     "348x190",
+     "348x190",
+     "348x190",
+     "348x190",
+     "348x190",
+     "348x190",
+     "350x280"
+    ],
+    "h2Styles": [
+     "29.25px/700/start",
+     "29.25px/700/center",
+     "24px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/steel-workshop/",
+   "desktop": {
+    "url": "/en/steel-workshop/",
+    "title": "Steel Structure Workshop | Industrial Steel Buildings",
+    "docHeight": 14026,
+    "sections": 15,
+    "secInfo": [
+     {
+      "h": 611,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 838,
+      "h2": "Typical Applications for Steel Structure Workshops",
+      "cards": 8,
+      "grids3plus": 1
+     },
+     {
+      "h": 1251,
+      "h2": "Typical Engineering Parameters",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 975,
+      "h2": "Steel Workshop with Overhead Crane",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 914,
+      "h2": "Structural and Production Space Planning Around Workflow",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1008,
+      "h2": "Information Required for Workshop Quotation",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 465,
+      "h2": "Size your factory in 3D, then request a quote",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 782,
+      "h2": "From Project Drawings to Export Delivery",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 936,
+      "h2": "From Drawings to Fabricated Steel Components",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 843,
+      "h2": "Roof and Wall Cladding Systems",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 932,
+      "h2": "Industrial Manufacturing Project References",
+      "cards": 4,
+      "grids3plus": 1
+     },
+     {
+      "h": 760,
+      "h2": "What ZhongSai Provides and Does Not Provide",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 722,
+      "h2": "Frequently Asked Questions About Steel Workshops",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2145,
+      "h2": "Submit Your Industrial Workshop Project Requirements",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 24,
+    "shadowEls": 32,
+    "borderedEls": 145,
+    "mainImgs": 12,
+    "bigImgs": 0,
+    "imgSizes": [
+     "281x210",
+     "281x210",
+     "281x210",
+     "281x210",
+     "281x210",
+     "281x210",
+     "281x210",
+     "281x210",
+     "176x87",
+     "176x87",
+     "176x87",
+     "579x360"
+    ],
+    "h2Styles": [
+     "47.52px/700/start",
+     "32px/700/start",
+     "47.52px/700/center"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobile": {
+    "url": "/en/steel-workshop/",
+    "title": "Steel Structure Workshop | Industrial Steel Buildings",
+    "docHeight": 21219,
+    "sections": 15,
+    "secInfo": [
+     {
+      "h": 710,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1724,
+      "h2": "Typical Applications for Steel Structure Workshops",
+      "cards": 8,
+      "grids3plus": 0
+     },
+     {
+      "h": 1711,
+      "h2": "Typical Engineering Parameters",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1498,
+      "h2": "Steel Workshop with Overhead Crane",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1279,
+      "h2": "Structural and Production Space Planning Around Workflow",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1341,
+      "h2": "Information Required for Workshop Quotation",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 581,
+      "h2": "Size your factory in 3D, then request a quote",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1306,
+      "h2": "From Project Drawings to Export Delivery",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1406,
+      "h2": "From Drawings to Fabricated Steel Components",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 1200,
+      "h2": "Roof and Wall Cladding Systems",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1958,
+      "h2": "Industrial Manufacturing Project References",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 1195,
+      "h2": "What ZhongSai Provides and Does Not Provide",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1033,
+      "h2": "Frequently Asked Questions About Steel Workshops",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2698,
+      "h2": "Submit Your Industrial Workshop Project Requirements",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 24,
+    "shadowEls": 32,
+    "borderedEls": 145,
+    "mainImgs": 12,
+    "bigImgs": 0,
+    "imgSizes": [
+     "168x126",
+     "168x126",
+     "168x126",
+     "168x126",
+     "168x126",
+     "168x126",
+     "168x126",
+     "168x126",
+     "318x157",
+     "318x157",
+     "318x157",
+     "350x240"
+    ],
+    "h2Styles": [
+     "29.25px/700/start",
+     "21.84px/700/start",
+     "29.25px/700/center"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/steel-warehouse/",
+   "desktop": {
+    "url": "/en/steel-warehouse/",
+    "title": "Steel Structure Warehouse | Logistics & Storage Buildings",
+    "docHeight": 15558,
+    "sections": 17,
+    "secInfo": [
+     {
+      "h": 611,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 833,
+      "h2": "Typical Warehouse Applications",
+      "cards": 8,
+      "grids3plus": 1
+     },
+     {
+      "h": 1369,
+      "h2": "Typical Engineering Parameters",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 634,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1102,
+      "h2": "Steel Warehouse for Logistics and Distribution Centers",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1100,
+      "h2": "Steel Warehouse with Overhead Crane",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 441,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 861,
+      "h2": "Space and Column Grid Planning Around Storage Efficiency",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1075,
+      "h2": "Information Required for Warehouse Quotation",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 465,
+      "h2": "Model your warehouse layout in 3D first",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 782,
+      "h2": "From Project Drawings to Export Delivery",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 872,
+      "h2": "Roof and Wall Cladding Systems",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 951,
+      "h2": "Logistics & Warehouse Project References",
+      "cards": 4,
+      "grids3plus": 1
+     },
+     {
+      "h": 760,
+      "h2": "What ZhongSai Provides and Does Not Provide",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 714,
+      "h2": "Frequently Asked Questions About Steel Warehouses",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2145,
+      "h2": "Submit Your Steel Warehouse Project Requirements",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 25,
+    "shadowEls": 25,
+    "borderedEls": 140,
+    "mainImgs": 10,
+    "bigImgs": 0,
+    "imgSizes": [
+     "579x360",
+     "579x360",
+     "577x360",
+     "281x210",
+     "281x210",
+     "579x360",
+     "176x87",
+     "176x87",
+     "176x87",
+     "579x360"
+    ],
+    "h2Styles": [
+     "47.52px/700/start",
+     "32px/700/start",
+     "47.52px/700/center"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 32
+   },
+   "mobile": {
+    "url": "/en/steel-warehouse/",
+    "title": "Steel Structure Warehouse | Logistics & Storage Buildings",
+    "docHeight": 23470,
+    "sections": 17,
+    "secInfo": [
+     {
+      "h": 710,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1717,
+      "h2": "Typical Warehouse Applications",
+      "cards": 8,
+      "grids3plus": 0
+     },
+     {
+      "h": 2172,
+      "h2": "Typical Engineering Parameters",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1066,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1525,
+      "h2": "Steel Warehouse for Logistics and Distribution Centers",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1661,
+      "h2": "Steel Warehouse with Overhead Crane",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 465,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1220,
+      "h2": "Space and Column Grid Planning Around Storage Efficiency",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1419,
+      "h2": "Information Required for Warehouse Quotation",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 581,
+      "h2": "Model your warehouse layout in 3D first",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1306,
+      "h2": "From Project Drawings to Export Delivery",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1200,
+      "h2": "Roof and Wall Cladding Systems",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1942,
+      "h2": "Logistics & Warehouse Project References",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 1195,
+      "h2": "What ZhongSai Provides and Does Not Provide",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1015,
+      "h2": "Frequently Asked Questions About Steel Warehouses",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2698,
+      "h2": "Submit Your Steel Warehouse Project Requirements",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 25,
+    "shadowEls": 25,
+    "borderedEls": 140,
+    "mainImgs": 10,
+    "bigImgs": 0,
+    "imgSizes": [
+     "350x240",
+     "350x240",
+     "348x217",
+     "168x126",
+     "168x126",
+     "350x240",
+     "318x157",
+     "318x157",
+     "318x157",
+     "350x240"
+    ],
+    "h2Styles": [
+     "29.25px/700/start",
+     "21.84px/700/start",
+     "29.25px/700/center"
+    ],
+    "numberedBadges": 11,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 32
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/projects/",
+   "desktop": {
+    "url": "/en/projects/",
+    "title": "Selected Steel Structure Projects | ZhongSai References",
+    "docHeight": 9257,
+    "sections": 6,
+    "secInfo": [
+     {
+      "h": 430,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 5808,
+      "h2": null,
+      "cards": 76,
+      "grids3plus": 0
+     },
+     {
+      "h": 56,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2176,
+      "h2": "Have a Similar Project?",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 165,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1677,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 8,
+    "borderedEls": 76,
+    "mainImgs": 19,
+    "bigImgs": 0,
+    "imgSizes": [
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "560x420",
+     "656x369"
+    ],
+    "h2Styles": [
+     "28.8px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 2,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 29
+   },
+   "mobile": {
+    "url": "/en/projects/",
+    "title": "Selected Steel Structure Projects | ZhongSai References",
+    "docHeight": 13331,
+    "sections": 6,
+    "secInfo": [
+     {
+      "h": 413,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 8330,
+      "h2": null,
+      "cards": 76,
+      "grids3plus": 0
+     },
+     {
+      "h": 101,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2965,
+      "h2": "Have a Similar Project?",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 274,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2316,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 8,
+    "borderedEls": 76,
+    "mainImgs": 19,
+    "bigImgs": 0,
+    "imgSizes": [
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261"
+    ],
+    "h2Styles": [
+     "22.4px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 2,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 29
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/manufacturing-quality/",
+   "desktop": {
+    "url": "/en/manufacturing-quality/",
+    "title": "Steel Fabrication & Quality Control | ZhongSai",
+    "docHeight": 17677,
+    "sections": 16,
+    "secInfo": [
+     {
+      "h": 654,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 211,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1317,
+      "h2": "From Approved Drawings to Export-Ready Components",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1428,
+      "h2": "Manufacturing Process: From Material to Export Components",
+      "cards": 6,
+      "grids3plus": 2
+     },
+     {
+      "h": 3167,
+      "h2": "Real Manufacturing Evidence",
+      "cards": 0,
+      "grids3plus": 5
+     },
+     {
+      "h": 911,
+      "h2": "Quality Control by Manufacturing Stage",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 865,
+      "h2": "Welding & Assembly Control",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 944,
+      "h2": "Surface Treatment & Corrosion Protection",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 965,
+      "h2": "Component Marking & Export Delivery Preparation",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 770,
+      "h2": "Manufacturing Bases, Production Network & Certifications",
+      "cards": 3,
+      "grids3plus": 1
+     },
+     {
+      "h": 575,
+      "h2": "Project-Based Steel Structure Fabrication",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 663,
+      "h2": "Supply Scope & Local Responsibility Boundary",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1595,
+      "h2": "Related Capabilities & Project Evidence",
+      "cards": 11,
+      "grids3plus": 2
+     },
+     {
+      "h": 654,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2171,
+      "h2": "Have Project Drawings Ready? Send Them for Manufacturing Rev",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 60,
+    "borderedEls": 172,
+    "mainImgs": 44,
+    "bigImgs": 1,
+    "imgSizes": [
+     "858x503",
+     "371x208",
+     "371x209",
+     "371x208",
+     "371x208",
+     "371x209",
+     "371x208",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204",
+     "272x204"
+    ],
+    "h2Styles": [
+     "47.52px/700/start"
+    ],
+    "numberedBadges": 22,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobile": {
+    "url": "/en/manufacturing-quality/",
+    "title": "Steel Fabrication & Quality Control | ZhongSai",
+    "docHeight": 33469,
+    "sections": 16,
+    "secInfo": [
+     {
+      "h": 701,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 196,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1631,
+      "h2": "From Approved Drawings to Export-Ready Components",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 3170,
+      "h2": "Manufacturing Process: From Material to Export Components",
+      "cards": 6,
+      "grids3plus": 0
+     },
+     {
+      "h": 10960,
+      "h2": "Real Manufacturing Evidence",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1193,
+      "h2": "Quality Control by Manufacturing Stage",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1084,
+      "h2": "Welding & Assembly Control",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1488,
+      "h2": "Surface Treatment & Corrosion Protection",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1533,
+      "h2": "Component Marking & Export Delivery Preparation",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1228,
+      "h2": "Manufacturing Bases, Production Network & Certifications",
+      "cards": 3,
+      "grids3plus": 0
+     },
+     {
+      "h": 732,
+      "h2": "Project-Based Steel Structure Fabrication",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 925,
+      "h2": "Supply Scope & Local Responsibility Boundary",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 3450,
+      "h2": "Related Capabilities & Project Evidence",
+      "cards": 11,
+      "grids3plus": 0
+     },
+     {
+      "h": 906,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2751,
+      "h2": "Have Project Drawings Ready? Send Them for Manufacturing Rev",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 60,
+    "borderedEls": 172,
+    "mainImgs": 44,
+    "bigImgs": 0,
+    "imgSizes": [
+     "348x204",
+     "350x197",
+     "350x197",
+     "350x197",
+     "350x197",
+     "350x197",
+     "350x197",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261",
+     "348x261"
+    ],
+    "h2Styles": [
+     "29.25px/700/start"
+    ],
+    "numberedBadges": 22,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 33
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/engineering-design/",
+   "desktop": {
+    "url": "/en/engineering-design/",
+    "title": "Steel Structure Design & Detailing | ZhongSai",
+    "docHeight": 18296,
+    "sections": 15,
+    "secInfo": [
+     {
+      "h": 585,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 211,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1016,
+      "h2": "Starting a Steel Structure Project: What Do We Need?",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 465,
+      "h2": "Clarify the building brief in 3D before detailing",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1772,
+      "h2": "From Project Drawings to Fabrication-Ready Members",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 842,
+      "h2": "Engineering and Detailing Workflow",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 986,
+      "h2": "Engineering Inputs and Design Criteria",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1880,
+      "h2": "Design & Detailing Deliverables",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1049,
+      "h2": "Design for Manufacturing and Export Shipping",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 703,
+      "h2": "Design Standards & Compliance",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1117,
+      "h2": "Engineering Responsibility and Local Compliance",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 3865,
+      "h2": "Related Capabilities and Project Evidence",
+      "cards": 11,
+      "grids3plus": 1
+     },
+     {
+      "h": 740,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2222,
+      "h2": "Have Drawings or a Preliminary Project Scheme? Submit for Te",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 29,
+    "borderedEls": 153,
+    "mainImgs": 16,
+    "bigImgs": 5,
+    "imgSizes": [
+     "176x87",
+     "176x87",
+     "176x87",
+     "369x190",
+     "369x190",
+     "369x190",
+     "858x858",
+     "1142x713",
+     "564x423",
+     "564x423",
+     "369x190",
+     "369x190",
+     "369x190",
+     "1094x684",
+     "1094x684",
+     "1094x684"
+    ],
+    "h2Styles": [
+     "47.52px/700/start",
+     "32px/700/start"
+    ],
+    "numberedBadges": 17,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 29
+   },
+   "mobile": {
+    "url": "/en/engineering-design/",
+    "title": "Steel Structure Design & Detailing | ZhongSai",
+    "docHeight": 24106,
+    "sections": 15,
+    "secInfo": [
+     {
+      "h": 576,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 196,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1404,
+      "h2": "Starting a Steel Structure Project: What Do We Need?",
+      "cards": 2,
+      "grids3plus": 0
+     },
+     {
+      "h": 581,
+      "h2": "Clarify the building brief in 3D before detailing",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 2046,
+      "h2": "From Project Drawings to Fabrication-Ready Members",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1593,
+      "h2": "Engineering and Detailing Workflow",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1590,
+      "h2": "Engineering Inputs and Design Criteria",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1445,
+      "h2": "Design & Detailing Deliverables",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2289,
+      "h2": "Design for Manufacturing and Export Shipping",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1207,
+      "h2": "Design Standards & Compliance",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2269,
+      "h2": "Engineering Responsibility and Local Compliance",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 3408,
+      "h2": "Related Capabilities and Project Evidence",
+      "cards": 11,
+      "grids3plus": 0
+     },
+     {
+      "h": 1114,
+      "h2": "Frequently Asked Questions",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2809,
+      "h2": "Have Drawings or a Preliminary Project Scheme? Submit for Te",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 29,
+    "borderedEls": 153,
+    "mainImgs": 16,
+    "bigImgs": 0,
+    "imgSizes": [
+     "318x157",
+     "318x157",
+     "318x157",
+     "348x220",
+     "348x220",
+     "348x220",
+     "348x348",
+     "348x217",
+     "168x126",
+     "168x126",
+     "348x220",
+     "348x220",
+     "348x220",
+     "300x188",
+     "300x188",
+     "300x188"
+    ],
+    "h2Styles": [
+     "29.25px/700/start",
+     "21.84px/700/start"
+    ],
+    "numberedBadges": 17,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 29
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/configurator/",
+   "desktop": {
+    "url": "/en/configurator/",
+    "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+    "docHeight": 1578,
+    "sections": 1,
+    "secInfo": [
+     {
+      "h": 790,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 16,
+    "shadowEls": 6,
+    "borderedEls": 28,
+    "mainImgs": 3,
+    "bigImgs": 0,
+    "imgSizes": [
+     "360x178",
+     "360x178",
+     "360x178"
+    ],
+    "h2Styles": [],
+    "numberedBadges": 3,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 15
+   },
+   "mobile": {
+    "url": "/en/configurator/",
+    "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+    "docHeight": 2284,
+    "sections": 1,
+    "secInfo": [
+     {
+      "h": 762,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 16,
+    "shadowEls": 6,
+    "borderedEls": 28,
+    "mainImgs": 3,
+    "bigImgs": 0,
+    "imgSizes": [
+     "318x157",
+     "318x157",
+     "318x157"
+    ],
+    "h2Styles": [],
+    "numberedBadges": 3,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 15
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/markets/malaysia/",
+   "desktop": {
+    "url": "/en/markets/malaysia/",
+    "title": "Steel Structure Supplier for Malaysia | ZhongSai",
+    "docHeight": 5159,
+    "sections": 7,
+    "secInfo": [
+     {
+      "h": 521,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 798,
+      "h2": "What ZhongSai Provides for Malaysia",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 901,
+      "h2": "Steel Structure Applications in Malaysia",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 587,
+      "h2": "Engineering Considerations for Projects in Malaysia",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 587,
+      "h2": "How Steel Structures Are Delivered from China to Malaysia",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 474,
+      "h2": "Questions from Malaysia Project Clients",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 502,
+      "h2": "Planning a Steel Structure Project in Malaysia?",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 16,
+    "shadowEls": 14,
+    "borderedEls": 40,
+    "mainImgs": 0,
+    "bigImgs": 0,
+    "imgSizes": [],
+    "h2Styles": [
+     "47.52px/700/start"
+    ],
+    "numberedBadges": 0,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 20
+   },
+   "mobile": {
+    "url": "/en/markets/malaysia/",
+    "title": "Steel Structure Supplier for Malaysia | ZhongSai",
+    "docHeight": 6673,
+    "sections": 7,
+    "secInfo": [
+     {
+      "h": 544,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1047,
+      "h2": "What ZhongSai Provides for Malaysia",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 971,
+      "h2": "Steel Structure Applications in Malaysia",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 778,
+      "h2": "Engineering Considerations for Projects in Malaysia",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 752,
+      "h2": "How Steel Structures Are Delivered from China to Malaysia",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 524,
+      "h2": "Questions from Malaysia Project Clients",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 536,
+      "h2": "Planning a Steel Structure Project in Malaysia?",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 16,
+    "shadowEls": 14,
+    "borderedEls": 40,
+    "mainImgs": 0,
+    "bigImgs": 0,
+    "imgSizes": [],
+    "h2Styles": [
+     "29.25px/700/start"
+    ],
+    "numberedBadges": 0,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 20
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/about/",
+   "desktop": {
+    "url": "/en/about/",
+    "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+    "docHeight": 9797,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 541,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 884,
+      "h2": "A Steel Structure Manufacturer Built for Export Projects",
+      "cards": 4,
+      "grids3plus": 1
+     },
+     {
+      "h": 579,
+      "h2": "Company Information",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1130,
+      "h2": "Real Manufacturing. Documented Process.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1129,
+      "h2": "What ZhongSai Supports",
+      "cards": 6,
+      "grids3plus": 1
+     },
+     {
+      "h": 834,
+      "h2": "Quality & Certifications",
+      "cards": 12,
+      "grids3plus": 1
+     },
+     {
+      "h": 963,
+      "h2": "Representative Projects",
+      "cards": 3,
+      "grids3plus": 1
+     },
+     {
+      "h": 770,
+      "h2": "Frequently Asked Questions About ZhongSai",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2180,
+      "h2": "Have Drawings or a Project Requirement?",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 27,
+    "borderedEls": 112,
+    "mainImgs": 11,
+    "bigImgs": 1,
+    "imgSizes": [
+     "1144x420",
+     "272x180",
+     "272x180",
+     "272x180",
+     "272x180",
+     "366x200",
+     "366x200",
+     "366x200",
+     "318x199",
+     "318x199",
+     "318x199"
+    ],
+    "h2Styles": [
+     "47.52px/700/start"
+    ],
+    "numberedBadges": 12,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 18
+   },
+   "mobile": {
+    "url": "/en/about/",
+    "title": "About ZhongSai | Steel Structure Manufacturing & Export",
+    "docHeight": 15274,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 500,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1266,
+      "h2": "A Steel Structure Manufacturer Built for Export Projects",
+      "cards": 4,
+      "grids3plus": 0
+     },
+     {
+      "h": 829,
+      "h2": "Company Information",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1665,
+      "h2": "Real Manufacturing. Documented Process.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2187,
+      "h2": "What ZhongSai Supports",
+      "cards": 6,
+      "grids3plus": 0
+     },
+     {
+      "h": 1601,
+      "h2": "Quality & Certifications",
+      "cards": 12,
+      "grids3plus": 0
+     },
+     {
+      "h": 1877,
+      "h2": "Representative Projects",
+      "cards": 3,
+      "grids3plus": 0
+     },
+     {
+      "h": 1104,
+      "h2": "Frequently Asked Questions About ZhongSai",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2723,
+      "h2": "Have Drawings or a Project Requirement?",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 20,
+    "shadowEls": 27,
+    "borderedEls": 112,
+    "mainImgs": 11,
+    "bigImgs": 0,
+    "imgSizes": [
+     "350x240",
+     "348x200",
+     "348x200",
+     "348x200",
+     "348x200",
+     "348x200",
+     "348x200",
+     "348x200",
+     "300x188",
+     "300x188",
+     "300x188"
+    ],
+    "h2Styles": [
+     "29.25px/700/start"
+    ],
+    "numberedBadges": 12,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 18
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/contact/",
+   "desktop": {
+    "url": "/en/contact/",
+    "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+    "docHeight": 6711,
+    "sections": 9,
+    "secInfo": [
+     {
+      "h": 619,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1862,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1694,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 226,
+      "h2": "No drawings yet? Create a quick 3D concept",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 746,
+      "h2": "What ZhongSai Can Support",
+      "cards": 11,
+      "grids3plus": 2
+     },
+     {
+      "h": 737,
+      "h2": "Add us on WeChat and send drawings directly",
+      "cards": 3,
+      "grids3plus": 0
+     },
+     {
+      "h": 588,
+      "h2": "What Happens After You Submit?",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 583,
+      "h2": "Why Project Owners Choose ZhongSai",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 561,
+      "h2": "Frequently Asked Questions Before Contacting",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 38,
+    "shadowEls": 17,
+    "borderedEls": 83,
+    "mainImgs": 3,
+    "bigImgs": 0,
+    "imgSizes": [
+     "498x374",
+     "220x220",
+     "220x220"
+    ],
+    "h2Styles": [
+     "47.52px/700/start",
+     "20.48px/700/start"
+    ],
+    "numberedBadges": 6,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 22
+   },
+   "mobile": {
+    "url": "/en/contact/",
+    "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+    "docHeight": 10580,
+    "sections": 9,
+    "secInfo": [
+     {
+      "h": 840,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2396,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2300,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 316,
+      "h2": "No drawings yet? Create a quick 3D concept",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1503,
+      "h2": "What ZhongSai Can Support",
+      "cards": 11,
+      "grids3plus": 0
+     },
+     {
+      "h": 1090,
+      "h2": "Add us on WeChat and send drawings directly",
+      "cards": 3,
+      "grids3plus": 0
+     },
+     {
+      "h": 1056,
+      "h2": "What Happens After You Submit?",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1096,
+      "h2": "Why Project Owners Choose ZhongSai",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 761,
+      "h2": "Frequently Asked Questions Before Contacting",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 38,
+    "shadowEls": 17,
+    "borderedEls": 83,
+    "mainImgs": 3,
+    "bigImgs": 0,
+    "imgSizes": [
+     "350x263",
+     "260x260",
+     "260x260"
+    ],
+    "h2Styles": [
+     "29.25px/700/start",
+     "17.28px/700/start"
+    ],
+    "numberedBadges": 6,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 22
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prod",
+   "page": "/en/blog/steel-workshop-cost-factory-building-price/",
+   "desktop": {
+    "url": "/en/blog/steel-workshop-cost-factory-building-price/",
+    "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+    "docHeight": 17583,
+    "sections": 3,
+    "secInfo": [
+     {
+      "h": 335,
+      "h2": "Related Capabilities",
+      "cards": 3,
+      "grids3plus": 1
+     },
+     {
+      "h": 1975,
+      "h2": "Have a Steel Structure Project?",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1677,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 2
+     }
+    ],
+    "roundedEls": 18,
+    "shadowEls": 10,
+    "borderedEls": 65,
+    "mainImgs": 4,
+    "bigImgs": 4,
+    "imgSizes": [
+     "784x441",
+     "784x462",
+     "784x588",
+     "784x523"
+    ],
+    "h2Styles": [
+     "24px/700/start",
+     "28px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 2,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 18
+   },
+   "mobile": {
+    "url": "/en/blog/steel-workshop-cost-factory-building-price/",
+    "title": "Steel Workshop Cost: 7 Drivers & Quote Checklist | ZhongSai",
+    "docHeight": 28147,
+    "sections": 3,
+    "secInfo": [
+     {
+      "h": 585,
+      "h2": "Related Capabilities",
+      "cards": 3,
+      "grids3plus": 0
+     },
+     {
+      "h": 2686,
+      "h2": "Have a Steel Structure Project?",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2316,
+      "h2": "Get Project Solution & Quote",
+      "cards": 0,
+      "grids3plus": 0
+     }
+    ],
+    "roundedEls": 18,
+    "shadowEls": 10,
+    "borderedEls": 65,
+    "mainImgs": 4,
+    "bigImgs": 0,
+    "imgSizes": [
+     "350x197",
+     "350x206",
+     "350x263",
+     "350x233"
+    ],
+    "h2Styles": [
+     "20px/700/start",
+     "24px/700/start",
+     "28px/700/center",
+     "28px/700/start"
+    ],
+    "numberedBadges": 2,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 18
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prev",
+   "page": "/en/",
+   "desktop": {
+    "url": "/en/",
+    "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+    "docHeight": 11038,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 900,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 753,
+      "h2": "Plan Your Steel Building Before You Build",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 680,
+      "h2": "Two bases, one controlled chain.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 520,
+      "h2": "209 kingposts, densely studded ends.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1427,
+      "h2": "A steel package is only as good as the evidence behind it.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1227,
+      "h2": "From plate to container.",
+      "cards": 0,
+      "grids3plus": 3
+     },
+     {
+      "h": 1880,
+      "h2": "Three projects. Three different tolerances.",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1546,
+      "h2": "Start with the building, not the product list.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 957,
+      "h2": "Six stages, six deliverables.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 785,
+      "h2": "Send what you have. We will define the rest.",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 6,
+    "borderedEls": 76,
+    "mainImgs": 39,
+    "bigImgs": 6,
+    "imgSizes": [
+     "1440x900",
+     "708x398",
+     "708x398",
+     "708x398",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "1440x520",
+     "320x213",
+     "272x181",
+     "272x181",
+     "515x288",
+     "248x288",
+     "248x144",
+     "248x144",
+     "114x144",
+     "114x144",
+     "281x220",
+     "281x220",
+     "281x220",
+     "281x220",
+     "682x747"
+    ],
+    "h2Styles": [
+     "36.72px/700/start",
+     "47.84px/700/start",
+     "40px/700/start",
+     "55.92px/700/start",
+     "48px/700/start"
+    ],
+    "numberedBadges": 50,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 27
+   },
+   "mobile": {
+    "url": "/en/",
+    "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+    "docHeight": 17330,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 806,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1044,
+      "h2": "Plan Your Steel Building Before You Build",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 942,
+      "h2": "Two bases, one controlled chain.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 435,
+      "h2": "209 kingposts, densely studded ends.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2511,
+      "h2": "A steel package is only as good as the evidence behind it.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 2279,
+      "h2": "From plate to container.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 2299,
+      "h2": "Three projects. Three different tolerances.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 3792,
+      "h2": "Start with the building, not the product list.",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1358,
+      "h2": "Six stages, six deliverables.",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1127,
+      "h2": "Send what you have. We will define the rest.",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 6,
+    "borderedEls": 76,
+    "mainImgs": 37,
+    "bigImgs": 0,
+    "imgSizes": [
+     "390x806",
+     "348x196",
+     "348x196",
+     "348x196",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "171x114",
+     "390x435",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "350x233",
+     "169x113",
+     "169x113",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x210",
+     "350x233",
+     "350x197",
+     "350x197"
+    ],
+    "h2Styles": [
+     "28.08px/700/start",
+     "34px/700/start",
+     "32px/700/start",
+     "30.4px/700/start"
+    ],
+    "numberedBadges": 50,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 27
+   },
+   "mobileOverflow": 0
+  },
+  {
+   "base": "prev",
+   "page": "/zh/",
+   "desktop": {
+    "url": "/zh/",
+    "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+    "docHeight": 10387,
+    "sections": 10,
+    "secInfo": [
+     {
+      "h": 900,
+      "h2": null,
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 770,
+      "h2": "有建厂想法，还没有图纸？先看看您的钢结构建筑方案。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 680,
+      "h2": "两个基地，一条受控链路。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 520,
+      "h2": "209 根 Kingpost，端部栓钉密集。",
+      "cards": 0,
+      "grids3plus": 0
+     },
+     {
+      "h": 1199,
+      "h2": "钢构包的好坏，看证据。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 1160,
+      "h2": "从钢板，到集装箱。",
+      "cards": 0,
+      "grids3plus": 3
+     },
+     {
+      "h": 1861,
+      "h2": "三个项目，三种精度要求。",
+      "cards": 0,
+      "grids3plus": 2
+     },
+     {
+      "h": 1345,
+      "h2": "从建筑类型开始，不从产品清单开始。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 891,
+      "h2": "六个阶段，六项交付物。",
+      "cards": 0,
+      "grids3plus": 1
+     },
+     {
+      "h": 764,
+      "h2": "把已有资料发来，我们来明确其余。",
+      "cards": 0,
+      "grids3plus": 1
+     }
+    ],
+    "roundedEls": 13,
+    "shadowEls": 6,
+    "borderedEls": 76,
+    "mainImgs": 39,
+    "bigImgs": 6,
+    "imgSizes": [
+     "1440x900",
+     "708x398",
+     "708x398",
+     "708x398",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "467x330",
+     "1440x520",
+     "320x213",
+     "272x181",
+     "272x181",
+     "515x288",
+     "248x288",
+     "248x144",
+     "248x144",
+     "114x144",
+     "114x144",
+     "281x220",
+     "281x220",
+     "281x220",
+     "281x220",
+     "682x728"
+    ],
+    "h2Styles": [
+     "40.32px/700/start",
+     "47.84px/700/start",
+     "40px/700/start",
+     "55.92px/700/start",
+     "48px/700/start"
+    ],
+    "numberedBadges": 50,
+    "runningAnimations": 0,
+    "videos": 0,
+    "canvas": 0,
+    "buttons": 27
+   },
+   "error": "Error: WS_CLOSED"
+  },
+  {
+   "base": "prev",
+   "page": "/en/steel-workshop/",
+   "error": "Error: TIMEOUT:Emulation.setDeviceMetricsOverride"
+  },
+  {
+   "base": "prev",
+   "page": "/en/projects/",
+   "error": "Error: TIMEOUT:Emulation.setDeviceMetricsOverride"
+  },
+  {
+   "base": "prev",
+   "page": "/en/manufacturing-quality/",
+   "error": "Error: TIMEOUT:Emulation.setDeviceMetricsOverride"
+  },
+  {
+   "base": "prev",
+   "page": "/en/configurator/",
+   "error": "Error: TIMEOUT:Emulation.setDeviceMetricsOverride"
+  }
+ ]
+}

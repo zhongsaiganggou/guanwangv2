@@ -1,0 +1,62 @@
+{
+ "base": "http://localhost:4321",
+ "generatedAt": "2026-12-25T08:38:38.847Z",
+ "results": [
+  {
+   "lang": "en",
+   "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+   "h1": "From drawingsto construction site.",
+   "overflowD": 0,
+   "load3D": {
+    "canvas": true,
+    "live": true
+   },
+   "modeSwitch": "true",
+   "asmStage": "true",
+   "solSwitch": "Mining, Energy & Heavy Industry",
+   "caseInitial": "Singapore Changi Airport T2 Connect",
+   "caseNext": "CNPC Sixth Construction Cracking Furnace Project",
+   "caseFilter": {
+    "title": "CNPC Sixth Construction Cracking Furnace Project",
+    "count": "1 / 2"
+   },
+   "mfgActive": 3,
+   "overflowM": 0,
+   "drawer": {
+    "open": "true",
+    "links": 7,
+    "closed": "false"
+   },
+   "mobileBar": "grid"
+  },
+  {
+   "lang": "zh",
+   "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+   "h1": "从图纸到施工现场。",
+   "overflowD": 0,
+   "load3D": {
+    "canvas": true,
+    "live": true
+   },
+   "modeSwitch": "true",
+   "asmStage": "true",
+   "solSwitch": "矿业、能源与重工业",
+   "caseInitial": "新加坡樟宜机场T2连接",
+   "caseNext": "中油六建裂解炉项目",
+   "caseFilter": {
+    "title": "中油六建裂解炉项目",
+    "count": "1 / 2"
+   },
+   "mfgActive": 3,
+   "overflowM": 0,
+   "drawer": {
+    "open": "true",
+    "links": 7,
+    "closed": "false"
+   },
+   "mobileBar": "grid"
+  }
+ ],
+ "consoleErrors": [],
+ "pageErrors": []
+}

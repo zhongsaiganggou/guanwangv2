@@ -1,0 +1,398 @@
+{
+ "generatedAt": "2026-12-25T09:00:46.076Z",
+ "results": [
+  {
+   "id": "butlermfg",
+   "url": "https://www.butlermfg.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "Butler Manufacturing® - Steel Building Manufacturer",
+    "h1": "Build tomorrow’s legacy",
+    "h1size": "96px",
+    "fonts": [
+     "\"Unica 77 LL TT\"",
+     "\"Review Condensed\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Insights",
+     "Contact Us"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 0,
+    "docHeight": 12790,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": true,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "varco-pruden",
+   "url": "https://www.varco-pruden.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "www.varco-pruden.com",
+    "h1": "This site can’t be reached",
+    "h1size": "24px",
+    "fonts": [
+     "\"Segoe UI\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "blocked": true,
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "behlenmfg",
+   "url": "https://www.behlenmfg.com/",
+   "cat": "steel-peer",
+   "deep": false,
+   "desktop": {
+    "title": "Behlen Manufacturing Co. | Homepage",
+    "h1": "Driving Success through Innovative Metal Fabrication Solutions",
+    "h1size": "81px",
+    "fonts": [
+     "gotham",
+     "antarctican-headline"
+    ],
+    "sections": 3,
+    "videos": [
+     {
+      "src": "3.amazonaws.com/behlenMfg/videos/Hero-Video-Landing-Page.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "About Us",
+     "Our Culture",
+     "Leadership",
+     "Our History",
+     "Locations",
+     "News",
+     "Our Businesses",
+     "Behlen Country",
+     "Behlen Building Systems",
+     "Behlen Grain Systems"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 2,
+    "docHeight": 5853,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 2
+  },
+  {
+   "id": "mvrdv",
+   "url": "https://www.mvrdv.nl/",
+   "cat": "architecture",
+   "deep": true,
+   "desktop": {
+    "title": "MVRDV - Architects",
+    "h1": "",
+    "h1size": "144px",
+    "fonts": [
+     "urw-din",
+     "din-condensed"
+    ],
+    "sections": 12,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Home",
+     "Projects",
+     "About",
+     "News & Events",
+     "Press room",
+     "Jobs",
+     "Contact",
+     "t?f",
+     "NEXT",
+     "Architecture"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 5,
+    "docHeight": 17313,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 11253,
+    "to": 11853,
+    "smoothed": true
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "heatherwick",
+   "url": "https://www.heatherwick.com/",
+   "cat": "architecture",
+   "deep": true,
+   "desktop": {
+    "title": "Heatherwick Studio – Design & Architecture",
+    "h1": "Designing joyful,\nengaging, human places\nall over the world",
+    "h1size": "70.4048px",
+    "fonts": [
+     "Plantin"
+    ],
+    "sections": 3,
+    "videos": [
+     {
+      "src": "1527095a9485d0c9572f0a2f6b4cdb974a027cbe1eac0da3801b109c317c",
+      "autoplay": true,
+      "muted": true,
+      "loop": true
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "About",
+     "News",
+     "Ideas",
+     "Sustainability",
+     "Video",
+     "Shop",
+     "People",
+     "Jobs",
+     "Contact"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 0,
+    "docHeight": 4893,
+    "libs": {
+     "gsap": true,
+     "scrollTrigger": true,
+     "three": false,
+     "lenis": true,
+     "locomotive": false,
+     "barba": false,
+     "swiper": true,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 3180,
+    "to": 3780,
+    "smoothed": true
+   },
+   "error": "Error: {\"code\":-32000,\"message\":\"Inspected target navigated or closed\"}"
+  },
+  {
+   "id": "unstudio",
+   "url": "https://www.unstudio.com/",
+   "cat": "architecture",
+   "deep": false,
+   "desktop": {
+    "title": "Explore Beyond Architecture | UNS",
+    "h1": "We look beyond architecture",
+    "h1size": "132px",
+    "fonts": [
+     "helvetica"
+    ],
+    "sections": 18,
+    "videos": [
+     {
+      "src": "2070b8021e921a8ffc8376dd5b0f3c463940cef1b40cf62b9edf7f8e1571",
+      "autoplay": true,
+      "muted": true,
+      "loop": true
+     },
+     {
+      "src": "d70b21e14cb5bec3eb1495db457545a4884b2f5afad2631be81b30c1e13b",
+      "autoplay": false,
+      "muted": false,
+      "loop": true
+     }
+    ],
+    "canvas": 7,
+    "heroBg": "none",
+    "navLinks": [
+     "Projects",
+     "Services",
+     "Careers",
+     "About Us",
+     "Research & Innovation",
+     "News & Insights",
+     "Our Global Team",
+     "Awards",
+     "Contact Us"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 4,
+    "docHeight": 13958,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": true,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": true,
+     "nuxt": false,
+     "webflow": false,
+     "react": true
+    }
+   },
+   "mobileMenu": "clicked-no-visible-panel",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "dezeen",
+   "url": "https://www.dezeen.com/",
+   "cat": "architecture-editorial",
+   "deep": false,
+   "desktop": {
+    "title": "Just a moment...",
+    "h1": "www.dezeen.com",
+    "h1size": "40px",
+    "fonts": [
+     "system-ui"
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "archdaily",
+   "url": "https://www.archdaily.com/",
+   "cat": "architecture-editorial",
+   "deep": false,
+   "desktop": {
+    "title": "ArchDaily | Broadcasting Architecture Worldwide",
+    "h1": null,
+    "h1size": null,
+    "fonts": [
+     "\"Source Sans 3\"",
+     "\"Source Sans Pro\""
+    ],
+    "sections": 1,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [
+     "Projects",
+     "Articles",
+     "Products",
+     "News",
+     "Images"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 2,
+    "docHeight": 18637,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": true,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  },
+  {
