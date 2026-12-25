@@ -1,6 +1,44 @@
 // 纯函数：configurator_click 事件载荷构造（供浏览器脚本与 Node 回归测试共用）
 export const CONFIGURATOR_EVENT_NAME = 'configurator_click';
 
+// 与 QuoteForm 现有归因字段保持一致；仅白名单参数可随设计台外链传递，不包含联系方式等隐私字段
+export const CONFIGURATOR_ATTRIBUTION_PARAMS = [
+  'utm_source',
+  'utm_medium',
+  'utm_campaign',
+  'utm_content',
+  'utm_term',
+  'gclid',
+  'gbraid',
+  'wbraid',
+  'fbclid',
+  'cta_source',
+];
+
+/**
+ * 将合法的 UTM / 广告归因参数合并进设计台地址。
+ * 目标地址已有参数优先保留；不重复或改写 lang；不携带白名单外的查询参数。
+ */
+export function mergeConfiguratorAttribution(href, sourceParams) {
+  const raw = String(href || '');
+  if (!raw) return raw;
+  let target;
+  try {
+    target = new URL(raw);
+  } catch {
+    return raw;
+  }
+  const source = sourceParams instanceof URLSearchParams ? sourceParams : new URLSearchParams(sourceParams || '');
+  let changed = false;
+  for (const key of CONFIGURATOR_ATTRIBUTION_PARAMS) {
+    const value = source.get(key);
+    if (!value || target.searchParams.has(key)) continue;
+    target.searchParams.set(key, value);
+    changed = true;
+  }
+  return changed ? target.toString() : raw;
+}
+
 export const CONFIGURATOR_SOURCES = [
   'home_module',
   'hero',

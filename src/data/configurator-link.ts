@@ -7,10 +7,9 @@
 //   3. 功能开关由构建环境变量 PUBLIC_DESIGN_TOOL_ENABLED 控制：
 //      未设置或为 'true' → 开启；设为 'false' → 全站入口降级为不可点击的关闭态（便于回滚）。
 //
-// 链接参数核实（2026-12-24 实测公开版源码 D:\zhongsai-deploy\release\rc2-src\client\src\pages\WorkbenchPage：
-//   WorkbenchPage 只读取 searchParams.get('tab')；语言只读本地存储 savedRef.lang；全仓未读取 locale / lang / utm_*）。
-//   因此这里不拼 ?locale= 或任何伪造参数，中英文均使用纯 `/workbench` 地址。
-//   设计台界面语言由其内部记忆决定（首次默认中文），英文站访客的语言跟随属设计台侧后续能力，不在官网侧伪造。
+// 链接参数（2026-12-25 WEB-DESIGN-01 FINAL 补充）：
+//   设计台公开版已支持 ?lang=zh / ?lang=en，中英文入口统一由本文件按页面语言生成；
+//   运行时合法 UTM / 广告归因参数由 configurator-track.js 用 URLSearchParams 合并，页面不直接硬编码。
 
 export const CONFIGURATOR_BASE = 'https://design.zhongsai-steelstructure.com/workbench';
 
@@ -38,8 +37,9 @@ export const CONFIGURATOR_ENABLED = String(enabledFlag) !== 'false';
  */
 export function configuratorHref(lang: ConfiguratorLang): string {
   if (!CONFIGURATOR_ENABLED) return '';
-  void lang; // 设计台暂不支持 URL 语言参数，中英文共用同一入口
-  return CONFIGURATOR_BASE;
+  const url = new URL(CONFIGURATOR_BASE);
+  url.searchParams.set('lang', lang);
+  return url.toString();
 }
 
 /** 外链统一打开方式：新窗口 + 断开 opener 引用 */

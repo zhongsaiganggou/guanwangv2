@@ -124,7 +124,7 @@ export function mainNav(lang: 'zh' | 'en', solutionsHref = '#'): NavItem[] {
     { kind: 'link', label: lang === 'zh' ? '制造与质量' : 'Manufacturing & Quality', href: base + 'manufacturing-quality/' },
     { kind: 'link', label: lang === 'zh' ? '项目案例' : 'Projects', href: base + 'projects/' },
     { kind: 'link', label: lang === 'zh' ? '资源中心' : 'Resources', href: base + 'resources/' },
-    // 第 5 项（2026-12-24 WEB-DESIGN-01）：智能设计台外链 —— 新窗口打开、不拼语言参数、点击只记 configurator_click
+    // 第 5 项（2026-12-25 WEB-DESIGN-01 FINAL 补充）：智能设计台外链 —— 新窗口打开、按页面语言带 ?lang=、点击只记 configurator_click
     {
       kind: 'link',
       label: configuratorCopy(lang).nav,
