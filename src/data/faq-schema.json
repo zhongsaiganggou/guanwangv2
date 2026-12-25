@@ -40,7 +40,7 @@
   "/en/agricultural-steel-buildings/": [
     {
       "question": "Can steel buildings be used for poultry and livestock farms?",
-      "answer": "Yes. Steel structures are widely used for poultry houses, cattle barns, pig farms and other livestock facilities. Steel portal frames provide large-span, column-free interiors ideal for animal housing and equipment layout. With appropriate ventilation, insulation and corrosion-resistant surface treatment, steel buildings provide durable, cost-effective and fast-to-erect solutions for agricultural applications."
+      "answer": "Yes. Steel structures are widely used for poultry houses, cattle barns, pig farms and other livestock facilities. Steel portal frames provide large-span, column-free interiors ideal for animal housing and equipment layout. With appropriate ventilation, insulation and corrosion-resistant surface treatment, steel frames offer a practical structural solution for agricultural applications; the final system depends on project design, climate and site conditions."
     },
     {
       "question": "How do you handle ventilation in livestock buildings?",
@@ -169,6 +169,14 @@
     {
       "question": "Do you provide local installation for truss structures?",
       "answer": "ZhongSai provides detailing, fabrication, export supply and technical installation guidance for steel truss structures. Local civil works and on-site construction are normally handled by local contractors. ZhongSai can provide installation drawings, assembly instructions and remote technical guidance to support site erection, per project requirements."
+    },
+    {
+      "question": "How do I choose between a steel truss and a portal frame?",
+      "answer": "There is no fixed rule: the comparison depends on the required clear span, column-free space, headroom for cranes or equipment, roof loads, bracing, transport segment sizes, erection method and local code requirements. The project's structural engineer confirms the structural system; ZhongSai can review the parameters and fabricate the trusses to the approved design."
+    },
+    {
+      "question": "What information is needed for a steel truss quotation?",
+      "answer": "Useful inputs include span and truss spacing, eave or ridge height, roof and wall loads or the design criteria, crane capacity if any, support and column conditions, available drawings, project location, delivery port and required surface treatment. If drawings are incomplete, send the available information for an initial review."
     }
   ],
   "/en/contact/": [
@@ -217,6 +225,66 @@
     {
       "question": "What information affects packing and container planning?",
       "answer": "Dimensions of the largest and heaviest members, total steel tonnage, number of containers, destination port, and the site erection sequence all affect how components are packed and loaded."
+    }
+  ],
+  "/en/manufacturing-quality/": [
+    {
+      "question": "Can ZhongSai manufacture based on client-issued drawings?",
+      "answer": "Yes. ZhongSai can fabricate steel structures based on client-issued structural drawings, general arrangement drawings and shop drawings. We can also support shop detailing coordination before production where required by the project. All fabrication is based on approved drawings and project technical specifications."
+    },
+    {
+      "question": "Can you support shop detailing before production?",
+      "answer": "Yes. ZhongSai can support structural detailing and shop drawing coordination as part of the project scope, including connection detailing, member scheduling and fabrication drawing preparation. The specific scope of detailing responsibility is determined per project contract and drawing requirements."
+    },
+    {
+      "question": "How do you control steel fabrication quality?",
+      "answer": "Quality control is organized by manufacturing stage: material grade and certificate verification at incoming inspection, dimensional and hole position checks after cutting, geometry and fit-up verification during assembly, visual and project-required NDT during welding, surface preparation and coating inspection after treatment, and final dimensional and marking verification before packing. Specific inspection methods and acceptance criteria are per project technical requirements."
+    },
+    {
+      "question": "Can complex steel structures be trial assembled before shipment?",
+      "answer": "Trial assembly or partial pre-assembly can be arranged for complex trusses, platforms, special connections and infrastructure structures where required by the project. Not all projects require full trial assembly. The need and scope of trial assembly are determined based on project complexity, client requirements and contract specifications."
+    },
+    {
+      "question": "How are components marked for overseas installation?",
+      "answer": "Components are marked and numbered based on shop drawings, installation sequence requirements and project identification systems. Each component is identified with its drawing reference, member ID and packing group. This helps overseas installation teams correctly identify, locate and erect components according to the installation sequence, reducing site confusion and errors."
+    },
+    {
+      "question": "Do you provide local construction?",
+      "answer": "ZhongSai provides design/detailing coordination, steel structure fabrication, export supply and technical installation guidance. Local civil works, foundation construction, on-site labor installation and local government approvals are normally handled by local contractors or the project owner's appointed construction team. Specific scope is determined per project contract."
+    },
+    {
+      "question": "What quality records can be provided with the shipment?",
+      "answer": "Documentation is agreed at quotation and confirmed against the project specification. Typical records can include material certificates, inspection records, packing lists and other project-required quality documents. The exact document package, language and number of copies are confirmed before production."
+    },
+    {
+      "question": "Can a third-party inspection be arranged before shipment?",
+      "answer": "Yes. The buyer or its appointed inspection agency can carry out inspection at the manufacturing base. ZhongSai can coordinate access, inspection timing and the required quality records. Inspection scope, fees and notice period are agreed in the contract."
+    }
+  ],
+  "/en/markets/thailand/": [
+    {
+      "question": "Does ZhongSai have an office or installation team in Thailand?",
+      "answer": "No. ZhongSai is a China-based structural steel manufacturer and export supplier. We do not maintain a local office or erection crew in Thailand. Local permits, foundations, labor, physical erection and site safety are handled by the project owner or local contractor. We provide detailing, fabrication, export delivery and installation technical guidance from China."
+    },
+    {
+      "question": "Can you fabricate from drawings approved by a Thai engineer?",
+      "answer": "Yes. We can work from structural design and drawings reviewed or approved by your local engineer or consultant, and develop shop drawings for review before fabrication. Final design approval, calculations and professional sign-off remain with the local registered engineer or authority."
+    },
+    {
+      "question": "How do Thailand's climate and coastal conditions affect the steel specification?",
+      "answer": "High heat, humidity and, in coastal areas, salt-laden air can affect corrosion protection and building ventilation. Coating systems, galvanizing, insulation and roof ventilation are selected for the project's site exposure, required service life and the consultant's specification rather than a fixed standard package."
+    },
+    {
+      "question": "What information is needed for a steel structure quotation for Thailand?",
+      "answer": "Send the project location, building use, dimensions, clear span, eave height, loads, crane capacity if any, roof and wall requirements, surface treatment, available drawings and delivery port. If drawings are incomplete, we can start from the available information and confirm what else is needed for an accurate quotation."
+    },
+    {
+      "question": "Which Thai ports do you ship to, and who handles customs clearance?",
+      "answer": "Shipments are typically arranged to Bangkok or Laem Chabang ports, subject to the project logistics plan. Customs clearance, import duties and inland transport in Thailand are normally handled by the buyer or the buyer's local agent. Delivery terms, packing and shipping documents are agreed before order confirmation."
+    },
+    {
+      "question": "Does ZhongSai provide installation in Thailand?",
+      "answer": "We provide erection drawings, component identification marks, bolt information and remote technical clarification. The physical erection, labor and site safety management are carried out by your local contractor. Site technical guidance can be arranged where separately contracted and agreed before shipment."
     }
   ],
   "/en/products/custom-engineering/": [
@@ -297,6 +365,14 @@
     {
       "question": "What information is required before fabrication drawings are finalized?",
       "answer": "Fabrication drawings are finalized based on confirmed structural drawings, project specifications, connection requirements, material requirements and agreed project scope. If some information is not yet available, ZhongSai can review the existing documents and identify what additional information may be required before fabrication drawings are completed."
+    },
+    {
+      "question": "What deliverables are included in a detailing package?",
+      "answer": "A detailing package typically includes shop drawings, fabrication drawings, member and connection details, a member schedule or marking list, and drawing revisions coordinated with the project team. The exact deliverable list, drawing format and review stages are agreed in the project scope before work starts."
+    },
+    {
+      "question": "Can ZhongSai provide structural design or stamped drawings?",
+      "answer": "ZhongSai provides steel detailing and fabrication coordination, not structural design certification or stamped engineering drawings. Structural design, design calculations and local professional sign-off remain with the project's qualified structural engineer. Detailing is developed from the approved design and project specifications."
     }
   ],
   "/en/steel-mining-factory/": [
@@ -468,7 +544,7 @@
   "/zh/agricultural-steel-buildings/": [
     {
       "question": "钢结构可以用于家禽和畜牧养殖场吗？",
-      "answer": "可以。钢结构广泛用于家禽舍、牛舍、养猪场和其他畜牧设施。钢门式刚架提供大跨度、无柱内部空间，非常适合动物养殖和设备布局。通过适当的通风、保温和耐腐蚀表面处理，钢结构为农业应用提供耐久、高性价比和快速安装的解决方案。"
+      "answer": "可以。钢结构广泛用于家禽舍、牛舍、养猪场和其他畜牧设施。钢门式刚架提供大跨度、无柱内部空间，非常适合动物养殖和设备布局。通过适当的通风、保温和耐腐蚀表面处理，钢结构可满足农业建筑的结构需求，具体方案取决于项目设计、气候与场地条件。"
     },
     {
       "question": "畜牧建筑的通风如何处理？",
@@ -581,6 +657,14 @@
     {
       "question": "是否提供桁架结构的海外安装？",
       "answer": "中赛提供安装图纸、构件编号和必要的安装技术指导；当地吊装、施工和现场劳务通常由当地合作方或客户施工团队负责。"
+    },
+    {
+      "question": "钢桁架和门式刚架应该怎么选？",
+      "answer": "不能只看跨度定方案，需要综合比较所需无柱跨度、吊车或设备净空、屋面荷载、支撑体系、运输分段尺寸、现场吊装方式和当地规范要求。结构体系由项目结构工程师确认，中赛可协助评审参数并按批准设计制造钢桁架。"
+    },
+    {
+      "question": "钢桁架询价需要提供哪些资料？",
+      "answer": "建议提供跨度与桁架间距、檐高或屋脊高度、屋面与墙面荷载或设计条件、是否有吊车及吨位、支座与钢柱条件、现有图纸、项目所在地、交付港口和表面处理要求。图纸不完整时，可先提交已有资料进行初步技术评审。"
     }
   ],
   "/zh/contact/": [
@@ -629,6 +713,66 @@
     {
       "question": "哪些信息影响打包和装柜计划？",
       "answer": "最大和最重构件的尺寸、总用钢量、集装箱数量、目的港和现场安装顺序都会影响构件的打包和装载方式。"
+    }
+  ],
+  "/zh/manufacturing-quality/": [
+    {
+      "question": "中赛可以按客户提供的图纸进行制造吗？",
+      "answer": "可以。中赛可以根据客户提供的结构图、建筑图和加工图进行钢结构制造。如有需要，我们也可以在生产前配合进行加工图深化。所有制造均以批准的图纸和项目技术规格为准。"
+    },
+    {
+      "question": "生产前可以配合加工图深化吗？",
+      "answer": "可以。中赛可以在项目范围内配合结构深化和加工图编制，包括节点深化、构件清单和制造图准备。具体深化责任范围根据项目合同和图纸要求确定。"
+    },
+    {
+      "question": "中赛如何控制钢结构制造质量？",
+      "answer": "质量控制按制造阶段组织：进场材料进行材质和质保书核验；切割后检查尺寸和孔位；装配时核验几何尺寸和装配间隙；焊接过程进行外观检验和项目要求的无损检测；表面处理后检查处理质量和涂层；成品出厂前进行尺寸和编号核验。具体检验方法和验收标准按项目技术规格执行。"
+    },
+    {
+      "question": "复杂钢结构可以在发货前进行预拼装吗？",
+      "answer": "对于复杂桁架、钢平台、特殊节点、基础设施结构等复杂项目，可以根据项目要求安排试拼装或局部预拼。并非所有项目都需要全尺寸试拼装，是否需要及预拼范围根据项目复杂度、客户要求和合同规格确定。"
+    },
+    {
+      "question": "构件如何编号以便海外安装？",
+      "answer": "构件按加工图、安装顺序和项目标识系统进行编号。每个构件标注其图纸编号、构件ID和包装组号，帮助海外安装团队按安装顺序正确识别、定位和吊装构件，减少现场混乱和错误。"
+    },
+    {
+      "question": "中赛提供当地施工服务吗？",
+      "answer": "中赛提供设计/深化配合、钢结构制造、出口供货和安装技术指导。当地土建施工、基础施工、现场人工安装和当地政府审批通常由当地承包商或业主指定的施工团队负责。具体范围按项目合同确定。"
+    },
+    {
+      "question": "发货时可以随货提供哪些质量记录？",
+      "answer": "质量记录在报价时约定，并按项目技术规格确认。通常可包括材质证明书、检验记录、装箱单以及其他项目要求的质量文件。最终文件清单、语言和份数在生产前确认。"
+    },
+    {
+      "question": "发货前可以安排第三方检验吗？",
+      "answer": "可以。买方或其委托的检验机构可以到制造基地进行检验。中赛可协调进场、检验时间和所需质量记录。检验范围、费用和提前通知时间按合同约定。"
+    }
+  ],
+  "/zh/markets/thailand/": [
+    {
+      "question": "中赛在泰国有办公室或安装团队吗？",
+      "answer": "没有。中赛是中国境内的钢结构制造与出口供应企业，在泰国不设当地办公室或安装队伍。当地许可、基础土建、劳务、现场安装和安全管理由业主或当地承包商负责。中赛提供深化设计、制造、出口交付和安装技术指导。"
+    },
+    {
+      "question": "可以按泰国工程师批准的图纸制造吗？",
+      "answer": "可以。中赛可依据当地工程师或顾问审核、批准的结构设计和图纸开展深化并提交加工图审核，批准后制造。最终设计审批、结构计算和专业签章仍由当地注册工程师或主管部门负责。"
+    },
+    {
+      "question": "泰国气候和沿海环境对钢结构规格有什么影响？",
+      "answer": "高温、高湿以及沿海地区的盐雾环境影响防腐和通风。涂层体系、热浸镀锌、保温和屋面通风应按项目场地暴露条件、预期使用年限和顾问技术规格选择，不采用固定套餐。"
+    },
+    {
+      "question": "泰国钢结构项目报价需要哪些资料？",
+      "answer": "请提供项目所在地、建筑用途、尺寸、跨度、檐高、荷载、吊车吨位（如有）、屋面墙面要求、表面处理、现有图纸和交付港口。图纸不完整时可先提交已有资料，中赛将协助确认准确报价所需的其他信息。"
+    },
+    {
+      "question": "发货到泰国哪些港口，清关由谁负责？",
+      "answer": "通常按项目物流方案安排至曼谷港或林查班港。泰国清关、进口税费和内陆运输一般由买方或买方当地代理负责。交付条款、包装和运输单证在订单确认前约定。"
+    },
+    {
+      "question": "中赛在泰国提供安装服务吗？",
+      "answer": "中赛提供安装图、构件编号、螺栓信息和远程技术说明。现场安装、劳务和安全管理由当地承包商负责。如需现场技术指导，可在发货前另行约定服务范围并签署合同。"
     }
   ],
   "/zh/products/custom-engineering/": [
@@ -709,6 +853,14 @@
     {
       "question": "制造图纸完成前需要哪些信息？",
       "answer": "制造图纸基于确认的结构图、项目技术规格、连接要求、材料要求和约定的项目范围完成。如果某些信息尚未提供，中赛钢构可以审核现有文件，并识别制造图纸完成前可能需要补充的其他信息。"
+    },
+    {
+      "question": "深化设计文件包通常包含哪些内容？",
+      "answer": "深化设计文件包通常包括加工图、制造图、构件与连接节点详图、构件清单或编号表，以及与项目团队协调的图纸版本。具体交付清单、图纸格式和审核阶段在工作开始前按项目范围约定。"
+    },
+    {
+      "question": "中赛可以提供结构设计或盖章图纸吗？",
+      "answer": "中赛提供钢结构深化设计与制造协调，不提供结构设计认证或盖章结构图。结构设计、设计计算及当地专业签章由项目具备资质的结构工程师负责。深化设计依据已批准的设计文件和项目技术规格开展。"
     }
   ],
   "/zh/steel-mining-factory/": [

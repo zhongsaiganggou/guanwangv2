@@ -1,0 +1,5385 @@
+{
+  "meta": {
+    "generated_at": "2026-12-25T12:40:11",
+    "range": "custom",
+    "host": "https://zhongsai-steelstructure.com/",
+    "auth": {
+      "method": "service_account",
+      "status": "authorized",
+      "subject": "gro***om",
+      "scopes": "https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/webmasters.readonly"
+    }
+  },
+  "data": {
+    "authorized": true,
+    "site_url": "https://zhongsai-steelstructure.com/",
+    "ranges": {
+      "current": {
+        "start": "2026-09-25",
+        "end": "2026-12-23",
+        "label": "custom"
+      },
+      "previous": {
+        "start": "2026-06-27",
+        "end": "2026-09-24",
+        "label": "previous_custom"
+      }
+    },
+    "reports": {
+      "current": {
+        "range": {
+          "start": "2026-09-25",
+          "end": "2026-12-23",
+          "label": "custom"
+        },
+        "totals": {
+          "clicks": 67,
+          "impressions": 1009,
+          "ctr": 0.0664,
+          "position": 5.32,
+          "days": 12
+        },
+        "queries": [
+          {
+            "query": "what is temporary steel",
+            "clicks": 0,
+            "impressions": 14,
+            "ctr": 0.0,
+            "position": 6.64,
+            "days": 3
+          },
+          {
+            "query": "钢檩条",
+            "clicks": 0,
+            "impressions": 14,
+            "ctr": 0.0,
+            "position": 6.64,
+            "days": 2
+          },
+          {
+            "query": "how to draw a span in column, does the column span must be center to center of the column structural",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "pipe rack structure",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0.0,
+            "position": 8.12,
+            "days": 2
+          },
+          {
+            "query": "temporary bracing",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0.0,
+            "position": 5.88,
+            "days": 3
+          },
+          {
+            "query": "column base plate with bolts and nuts",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0.0,
+            "position": 5.43,
+            "days": 2
+          },
+          {
+            "query": "purlins",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "10大型钢结构物流配送园设计",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark vs erection drgaing cheking",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "purlin",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0.0,
+            "position": 8.33,
+            "days": 2
+          },
+          {
+            "query": "who can fabricate steel structures for overseas industrial projects?",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 5
+          },
+          {
+            "query": "why is assembly mark naming steel fabrication so hard",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "中赛钢构",
+            "clicks": 1,
+            "impressions": 5,
+            "ctr": 0.2,
+            "position": 6.6,
+            "days": 3
+          },
+          {
+            "query": "ev charging station canopy structure",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "jiangsu steel structure exporter australia nz certified",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0.0,
+            "position": 5.6,
+            "days": 2
+          },
+          {
+            "query": "pipe rack structure china",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构上防腐漆要求",
+            "clicks": 1,
+            "impressions": 4,
+            "ctr": 0.25,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "(https://zhongsai-steelstructure.com/zh/blog/steel-structure-theoretical-vs-actual-weight-guide/)",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark naming steel fabrication workflow step by step",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "foundation under equipment inside existing building",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "mc punch list 机械竣工尾项清单",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "mild steel还需要做表面处理嘛？",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "petrol station canopy steel structure design",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "roof purlin & wall prulin: z-steel & c-steel",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure design code",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 6.5,
+            "days": 2
+          },
+          {
+            "query": "temp brace",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "topics in wall and cladding  systems in steel structures",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what are the different prestressed concrete purlin profiles",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "what is a thrust beam on a crane runway",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "仓库月台是什么地方",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "机库",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 9.5,
+            "days": 2
+          },
+          {
+            "query": "c形檩条屋面",
+            "clicks": 1,
+            "impressions": 3,
+            "ctr": 0.3333,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "中国钢结构工厂可以出口的有哪些",
+            "clicks": 1,
+            "impressions": 3,
+            "ctr": 0.3333,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "bay spacing (m) & span",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "correct position of bolts for base plate",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "cz檩条应用图",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "detailing the regular spacing of the ribs, solid column heads (drop panels), and  boundary edge forms for steel",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "dock leveler for warehouse with layout plan",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "dummy columns anchor bolt fixing",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "erection drawing and ga drawing is same",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "how to read reactions on steel building shop drawings",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "how were the anchor bolts installed for the column? in fourming with a template",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "how would us put a 20mm bolts in a structure column",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "ndt test report for structural steel",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "portal frame vs truss",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 8.33,
+            "days": 2
+          },
+          {
+            "query": "purlin steel structure with holes",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "reading steel erection drawings direction of member",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "secondary purlin",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "stair landing section structural steel",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure foundation measurements",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing arrangements",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary steel braces",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 1.67,
+            "days": 2
+          },
+          {
+            "query": "type of steel purlins",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "usually grid span",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what drawings show the steel erections and foundations?",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "what is a standard grid spacing for a stem building",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "what is erection mark in painting parts",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "钢梁加工图",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构 江苏 出口 新西兰 认证 制造 厂家",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0,
+            "position": 5.67,
+            "days": 2
+          },
+          {
+            "query": "steelstructureexport",
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "ware house drawing reading steel structure",
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "zhongsai-steelstructure.com",
+            "clicks": 2,
+            "impressions": 2,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "is there ndt requirements different between primary steel structure and secondary",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "lta mrt station metal work supplier singapore",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "purlins – c type   unpunched (z type –",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "selection of crane for erection of structural steel",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure modules export company in  china",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 36.0,
+            "days": 1
+          },
+          {
+            "query": "which drawing shows the bolt size in erection drawing",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "zhongsai sénégal",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "板房檩条尺寸",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "深圳中赛钢结构",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "连续轨道底板",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构屋面  光伏板   雪   垮塌",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构机库",
+            "clicks": 1,
+            "impressions": 2,
+            "ctr": 0.5,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "\"钢结构\" (whatsapp or contact or phone or call)",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "1.按采购订单、材料表和装箱单核对牌号、规格、数量、制造商和炉批号。#R##N#2.核查质量证明书、化学成分、力学性能、热处理、冲击及专项试验报告。#R##N#3.检查外观、尺寸、端部、密封面、包装和运输损伤。#R##N#4.未完成规定检验的材料应挂牌待检；标识不清、资料缺失、实物不符或检验不合格的材料必须隔离。#R##N#5.材料放行应有可追溯的验收记录和授权签字。",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "aisc fy vs euro fy",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "almaliku cv awal rezki project steel structure subcontractor indonesia almaliku cv fabrikasi baja subkontraktor subkontraktor grating baja indonesia fabrikasi grating baja jakarta / surabaya",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "aluminium c-purlin or c-sections",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt column concrete work and short column grouting are the same",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt for steel column",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt with box grout",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt, steel column",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolts base plate column brace",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark naming steel fabrication not working frustrating",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark of the steel beam is always on the left side",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark of the steel bracing is always on the left side",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "assembly mark vs erection drawing cheking",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "assembly marks: a system of identifying marks used on the component parts of a member to facilitate assembling in the shop.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "bare unprotected steel",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "base footing for 50x50 vertical column; with mounting bolt holes",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "box section r0 value specification comparison between aisc 360 and gb 50017 steel structure design code",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "building's bay spans",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "c purlin steel",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "can c purlins be used for interior walls",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "can prulins be wide flange",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "can purlins be wide flange",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "can you send over the drawings? we need to check out the structure before we can quote a price.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "china steel structure home delivered to america",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "chinese steel structure fabricator export overseas orders channel how to find buyers",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "cidb coa material fttr process",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "cladding of steel structures",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "clear eave in building",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "column skirt base ring bolt template",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "comparing the buildability of portal frames and long span roof trusses",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "comparison of a structural portal frame and roof truss for a steel building",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "composite steel floor layout",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "crane beams: no crane beams required at this stage.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "difference in theoretical weight and actual scale weight in steel",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "different purlin types",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "documents needed for architectural metalwork fabrication bid",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "does amakan wall works with c purlin framing",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "dongguan zhongsai construction material official website",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "gallery in belt conveyor",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "heavy structure  export company in  china",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 40.0,
+            "days": 1
+          },
+          {
+            "query": "horizontal bay/grid spans.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "how are inclinations shown on steel shop drawings typically",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "how do scan structral weld  ndt ut usm36",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "how long do steel beams usually last for",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "how long for a steele building to completely disappear",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "how to read steel column reactions on shop drawings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "how to read steel erection piece mark legend sequence -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "how to read steel fabrication drawings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "how to read steel manual",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "how to read structural steel drawings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "how to read structure steel prints for gas plants",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "how to represent core cut in the ga drawings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "how to suitibally fasten bolts down on steel column",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "how to temporarily brace steel columns",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "image of a column with a bottom plate with 4 bolt holes installed at gas station",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "imperial vs metric engeering drawings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "in anchor bolt what is base frame",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "indication of studs on erection drawing for steel structures",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "install torque high tensile bolts",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "is cold form steel the same as a purlin",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "lifespan of steel structures",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "lightning protection box in building structural steel columns",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "livestock metal buildings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "m the structural steel framework to the finished roof and wall cladding, we can provide a complete building envelope solution.#R##N#our services include:#R##N#🔹 structural steelwork supply and installation#R##N#🔹 new industrial and commercial units#R##N#🔹 agricultural buildings and storage sheds#R##N#🔹 building extensions#R##N#🔹 insulated composite roofing and cladding#R##N#🔹 single-skin roofing and cladding systems#R##N#🔹 fl",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "member mark in construction",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "on my steel erection drawings, i have pieces with the same mark number that are not the same. is that correct?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "otc runway beam",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "pipe rack manifold structure",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "pipe rack steel",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "pipe rack structural steelwork",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "portal frame and truss system difference",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "portal steel trusses vs. portal steel frames for long-span industrial buildings",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "purlin or arch or \"cross connector\" galvanized site:advancingalternatives.com",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "purlin steel",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "q 345",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 2
+          },
+          {
+            "query": "q235≈235，q345≈345 mpa",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "q345 material",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "rain gutters in steel structure",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "roof c purlin type connection",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "roof truss vs portal frame",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "setting bolt for base plate",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "shenzhen zhongsai steel structure imp. exp. co., ltd. china",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "show temporary propped steel columns",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "singapore steel detailing standard lta",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "snug tightened bolts",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 2
+          },
+          {
+            "query": "snug tightened how to be done",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "snug-tight bolt installation",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "spacing of steel columns for aesthetic",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel building column spacing",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel column base bolts size",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel column marking standard",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel debbucci for purlin",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel detailing shop drawings discussion",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel detailing shop drawings forum thread experience",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel erection drawing matchline",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel fabrication document",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel frame coloum spacing if the span is 25 m for the short span",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel frame structure drainage detail",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure corrosion protection surface scouring treatment 2026 code comparison",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure export company in china",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure foundation details",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure of petrol station canopy",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure temporary set up",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure wall partition",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel structures roof drainage",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel welding mt and ut",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel wire rope wind bracing on a box struture",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "stil contractor pipe rack",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel shop drawing interpretation",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "structure phase marking radiyam striker",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "structure steel lot drawing",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "structures for transportation",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "strucutres to withstand earth quakes and widstand weight",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing for steel colums",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "types of steel purlins",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "typical steel purlin sizes",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "usually structure grid span",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "warehouse floor lower than vehicle dock",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what are walls temporarily braced with",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "what do the member tags and connection symbols on an erection drawing mean -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "what gauge steel is a c9 purlin",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "what grade of steel is typically used in china?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "what is a steel purlin",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what is ofa drawings concerning steel erection?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what is piece marking",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "what is steel match marking",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "what is the length of purlins are used for residential walls",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "what is the piece mark for the lower column intersected by grid lines e and 3 shown on the erection diagram in figure 39?#R##N#group of answer choices#R##N##R##N#a2#R##N##R##N#b8#R##N##R##N#c3#R##N##R##N#c10",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "what is the purpose of bracing during steel erection?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "when do you need to use match marks on the rail?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "yes. en 10204 type 3.1 mill test certificate is standard. type 3.2 and third-party inspection (sgs/bv/tuv) are available on request. please specify in the inquiry if you need 3.2 certification.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "z purlin vs c purlin",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "z型钢檩条",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "中国钢结构工厂可以出口的",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "中塞钢构",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "地震对钢结构",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "埃塞俄比亚理重和过磅的负差标准",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "新加坡 senoko ccpp 钢结构工程",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "普通钢构厂房 钢构件防锈或防腐涂层级别",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "港口工业区与钢结构建筑应用图解",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "现状仓库彩钢屋顶增设检修通道",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "结构用碳钢板mtc",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构出口文件",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构天沟+漏斗+落水管",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构的柱和柱距比例",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "hole placement on crane rail",
+            "clicks": 2,
+            "impressions": 1,
+            "ctr": 2.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "purlin types in steel construction",
+            "clicks": 2,
+            "impressions": 1,
+            "ctr": 2.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "4s店钢结构施工",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "aisc steel code similar to eurocode",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "aisc, asce or eurocode",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "cladding structural steel to avoid condensation",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "clearance for adjusting anchor bolts in base plates",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "cr101 steel purlin",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "do i need to grout crane rails",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "eurocode 3 检验标准要求",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "handover format for steel erection work",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "how is lightning protection earthed with a steel frame building?",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "how to crane selection for structure steel erection",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "purlin designation",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "purlin steel grade in europe",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "purlins 230e15 means",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "reading steel erection drawings",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "spacing for bays of structural grid",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel column for grounding lightning shipping weight",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel hanger heights like eave hight",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure+manufacturer+thailand",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel veta purlins",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel wire column temporary bracing/propping",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel unloading checksheet",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing for structural steel",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing types for steel columns installation",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "tolerance for anchor bolt tolerance in setting",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "types of temporary bracing for construction of steelwork",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "what grade of steel are purlins made of",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "what is the j107 project singapore",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "why steel buildings only have 1 set of cross bracing in the roof",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "z檩条规格",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "中国最大的钢结构出口工厂",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "天沟落水管节头",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "欧洲地区设备框架结构涉及执行欧标还是aisc",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "给屋顶底座（roof curb）做防水泛水收口处理",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "金属屋面运维检修通道与防坠落锚固点",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "钢柱临时支撑的规范要求",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构停车场",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构屋面水平支撑的连接板是在梁上还是梁中",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构深化图纸长什么样子",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构车间风载雪载",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "马来西亚 进口政策 钢结构",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "...purlin",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "1) after correction is completed, perform ndt (mt/pt) on important structures as required to check for surface cracks.  #R##N#2) records: heating location, temperature, cooling method, number of heating times, temperature measurement records, all included in the completion documentation.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "1400 kn tensioning of active anchor bolts can it be done without grouting underneath the baseplate",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "140z18 purlin name meanin",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "15:58#R##N#the quotation for the steel structure and the preliminary design drawings require you to provide the local wind load, snow load, roof load, live floor load, and constructi",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "32m steel beam lifting international safety standards aisc/eurocode",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "`steel column base plate connection before grouting u tube",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "acc10 (level 1) l3-l5 × la-lh: steel structure bolt tightening in progress.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "actual vs theoretical weight",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "ae column base plate anhcor bolts drilled or set in plance during csrt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "aisc code equivalent in europe",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "aisc steel code similar to other codes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "aisc, en 1993 codes used in real life",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "aligning column grid lines to exterior of steel framing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "all kinds of purlins/c-shaped steel to meet your needs for building small metal houses. i can also design whatever you need, like garages, barns, or machine sheds.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "an example of a erection sequence with temporary bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt cage installation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt detail for steel column base plate installation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt installation - l2, cool spine#R##N##R##N#short pipe piece installation for module - l1, cool spine#R##N##R##N#touch-up work - l3, cool spine#R##N##R##N#cdp & copper pipe installation - l1, ner2 & mdf2#R##N##R##N#thermostat & conduit installation - l1, ner1 & south mdf1#R##N##R##N#anchor bolt & support installation - l1, cool spine; l2, battery room w#R##N##R##N#ducting riser installation - l1, cool spine#R##N##R##N#ducting installation - l3, south tx1 &",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt pattern base plate how is it wet set",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolt/steel column layout plan",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "anchor bolts (for steel structure column bases)",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "applications of galvanized c purlins industrial & commercial buildings: used as roof and wall purlins for steel workshops, factories, and warehouses. solar power systems: perfectly suited for ground-mounted and rooftop solar panel support structures. shelving & racking systems: utilized in the fabrication of heavy-duty shelving, mezzanine floors, and industrial storage racks. residential steel framing: acts as studs, joists, and rafters for light-gauge steel villas and low-rise buildings. curtain wall framing: provides a stable backing structure for external cladding and curtain walls.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "as well as steel structure livestock and poultry buildings.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "asc structural  code is euro or america",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "assemble so that the “f” marking is in the position shown",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "available steel grades, material origin/mill certificates, achievable hardness and heat-treatment quality control.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "basf steel structure coating procedure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "bay of lifting column",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "best ndt inspection for flow formed steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "bolt assembled structure: easy on site installation flexible layout for different warehouse storage needs#R##N#built in safety beam locks: prevent accidental beam disconnection improve overall rack stability",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "bolt torque inspection snug tight",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "bolt-on installation: designed for direct bolt-on installation using original bolts or included hardware, ensuring precise alignment.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "bolted truss vs welded portal frame workshop -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "brace temporarily a steel superstructure column",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "bracing for temporary wors",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "bracing struts for temporary works",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "building \"trussed portal frames\" exhibition",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "c purlin lap length requirements continuous",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "c purlin vs metal stud",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "c purlin vs receiver",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "c purlins uses",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "c purlins uses ai",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "c vs z purlin",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "can a purlin be a wall member or only a roof member",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "can a steel portal frame have trusses in it",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "can you use building steel for a lightning protection downlead",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "che mariali sono q235 e q345-r?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "che materiali sono q235 e q345-r?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "chromoly steel frame lifespan 20 years maintenance",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "cladding steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "column anchor bolt installation details",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "column avoidance bays",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "column bay scpaing deutshc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "column grid of steel building",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "common framed openings on steel building 40 x 80 x 18",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "comparison of port freight cost and delivery time for 681 ton steel structure from jinan to moscow via cev and maritime ports in 2026",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "comparison of structural selection for portal frames and continuous trusses for building bridge applications",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "completed sets included base plate ,shim plate & anchor bolt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "construction of steel framing structure system and wall cladding with sandwich panel, and composite section",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "conveyor gallery span lengths steel grade is 800",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "crane runway beams",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "cs 163 versus eurocodes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "csc iii substitution equivalent equipment approval",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "custom architectural fabricator in china",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "define steel purlins",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "delivery#R##N#commences 13 weeks from drawing approval, ddp, de-stuffed, and delivered to a single location in #####. unloading by others.#R##N##R##N#anchor bolt sets will be delivered approximately two weeks prior to the poles.#R##N##R##N#payment terms",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "differance between q345 vs q235b",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "difference between portal frames and single storey buildings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "difference between steel frame and portal frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "differences between aisc steel structure processing standards and gb 50017 national standards",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "differences between eurocode 2 and aisc specifications for frame beam support moment combinations",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "differences in selection of q235 and q345 high-strength bolts for bridge structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "different type of stair landings that use steel stringers",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "do structural steel buildings provide lightning protection",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "do you have any ongoing steel structure projects or requirements for importing steel structure materials from china? if yes, feel free to contact me for a quotation.😁",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "does a composite steel deck system need temporary bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "does chinese design codes equate to eurocode 3",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "does gb 50017 - 2017 equate to eurocode",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "does portal frames and trusses are both are same",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "does test fit and match marking is the same thing in assembly",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "dos teel structures need support bracing when being erected",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "during installation, bolts are to be pretensioned by controlled means to a level not exceeding 70 percent of the yield strength of the bolts, to the satisfaction of the attending surveyor. pretensioning, by bolt torque or by hydraulic tensioning device, is to be in accordance with the bearing manufacturer’s instructions, which are to be submitted for review. elongation of the bolts is to be measured to verify pretensioning. at least 10 percent of the bolts, randomly selected, are to be measured to the satisfaction of the attending surveyor. the material used in bolts is to be in accordance with recognized standards. hold-down bolts are to be permanently marked with fastener manufacturer’s identification mark and sae, astm or iso grade. the bolt test certificate furnished by the manufacturer is to be to the satisfaction of the attending surveyor. additional tests, as deemed necessary by the attending surveyor, may be required to ensure the quality of the bolt material.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "eave height vs clear height",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "ed for bolt hole meaning steel shop drawings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "eel structure logistics warehouse, export & overseas factory construction available.#R##N#heavy load, large span, fast delivery. one-stop design, fabrication & installation.#R##N#for overseas warehouse & distribution center projects. contact us for details.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "en 1090 structural steel erection tolerances",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "engineering material grade substitution equivalency verification",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "equivalent approval",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "erection drawing steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "erection meani ng in shop drawings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "erection of a steel monopole by mobile crane",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "erection vs assembly drawings in steel construction",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "eu structural steel specifications vs aisc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "eurocode 3 vs chinese standards for 64m span steel truss lower chord mid-span connection",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "eurocode design combinations vs aisc lrfd load combinations seismic",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "eurocode equivalents gb 50068 gb 50009 gb 50007 gb 50010 gb 50017",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "extruded box column 200mmx100mm steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "final supports temporary supports cranes bracing towers anchored",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "fire sprinkler system for steel truss decking grid panels: aisc vs gb 50016 code comparison",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "ga drawings fundamentals expro",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "ga drawings what they are and what they show",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "galvanized and color coated coil is slit and roll-formed into c/z purlins and corrugated sheets, with hole patterns prepared for direct installation.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "galvanized prefabricated steel poultry house company",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "gb code steel south africa",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "grputing round the bolts on strutural columns",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "guy wires bracing in construction",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "h948 t2c changi t2 connection singapore\\12 schematic design\\02 graphic material\\atrium",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "heavy steel structure workshop laid out as six continuous spans, built on complex lattice steel columns and t-shaped columns that carry 50-ton and 25-ton overhead bridge cranes. xgz",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "hilti柱脚锚栓调平",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "how do anchor bolts and grouting baseplates work",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "how does portal frame compare to steel frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "how far apart do each steel upwards columns from the ground foundation need to be from eachother",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "how far apart should steel columns be spaced on a floor grid -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "how long do manufacturing buildings last",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "how long do steel beams and columns last in abuilding",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "how long do steel beams and columns last in building on average",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "how long do steel beams last",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "how long is the service life of steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "how long should export quotation validity be steel price fluctuation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "how tightened s10 bolts in structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "how to add column base anchor",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "how to get column bolt to bolt span",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "how to read 3d isometric steel erection drawing legend -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "how to read steel plans and steel member nomenclature",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "how to read the steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "hs code 7308 steel structures prefabricated buildings 9406",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "if your company is an overseas steel structure engineering contractor, building developer, or building materials distributor in the united states, australia, canada, germany, the united arab emirates, or singapore, and this is relevant, i would welcome the opportunity to discuss potential collaboration. if not, please disregard this message, and",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "illustrated comparison analysis between portal frame and steel truss structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "in what case do we require temporary bracing for column",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "include the 90ft steel pole in your general arrangement and elevation drawings and show connection of the gantry to the 90ft steel pole#R##N#- show conductor slack (i.e. allow for the appropriate slack in the conductors)",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "independently braced temporary supoort frame with steel transfer beams",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "industrial shed steel column spacing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "industrical shed steel column spacing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "installation of anchor bolts for steel structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "installation of ancor bolts for steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "insulating indoor metal from condensating",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "is bracing part of steel work",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "is clear heiight eaves height",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "is temporary bracing used for steel braced frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "is ther4e a difference between portal frame and truss",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "is z purlin included in structural steel frame?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "issues lug和punch list",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "japan structural steel detailing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "joint design, aisc vs ec3",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "jspl ms beams uc 305x305x118 - premium universal column for industrial and structural support 1 piece weight",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "large structure for pigs and sheep",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "level 4, mcc innocentre, 2c jln papan,新",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "life epectance of a steel barn",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "lifting guidance on steel erecting with a crane",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "lightning protection for steel frame buildinhs",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "lionel layout column grids in building",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "make match marks on the components that you disconnect/remove to record their connections/positions.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "mark of a roof steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "marking match",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "match marking",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "match marking drawings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "match point made of composed of parts structure members",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "meaning of tightened revered bolt and nuts",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "metal roof insulation assembly heated building condensation control -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "metal rough surface tolerances for steel building members",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "mill certificate wie 3.1 z",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "mill certificates for steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "mill test certificate is the same as ertofocate 3.1",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "mill test certificate vc certificate 3.1",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "mill test certificate vs certificate 3.1",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "minimum five-year lifespan providing teams structural",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "most common steel code",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "mtc cost 3.1",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "mtc 材质书、炉号管理最简单#R##N#黑材是本厂轧制，原厂出具 mtc 质保书，炉号钢印直接在本厂打；后续本厂吹镀，可以在镀锌前对炉号位置做遮蔽保护，炉号、mtc、出口许可证信息三者匹配风险大幅降低，对比 “北方钢厂出黑材，再拉去另外一家广东厂镀锌” 少一次物流、少一家对接方，单证链条更稳。#R##N#工艺合规：吹镀属于热浸镀，完全满足订单写的 “热浸镀” 要求，只需要在技术协议写明工艺、锌层标准。#R##N#物流简化：不用跨厂运输黑材，减少运输损耗、变形风险",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "multi storey car park with steel i beams",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "ndt on steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "ninety six (96) pcs in nude of steel components (steel columns, steel beams) for auxiliary equipment of mdf board production plant, pre-drilled and painted#R##N#material: q235b steel#R##N#dimensions: length 324–11900mm, width 150–400mm#R##N#hs code: 7308.90",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "note: please compare quotes based on the actual weight of each item and the total weight, as the theoretical weight calculation methods may vary among suppliers.#R##N#1. invoice amount: calculated based on theoretical weight#R##N#2. steel grade: cold-galvanized square tube#R##N#3. tolerance: outer diameter: +/- 0.3mm#R##N#4. price: fob tianjin#R##N#5. surface: degreased and uncoated#R##N#   tube ends: flat ends without burrs#R##N#6. packaging: bundled#R##N#7. delivery time: within 30 days after receiving 30% prepayment#R##N#8. payment terms: 30% t/t in advance, remaining 70% t/t payable before shipment upon presentation of the copy of b/l#R##N#9. quote validity: within 2 days",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "nvoice by theoretical weight (drawing weigh",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "official source for the lifespan of strutural steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "pipe  rack   - pastecnica",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "pipe rack area",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "planned sequence events preparation crane platforms construction foundations beneath rollers",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "portal frame vs roof truss and column design",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "portal frame vs truss frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "portal steel frame versus truss design scheme",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "positioning bolt boxes with grid lines",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "public steel base",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "puedes buscar un croquis del perfil de acero que se utiliza",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "purlin in steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "purlin reinforcements",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "purlin types",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "purlin types steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "purlins structural",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "q235 steel same as hp steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "q235 vs q345 steel yield strength applications",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "q345 vs q235 material",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "q345的钢材单位是什么",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "qrttf235 q/as",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "question 8 beams are assigned and receive mark numbers between",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "quipment foundation detail for#R##N#accommodation (equip. 5 ton above)",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "r rating meaning steel frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "r steel structure erection drawings of zie pack1 – unit 100, 110, 120 & 150",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "radial column grid bay size",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "radial column grid bay size reddit",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "reading steel erection drawings  uk",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "receiving metal structure at the factory",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "reinforced steel frame with animal-safe mesh",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "removable bracing on structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "rizhao zhongsai commercial development co. ltd",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "roof wall bracing rods angles steel building -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "runout of crane runway beams meaning",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "sectional erection method using temporary supports",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "seteel encloseure column baseplate anchor bolt size",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "sheet metal structure workshop",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "shell petrol station canopy standard height roof clearance uk",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "siphonic drainage gutters inbound of steelwork?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "site.hse.gov.uk temporary structures bracing connections stability",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "snug tightened bolt steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "snug tightened bolts steal structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "snug-tightened or pretensioned high-strength bolted connections",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel beam substitution structural engineer verify section properties -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "steel building erection, temporary bracing methologies",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel c purlins sizes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel cladding system fixed to a structural block wall",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel code",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel colum base filler",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel column base bolts on concrete slab",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel column template anchor bolt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "steel column with lifting equipment and anchor bolt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel columns groung connections temporary",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel design aisc vs eurocode",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel frame mezzanine connection",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel framework central public space",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "steel grade equivalence eurocode aisc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel grade of wards purlins",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel industrial hall 25 m span europe truss versus portal frame typical heb column section sizes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel life span in buildings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel mill test certificate en 10204 3.1 traceability guide",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel portal frame bracing roof side wall advantages truss frame clear space",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel portal or trussed frame bays",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "steel portal vs trussed frame bays",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel purlin / truss",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "steel receiving",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel roof bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "steel secondary structure (custom made) wall mounting bracketing for led screen",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure\u000b+seismic-resistant structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure bolted foundation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure corrosion protection coating system 2026 construction standards and weathering test methods",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure engineering welding consumables consumption factor national standard gb 50017 2026",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure erection temporary bracing stability construction incomplete frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure indonesia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure sesmic",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure with metal roof cladding",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel structure-purlin",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "steel structures portal frame truss",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "steel theoretical weight reserve inventory",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "steel used in building and sheep framework",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steel/redice vibration, improve comfort and smoothness",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "steelwork fabrication tolerance",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "strom structure shop drawing orientation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "structiral pieces exported",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "structural frame erection temporary bracing stability guidance",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "structural sections",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel fabrication nonconformity dimensional tolerances balcony en 1090 fabrication",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel material substitution engineer approval unavailable grade -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel request for quotation scope requirements",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel tolerances define the permissible variation in dimensions, straightness, and mass of steel members.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel tolerances plumbness tolerance per 5metres",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "structural steel#R##N#* roof panels#R##N#* wall panels#R##N#* aluminum cladding#R##N#* windows",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "structure acceptance",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "supplier quotation validity price changes after order",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "t2c changi airport project.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "ta2的屈服应变和q345的谁的高",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "tc bolt vs. snug tight",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "tc purlins vs bc purlins",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing and proping of steel columns superstructure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing chains steel structures for construction projects",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing for sip",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing for steal colums",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing on columns",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing on columns for capacity",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing removal structural steel stability",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing with steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "temporary bracing with steel in rope access",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "temporary erection bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "temporary erection bracing for hss steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary frame bracings between steel girders",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "temporary guy wire bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary guy wire nracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "temporary partition brace",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "temporary rigid strut",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary stability connections",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "temporary steel bracing construction",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "temporary towers for steel girder erection",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "tensioning an anchor bolt for a building column",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "the drawing delivery cycle is quite long, which will affect the detailed design and production design later on, so it's not recommended.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "the m/e crane beam overlaps with the hull structure. please coordinate to allow the outfitting beam support to be installed after the structural modification.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "theoretical nominal weight vs cwt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "thickened c-shaped steel frame#R##N#high-quality cover plate fork#R##N#multi-functional handle#R##N#imported pump station#R##N#thickened chain",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "this quotation includes steel beams, steel columns, connecting parts, purlins, and bolts & nuts;#R##N#2. surface painting treatment;#R##N#3. in addition, the weight in this quotation is calculated based on the 3d drawings provided by the customer. the specific weight is subject to customer confirmation.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "tighten the bolt after installation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "tm/asce/aisc、欧洲 eurocode、iso 等，具体",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "tolerances in steel plated structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "towards earthquake resistant steel structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "traderadar galvanized steel quote validity delivery",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "traditional design codes (en 1993-1-8, aisc 360 chapter k, and cidect guidelines) derive their",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "tryroid steel bracing",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "two hundred and sixty (260) pcs in nude of steel components (steel columns, steel beams) for the power station and raw board processing area of the mdf board production plant, pre-drilled and painted. #R##N#material: q235b steel#R##N#dimensions: length 643-7490mm, width 200-400mm#R##N#hs code: 7308.90",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "types of purlins for roofs",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "types of steel exterior stair landings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "v notch on bolt cage for poured foundation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "v vc z purlins",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "vertical purlin",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "vertical z-purlins to steel wall connection",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "wall cladding on a steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "what are fabrication tolerances",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "what are the codes in steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "what are the main cladding systems used on steel framed buildings -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "what does a purlin do",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "what iis meant by snag tight bolts in steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "what information is needed for a steel building quotation?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "what is a pipe rack 2026",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "what is roof cladding in open shed steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "what is temporary bracing in structural steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "what is the difference between a grid frame and a bay frame",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "what temporary bracing keeps a partially erected steel frame stable -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "what to do with temporary bolts into a column after the temporary condition is completed",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "whats the difference between snug tight and hand tight",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "when can temporary bracing be removed from a structural steel erection?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "when does grouting to foundation base plates happen, before or after steel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "where is q235 steel used in crane towers",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "where to find gauge of steel in a set of construction drawings",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "which legislation outlines fabrication tolerances",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "why do steel bridges need temporary bracing and staging during erection -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "why do steel quotes often change the day after they are sent -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "why follow design codes for steel structures",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "will china use the eurocodes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "wind load design wind speed structural steel explanation",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "wisconco ltd was setting up a crane to remove temporary bracing from the gable columns in converter station 1 for reuse in converter station 2.#R##N##R##N#the lifting activity had not formed part of the original planned works and had not been authorised through bam's project arrangements.#R##N##R##N#during setup, timber chocks were positioned beneath the right-hand outrigger beam to assist with levelling the crane and provide clearance for positioning the crane mats. ground conditions were making the setup difficult.#R##N##R##N#a steel erector assisting the crane team noticed that one of the crane mats was not level and attempted to reposition it using their foot.#R##N##R##N#as pressure was applied through the outrigger, a timber chock was dislodged under pressure, striking the steel erector's left leg just above the ankle.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "z purlins versus c purlins",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "zct steel structure indonesia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "zhong sai steel structure",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "。#N#组装内配对#TAB#仅",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "。#R##N#风险点#R##N#人员在通道行走检修时，通道板块容易晃动、移位，存在踏空、摔倒高处坠落风险。#R##N#整改建议#R##N#对松动点位重新紧固螺栓，补齐缺失垫片；#R##N#全面排查整条检修通道所有拼接节点，确认所有连接螺栓紧固可靠；#R##N#完工后踩踏检查，通道无明显晃动。#R##N#隐患单描述（直接复制）#R##N#光伏屋面检修通道型材拼接位置连接不牢、螺栓松动，人员通行检修时存在通道移位、踏空坠落风险。要求对松动螺栓重新紧固，全线排查通道各连接节点，保证结构稳固。#R##N#这条并入隐患台账吗？",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "中晟钢构",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "中赛钢构 网站",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "仓库跃台",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "印尼钢结构设计规范",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "参考《钢结构设计规范》（gb 50017 -2015），",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "各位好：#R##N##R##N##R##N#东莞钢结构项目，12/7开始可以发如下部件（具体发货包数见附件），总共27包，10车。#R##N##R##N#由华商负责卡车散货运输且无需报关。工厂需准时完成，有问题及时反馈。#R##N##R##N#箱单唛头如附件，需打印贴好且分开贴，不贴总单，只贴分箱单和唛头。#R##N#同时，要打印发货清单一式三份给司机，让客户签收后发电子版签收单用于入库，签收单需客户签字盖章。#R##N#发车后需告知预计到货时间，并提供送货司机信息及发货清单，以便提前通知业主卸货。 #R##N#谢谢！",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "多台按重量结算#R##N#已通过#R##N#klfhd20261104032#R##N#sa0226d103#R##N#厦门市聚核智能制造科技园#R##N#2026-11-09#R##N##R##N#2#R##N#代运#R##N#2号#R##N#19:00-19:30#R##N#不能混装#R##N#亨通 #R##N#th261105060#R##N#皖cd7461#R##N##R##N#2026-11-09#R##N#皖cd7461 净重32650kg#R##N##R##N#32650kg#R##N#皖cd7461 进厂16390kg#R##N#皖cd7461 出厂49040kg#R##N#已备货#R##N#已全部出厂#R##N#福建省厦门市翔安区内厝镇 民安大道与新垵西路交叉口东北侧",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "天沟溢流孔",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "夹层平台栏杆",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "屋面檩条一般用什么钢",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "屋顶钢结构临边围护",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "带吊车的钢结构厂房",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "平改坡 屋面 檐口 挑檐 天沟 落水管",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "把这份画像转成一份尼加拉瓜及中美洲钢结构买家/承包商开发清单，看这个“整套厂房材料包”模式还能复制给谁；#R##N#基于现有情报制定一份从单客户依赖走向区域客户池的分阶段行动方案（含 30/90 天动作与衡量指标）；#R##N#反过来做竞争对标，看还有哪些中国钢构企业在供货同类尼加拉瓜/中美洲项目，皋亚的位置在哪。#R##N#你想先走哪一条？",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "抗风",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "新加坡金沙顶部钢结构厂商",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "无此参数#R##N#无材料代用#R##N# #TAB# #R##N# #TAB# #TAB# #TAB##R##N# #TAB##R##N#无此参数#R##N#本工程未涉及#R##N# #TAB# #R##N#1）查看材料代用情况，材料代用应经过设计单位批准； 2）若有材料代用，则制造厂应按工程代料清单填写统计材料代用情况#TAB#有材料代用，材料代用经过设计单位批准#TAB##R##N#1）查看材料代用情况，材料代用应经过设计单位批准； 2）若有材料代用，则制造厂应按工程代料清单填写统计材料代用情况#TAB#制造厂按工程代料清单填写统计材料代用情况",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "明进一步解释了理由：q235 钢与 q345（现 q355）钢焊接时，用 e50 型焊条比用 e43 型焊条，焊缝强度提高不多，设计时只能取用 e43 型焊条的焊缝强度设计值；从连接韧性和经济性考虑，宜采用与低强度钢材（q235b）相适应的焊条。你项目主体 q355b + 连接件 q235b，属于典型的异种钢焊接，按低强度侧选 e43 系列，依据即在于此。",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "波纹钢仓筒",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "海外钢结构发运包装",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "海外钢结构集装箱装货",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "海洋钢结构涂层有哪些",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "深国际湛江综合物流港项目施工总承包",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "管飞射物防护平台柱脚锚栓采用斜撑进行补强，考虑斜撑在钢柱范围内存在干涉（钢柱：翼板净空270mm＜斜撑：双角钢+连接板尺寸334mm），现场可根据干涉情况对角钢适应性切割，同时由于钢柱脚本身存在加劲板，此加劲板影响补强新增加劲板，建议对钢柱脚原加劲板进行适用性切割处理",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "美标檩条z",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 10.0,
+            "days": 1
+          },
+          {
+            "query": "跨度 跨数 柱距",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          },
+          {
+            "query": "重型h型钢/箱型柱、轻钢门式刚架 peb、还是网架/桁架结构和钢结构屋架、钢柱的关系，区别和联系",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 7.0,
+            "days": 1
+          },
+          {
+            "query": "重型h型钢/箱型柱、轻钢门式刚架 peb、还是网架/桁架结构和钢结构屋架、钢柱的区别",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 8.0,
+            "days": 1
+          },
+          {
+            "query": "金赛钢构",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "钢架结构建筑抗震",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构c种处理",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构z种植楼板",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构农场牛舍",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构出口 业务 流程 报价 图纸 工厂",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构围护材料",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 6.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构墙面系统",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构屋面检修护栏",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构最经济柱距",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 4.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构的柱和柱距",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "钢结构规范，q235和q345的出现时间",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "防锈涂层钢",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "除了主构件钢柱钢梁，我们还提供一体化配套服务：次构件包括檩条、拉条、撑杆、系杆等；组合构件包括钢爬梯等；配件包括预埋件、锚栓、栓钉等；面板包括屋面板、墙面板、采光板等。也就是说，主钢、次钢、配件和面板可以从我们一家配齐。#R##N##R##N#口语小提示#R##N#“全谱系加工能力”口语里说 full-range fabrication capability 比 full-spectrum 更自然。#R##N##R##N#“一体化服务”说 one-stop steel package，客户很容易理解“一家配齐”。#R##N##R##N#“组合构件钢爬梯”不必逐字翻，说 fabricated components such as steel access ladders 更顺。#R##N##R##N#“采光板”用 daylight panels 或 translucent panels 都可以。",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          },
+          {
+            "query": "#TAB#temporary props, braces, clamps and erection bolts.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-09-25",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-10-02",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-10-16",
+            "clicks": 0,
+            "impressions": 22,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-10-23",
+            "clicks": 1,
+            "impressions": 28,
+            "ctr": 0.0357
+          },
+          {
+            "date": "2026-10-30",
+            "clicks": 4,
+            "impressions": 29,
+            "ctr": 0.1379
+          },
+          {
+            "date": "2026-11-06",
+            "clicks": 6,
+            "impressions": 67,
+            "ctr": 0.0896
+          },
+          {
+            "date": "2026-11-13",
+            "clicks": 4,
+            "impressions": 96,
+            "ctr": 0.0417
+          },
+          {
+            "date": "2026-11-20",
+            "clicks": 4,
+            "impressions": 118,
+            "ctr": 0.0339
+          },
+          {
+            "date": "2026-11-27",
+            "clicks": 6,
+            "impressions": 147,
+            "ctr": 0.0408
+          },
+          {
+            "date": "2026-12-04",
+            "clicks": 11,
+            "impressions": 136,
+            "ctr": 0.0809
+          },
+          {
+            "date": "2026-12-11",
+            "clicks": 13,
+            "impressions": 171,
+            "ctr": 0.076
+          },
+          {
+            "date": "2026-12-18",
+            "clicks": 18,
+            "impressions": 189,
+            "ctr": 0.0952
+          }
+        ]
+      },
+      "previous": {
+        "range": {
+          "start": "2026-06-27",
+          "end": "2026-09-24",
+          "label": "previous_custom"
+        },
+        "totals": {
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0.0,
+          "position": 2.78,
+          "days": 4
+        },
+        "queries": [
+          {
+            "query": "中赛钢构",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0.0,
+            "position": 1.0,
+            "days": 3
+          },
+          {
+            "query": "china zhongsai steel structure",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0,
+            "position": 2.0,
+            "days": 1
+          },
+          {
+            "query": "东莞中赛钢构",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 5.0,
+            "days": 1
+          },
+          {
+            "query": "中国钢结构出口生产厂家",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 3.0,
+            "days": 1
+          },
+          {
+            "query": "国内钢结构出口厂外贸 rfq 报价记录",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0.0,
+            "position": 9.0,
+            "days": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-08-28",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-09-04",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-09-11",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0.0
+          },
+          {
+            "date": "2026-09-18",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0.0
+          }
+        ]
+      }
+    },
+    "note": "Bing WMT stats are query-level only and update weekly (Mondays). Kept separate from GSC/GA4 and never blended into one number.",
+    "row_count": 676,
+    "data_coverage": {
+      "first_day": "2026-08-28",
+      "last_day": "2026-12-18"
+    }
+  }
+}

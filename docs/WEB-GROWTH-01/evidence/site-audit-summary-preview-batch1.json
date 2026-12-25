@@ -1,0 +1,59 @@
+{
+ "generatedAt": "2026-12-25T05:15:18.865Z",
+ "source": "isolated Preview HTML via sitemap",
+ "total": 374,
+ "statusCounts": {
+  "200": 374
+ },
+ "typeCounts": {
+  "home": 2,
+  "capability_solution": 30,
+  "blog": 255,
+  "component": 10,
+  "contact": 2,
+  "faq": 2,
+  "manufacturing_quality": 2,
+  "market": 15,
+  "legal": 4,
+  "product": 4,
+  "project": 42,
+  "resources": 2,
+  "service": 2,
+  "rfq": 2
+ },
+ "issueCounts": {
+  "robots_noindex": 374,
+  "certification_wording_check": 38,
+  "desc_over_170": 3,
+  "banned_superlative_check": 17,
+  "hreflang_incomplete": 10,
+  "title_over_65": 2,
+  "internal_link_target_missing": 2,
+  "page_thin_under_180": 2,
+  "internal_links_lt_2": 8,
+  "desc_under_60": 59,
+  "title_under_20": 28,
+  "cta_not_detected": 1
+ },
+ "schemaCounts": {
+  "Organization": 374,
+  "WebSite": 2,
+  "BreadcrumbList": 370,
+  "ListItem": 370,
+  "BlogPosting": 255,
+  "Article": 8,
+  "FAQPage": 6,
+  "Question": 6,
+  "CreativeWork": 38
+ },
+ "dupTitleGroups": 0,
+ "dupDescGroups": 0,
+ "withGscClicks": 66,
+ "withGscImpressions": 341,
+ "withGa4Sessions": 345,
+ "contentUnits": {
+  "min": 83,
+  "median": 1708,
+  "max": 9630
+ }
+}

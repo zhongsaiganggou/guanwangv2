@@ -7,8 +7,8 @@ import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../
 import '../../../styles/detail.css';
 
 const lang = 'zh';
-const title = '钢结构制造与质量控制｜中赛钢构生产基地';
-const description = '基于批准的工程图纸和加工图，中赛在制造基地完成钢结构构件制造，并以东莞、惠州的生产协作产能补充，覆盖下料、组立、焊接、检查、表面处理、编号及出口交付准备。中赛提供按项目定制的钢结构制造服务，制造与检验按批准的项目图纸、加工图、项目技术规格和适用要求执行。具体材料、焊接工艺、表面处理和检验参数按项目要求和合同条款确定。';
+const title = '钢结构制造与质量控制｜出口项目加工与检验｜中赛钢构';
+const description = '面向海外项目的钢结构制造与质量控制：图纸评审、下料、组立焊接、尺寸检验、表面处理、构件编号与出口包装，按批准的项目图纸和规格执行。';
 const canonical = 'https://zhongsai-steelstructure.com/zh/manufacturing-quality/';
 
 const heroStrip = ['图纸审核', '材料准备', '制造与焊接', '质量控制', '出口交付准备'];
@@ -123,32 +123,7 @@ const certifications = [
   { name: 'CIDB IBS', desc: '马来西亚工业化建筑系统注册（经销商类别）', holder: 'CFS Trading & Construction Sdn. Bhd. / 惠州汇景工厂', valid: '2026-01-23 至 2027-01-23' }
 ];
 
-const faqs = [
-  {
-    q: '中赛可以按客户提供的图纸进行制造吗？',
-    a: '可以。中赛可以根据客户提供的结构图、建筑图和加工图进行钢结构制造。如有需要，我们也可以在生产前配合进行加工图深化。所有制造均以批准的图纸和项目技术规格为准。'
-  },
-  {
-    q: '生产前可以配合加工图深化吗？',
-    a: '可以。中赛可以在项目范围内配合结构深化和加工图编制，包括节点深化、构件清单和制造图准备。具体深化责任范围根据项目合同和图纸要求确定。'
-  },
-  {
-    q: '中赛如何控制钢结构制造质量？',
-    a: '质量控制按制造阶段组织：进场材料进行材质和质保书核验；切割后检查尺寸和孔位；装配时核验几何尺寸和装配间隙；焊接过程进行外观检验和项目要求的无损检测；表面处理后检查处理质量和涂层；成品出厂前进行尺寸和编号核验。具体检验方法和验收标准按项目技术规格执行。'
-  },
-  {
-    q: '复杂钢结构可以在发货前进行预拼装吗？',
-    a: '对于复杂桁架、钢平台、特殊节点、基础设施结构等复杂项目，可以根据项目要求安排试拼装或局部预拼。并非所有项目都需要全尺寸试拼装，是否需要及预拼范围根据项目复杂度、客户要求和合同规格确定。'
-  },
-  {
-    q: '构件如何编号以便海外安装？',
-    a: '构件按加工图、安装顺序和项目标识系统进行编号。每个构件标注其图纸编号、构件ID和包装组号，帮助海外安装团队按安装顺序正确识别、定位和吊装构件，减少现场混乱和错误。'
-  },
-  {
-    q: '中赛提供当地施工服务吗？',
-    a: '中赛提供设计/深化配合、钢结构制造、出口供货和安装技术指导。当地土建施工、基础施工、现场人工安装和当地政府审批通常由当地承包商或业主指定的施工团队负责。具体范围按项目合同确定。'
-  }
-];
+
 
 const relatedLinks = [
   { name: '工程设计与深化', href: '/zh/engineering-design/', desc: '结构设计配合、加工图深化和节点工程，支撑制造生产。' },
@@ -548,17 +523,78 @@ const relatedLinks = [
         <p>关于中赛钢结构制造、质量控制和出口交付的常见问题。</p>
       </div>
       <div class="detail-faq">
-        {faqs.map((faq, i) => (
-          <div class={`faq-item reveal reveal-delay-${(i % 4) + 1}`}>
+          <div class="faq-item reveal reveal-delay-1">
             <button class="faq-question" aria-expanded="false">
-              {faq.q}
+              中赛可以按客户提供的图纸进行制造吗？
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">{faq.a}</div>
+              <div class="faq-answer-inner">可以。中赛可以根据客户提供的结构图、建筑图和加工图进行钢结构制造。如有需要，我们也可以在生产前配合进行加工图深化。所有制造均以批准的图纸和项目技术规格为准。</div>
             </div>
           </div>
-        ))}
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              生产前可以配合加工图深化吗？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">可以。中赛可以在项目范围内配合结构深化和加工图编制，包括节点深化、构件清单和制造图准备。具体深化责任范围根据项目合同和图纸要求确定。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              中赛如何控制钢结构制造质量？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">质量控制按制造阶段组织：进场材料进行材质和质保书核验；切割后检查尺寸和孔位；装配时核验几何尺寸和装配间隙；焊接过程进行外观检验和项目要求的无损检测；表面处理后检查处理质量和涂层；成品出厂前进行尺寸和编号核验。具体检验方法和验收标准按项目技术规格执行。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              复杂钢结构可以在发货前进行预拼装吗？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">对于复杂桁架、钢平台、特殊节点、基础设施结构等复杂项目，可以根据项目要求安排试拼装或局部预拼。并非所有项目都需要全尺寸试拼装，是否需要及预拼范围根据项目复杂度、客户要求和合同规格确定。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <button class="faq-question" aria-expanded="false">
+              构件如何编号以便海外安装？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">构件按加工图、安装顺序和项目标识系统进行编号。每个构件标注其图纸编号、构件ID和包装组号，帮助海外安装团队按安装顺序正确识别、定位和吊装构件，减少现场混乱和错误。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              中赛提供当地施工服务吗？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">中赛提供设计/深化配合、钢结构制造、出口供货和安装技术指导。当地土建施工、基础施工、现场人工安装和当地政府审批通常由当地承包商或业主指定的施工团队负责。具体范围按项目合同确定。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              发货时可以随货提供哪些质量记录？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">质量记录在报价时约定，并按项目技术规格确认。通常可包括材质证明书、检验记录、装箱单以及其他项目要求的质量文件。最终文件清单、语言和份数在生产前确认。</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              发货前可以安排第三方检验吗？
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">可以。买方或其委托的检验机构可以到制造基地进行检验。中赛可协调进场、检验时间和所需质量记录。检验范围、费用和提前通知时间按合同约定。</div>
+            </div>
+          </div>
       </div>
     </div>
   </section>

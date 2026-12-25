@@ -7,8 +7,8 @@ import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../
 import '../../../styles/detail.css';
 
 const lang = 'en';
-const title = 'Steel Fabrication & Quality Control | ZhongSai';
-const description = 'Optimized container loading can reduce freight cost in suitable projects, though actual savings vary by project. ZhongSai is not a standard SKU steel supplier.';
+const title = 'Steel Structure Manufacturing & Quality Control | ZhongSai';
+const description = 'Overseas steel structure fabrication and quality control: drawing review, cutting, fit-up and welding, dimensional checks, coating, marking and export packing.';
 const canonical = 'https://zhongsai-steelstructure.com/en/manufacturing-quality/';
 
 const heroStrip = ['Drawing Review', 'Material Preparation', 'Fabrication & Welding', 'Quality Control', 'Export Delivery Preparation'];
@@ -123,32 +123,7 @@ const certifications = [
   { name: 'CIDB IBS', desc: 'Malaysian Industrialised Building System registration (Distributor category)', holder: 'CFS Trading & Construction Sdn. Bhd. / Huizhou Huijing factory', valid: '2026-01-23 – 2027-01-23' }
 ];
 
-const faqs = [
-  {
-    q: 'Can ZhongSai manufacture based on client-issued drawings?',
-    a: 'Yes. ZhongSai can fabricate steel structures based on client-issued structural drawings, general arrangement drawings and shop drawings. We can also support shop detailing coordination before production where required by the project. All fabrication is based on approved drawings and project technical specifications.'
-  },
-  {
-    q: 'Can you support shop detailing before production?',
-    a: 'Yes. ZhongSai can support structural detailing and shop drawing coordination as part of the project scope, including connection detailing, member scheduling and fabrication drawing preparation. The specific scope of detailing responsibility is determined per project contract and drawing requirements.'
-  },
-  {
-    q: 'How do you control steel fabrication quality?',
-    a: 'Quality control is organized by manufacturing stage: material grade and certificate verification at incoming inspection, dimensional and hole position checks after cutting, geometry and fit-up verification during assembly, visual and project-required NDT during welding, surface preparation and coating inspection after treatment, and final dimensional and marking verification before packing. Specific inspection methods and acceptance criteria are per project technical requirements.'
-  },
-  {
-    q: 'Can complex steel structures be trial assembled before shipment?',
-    a: 'Trial assembly or partial pre-assembly can be arranged for complex trusses, platforms, special connections and infrastructure structures where required by the project. Not all projects require full trial assembly. The need and scope of trial assembly are determined based on project complexity, client requirements and contract specifications.'
-  },
-  {
-    q: 'How are components marked for overseas installation?',
-    a: 'Components are marked and numbered based on shop drawings, installation sequence requirements and project identification systems. Each component is identified with its drawing reference, member ID and packing group. This helps overseas installation teams correctly identify, locate and erect components according to the installation sequence, reducing site confusion and errors.'
-  },
-  {
-    q: 'Do you provide local construction?',
-    a: 'ZhongSai provides design/detailing coordination, steel structure fabrication, export supply and technical installation guidance. Local civil works, foundation construction, on-site labor installation and local government approvals are normally handled by local contractors or the project owner\'s appointed construction team. Specific scope is determined per project contract.'
-  }
-];
+
 
 const relatedLinks = [
   { name: 'Engineering Design', href: '/en/engineering-design/', desc: 'Structural coordination, shop detailing and connection engineering supporting fabrication.' },
@@ -548,17 +523,78 @@ const relatedLinks = [
         <p>Common questions about ZhongSai steel structure fabrication, quality control and export delivery.</p>
       </div>
       <div class="detail-faq">
-        {faqs.map((faq, i) => (
-          <div class={`faq-item reveal reveal-delay-${(i % 4) + 1}`}>
+          <div class="faq-item reveal reveal-delay-1">
             <button class="faq-question" aria-expanded="false">
-              {faq.q}
+              Can ZhongSai manufacture based on client-issued drawings?
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">{faq.a}</div>
+              <div class="faq-answer-inner">Yes. ZhongSai can fabricate steel structures based on client-issued structural drawings, general arrangement drawings and shop drawings. We can also support shop detailing coordination before production where required by the project. All fabrication is based on approved drawings and project technical specifications.</div>
             </div>
           </div>
-        ))}
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              Can you support shop detailing before production?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes. ZhongSai can support structural detailing and shop drawing coordination as part of the project scope, including connection detailing, member scheduling and fabrication drawing preparation. The specific scope of detailing responsibility is determined per project contract and drawing requirements.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              How do you control steel fabrication quality?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Quality control is organized by manufacturing stage: material grade and certificate verification at incoming inspection, dimensional and hole position checks after cutting, geometry and fit-up verification during assembly, visual and project-required NDT during welding, surface preparation and coating inspection after treatment, and final dimensional and marking verification before packing. Specific inspection methods and acceptance criteria are per project technical requirements.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              Can complex steel structures be trial assembled before shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Trial assembly or partial pre-assembly can be arranged for complex trusses, platforms, special connections and infrastructure structures where required by the project. Not all projects require full trial assembly. The need and scope of trial assembly are determined based on project complexity, client requirements and contract specifications.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <button class="faq-question" aria-expanded="false">
+              How are components marked for overseas installation?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Components are marked and numbered based on shop drawings, installation sequence requirements and project identification systems. Each component is identified with its drawing reference, member ID and packing group. This helps overseas installation teams correctly identify, locate and erect components according to the installation sequence, reducing site confusion and errors.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              Do you provide local construction?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">ZhongSai provides design/detailing coordination, steel structure fabrication, export supply and technical installation guidance. Local civil works, foundation construction, on-site labor installation and local government approvals are normally handled by local contractors or the project owner's appointed construction team. Specific scope is determined per project contract.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              What quality records can be provided with the shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Documentation is agreed at quotation and confirmed against the project specification. Typical records can include material certificates, inspection records, packing lists and other project-required quality documents. The exact document package, language and number of copies are confirmed before production.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              Can a third-party inspection be arranged before shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes. The buyer or its appointed inspection agency can carry out inspection at the manufacturing base. ZhongSai can coordinate access, inspection timing and the required quality records. Inspection scope, fees and notice period are agreed in the contract.</div>
+            </div>
+          </div>
       </div>
     </div>
   </section>
