@@ -1,0 +1,173 @@
+[
+  {
+    "path": "/zh/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 63591
+  },
+  {
+    "path": "/en/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 70973
+  },
+  {
+    "path": "/zh/steel-workshop/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 139590
+  },
+  {
+    "path": "/en/steel-workshop/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 156551
+  },
+  {
+    "path": "/zh/steel-warehouse/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 141247
+  },
+  {
+    "path": "/en/steel-warehouse/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 159923
+  },
+  {
+    "path": "/zh/project-planning/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 64462
+  },
+  {
+    "path": "/en/project-planning/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 71538
+  },
+  {
+    "path": "/zh/engineering-design/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 139339
+  },
+  {
+    "path": "/en/engineering-design/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 157244
+  },
+  {
+    "path": "/zh/contact/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 117449
+  },
+  {
+    "path": "/en/contact/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 126840
+  },
+  {
+    "path": "/zh/steel-structure-quote/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 81827
+  },
+  {
+    "path": "/en/steel-structure-quote/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 91806
+  },
+  {
+    "path": "/zh/configurator/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 48196
+  },
+  {
+    "path": "/en/configurator/",
+    "status": 200,
+    "ok": true,
+    "noindex": true,
+    "gtm": false,
+    "designLink": true,
+    "length": 51315
+  },
+  {
+    "path": "/images/design-tool/building-exterior-800.avif",
+    "status": 200,
+    "ok": true,
+    "contentType": [
+      "image/avif"
+    ],
+    "length": 10435
+  },
+  {
+    "path": "/images/design-tool/steel-frame-800.avif",
+    "status": 200,
+    "ok": true,
+    "contentType": [
+      "image/avif"
+    ],
+    "length": 15780
+  },
+  {
+    "path": "/images/design-tool/xray-view-800.avif",
+    "status": 200,
+    "ok": true,
+    "contentType": [
+      "image/avif"
+    ],
+    "length": 21063
+  }
+]

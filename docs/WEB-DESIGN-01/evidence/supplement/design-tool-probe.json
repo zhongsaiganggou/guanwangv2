@@ -1,0 +1,810 @@
+{
+  "url": "https://design.zhongsai-steelstructure.com/workbench",
+  "finalUrl": "https://design.zhongsai-steelstructure.com/workbench",
+  "title": "中赛钢构智能设计系统 | ZHONGSAI STEEL STRUCTURE",
+  "text": "中赛钢构\n智能建筑设计工作台\n智能建筑设计工作台\n新建\n打开\n保存\n场景配件\n截图\n联系中赛\n折叠参数\n中文\nEN\nm\nft\n\n本工具仅用于钢结构建筑初步方案设计、可视化展示和材料预估，不作为准确报价、结构验算、采购、加工或施工依据。正式方案须经专业工程师复核。\n\n所有跨度均需要实际工程复核，不因跨度较小而豁免。 正式报价由人工确认。\n\n场景宣传文字：开\n参数配置\nZS-20261225-ST2Z\n−\n01 建筑主体\n−\n建筑用途\n工业厂房\n门式刚架生产装配空间，预设檐高 9 m、2 樘装卸门、6 樘高窗，可改层数与吊车。\n已选择\n仓库\n大空间仓储物流，预设檐高 12 m、4 樘 5×5 m 大装卸门、屋顶采光带。\n项目国家 / 地区\n中国\n用于风荷载、雪荷载与规范适配的工程师复核，不影响本页几何生成。\n本期支持矩形门式刚架、双坡屋顶与 1–3 层；选用途会套用推荐预设（檐高 / 门窗 / 采光带），可再自由调整。其余复杂类型提交工程师处理。\n−\n建筑形式\n单跨双坡\nSingle-span gable\n双跨双屋脊\nDouble-span twin ridge\n单坡\nMono-pitch\n不等跨\nUnequal spans\n多跨（3 跨及以上）\nMulti-span (3+)\n−\n建筑尺寸与跨度\n建筑长度 L\n60 m\nm\n范围 12 m – 150 m\n建筑宽度 W\n30 m\nm\n范围 9 m – 80 m\n檐口高度 H\n8 m\nm\n范围 4 m – 14 m\n各跨宽度\n共 1 跨\n1 跨\n2 跨\n3 跨\n4 跨\n5 跨\n6 跨\n当前默认单跨 30 m，可设置跨宽后逐跨调整\n设置跨宽\n屋脊模式\n1 道屋脊\n每跨独立屋脊\n多跨单屋脊\n跨度数量与屋脊数量是两个几何概念：跨数按柱列分段，屋脊是屋面坡向的脊线；多跨可每跨独立屋脊，也可多跨共用一个屋脊。\n开间与柱距\n10 开间\n默认等分 10 开间，每开间 6 m\n自定义开间\n跨度布置\n单跨\n双跨\n建筑层数\n1 层\n楼层增删、逐层层高、楼面范围、楼梯与护栏在「07 夹层及多层建筑」中编辑。\n建筑面积\n1,800 ㎡\n钢结构涂装\n石墨灰涂装\n中赛红涂装\n工程蓝涂装\n热镀锌\n防锈底漆\n此处设置钢材真实工业涂装与表面颜色；钢结构骨架的分类配色由展示模式统一管理，仅改变展示材质而不覆盖此涂装参数。\n材质与颜色属于售前方案视觉表达，最终材料规格、表面处理和涂装体系须经专业复核确认。\n+\n02 屋面系统\n+\n03 墙面系统\n−\n04 门窗及卷帘门\n自动排布会避让柱位、墙边界与其他洞口；手动输入中心位置时会吸附到最近可用区域，尺寸变更后可一键重新排布。\n卷帘门 / 电动提升门\n4 m × 4.5 m · 合计 2 樘\n自动排布\n手动排布\n前\n后\n左\n右\n−\n2\n+\n全局宽\nm\n全局高\nm\n自动排布：避让柱位、墙边界与其他洞口。\n推拉门 / 平开门\n3 m × 3 m · 合计 0 樘\n自动排布\n手动排布\n前\n后\n左\n右\n−\n0\n+\n全局宽\nm\n全局高\nm\n自动排布：避让柱位、墙边界与其他洞口。\n疏散门\n1 m × 2.1 m · 合计 2 樘\n自动排布\n手动排布\n前\n后\n左\n右\n−\n2\n+\n全局宽\nm\n全局高\nm\n自动排布：避让柱位、墙边界与其他洞口。\n窗户\n1.5 m × 1.5 m · 合计 6 樘\n自动排布\n手动排布\n前\n后\n左\n右\n−\n6\n+\n全局宽\nm\n全局高\nm\n自动排布：避让柱位、墙边界与其他洞口。\n条形窗 / 通风百叶\n12 m × 1.2 m（单条） · 合计 0 樘\n自动排布\n手动排布\n前\n后\n左\n右\n−\n0\n+\n全局宽\nm\n全局高\nm\n自动排布：避让柱位、墙边界与其他洞口。\n暂不确定，由工程师建议\n勾选后门窗配置按「待工程师建议」随方案提交\n屋面采光带请在「附属结构 → 采光带列表」中按跨与坡面配置。\n门窗玻璃材质与颜色\n透明玻璃\n磨砂玻璃\n深色镀膜玻璃\n屋面采光板\n材质与颜色属于售前方案视觉表达，最终材料规格、表面处理和涂装体系须经专业复核确认。\n+\n05 雨棚及附跨\n+\n06 采光及通风\n+\n07 夹层及多层建筑\n+\n08 吊车系统\n+\n09 展示环境\n模型与最新输入一致\n展示模式\n完整建筑\n钢结构骨架\nX光透视\n建造演示\n建筑图纸\n材料清单\n完整建筑\n60 m × 30 m × 8 m\n屋面系统\n主体钢架\n墙面围护\n45° 建筑观察\n观察\nWebGL 2 · 100 FPS · 117.2k tris · init 1011 ms · mem 24 MB\n中赛钢构\nzhongsai-steelstructure.com\n建筑面积\n1,800 ㎡\n屋面面积\n1,809 ㎡\n檐高\n8 m\n跨度\n1 跨\n方案编号\nZS-20261225-ST2Z\n方案记录\n保存方案\n联系中赛 · 申请资料\n中赛钢构 · 智能设计台（公开版）",
+  "buttons": [
+    {
+      "text": "中赛钢构\n智能建筑设计工作台",
+      "aria": "回到工作台",
+      "title": "",
+      "disabled": false,
+      "cls": "wb-brand"
+    },
+    {
+      "text": "新建",
+      "aria": "新建方案",
+      "title": "新建方案",
+      "disabled": false,
+      "cls": "wb-top-btn"
+    },
+    {
+      "text": "打开",
+      "aria": "打开方案记录",
+      "title": "打开方案记录",
+      "disabled": false,
+      "cls": "wb-top-btn"
+    },
+    {
+      "text": "保存",
+      "aria": "保存方案",
+      "title": "保存方案",
+      "disabled": false,
+      "cls": "wb-top-btn"
+    },
+    {
+      "text": "场景配件",
+      "aria": "场景配件",
+      "title": "场景配件",
+      "disabled": false,
+      "cls": "wb-top-btn"
+    },
+    {
+      "text": "截图",
+      "aria": "截图",
+      "title": "截图",
+      "disabled": false,
+      "cls": "wb-top-btn"
+    },
+    {
+      "text": "折叠参数",
+      "aria": "折叠参数面板（扩大三维观察区）",
+      "title": "折叠 / 展开参数面板",
+      "disabled": false,
+      "cls": "wb-params-toggle wb-left-toggle"
+    },
+    {
+      "text": "参数配置",
+      "aria": "打开参数配置",
+      "title": "",
+      "disabled": false,
+      "cls": "wb-params-toggle"
+    },
+    {
+      "text": "中文",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "on"
+    },
+    {
+      "text": "EN",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": ""
+    },
+    {
+      "text": "m",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "on"
+    },
+    {
+      "text": "ft",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": ""
+    },
+    {
+      "text": "场景宣传文字：开",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "db-toggle"
+    },
+    {
+      "text": "收起参数配置",
+      "aria": "收起参数配置",
+      "title": "",
+      "disabled": false,
+      "cls": "wb-left-close"
+    },
+    {
+      "text": "−\n01 建筑主体",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "−\n建筑用途",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "工业厂房\n门式刚架生产装配空间，预设檐高 9 m、2 樘装卸门、6 樘高窗，可改层数与吊车。\n已选择",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "gap-2 rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ri"
+    },
+    {
+      "text": "仓库\n大空间仓储物流，预设檐高 12 m、4 樘 5×5 m 大装卸门、屋顶采光带。",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "gap-2 rounded-md text-sm font-medium focus-visible:outline-none focus-visible:ri"
+    },
+    {
+      "text": "中国",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "border-input data-[placeholder]:text-muted-foreground data-[state=open]:border-r"
+    },
+    {
+      "text": "−\n建筑形式",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "单跨双坡\nSingle-span gable",
+      "aria": "建筑形式 单跨双坡",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "双跨双屋脊\nDouble-span twin ridge",
+      "aria": "建筑形式 双跨双屋脊",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "单坡\nMono-pitch",
+      "aria": "建筑形式 单坡",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "不等跨\nUnequal spans",
+      "aria": "建筑形式 不等跨",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "多跨（3 跨及以上）\nMulti-span (3+)",
+      "aria": "建筑形式 多跨（3 跨及以上）",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "−\n建筑尺寸与跨度",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "1 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice on "
+    },
+    {
+      "text": "2 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice "
+    },
+    {
+      "text": "3 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice "
+    },
+    {
+      "text": "4 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice "
+    },
+    {
+      "text": "5 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice "
+    },
+    {
+      "text": "6 跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice "
+    },
+    {
+      "text": "设置跨宽",
+      "aria": "设置跨宽",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focu"
+    },
+    {
+      "text": "每跨独立屋脊",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "多跨单屋脊",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自定义开间",
+      "aria": "自定义开间柱距",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focu"
+    },
+    {
+      "text": "单跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "双跨",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "石墨灰涂装",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice on"
+    },
+    {
+      "text": "中赛红涂装",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice"
+    },
+    {
+      "text": "工程蓝涂装",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice"
+    },
+    {
+      "text": "热镀锌",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice"
+    },
+    {
+      "text": "防锈底漆",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "choice"
+    },
+    {
+      "text": "+\n02 屋面系统",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "+\n03 墙面系统",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "−\n04 门窗及卷帘门",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "手动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "前",
+      "aria": "前立面",
+      "title": "前立面",
+      "disabled": false,
+      "cls": "wall-chip on"
+    },
+    {
+      "text": "后",
+      "aria": "后立面",
+      "title": "后立面",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "左",
+      "aria": "左山墙",
+      "title": "左山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "右",
+      "aria": "右山墙",
+      "title": "右山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "−",
+      "aria": "decrease",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "+",
+      "aria": "increase",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "手动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "前",
+      "aria": "前立面",
+      "title": "前立面",
+      "disabled": false,
+      "cls": "wall-chip on"
+    },
+    {
+      "text": "后",
+      "aria": "后立面",
+      "title": "后立面",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "左",
+      "aria": "左山墙",
+      "title": "左山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "右",
+      "aria": "右山墙",
+      "title": "右山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "−",
+      "aria": "decrease",
+      "title": "",
+      "disabled": true,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "+",
+      "aria": "increase",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "手动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "前",
+      "aria": "前立面",
+      "title": "前立面",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "后",
+      "aria": "后立面",
+      "title": "后立面",
+      "disabled": false,
+      "cls": "wall-chip on"
+    },
+    {
+      "text": "左",
+      "aria": "左山墙",
+      "title": "左山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "右",
+      "aria": "右山墙",
+      "title": "右山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "−",
+      "aria": "decrease",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "+",
+      "aria": "increase",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "手动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "前",
+      "aria": "前立面",
+      "title": "前立面",
+      "disabled": false,
+      "cls": "wall-chip on"
+    },
+    {
+      "text": "后",
+      "aria": "后立面",
+      "title": "后立面",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "左",
+      "aria": "左山墙",
+      "title": "左山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "右",
+      "aria": "右山墙",
+      "title": "右山墙",
+      "disabled": false,
+      "cls": "wall-chip"
+    },
+    {
+      "text": "−",
+      "aria": "decrease",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "+",
+      "aria": "increase",
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "自动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    },
+    {
+      "text": "手动排布",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-"
+    }
+  ],
+  "links": [
+    {
+      "text": "联系中赛",
+      "href": "https://zhongsai-steelstructure.com/zh/contact/",
+      "aria": "联系中赛 / 申请项目资料"
+    },
+    {
+      "text": "联系中赛 · 申请资料",
+      "href": "https://zhongsai-steelstructure.com/zh/contact/",
+      "aria": null
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "60",
+      "placeholder": "",
+      "aria": "建筑长度 L m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "30",
+      "placeholder": "",
+      "aria": "建筑宽度 W m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "8",
+      "placeholder": "",
+      "aria": "檐口高度 H m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "color",
+      "name": "",
+      "value": "#4a5058",
+      "placeholder": "",
+      "aria": "钢结构涂装自定义颜色",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "4",
+      "placeholder": "",
+      "aria": "全局宽 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "4.5",
+      "placeholder": "",
+      "aria": "全局高 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "3",
+      "placeholder": "",
+      "aria": "全局宽 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "3",
+      "placeholder": "",
+      "aria": "全局高 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "1",
+      "placeholder": "",
+      "aria": "全局宽 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "2.1",
+      "placeholder": "",
+      "aria": "全局高 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "1.5",
+      "placeholder": "",
+      "aria": "全局宽 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "1.5",
+      "placeholder": "",
+      "aria": "全局高 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "12",
+      "placeholder": "",
+      "aria": "全局宽 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "name": "",
+      "value": "1.2",
+      "placeholder": "",
+      "aria": "全局高 m",
+      "min": "",
+      "max": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "type": "color",
+      "name": "",
+      "value": "#a9c9dc",
+      "placeholder": "",
+      "aria": "门窗玻璃材质与颜色自定义颜色",
+      "min": "",
+      "max": "",
+      "disabled": false
+    }
+  ],
+  "canvas": [
+    {
+      "w": 1022,
+      "h": 477,
+      "cssW": 1022,
+      "cssH": 477,
+      "hasCtx": true
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "requests": [
+    "https://design.zhongsai-steelstructure.com/workbench",
+    "https://design.zhongsai-steelstructure.com/assets/index-BZ-gsG6I.js",
+    "https://design.zhongsai-steelstructure.com/assets/index-BspVwF8N.css",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://design.zhongsai-steelstructure.com/assets/kloofendal_48d_partly_cloudy_puresky_1k-C35ymwQp.hdr",
+    "https://design.zhongsai-steelstructure.com/fonts/noto-sans-sc-regular.otf",
+    "https://design.zhongsai-steelstructure.com/fonts/barlow-700.ttf",
+    "https://design.zhongsai-steelstructure.com/fonts/plex-mono-400.woff2",
+    "https://design.zhongsai-steelstructure.com/assets/wall_diff-CKdcqW6b.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/wall_nor-YbsyY7sG.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/wall_rough-BQw-UkFP.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/wall_metal-NWuV1BVT.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roof_diff-DsIsd65D.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roof_nor-Bq_6OQSx.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roof_rough-DbAaqj1d.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/concrete_diff-BKgs9m03.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/concrete_nor-kwfWYP4R.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/concrete_rough-_tyHmCZx.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roller_diff-BZ0JDOHP.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roller_nor-Cq3P__vx.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/roller_rough-Ck_C7Tq1.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/primer_diff-C6c4Tvcn.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/primer_nor-C4Mi_fsX.jpg",
+    "https://design.zhongsai-steelstructure.com/assets/primer_rough-C2tVil3Q.jpg",
+    "https://design.zhongsai-steelstructure.com/cdn-cgi/rum?",
+    "https://design.zhongsai-steelstructure.com/favicon.svg"
+  ],
+  "noLogin": true,
+  "languageCandidates": [
+    {
+      "text": "中文",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": "on"
+    },
+    {
+      "text": "EN",
+      "aria": null,
+      "title": "",
+      "disabled": false,
+      "cls": ""
+    }
+  ],
+  "htmlLang": "zh",
+  "localStorage": [
+    {
+      "k": "zs-c12-proto",
+      "v": "{\"lang\":\"zh\",\"units\":\"m\",\"p\":{\"country\":\"CN\",\"purpose\":\"factory\",\"L\":60,\"W\":30,\"H\":8,\"roofPitch\":\"1:10\",\"span\":\"single\","
+    }
+  ]
+}

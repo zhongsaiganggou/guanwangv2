@@ -1,0 +1,148 @@
+{
+  "url": "https://design.zhongsai-steelstructure.com/workbench",
+  "initial": {
+    "htmlLang": "zh",
+    "inputs": [
+      {
+        "aria": "建筑长度 L m",
+        "value": "60"
+      },
+      {
+        "aria": "建筑宽度 W m",
+        "value": "30"
+      },
+      {
+        "aria": "檐口高度 H m",
+        "value": "8"
+      }
+    ],
+    "contactLinks": [
+      {
+        "text": "联系中赛",
+        "href": "https://zhongsai-steelstructure.com/zh/contact/"
+      },
+      {
+        "text": "联系中赛 · 申请资料",
+        "href": "https://zhongsai-steelstructure.com/zh/contact/"
+      }
+    ],
+    "lngBtns": [
+      {
+        "text": "中文",
+        "cls": "on"
+      },
+      {
+        "text": "EN",
+        "cls": ""
+      }
+    ],
+    "summary": "60 m × 30 m × 8 m",
+    "statusOk": true,
+    "bodyHead": "中赛钢构\n智能建筑设计工作台\n智能建筑设计工作台\n新建\n打开\n保存\n场景配件\n截图\n联系中赛\n折叠参数\n中文\nEN\nm\nft\n\n本工具仅用于钢结构建筑初步方案设计、可视化展示和材料预估，不作为准确报价、结构验算、采购、加工或施工依据。正式方案须经专业工程师复核。\n\n所有跨度均需要实际工程复核，不因跨度较小而豁免。 正式报价由人工确认。\n\n场景宣传文字：开\n参数配置\nZS-20261225-MRJO\n−\n01 建筑主体\n−\n建筑用途\n工业厂房\n门式刚架生产装配空间，预设檐高 9 m、2 樘装卸门、6 樘高窗，可改层数与吊车。\n已选择\n仓库\n大空间仓储物流，预设檐高 12 m、4 樘 5×5 m 大装卸门、屋顶采光带。\n项目国家 / 地区\n中国\n用于风荷载、雪荷载与规范适配的工程师复核，不影响本页几何生成。\n本期支持矩形门式刚架、双坡屋顶与 1–3 层；选用途会套用推荐预设（檐高 / 门窗 / 采光带），可再自由调整。其余复杂类型提交工程师处理。\n−\n建筑形式\n单跨双坡\nSingle-span gable\n双跨双屋脊\nDouble-span twin ridge\n单坡\nMono-pitch",
+    "canvas": {
+      "w": 1022,
+      "h": 477
+    }
+  },
+  "afterParam": {
+    "htmlLang": "zh",
+    "inputs": [
+      {
+        "aria": "建筑长度 L m",
+        "value": "72"
+      },
+      {
+        "aria": "建筑宽度 W m",
+        "value": "30"
+      },
+      {
+        "aria": "檐口高度 H m",
+        "value": "8"
+      }
+    ],
+    "contactLinks": [
+      {
+        "text": "联系中赛",
+        "href": "https://zhongsai-steelstructure.com/zh/contact/"
+      },
+      {
+        "text": "联系中赛 · 申请资料",
+        "href": "https://zhongsai-steelstructure.com/zh/contact/"
+      }
+    ],
+    "lngBtns": [
+      {
+        "text": "中文",
+        "cls": "on"
+      },
+      {
+        "text": "EN",
+        "cls": ""
+      }
+    ],
+    "summary": "72 m × 30 m × 8 m",
+    "statusOk": true,
+    "bodyHead": "中赛钢构\n智能建筑设计工作台\n智能建筑设计工作台\n新建\n打开\n保存\n场景配件\n截图\n联系中赛\n折叠参数\n中文\nEN\nm\nft\n\n本工具仅用于钢结构建筑初步方案设计、可视化展示和材料预估，不作为准确报价、结构验算、采购、加工或施工依据。正式方案须经专业工程师复核。\n\n所有跨度均需要实际工程复核，不因跨度较小而豁免。 正式报价由人工确认。\n\n场景宣传文字：开\n参数配置\nZS-20261225-MRJO\n−\n01 建筑主体\n−\n建筑用途\n工业厂房\n门式刚架生产装配空间，预设檐高 9 m、2 樘装卸门、6 樘高窗，可改层数与吊车。\n已选择\n仓库\n大空间仓储物流，预设檐高 12 m、4 樘 5×5 m 大装卸门、屋顶采光带。\n项目国家 / 地区\n中国\n用于风荷载、雪荷载与规范适配的工程师复核，不影响本页几何生成。\n本期支持矩形门式刚架、双坡屋顶与 1–3 层；选用途会套用推荐预设（檐高 / 门窗 / 采光带），可再自由调整。其余复杂类型提交工程师处理。\n−\n建筑形式\n单跨双坡\nSingle-span gable\n双跨双屋脊\nDouble-span twin ridge\n单坡\nMono-pitch",
+    "canvas": {
+      "w": 1022,
+      "h": 477
+    }
+  },
+  "afterEnglish": {
+    "htmlLang": "zh",
+    "inputs": [
+      {
+        "aria": "Building length L m",
+        "value": "72"
+      },
+      {
+        "aria": "Building width W m",
+        "value": "30"
+      },
+      {
+        "aria": "Eave height H m",
+        "value": "8"
+      }
+    ],
+    "contactLinks": [
+      {
+        "text": "Contact",
+        "href": "https://zhongsai-steelstructure.com/en/contact/"
+      },
+      {
+        "text": "Contact ZhongSai",
+        "href": "https://zhongsai-steelstructure.com/en/contact/"
+      }
+    ],
+    "lngBtns": [
+      {
+        "text": "中文",
+        "cls": ""
+      },
+      {
+        "text": "EN",
+        "cls": "on"
+      }
+    ],
+    "summary": "72 m × 30 m × 8 m",
+    "statusOk": true,
+    "bodyHead": "ZhongSai Steel\nINTELLIGENT DESIGN WORKBENCH\nIntelligent Design Workbench\nNew\nOpen\nSave\nAccessories\nShot\nContact\nHide params\n中文\nEN\nm\nft\n\nFor preliminary design, visualization and material estimation only. Not for final quotation, structural verification, procurement, fabrication or construction. Professional engineering review is required.\n\nAll spans require actual engineering review; small spans are not exempt. Final quotation is confirmed by a person.\n\nScene promo text: on\nParameters\nZS-2026122",
+    "canvas": {
+      "w": 1022,
+      "h": 457
+    }
+  },
+  "failures": [],
+  "consoleErrors": [],
+  "change": {
+    "rect": {
+      "x": 275.0078125,
+      "y": 491
+    },
+    "typed": "72"
+  },
+  "switched": true,
+  "storageAfterEnglish": {
+    "zs-c12-proto": "{\"lang\":\"en\",\"units\":\"m\",\"p\":{\"country\":\"CN\",\"purpose\":\"factory\",\"L\":72,\"W\":30,\"H\":8,\"roofPitch\":\"1:10\",\"span\":\"single\","
+  }
+}

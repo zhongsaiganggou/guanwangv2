@@ -1,0 +1,21 @@
+
+ ⛅️ wrangler 4.177.0
+────────────────────
+▲ [WARNING] Warning: Your working directory is a git repo and has uncommitted changes
+
+  To silence this warning, pass in --commit-dirty=true
+
+
+✨ Compiled Worker successfully
+Uploading... (2157/2577)
+Uploading... (2297/2577)
+Uploading... (2437/2577)
+Uploading... (2577/2577)
+✨ Success! Uploaded 420 files (2157 already uploaded) (21.84 sec)
+
+✨ Uploading _headers
+✨ Uploading _redirects
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://2dc060f6.zhongsai-website-v2.pages.dev
+✨ Deployment alias URL: https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev

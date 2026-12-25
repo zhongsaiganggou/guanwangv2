@@ -1,0 +1,88 @@
+{
+  "capturedAt": "2026-12-25T00:39:53.531Z",
+  "captureMethod": "Google Tag Manager API (read-only scope tagmanager.readonly)",
+  "writePerformed": false,
+  "published": false,
+  "container": {
+    "accountName": "中赛钢构",
+    "accountId": "6436409632",
+    "containerName": "中赛钢构官网",
+    "containerId": "326876399",
+    "publicId": "GTM-KTPL3HPN",
+    "workspaceId": "3",
+    "workspaceName": "Default Workspace",
+    "workspaceFingerprint": "1796809160991"
+  },
+  "existingConfig": {
+    "tagCount": 1,
+    "tags": [
+      {
+        "tagId": "3",
+        "name": "GA4 配置 - 中赛官网",
+        "type": "googtag",
+        "parameter": [
+          {
+            "type": "template",
+            "key": "tagId",
+            "value": "G-KHMJM1QRCT"
+          }
+        ],
+        "firingTriggerId": [
+          "2147479573"
+        ],
+        "tagFiringOption": "oncePerEvent"
+      }
+    ],
+    "customTriggerCount": 0,
+    "customTriggerIds": [],
+    "customVariableCount": 0,
+    "folderCount": 0,
+    "builtInVariables": [
+      "pageUrl",
+      "pageHostname",
+      "pagePath",
+      "referrer",
+      "event"
+    ],
+    "configuratorClickConfigured": false
+  },
+  "pendingConfig": {
+    "file": "docs/WEB-DESIGN-01/gtm/pending-configurator-click.json",
+    "status": "pending_publish_not_applied",
+    "appliedToContainer": false,
+    "published": false,
+    "trigger": {
+      "type": "customEvent",
+      "condition": "{{_event}} equals configurator_click"
+    },
+    "tag": {
+      "type": "gaawe",
+      "eventName": "configurator_click",
+      "measurementIdOverride": "G-KHMJM1QRCT"
+    },
+    "variables": [
+      "source_page",
+      "entry_position",
+      "language",
+      "destination"
+    ]
+  },
+  "authorization": {
+    "writeAuthorizedByBusinessOwner": false,
+    "userPermissionsRead": "HTTP 403 (service account lacks user_permissions read)",
+    "decision": "No write or publish operation executed on GTM-KTPL3HPN; pending configuration submitted for business owner approval."
+  },
+  "implementationValidation": {
+    "unitTests": "15/15 PASS (tests/configurator-track.test.mjs + existing suites)",
+    "previewDataLayerSamples": 8,
+    "exactFiveKeys": [
+      "event",
+      "source_page",
+      "entry_position",
+      "language",
+      "destination"
+    ],
+    "generateLeadOrMetaLeadFieldsInConfiguratorPayload": false,
+    "gtmOrGaLoadedDuringPreviewQa": false
+  }
+}

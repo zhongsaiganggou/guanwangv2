@@ -1,6 +1,8 @@
 # WEB-DESIGN-01 验收与交付报告
 ## 官网智能设计入口及首页引流模块
 
+> **存档说明（2026-12-25）**：本报告记录首轮开发交付（`049a84b` / `67248ed`，旧 Preview `139a139a`），其中 `configurator_click` 的旧事件字段口径（`configurator_source / cta_text / link_url / page_path / page_language`）以及“Preview 无 GA4 Measurement ID”的旧表述已被《[WEB-DESIGN-01补01-正式上线前最终收口报告.md](./WEB-DESIGN-01补01-正式上线前最终收口报告.md)》取代。最新候选与验收结论以补01报告为准。
+
 - 任务日期：2026-12-24
 - 仓库：`D:\中赛钢构官网\zhongsai-website-v2`
 - 分支：`feat/web-design-01-design-tool-entry`（基于 `main` @ `ee35b52`）

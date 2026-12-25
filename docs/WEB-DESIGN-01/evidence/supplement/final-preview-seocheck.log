@@ -1,0 +1,31 @@
+
+> zhongsai-website-v2@0.1.0 seo:check
+> npm run seo:check:sitemap && npm run seo:check:redirects
+
+
+> zhongsai-website-v2@0.1.0 seo:check:sitemap
+> node tools/seo-audit/check_sitemap_hreflang.mjs
+
+[sitemap-hreflang] --------------------------------
+[sitemap-hreflang] <loc> count:        374
+[sitemap-hreflang] <url> blocks:       374
+[sitemap-hreflang] single-language:    0 (self alternate only)
+[sitemap-hreflang] paired en/zh:       374
+[sitemap-hreflang] dangling alternates: 0
+[sitemap-hreflang] RESULT: PASS
+
+> zhongsai-website-v2@0.1.0 seo:check:redirects
+> node tools/seo-audit/check_redirect_shadows.mjs
+
+[redirect-shadows] ------------------------------
+[redirect-shadows] rules parsed: 71 (static 50, dynamic 21)
+[redirect-shadows] SHADOWED_SAME_TARGET (benign): 2
+  L9 /countries/index.html
+      intended -> /en/markets/ (301)
+      shadowed by L8 /countries/*.html -> /en/markets/
+  L10 /countries/en/index.html
+      intended -> /en/markets/ (301)
+      shadowed by L8 /countries/*.html -> /en/markets/
+[redirect-shadows] ACKNOWLEDGED_SHADOW (deferred): 0
+[redirect-shadows] SHADOWED_WRONG_TARGET (fail): 0
+[redirect-shadows] RESULT: PASS

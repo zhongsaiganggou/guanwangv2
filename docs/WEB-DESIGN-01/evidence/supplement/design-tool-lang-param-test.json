@@ -1,0 +1,16 @@
+{
+  "href": "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+  "htmlLang": "zh",
+  "head": "中赛钢构 | 智能建筑设计工作台 | 智能建筑设计工作台 | 新建 | 打开 | 保存 | 场景配件 | 截图 | 联系中赛 | 折叠参数 | 中文 | EN | m | ft | 本工具仅用于钢结构建筑初步方案设计、可视化展示和材料预估，不作为准确报价、结构验算、采购、加工或施工依据。正式方",
+  "activeToggle": [
+    {
+      "t": "中文",
+      "on": true
+    },
+    {
+      "t": "EN",
+      "on": false
+    }
+  ],
+  "storage": "zh"
+}

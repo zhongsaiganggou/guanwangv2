@@ -1,0 +1,1176 @@
+{
+  "base": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev",
+  "uniquePreview": "https://2dc060f6.zhongsai-website-v2.pages.dev",
+  "candidateCommit": "c1e6a07e7691edafd22fbd1e888b8fa07556a52f",
+  "checkedAt": "2026-12-25T00:36:20.981Z",
+  "totalChecks": 146,
+  "failures": [],
+  "checks": [
+    {
+      "msg": "zh_home_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: GA4 allowed flag null",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_desktop: html lang zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop original quote CTA {\"found\":true,\"text\":\"获取项目报价 ↗\",\"href\":\"/zh/steel-structure-quote/\",\"rect\":{\"top\":558,\"left\":121,\"w\":162,\"h\":44,\"bottom\":602},\"inViewport\":true,\"clickableAtCenter\":true}",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop contact rail {\"display\":\"flex\",\"visibility\":\"visible\",\"opacity\":\"1\",\"w\":44,\"h\":156}",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop gallery [{\"alt\":\"智能设计台实时生成的钢结构厂房完整建筑三维效果图\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"building-exterior-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"steel-frame-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/zh/\",\"entry_position\":\"hero\",\"language\":\"zh-CN\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: source_page expected /zh/, got /zh/",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: entry_position expected hero, got hero",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: language expected zh-CN, got zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop hero click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/zh/\",\"entry_position\":\"home_module\",\"language\":\"zh-CN\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: source_page expected /zh/, got /zh/",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: entry_position expected home_module, got home_module",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: language expected zh-CN, got zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "zh desktop home_module click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: GA4 allowed flag null",
+      "ok": true
+    },
+    {
+      "msg": "en_home_desktop: html lang en",
+      "ok": true
+    },
+    {
+      "msg": "en desktop original quote CTA {\"found\":true,\"text\":\"Get a project quote ↗\",\"href\":\"/en/steel-structure-quote/\",\"rect\":{\"top\":513,\"left\":121,\"w\":208,\"h\":44,\"bottom\":557},\"inViewport\":true,\"clickableAtCenter\":true}",
+      "ok": true
+    },
+    {
+      "msg": "en desktop gallery [{\"alt\":\"Real-time 3D view of a complete steel factory building generated in the design tool\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"building-exterior-800.avif\"},{\"alt\":\"3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"steel-frame-800.avif\"},{\"alt\":\"3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together\",\"complete\":true,\"nw\":404,\"nh\":199,\"w\":375,\"h\":185,\"src\":\"xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/en/\",\"entry_position\":\"home_module\",\"language\":\"en\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: source_page expected /en/, got /en/",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: entry_position expected home_module, got home_module",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: language expected en, got en",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "en desktop home_module click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: horizontal overflow 0",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: GA4 allowed flag null",
+      "ok": true
+    },
+    {
+      "msg": "zh_home_mobile: html lang zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh mobile original quote CTA {\"found\":true,\"text\":\"获取项目报价 ↗\",\"href\":\"/zh/steel-structure-quote/\",\"rect\":{\"top\":463,\"left\":20,\"w\":169,\"h\":48,\"bottom\":511},\"inViewport\":true,\"clickableAtCenter\":true}",
+      "ok": true
+    },
+    {
+      "msg": "zh mobile hero design CTA bounds {\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48}",
+      "ok": true
+    },
+    {
+      "msg": "zh mobile hero CTA overlap {\"designRect\":{\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48},\"quoteRect\":{\"top\":463,\"bottom\":511,\"left\":20,\"w\":169,\"h\":48},\"buttonsOverlap\":false,\"mobileBarVisible\":true,\"mobileBarText\":\"WhatsApp 微信 邮箱\"}",
+      "ok": true
+    },
+    {
+      "msg": "zh mobile bottom contact/inquiry bar {\"designRect\":{\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48},\"quoteRect\":{\"top\":463,\"bottom\":511,\"left\":20,\"w\":169,\"h\":48},\"buttonsOverlap\":false,\"mobileBarVisible\":true,\"mobileBarText\":\"WhatsApp 微信 邮箱\"}",
+      "ok": true
+    },
+    {
+      "msg": "zh mobile gallery [{\"alt\":\"智能设计台实时生成的钢结构厂房完整建筑三维效果图\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"building-exterior-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"steel-frame-800.avif\"},{\"alt\":\"同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: horizontal overflow 0",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: GA4 allowed flag null",
+      "ok": true
+    },
+    {
+      "msg": "en_home_mobile: html lang en",
+      "ok": true
+    },
+    {
+      "msg": "en mobile original quote CTA {\"found\":true,\"text\":\"Get a project quote ↗\",\"href\":\"/en/steel-structure-quote/\",\"rect\":{\"top\":463,\"left\":20,\"w\":169,\"h\":48,\"bottom\":511},\"inViewport\":true,\"clickableAtCenter\":true}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero design CTA bounds {\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero CTA overlap {\"designRect\":{\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48},\"buttonsOverlap\":false,\"mobileBarVisible\":true}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile bottom contact/inquiry bar {\"designRect\":{\"top\":523,\"bottom\":571,\"left\":20,\"w\":350,\"h\":48},\"buttonsOverlap\":false,\"mobileBarVisible\":true}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile gallery [{\"alt\":\"Real-time 3D view of a complete steel factory building generated in the design tool\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"building-exterior-800.avif\"},{\"alt\":\"3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"steel-frame-800.avif\"},{\"alt\":\"3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together\",\"complete\":true,\"nw\":319,\"nh\":158,\"w\":318,\"h\":157,\"src\":\"xray-view-800.avif\"}]",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/en/\",\"entry_position\":\"hero\",\"language\":\"en\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: source_page expected /en/, got /en/",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: entry_position expected hero, got hero",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: language expected en, got en",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "en mobile hero click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: GA4 allowed flag false",
+      "ok": true
+    },
+    {
+      "msg": "en_workshop_desktop: html lang en",
+      "ok": true
+    },
+    {
+      "msg": "en workshop promo images {\"found\":true,\"imgs\":[{\"complete\":true,\"nw\":190},{\"complete\":true,\"nw\":190},{\"complete\":true,\"nw\":190}],\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"product\",\"ctaRect\":{\"w\":265,\"h\":46}}",
+      "ok": true
+    },
+    {
+      "msg": "en workshop CTA attrs {\"found\":true,\"imgs\":[{\"complete\":true,\"nw\":190},{\"complete\":true,\"nw\":190},{\"complete\":true,\"nw\":190}],\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"product\",\"ctaRect\":{\"w\":265,\"h\":46}}",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/en/steel-workshop/\",\"entry_position\":\"product\",\"language\":\"en\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: source_page expected /en/steel-workshop/, got /en/steel-workshop/",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: entry_position expected product, got product",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: language expected en, got en",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "en workshop click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: GA4 allowed flag false",
+      "ok": true
+    },
+    {
+      "msg": "en_contact_desktop: html lang en",
+      "ok": true
+    },
+    {
+      "msg": "en contact original form {\"found\":true,\"inViewportOrPage\":true,\"formHeight\":1573,\"visibleFields\":16,\"enabledFields\":16,\"hasEmail\":true,\"hasPhone\":true,\"submitButtons\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en contact compact promo {\"found\":true,\"h\":46,\"w\":265,\"source\":\"contact\",\"href\":\"https://design.zhongsai-steelstructure.com/workbench\"}",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/en/contact/\",\"entry_position\":\"contact\",\"language\":\"en\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: source_page expected /en/contact/, got /en/contact/",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: entry_position expected contact, got contact",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: language expected en, got en",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "en contact click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: GA4 allowed flag false",
+      "ok": true
+    },
+    {
+      "msg": "zh_contact_desktop: html lang zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh contact original form {\"found\":true,\"inViewportOrPage\":true,\"formHeight\":1550,\"visibleFields\":16,\"enabledFields\":16,\"hasEmail\":true,\"hasPhone\":true,\"submitButtons\":1}",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: horizontal overflow 0",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: GA4 allowed flag false",
+      "ok": true
+    },
+    {
+      "msg": "zh_configurator_mobile: html lang zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh landing title 3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "ok": true
+    },
+    {
+      "msg": "zh landing hero CTA {\"h1\":\"免费在线设计您的钢结构建筑\",\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"landing\",\"rect\":{\"top\":360,\"bottom\":408,\"h\":48},\"imgsLoaded\":3}",
+      "ok": true
+    },
+    {
+      "msg": "zh landing images loaded {\"h1\":\"免费在线设计您的钢结构建筑\",\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"landing\",\"rect\":{\"top\":360,\"bottom\":408,\"h\":48},\"imgsLoaded\":3}",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/zh/configurator/\",\"entry_position\":\"landing\",\"language\":\"zh-CN\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: source_page expected /zh/configurator/, got /zh/configurator/",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: entry_position expected landing, got landing",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: language expected zh-CN, got zh-CN",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "zh landing click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: horizontal overflow -15",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: robots meta \"noindex, follow\"",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: GTM container literal present in DOM",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: GTM/GA script tags []",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: analytics resources []",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: GA4 allowed flag false",
+      "ok": true
+    },
+    {
+      "msg": "en_configurator_desktop: html lang en",
+      "ok": true
+    },
+    {
+      "msg": "en landing hero CTA {\"h1\":\"Design Your Steel Building in 3D — Free Online Tool\",\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"landing\",\"imgsLoaded\":3}",
+      "ok": true
+    },
+    {
+      "msg": "en landing images loaded {\"h1\":\"Design Your Steel Building in 3D — Free Online Tool\",\"href\":\"https://design.zhongsai-steelstructure.com/workbench\",\"source\":\"landing\",\"imgsLoaded\":3}",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: configurator_click hit {\"found\":true,\"hit\":{\"event\":\"configurator_click\",\"source_page\":\"/en/configurator/\",\"entry_position\":\"landing\",\"language\":\"en\",\"destination\":\"design.zhongsai-steelstructure.com\"},\"keys\":[\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"],\"lead\":false,\"addedCount\":1}",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: exact keys [\"destination\",\"entry_position\",\"event\",\"language\",\"source_page\"]",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: source_page expected /en/configurator/, got /en/configurator/",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: entry_position expected landing, got landing",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: language expected en, got en",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: destination expected design.zhongsai-steelstructure.com, got design.zhongsai-steelstructure.com",
+      "ok": true
+    },
+    {
+      "msg": "en landing click: lead/generate_lead leaked",
+      "ok": true
+    },
+    {
+      "msg": "analytics/GTM network requests observed: []",
+      "ok": true
+    },
+    {
+      "msg": "HTTP >=400 responses: []",
+      "ok": true
+    }
+  ],
+  "pageData": {
+    "zh_home_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/zh/?qa=supp01",
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "htmlLang": "zh-CN",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": null,
+      "isPreviewFlag": null,
+      "quoteEntry": {
+        "found": true,
+        "text": "获取项目报价 ↗",
+        "href": "/zh/steel-structure-quote/",
+        "rect": {
+          "top": 558,
+          "left": 121,
+          "w": 162,
+          "h": 44,
+          "bottom": 602
+        },
+        "inViewport": true,
+        "clickableAtCenter": true
+      },
+      "contactRail": {
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "w": 44,
+        "h": 156
+      },
+      "gallery": [
+        {
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "building-exterior-800.avif"
+        },
+        {
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "steel-frame-800.avif"
+        },
+        {
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "xray-view-800.avif"
+        }
+      ]
+    },
+    "en_home_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/en/?qa=supp02",
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "htmlLang": "en",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": null,
+      "isPreviewFlag": null,
+      "quoteEntry": {
+        "found": true,
+        "text": "Get a project quote ↗",
+        "href": "/en/steel-structure-quote/",
+        "rect": {
+          "top": 513,
+          "left": 121,
+          "w": 208,
+          "h": 44,
+          "bottom": 557
+        },
+        "inViewport": true,
+        "clickableAtCenter": true
+      },
+      "gallery": [
+        {
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "building-exterior-800.avif"
+        },
+        {
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "steel-frame-800.avif"
+        },
+        {
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "complete": true,
+          "nw": 404,
+          "nh": 199,
+          "w": 375,
+          "h": 185,
+          "src": "xray-view-800.avif"
+        }
+      ]
+    },
+    "zh_home_mobile": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/zh/?qa=supp03",
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "htmlLang": "zh-CN",
+      "robots": "noindex, follow",
+      "overflow": 0,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": null,
+      "isPreviewFlag": null,
+      "quoteEntry": {
+        "found": true,
+        "text": "获取项目报价 ↗",
+        "href": "/zh/steel-structure-quote/",
+        "rect": {
+          "top": 463,
+          "left": 20,
+          "w": 169,
+          "h": 48,
+          "bottom": 511
+        },
+        "inViewport": true,
+        "clickableAtCenter": true
+      },
+      "mobileLayout": {
+        "designRect": {
+          "top": 523,
+          "bottom": 571,
+          "left": 20,
+          "w": 350,
+          "h": 48
+        },
+        "quoteRect": {
+          "top": 463,
+          "bottom": 511,
+          "left": 20,
+          "w": 169,
+          "h": 48
+        },
+        "buttonsOverlap": false,
+        "mobileBarVisible": true,
+        "mobileBarText": "WhatsApp 微信 邮箱"
+      },
+      "gallery": [
+        {
+          "alt": "智能设计台实时生成的钢结构厂房完整建筑三维效果图",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "building-exterior-800.avif"
+        },
+        {
+          "alt": "同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "steel-frame-800.avif"
+        },
+        {
+          "alt": "同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "xray-view-800.avif"
+        }
+      ]
+    },
+    "en_home_mobile": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/en/?qa=supp04",
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "htmlLang": "en",
+      "robots": "noindex, follow",
+      "overflow": 0,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": null,
+      "isPreviewFlag": null,
+      "quoteEntry": {
+        "found": true,
+        "text": "Get a project quote ↗",
+        "href": "/en/steel-structure-quote/",
+        "rect": {
+          "top": 463,
+          "left": 20,
+          "w": 169,
+          "h": 48,
+          "bottom": 511
+        },
+        "inViewport": true,
+        "clickableAtCenter": true
+      },
+      "mobileLayout": {
+        "designRect": {
+          "top": 523,
+          "bottom": 571,
+          "left": 20,
+          "w": 350,
+          "h": 48
+        },
+        "buttonsOverlap": false,
+        "mobileBarVisible": true
+      },
+      "gallery": [
+        {
+          "alt": "Real-time 3D view of a complete steel factory building generated in the design tool",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "building-exterior-800.avif"
+        },
+        {
+          "alt": "3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "steel-frame-800.avif"
+        },
+        {
+          "alt": "3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together",
+          "complete": true,
+          "nw": 319,
+          "nh": 158,
+          "w": 318,
+          "h": 157,
+          "src": "xray-view-800.avif"
+        }
+      ]
+    },
+    "en_workshop_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/en/steel-workshop/?qa=supp05",
+      "title": "Steel Structure Workshop | Industrial Steel Buildings",
+      "htmlLang": "en",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": false,
+      "isPreviewFlag": true,
+      "promo": {
+        "found": true,
+        "imgs": [
+          {
+            "complete": true,
+            "nw": 190
+          },
+          {
+            "complete": true,
+            "nw": 190
+          },
+          {
+            "complete": true,
+            "nw": 190
+          }
+        ],
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "source": "product",
+        "ctaRect": {
+          "w": 265,
+          "h": 46
+        }
+      }
+    },
+    "en_contact_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/en/contact/?qa=supp06",
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "htmlLang": "en",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": false,
+      "isPreviewFlag": true,
+      "form": {
+        "found": true,
+        "inViewportOrPage": true,
+        "formHeight": 1573,
+        "visibleFields": 16,
+        "enabledFields": 16,
+        "hasEmail": true,
+        "hasPhone": true,
+        "submitButtons": 1
+      },
+      "compact": {
+        "found": true,
+        "h": 46,
+        "w": 265,
+        "source": "contact",
+        "href": "https://design.zhongsai-steelstructure.com/workbench"
+      }
+    },
+    "zh_contact_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/zh/contact/?qa=supp07",
+      "title": "钢结构项目询盘｜提交图纸与工程需求｜中赛钢构",
+      "htmlLang": "zh-CN",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": false,
+      "isPreviewFlag": true,
+      "form": {
+        "found": true,
+        "inViewportOrPage": true,
+        "formHeight": 1550,
+        "visibleFields": 16,
+        "enabledFields": 16,
+        "hasEmail": true,
+        "hasPhone": true,
+        "submitButtons": 1
+      }
+    },
+    "zh_configurator_mobile": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/zh/configurator/?qa=supp08",
+      "title": "3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "htmlLang": "zh-CN",
+      "robots": "noindex, follow",
+      "overflow": 0,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": false,
+      "isPreviewFlag": true,
+      "landing": {
+        "h1": "免费在线设计您的钢结构建筑",
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "source": "landing",
+        "rect": {
+          "top": 360,
+          "bottom": 408,
+          "h": 48
+        },
+        "imgsLoaded": 3
+      }
+    },
+    "en_configurator_desktop": {
+      "url": "https://feat-web-design-01-design-to.zhongsai-website-v2.pages.dev/en/configurator/?qa=supp09",
+      "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+      "htmlLang": "en",
+      "robots": "noindex, follow",
+      "overflow": -15,
+      "gtmInDom": false,
+      "gtmScripts": [],
+      "analyticsResources": [],
+      "gaAllowed": false,
+      "isPreviewFlag": true,
+      "landing": {
+        "h1": "Design Your Steel Building in 3D — Free Online Tool",
+        "href": "https://design.zhongsai-steelstructure.com/workbench",
+        "source": "landing",
+        "imgsLoaded": 3
+      }
+    }
+  },
+  "clickSamples": [
+    {
+      "tag": "zh desktop hero click",
+      "expected": {
+        "source_page": "/zh/",
+        "entry_position": "hero",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/zh/",
+        "entry_position": "hero",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "zh desktop home_module click",
+      "expected": {
+        "source_page": "/zh/",
+        "entry_position": "home_module",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/zh/",
+        "entry_position": "home_module",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "en desktop home_module click",
+      "expected": {
+        "source_page": "/en/",
+        "entry_position": "home_module",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/en/",
+        "entry_position": "home_module",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "en mobile hero click",
+      "expected": {
+        "source_page": "/en/",
+        "entry_position": "hero",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/en/",
+        "entry_position": "hero",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "en workshop click",
+      "expected": {
+        "source_page": "/en/steel-workshop/",
+        "entry_position": "product",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/en/steel-workshop/",
+        "entry_position": "product",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "en contact click",
+      "expected": {
+        "source_page": "/en/contact/",
+        "entry_position": "contact",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/en/contact/",
+        "entry_position": "contact",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "zh landing click",
+      "expected": {
+        "source_page": "/zh/configurator/",
+        "entry_position": "landing",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/zh/configurator/",
+        "entry_position": "landing",
+        "language": "zh-CN",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    },
+    {
+      "tag": "en landing click",
+      "expected": {
+        "source_page": "/en/configurator/",
+        "entry_position": "landing",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "actual": {
+        "event": "configurator_click",
+        "source_page": "/en/configurator/",
+        "entry_position": "landing",
+        "language": "en",
+        "destination": "design.zhongsai-steelstructure.com"
+      },
+      "exactKeys": [
+        "destination",
+        "entry_position",
+        "event",
+        "language",
+        "source_page"
+      ],
+      "leadLeaked": false
+    }
+  ],
+  "networkAnalytics": [],
+  "httpFailures": []
+}

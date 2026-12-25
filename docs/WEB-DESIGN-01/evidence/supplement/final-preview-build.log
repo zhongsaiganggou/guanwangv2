@@ -1,0 +1,736 @@
+
+> zhongsai-website-v2@0.1.0 build
+> node tools/generate-faq-schema.mjs && node tools/optimize-hero-images.mjs && node tools/optimize-blog-covers.mjs && node tools/optimize-home-images.mjs && node tools/optimize-d-home-images.mjs && node tools/optimize-workshop-images.mjs && astro build && node tools/check-en-cjk.mjs && node tools/generate-routes.mjs
+
+[faq-schema] 32 routes, 194 questions -> src\data\faq-schema.json
+[optimize-hero-images] heroes=5 rungs=800/1200/1920 generated=0 skipped=28 failed=0 manifest=2.6KB
+[optimize-blog-covers] covers=121 rungs=480/800/1200/1600 generated=0 skipped=958 failed=0 manifest=70.7KB
+[optimize-home-images] generating responsive hero + card images ...
+  public/images/optimized/home/hero-768.avif  NaNKB  768x434
+  public/images/optimized/home/hero-768.webp  NaNKB  768x434
+  public/images/optimized/home/hero-768.jpg  NaNKB  768x434
+  public/images/optimized/home/hero-1280.avif  NaNKB  1280x723
+  public/images/optimized/home/hero-1280.webp  NaNKB  1280x723
+  public/images/optimized/home/hero-1280.jpg  NaNKB  1280x723
+  public/images/optimized/home/hero-1920.avif  NaNKB  1920x1084
+  public/images/optimized/home/hero-1920.webp  NaNKB  1920x1084
+  public/images/optimized/home/hero-1920.jpg  NaNKB  1920x1084
+  public/images/optimized/home/sol-industrial-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-industrial-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-industrial-720.jpg  NaNKB  720x405
+  public/images/optimized/home/sol-warehouse-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-warehouse-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-warehouse-720.jpg  NaNKB  720x405
+  public/images/optimized/home/sol-mining-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-mining-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-mining-720.jpg  NaNKB  720x405
+  public/images/optimized/home/sol-agriculture-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-agriculture-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-agriculture-720.jpg  NaNKB  720x405
+  public/images/optimized/home/sol-commercial-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-commercial-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-commercial-720.jpg  NaNKB  720x405
+  public/images/optimized/home/sol-transport-720.avif  NaNKB  720x405
+  public/images/optimized/home/sol-transport-720.webp  NaNKB  720x405
+  public/images/optimized/home/sol-transport-720.jpg  NaNKB  720x405
+  public/images/optimized/home/proj-singapore-640.avif  NaNKB  640x397
+  public/images/optimized/home/proj-singapore-640.webp  NaNKB  640x397
+  public/images/optimized/home/proj-singapore-640.jpg  NaNKB  640x397
+  public/images/optimized/home/proj-macau-640.avif  NaNKB  640x397
+  public/images/optimized/home/proj-macau-640.webp  NaNKB  640x397
+  public/images/optimized/home/proj-macau-640.jpg  NaNKB  640x397
+  public/images/optimized/home/proj-shantou-640.avif  NaNKB  640x421
+  public/images/optimized/home/proj-shantou-640.webp  NaNKB  640x421
+  public/images/optimized/home/proj-shantou-640.jpg  NaNKB  640x421
+  public/images/optimized/home/proj-cnpc-640.avif  NaNKB  640x421
+  public/images/optimized/home/proj-cnpc-640.webp  NaNKB  640x421
+  public/images/optimized/home/proj-cnpc-640.jpg  NaNKB  640x421
+[optimize-home-images] done.
+[optimize-d-home-images] generating responsive concept-D images ...
+  public/images/optimized/design-d/logo-horizontal-white-360.avif  NaNKB  360x84
+  public/images/optimized/design-d/logo-horizontal-white-360.webp  NaNKB  360x84
+  public/images/optimized/design-d/logo-horizontal-white-360.jpg  NaNKB  360x84
+  public/images/optimized/design-d/logo-horizontal-white-720.avif  NaNKB  720x168
+  public/images/optimized/design-d/logo-horizontal-white-720.webp  NaNKB  720x168
+  public/images/optimized/design-d/logo-horizontal-white-720.jpg  NaNKB  720x168
+  public/images/optimized/design-d/hero-manufacturing-base-768.avif  NaNKB  768x433
+  public/images/optimized/design-d/hero-manufacturing-base-768.webp  NaNKB  768x433
+  public/images/optimized/design-d/hero-manufacturing-base-768.jpg  NaNKB  768x433
+  public/images/optimized/design-d/hero-manufacturing-base-1280.avif  NaNKB  1280x722
+  public/images/optimized/design-d/hero-manufacturing-base-1280.webp  NaNKB  1280x722
+  public/images/optimized/design-d/hero-manufacturing-base-1280.jpg  NaNKB  1280x722
+  public/images/optimized/design-d/hero-manufacturing-base-1800.avif  NaNKB  1800x1016
+  public/images/optimized/design-d/hero-manufacturing-base-1800.webp  NaNKB  1800x1016
+  public/images/optimized/design-d/hero-manufacturing-base-1800.jpg  NaNKB  1800x1016
+  public/images/optimized/design-d/mfg-workshop-wide-640.avif  NaNKB  640x480
+  public/images/optimized/design-d/mfg-workshop-wide-640.webp  NaNKB  640x480
+  public/images/optimized/design-d/mfg-workshop-wide-640.jpg  NaNKB  640x480
+  public/images/optimized/design-d/mfg-workshop-wide-960.avif  NaNKB  960x720
+  public/images/optimized/design-d/mfg-workshop-wide-960.webp  NaNKB  960x720
+  public/images/optimized/design-d/mfg-workshop-wide-960.jpg  NaNKB  960x720
+  public/images/optimized/design-d/mfg-workshop-wide-1600.avif  NaNKB  1600x1200
+  public/images/optimized/design-d/mfg-workshop-wide-1600.webp  NaNKB  1600x1200
+  public/images/optimized/design-d/mfg-workshop-wide-1600.jpg  NaNKB  1600x1200
+  public/images/optimized/design-d/mfg-loading-480.avif  NaNKB  480x360
+  public/images/optimized/design-d/mfg-loading-480.webp  NaNKB  480x360
+  public/images/optimized/design-d/mfg-loading-480.jpg  NaNKB  480x360
+  public/images/optimized/design-d/mfg-loading-800.avif  NaNKB  800x600
+  public/images/optimized/design-d/mfg-loading-800.webp  NaNKB  800x600
+  public/images/optimized/design-d/mfg-loading-800.jpg  NaNKB  800x600
+  public/images/optimized/design-d/mfg-loading-1200.avif  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-loading-1200.webp  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-loading-1200.jpg  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-cutting-480.avif  NaNKB  480x360
+  public/images/optimized/design-d/mfg-cutting-480.webp  NaNKB  480x360
+  public/images/optimized/design-d/mfg-cutting-480.jpg  NaNKB  480x360
+  public/images/optimized/design-d/mfg-cutting-800.avif  NaNKB  800x600
+  public/images/optimized/design-d/mfg-cutting-800.webp  NaNKB  800x600
+  public/images/optimized/design-d/mfg-cutting-800.jpg  NaNKB  800x600
+  public/images/optimized/design-d/mfg-cutting-1200.avif  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-cutting-1200.webp  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-cutting-1200.jpg  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-welding-480.avif  NaNKB  480x360
+  public/images/optimized/design-d/mfg-welding-480.webp  NaNKB  480x360
+  public/images/optimized/design-d/mfg-welding-480.jpg  NaNKB  480x360
+  public/images/optimized/design-d/mfg-welding-800.avif  NaNKB  800x600
+  public/images/optimized/design-d/mfg-welding-800.webp  NaNKB  800x600
+  public/images/optimized/design-d/mfg-welding-800.jpg  NaNKB  800x600
+  public/images/optimized/design-d/mfg-welding-1200.avif  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-welding-1200.webp  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-welding-1200.jpg  NaNKB  1200x900
+  public/images/optimized/design-d/mfg-inspection-480.avif  NaNKB  480x320
+  public/images/optimized/design-d/mfg-inspection-480.webp  NaNKB  480x320
+  public/images/optimized/design-d/mfg-inspection-480.jpg  NaNKB  480x320
+  public/images/optimized/design-d/mfg-inspection-800.avif  NaNKB  800x533
+  public/images/optimized/design-d/mfg-inspection-800.webp  NaNKB  800x533
+  public/images/optimized/design-d/mfg-inspection-800.jpg  NaNKB  800x533
+  public/images/optimized/design-d/mfg-inspection-1200.avif  NaNKB  1200x800
+  public/images/optimized/design-d/mfg-inspection-1200.webp  NaNKB  1200x800
+  public/images/optimized/design-d/mfg-inspection-1200.jpg  NaNKB  1200x800
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-480.avif  NaNKB  480x451
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-480.webp  NaNKB  480x451
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-480.jpg  NaNKB  480x451
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-800.avif  NaNKB  800x752
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-800.webp  NaNKB  800x752
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-800.jpg  NaNKB  800x752
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-1055.avif  NaNKB  1055x992
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-1055.webp  NaNKB  1055x992
+  public/images/optimized/design-d/project-cnpc-cracking-furnace-1055.jpg  NaNKB  1055x992
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-480.avif  NaNKB  480x499
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-480.webp  NaNKB  480x499
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-480.jpg  NaNKB  480x499
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-800.avif  NaNKB  800x831
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-800.webp  NaNKB  800x831
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-800.jpg  NaNKB  800x831
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-955.avif  NaNKB  955x992
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-955.webp  NaNKB  955x992
+  public/images/optimized/design-d/project-cnooc-pr6-pipe-rack-955.jpg  NaNKB  955x992
+  public/images/optimized/design-d/project-singapore-t2-kingpost-480.avif  NaNKB  480x194
+  public/images/optimized/design-d/project-singapore-t2-kingpost-480.webp  NaNKB  480x194
+  public/images/optimized/design-d/project-singapore-t2-kingpost-480.jpg  NaNKB  480x194
+  public/images/optimized/design-d/project-singapore-t2-kingpost-855.avif  NaNKB  855x345
+  public/images/optimized/design-d/project-singapore-t2-kingpost-855.webp  NaNKB  855x345
+  public/images/optimized/design-d/project-singapore-t2-kingpost-855.jpg  NaNKB  855x345
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-480.avif  NaNKB  467x290
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-480.webp  NaNKB  467x290
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-480.jpg  NaNKB  467x290
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-855.avif  NaNKB  467x290
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-855.webp  NaNKB  467x290
+  public/images/optimized/design-d/project-singapore-t2-kingpost-detail-855.jpg  NaNKB  467x290
+[optimize-d-home-images] done.
+[optimize-workshop-images] 0 generated, 198 up-to-date, 31 source photos + 1 banner(s)
+08:28:03 [types] Generated 1.42s
+08:28:03 [build] output: "static"
+08:28:03 [build] directory: D:\中赛钢构官网\zhongsai-website-v2\dist\
+08:28:03 [build] Collecting build info...
+08:28:03 [build] ✓ Completed in 1.51s.
+08:28:03 [build] Building static entrypoints...
+08:28:24 [vite] [32m✓ built in 20.55s[39m
+08:28:24 [build] ✓ Completed in 20.60s.
+
+ building client (vite) 
+08:28:24 [vite] transforming...
+08:28:24 [vite] [32m✓[39m 88 modules transformed.
+08:28:24 [vite] rendering chunks...
+08:28:24 [vite] computing gzip size...
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CJ96k3ak.js                                                 [39m[1m[2m 0.07 kB[22m[1m[22m[2m │ gzip: 0.08 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Bgqa-0vF.js                                                 [39m[1m[2m 0.07 kB[22m[1m[22m[2m │ gzip: 0.08 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Dn5-CqH5.js                                                 [39m[1m[2m 0.07 kB[22m[1m[22m[2m │ gzip: 0.08 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BVIKEK6s.js                                                 [39m[1m[2m 0.15 kB[22m[1m[22m[2m │ gzip: 0.14 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.eRMGPYVF.js                                                 [39m[1m[2m 0.18 kB[22m[1m[22m[2m │ gzip: 0.15 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DG7ZOe57.js                                                 [39m[1m[2m 0.18 kB[22m[1m[22m[2m │ gzip: 0.15 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Cs-KhvQ7.js                                                 [39m[1m[2m 0.18 kB[22m[1m[22m[2m │ gzip: 0.15 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DkqF8R6E.js                                                 [39m[1m[2m 0.31 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BQxAAAwy.js                                                 [39m[1m[2m 0.31 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BgZtW7Gv.js                                                 [39m[1m[2m 0.32 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CpXYYAs7.js                                                 [39m[1m[2m 0.32 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.C4PDHH9W.js                                                 [39m[1m[2m 0.32 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.nU8aUZk1.js                                                 [39m[1m[2m 0.32 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.B5A5mYdc.js                                                 [39m[1m[2m 0.32 kB[22m[1m[22m[2m │ gzip: 0.24 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.D76C3wZa.js                                                 [39m[1m[2m 0.37 kB[22m[1m[22m[2m │ gzip: 0.28 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BaOxbDzE.js                                                 [39m[1m[2m 0.37 kB[22m[1m[22m[2m │ gzip: 0.28 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BXjFH7uZ.js                                                 [39m[1m[2m 0.39 kB[22m[1m[22m[2m │ gzip: 0.29 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DAJ3QYNC.js                                                 [39m[1m[2m 0.39 kB[22m[1m[22m[2m │ gzip: 0.29 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Dt-mbkyE.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CzSwZi7O.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DvnpPRVC.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.C95p17le.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CkZAcf5j.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.IJYAmc1m.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DUYEB7gQ.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BIhBs1rb.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CIJW25VT.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CTkHxEey.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Dn23Em1o.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.BEeVab-0.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CRdH0rGf.js                                                 [39m[1m[2m 0.46 kB[22m[1m[22m[2m │ gzip: 0.30 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.8aJzFEDc.js                                                 [39m[1m[2m 0.47 kB[22m[1m[22m[2m │ gzip: 0.29 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.xnsCJwLb.js                                                 [39m[1m[2m 0.54 kB[22m[1m[22m[2m │ gzip: 0.34 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DBgzGIwa.js                                                 [39m[1m[2m 0.54 kB[22m[1m[22m[2m │ gzip: 0.34 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.CT5NSLll.js                                                 [39m[1m[2m 0.54 kB[22m[1m[22m[2m │ gzip: 0.34 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.uPwf22US.js                                                 [39m[1m[2m 0.54 kB[22m[1m[22m[2m │ gzip: 0.34 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/DesignToolGallery.astro_astro_type_script_index_0_lang.gRDGjKMd.js  [39m[1m[2m 0.79 kB[22m[1m[22m[2m │ gzip: 0.49 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/configurator-track.Ct-7mznm.js                                      [39m[1m[2m 0.91 kB[22m[1m[22m[2m │ gzip: 0.49 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.D1zzLFic.js                                                 [39m[1m[2m 1.65 kB[22m[1m[22m[2m │ gzip: 0.73 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.C5eL9KWa.js                                                 [39m[1m[2m 5.50 kB[22m[1m[22m[2m │ gzip: 1.94 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.Dw7c8MHK.js                                                 [39m[1m[2m 7.95 kB[22m[1m[22m[2m │ gzip: 3.00 kB[22m
+08:28:24 [vite] [2mdist/[22m[36m_astro/hoisted.DcLYjpDO.js                                                 [39m[1m[2m13.38 kB[22m[1m[22m[2m │ gzip: 3.84 kB[22m
+08:28:24 [vite] [32m✓ built in 325ms[39m
+
+ generating static routes 
+08:28:25 ▶ src/pages/404.astro
+08:28:25   └─ /404.html (+24ms)
+08:28:25 ▶ src/pages/admin/index.astro
+08:28:25   └─ /admin/index.html (+5ms)
+08:28:25 ▶ src/pages/design/d/zh/index.astro
+08:28:25   └─ /design/d/zh/index.html (+8ms)
+08:28:25 ▶ src/pages/en/about/index.astro
+08:28:25   └─ /en/about/index.html (+13ms)
+08:28:25 ▶ src/pages/en/agricultural-steel-buildings/index.astro
+08:28:25   └─ /en/agricultural-steel-buildings/index.html (+9ms)
+08:28:25 ▶ src/pages/en/blog/[...slug]/index.astro
+08:28:25   ├─ /en/blog/add-crane-existing-steel-building-retrofit-guide/index.html (+12ms)
+08:28:25   ├─ /en/blog/aircraft-hangar-steel-building-guide/index.html (+10ms)
+08:28:25   ├─ /en/blog/auto-showroom-service-centre-steel-building-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/automated-warehouse-steel-building-asrs-guide/index.html (+10ms)
+08:28:25   ├─ /en/blog/biomass-power-plant-steel-structure-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/bolted-connections-vs-site-welding/index.html (+10ms)
+08:28:25   ├─ /en/blog/box-beam-vs-portal-frame-steel-buildings/index.html (+10ms)
+08:28:25   ├─ /en/blog/cement-plant-steel-structure-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/cidb-coa-imported-steel-structures/index.html (+7ms)
+08:28:25   ├─ /en/blog/cidb-contractor-registration-steel-building-malaysia/index.html (+9ms)
+08:28:25   ├─ /en/blog/cleanroom-steel-structure-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/cold-storage-steel-building-guide/index.html (+6ms)
+08:28:25   ├─ /en/blog/common-mistakes-importing-steel-structures-china/index.html (+6ms)
+08:28:25   ├─ /en/blog/conveyor-gallery-steel-structure-design/index.html (+7ms)
+08:28:25   ├─ /en/blog/crane-rail-installation-grouting-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/crane-runway-beam-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/data-center-steel-structure-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/ev-charging-station-steel-canopy-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/heavy-industrial-steel-building-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/how-steel-structures-packed-loaded-export/index.html (+7ms)
+08:28:25   ├─ /en/blog/how-to-choose-steel-structure-manufacturer-china/index.html (+8ms)
+08:28:25   ├─ /en/blog/how-to-read-steel-structure-drawings/index.html (+8ms)
+08:28:25   ├─ /en/blog/how-to-steel-structure-cost/index.html (+6ms)
+08:28:25   ├─ /en/blog/ibs-score-steel-building-malaysia/index.html (+9ms)
+08:28:25   ├─ /en/blog/import-steel-building-vs-build-locally/index.html (+7ms)
+08:28:25   ├─ /en/blog/import-steel-from-china-cost/index.html (+8ms)
+08:28:25   ├─ /en/blog/labour-camp-steel-structure-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/malaysia-indonesia-steel-building-parameters-checklist/index.html (+8ms)
+08:28:25   ├─ /en/blog/mezzanine-in-existing-steel-building-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/mining-equipment-steel-structure-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/multi-storey-car-park-steel-structure-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/multi-storey-steel-frame-buildings-guide/index.html (+11ms)
+08:28:25   ├─ /en/blog/overhead-crane-workshop-design-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/palm-oil-mill-steel-structure-design-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/petrol-station-steel-canopy-design-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/portal-frame-vs-truss-steel-building/index.html (+8ms)
+08:28:25   ├─ /en/blog/poultry-house-steel-structure-design/index.html (+10ms)
+08:28:25   ├─ /en/blog/purlin-selection-c-vs-z/index.html (+9ms)
+08:28:25   ├─ /en/blog/relocatable-steel-building-dismantle-reerect-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/school-building-steel-structure-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/snow-load-steel-building-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-assembly-marking-match-marks/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-building-bracing-systems/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-building-equipment-foundations-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-building-extension-expansion-joints/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-building-extension-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-building-insulation-condensation-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-building-lightning-protection/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-building-maintenance-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-building-procurement-specification-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-building-roof-wall-cladding-systems-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-building-roof-waterproofing-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-column-base-anchor-bolt-design-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-deck-composite-floor-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-floor-vibration-human-comfort/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-grades-explained-q235-q345/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-material-substitution-equivalent-approval/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-pipe-rack-structure/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-platforms-mezzanines-equipment-support-guide/index.html (+13ms)
+08:28:25   ├─ /en/blog/steel-purlin-types-sizes-uses-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-storage-silo-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-structure-anchor-bolt-installation-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-bolt-installation-guide/index.html (+6ms)
+08:28:25   ├─ /en/blog/steel-structure-building-lifespan-guide/index.html (+9ms)
+08:28:25   ├─ /en/blog/steel-structure-cargo-insurance-import-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-structure-column-grid-bay-spacing-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-corrosion-protection-coating-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-design-change-order-management/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-structure-design-codes-comparison/index.html (+6ms)
+08:28:25   ├─ /en/blog/steel-structure-detailing-shop-drawings-guide/index.html (+6ms)
+08:28:25   ├─ /en/blog/steel-structure-doors-openings-guide/index.html (+5ms)
+08:28:25   ├─ /en/blog/steel-structure-eave-height-clear-height-planning/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-erection-crane-selection/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-erection-marks-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-erection-mistakes-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-export-documents-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-structure-fabrication-drawings-documents-required/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-fabrication-process-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-fabrication-tolerances-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-factory-audit-checklist/index.html (+6ms)
+08:28:25   ├─ /en/blog/steel-structure-fire-protection-coating-guide/index.html (+10ms)
+08:28:25   ├─ /en/blog/steel-structure-fire-protection-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-food-processing-plant-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-foundation-design-guide/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-hs-code-classification/index.html (+8ms)
+08:28:25   ├─ /en/blog/steel-structure-import-payment-terms-milestones/index.html (+6ms)
+08:28:25   ├─ /en/blog/steel-structure-installation-guide/index.html (+7ms)
+08:28:25   ├─ /en/blog/steel-structure-metric-vs-imperial-drawings/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-mill-test-certificate-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-ndt-testing/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-packing-list-container-loading-plan-guide/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-partition-walls/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-port-demurrage-detention/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-pre-shipment-inspection-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-project-timeline-drawing-to-delivery/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-quotation-reading-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-quotation-validity-price-changes/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-receiving-unloading-guide/index.html (+10ms)
+08:28:26   ├─ /en/blog/steel-structure-rfq-quotation-checklist/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-roof-access-safety-guide/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-roof-drainage-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-roof-solar-panel-structural-load/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-seismic-design-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-shipping-container-vs-breakbulk/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-site-acceptance-punch-list-guide/index.html (+6ms)
+08:28:26   ├─ /en/blog/steel-structure-stairs-landings-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-steel-sections-guide/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-surface-treatment-coating-guide/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-sustainability-recyclability/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-temporary-bracing-guide/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-theoretical-vs-actual-weight-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-thermal-expansion-joints/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-ventilation-daylighting-guide/index.html (+7ms)
+08:28:26   ├─ /en/blog/steel-structure-vs-concrete-comparison/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-warranty-defect-liability/index.html (+8ms)
+08:28:26   ├─ /en/blog/steel-structure-welding-quality-control-guide/index.html (+9ms)
+08:28:26   ├─ /en/blog/steel-structure-wind-load-design-guide/index.html (+5ms)
+08:28:26   ├─ /en/blog/textile-mill-steel-structure-guide/index.html (+7ms)
+08:28:26   ├─ /en/blog/warehouse-loading-dock-design-guide/index.html (+8ms)
+08:28:26   ├─ /en/blog/waste-to-energy-plant-steel-structure-guide/index.html (+8ms)
+08:28:26   └─ /en/blog/water-treatment-plant-steel-structure-guide/index.html (+8ms)
+08:28:26 ▶ src/pages/en/blog/how-to-choose-steel-structure-supplier/index.astro
+08:28:26   └─ /en/blog/how-to-choose-steel-structure-supplier/index.html (+4ms)
+08:28:26 ▶ src/pages/en/blog/how-to-import-steel-structure-from-china-complete-guide/index.astro
+08:28:26   └─ /en/blog/how-to-import-steel-structure-from-china-complete-guide/index.html (+7ms)
+08:28:26 ▶ src/pages/en/blog/how-to-import-steel-structure-from-china-to-africa/index.astro
+08:28:26   └─ /en/blog/how-to-import-steel-structure-from-china-to-africa/index.html (+7ms)
+08:28:26 ▶ src/pages/en/blog/shipping-cost-steel-structure-from-china/index.astro
+08:28:26   └─ /en/blog/shipping-cost-steel-structure-from-china/index.html (+5ms)
+08:28:26 ▶ src/pages/en/blog/steel-structure-container-loading-guide/index.astro
+08:28:26   └─ /en/blog/steel-structure-container-loading-guide/index.html (+4ms)
+08:28:26 ▶ src/pages/en/blog/steel-structure-installation-mistakes/index.astro
+08:28:26   └─ /en/blog/steel-structure-installation-mistakes/index.html (+6ms)
+08:28:26 ▶ src/pages/en/blog/steel-structure-installation-process-guide/index.astro
+08:28:26   └─ /en/blog/steel-structure-installation-process-guide/index.html (+6ms)
+08:28:26 ▶ src/pages/en/blog/steel-warehouse-cost-complete-guide/index.astro
+08:28:26   └─ /en/blog/steel-warehouse-cost-complete-guide/index.html (+8ms)
+08:28:26 ▶ src/pages/en/blog/steel-workshop-cost-factory-building-price/index.astro
+08:28:26   └─ /en/blog/steel-workshop-cost-factory-building-price/index.html (+6ms)
+08:28:26 ▶ src/pages/en/commercial-public-steel-buildings/index.astro
+08:28:26   └─ /en/commercial-public-steel-buildings/index.html (+4ms)
+08:28:26 ▶ src/pages/en/components/fabricated-steel-beams-columns/index.astro
+08:28:26   └─ /en/components/fabricated-steel-beams-columns/index.html (+6ms)
+08:28:26 ▶ src/pages/en/components/index.astro
+08:28:26   └─ /en/components/index.html (+5ms)
+08:28:26 ▶ src/pages/en/components/roof-wall-cladding-systems/index.astro
+08:28:26   └─ /en/components/roof-wall-cladding-systems/index.html (+8ms)
+08:28:26 ▶ src/pages/en/components/steel-purlins/index.astro
+08:28:26   └─ /en/components/steel-purlins/index.html (+7ms)
+08:28:26 ▶ src/pages/en/components/steel-trusses/index.astro
+08:28:26   └─ /en/components/steel-trusses/index.html (+8ms)
+08:28:26 ▶ src/pages/en/configurator/index.astro
+08:28:26   └─ /en/configurator/index.html (+5ms)
+08:28:26 ▶ src/pages/en/contact/index.astro
+08:28:26   └─ /en/contact/index.html (+7ms)
+08:28:26 ▶ src/pages/en/engineering-design/index.astro
+08:28:26   └─ /en/engineering-design/index.html (+10ms)
+08:28:26 ▶ src/pages/en/export-delivery/index.astro
+08:28:26   └─ /en/export-delivery/index.html (+7ms)
+08:28:26 ▶ src/pages/en/export-delivery/shipments/index.astro
+08:28:26   └─ /en/export-delivery/shipments/index.html (+4ms)
+08:28:26 ▶ src/pages/en/faq/index.astro
+08:28:26   └─ /en/faq/index.html (+3ms)
+08:28:26 ▶ src/pages/en/index.astro
+08:28:26   └─ /en/index.html (+7ms)
+08:28:26 ▶ src/pages/en/installation-guidance/index.astro
+08:28:26   └─ /en/installation-guidance/index.html (+5ms)
+08:28:26 ▶ src/pages/en/manufacturing-quality/index.astro
+08:28:26   └─ /en/manufacturing-quality/index.html (+10ms)
+08:28:26 ▶ src/pages/en/markets/index.astro
+08:28:26   └─ /en/markets/index.html (+4ms)
+08:28:26 ▶ src/pages/en/markets/indonesia/index.astro
+08:28:26   └─ /en/markets/indonesia/index.html (+3ms)
+08:28:26 ▶ src/pages/en/markets/malaysia/index.astro
+08:28:26   └─ /en/markets/malaysia/index.html (+3ms)
+08:28:26 ▶ src/pages/en/markets/saudi-arabia/index.astro
+08:28:26   └─ /en/markets/saudi-arabia/index.html (+4ms)
+08:28:26 ▶ src/pages/en/markets/singapore/index.astro
+08:28:26   └─ /en/markets/singapore/index.html (+3ms)
+08:28:26 ▶ src/pages/en/markets/tanzania/index.astro
+08:28:26   └─ /en/markets/tanzania/index.html (+3ms)
+08:28:26 ▶ src/pages/en/markets/thailand/index.astro
+08:28:26   └─ /en/markets/thailand/index.html (+3ms)
+08:28:26 ▶ src/pages/en/markets/uae/index.astro
+08:28:26   └─ /en/markets/uae/index.html (+3ms)
+08:28:26 ▶ src/pages/en/privacy/index.astro
+08:28:26   └─ /en/privacy/index.html (+3ms)
+08:28:26 ▶ src/pages/en/products/custom-engineering/index.astro
+08:28:26   └─ /en/products/custom-engineering/index.html (+8ms)
+08:28:26 ▶ src/pages/en/products/index.astro
+08:28:26   └─ /en/products/index.html (+6ms)
+08:28:26 ▶ src/pages/en/project-planning/index.astro
+08:28:26   └─ /en/project-planning/index.html (+6ms)
+08:28:26 ▶ src/pages/en/projects/cnooc-pr6-pipe-rack/index.astro
+08:28:26   └─ /en/projects/cnooc-pr6-pipe-rack/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/cnpc-cracking-furnace/index.astro
+08:28:26   └─ /en/projects/cnpc-cracking-furnace/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/cnpc-liquid-furnace/index.astro
+08:28:26   └─ /en/projects/cnpc-liquid-furnace/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/dongguan-huarun-center/index.astro
+08:28:26   └─ /en/projects/dongguan-huarun-center/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/futian-bonded-zone-customs/index.astro
+08:28:26   └─ /en/projects/futian-bonded-zone-customs/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/guangzhou-high-end-equipment-base/index.astro
+08:28:26   └─ /en/projects/guangzhou-high-end-equipment-base/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/index.astro
+08:28:26   └─ /en/projects/index.html (+6ms)
+08:28:26 ▶ src/pages/en/projects/luohu-mixc-skybridge/index.astro
+08:28:26   └─ /en/projects/luohu-mixc-skybridge/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/macau-city-of-dreams-phase2/index.astro
+08:28:26   └─ /en/projects/macau-city-of-dreams-phase2/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/macau-londoner/index.astro
+08:28:26   └─ /en/projects/macau-londoner/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/qianhai-dreamfactory/index.astro
+08:28:26   └─ /en/projects/qianhai-dreamfactory/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/shantou-luxshare-electronics-center/index.astro
+08:28:26   └─ /en/projects/shantou-luxshare-electronics-center/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/singapore-airport-t2-connect/index.astro
+08:28:26   └─ /en/projects/singapore-airport-t2-connect/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/singapore-j102-mrt-station/index.astro
+08:28:26   └─ /en/projects/singapore-j102-mrt-station/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/singapore-j107-mrt-station/index.astro
+08:28:26   └─ /en/projects/singapore-j107-mrt-station/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/singapore-mcc-innocentre/index.astro
+08:28:26   └─ /en/projects/singapore-mcc-innocentre/index.html (+2ms)
+08:28:26 ▶ src/pages/en/projects/singapore-sats-bup-centre/index.astro
+08:28:26   └─ /en/projects/singapore-sats-bup-centre/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/singapore/index.astro
+08:28:26   └─ /en/projects/singapore/index.html (+5ms)
+08:28:26 ▶ src/pages/en/projects/xiegang-aviation-manufacturing/index.astro
+08:28:26   └─ /en/projects/xiegang-aviation-manufacturing/index.html (+4ms)
+08:28:26 ▶ src/pages/en/projects/yixian-biotech-manufacturing/index.astro
+08:28:26   └─ /en/projects/yixian-biotech-manufacturing/index.html (+3ms)
+08:28:26 ▶ src/pages/en/projects/zhanjiang-logistics-port/index.astro
+08:28:26   └─ /en/projects/zhanjiang-logistics-port/index.html (+3ms)
+08:28:26 ▶ src/pages/en/resources/index.astro
+08:28:26   └─ /en/resources/index.html (+6ms)
+08:28:26 ▶ src/pages/en/services/structural-steel-detailing/index.astro
+08:28:26   └─ /en/services/structural-steel-detailing/index.html (+5ms)
+08:28:26 ▶ src/pages/en/solutions/index.astro
+08:28:26   └─ /en/solutions/index.html (+7ms)
+08:28:26 ▶ src/pages/en/special-custom-steel-structures/index.astro
+08:28:26   └─ /en/special-custom-steel-structures/index.html (+5ms)
+08:28:26 ▶ src/pages/en/steel-mining-factory/index.astro
+08:28:26   └─ /en/steel-mining-factory/index.html (+7ms)
+08:28:26 ▶ src/pages/en/steel-structure-quote/index.astro
+08:28:26   └─ /en/steel-structure-quote/index.html (+6ms)
+08:28:26 ▶ src/pages/en/steel-supermarket-mall/index.astro
+08:28:26   └─ /en/steel-supermarket-mall/index.html (+3ms)
+08:28:26 ▶ src/pages/en/steel-warehouse/index.astro
+08:28:26   └─ /en/steel-warehouse/index.html (+7ms)
+08:28:26 ▶ src/pages/en/steel-workshop/index.astro
+08:28:26   └─ /en/steel-workshop/index.html (+7ms)
+08:28:26 ▶ src/pages/en/terms/index.astro
+08:28:26   └─ /en/terms/index.html (+3ms)
+08:28:26 ▶ src/pages/en/thank-you/index.astro
+08:28:26   └─ /en/thank-you/index.html (+3ms)
+08:28:26 ▶ src/pages/en/transportation-infrastructure-steel/index.astro
+08:28:26   └─ /en/transportation-infrastructure-steel/index.html (+6ms)
+08:28:26 λ src/pages/sitemap.xml.ts
+08:28:26   └─ /sitemap.xml (+7ms)
+08:28:26 ▶ src/pages/steel-structure-quote/index.astro
+08:28:26   └─ /steel-structure-quote/index.html (+1ms)
+08:28:26 ▶ src/pages/zh/404.astro
+08:28:26   └─ /zh/404/index.html (+4ms)
+08:28:26 ▶ src/pages/zh/about/index.astro
+08:28:26   └─ /zh/about/index.html (+8ms)
+08:28:26 ▶ src/pages/zh/agricultural-steel-buildings/index.astro
+08:28:26   └─ /zh/agricultural-steel-buildings/index.html (+6ms)
+08:28:26 ▶ src/pages/zh/blog/[...slug]/index.astro
+08:28:26   ├─ /zh/blog/add-crane-existing-steel-building-retrofit-guide/index.html (+9ms)
+08:28:26   ├─ /zh/blog/aircraft-hangar-steel-building-guide/index.html (+7ms)
+08:28:26   ├─ /zh/blog/auto-showroom-service-centre-steel-building-guide/index.html (+9ms)
+08:28:26   ├─ /zh/blog/automated-warehouse-steel-building-asrs-guide/index.html (+7ms)
+08:28:26   ├─ /zh/blog/biomass-power-plant-steel-structure-guide/index.html (+7ms)
+08:28:26   ├─ /zh/blog/bolted-connections-vs-site-welding/index.html (+8ms)
+08:28:26   ├─ /zh/blog/box-beam-vs-portal-frame-steel-buildings/index.html (+8ms)
+08:28:26   ├─ /zh/blog/cement-plant-steel-structure-guide/index.html (+7ms)
+08:28:26   ├─ /zh/blog/cidb-coa-imported-steel-structures/index.html (+8ms)
+08:28:26   ├─ /zh/blog/cidb-contractor-registration-steel-building-malaysia/index.html (+7ms)
+08:28:26   ├─ /zh/blog/cleanroom-steel-structure-guide/index.html (+8ms)
+08:28:26   ├─ /zh/blog/cold-storage-steel-building-guide/index.html (+8ms)
+08:28:26   ├─ /zh/blog/common-mistakes-importing-steel-structures-china/index.html (+8ms)
+08:28:27   ├─ /zh/blog/conveyor-gallery-steel-structure-design/index.html (+8ms)
+08:28:27   ├─ /zh/blog/crane-rail-installation-grouting-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/crane-runway-beam-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/data-center-steel-structure-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/ev-charging-station-steel-canopy-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/heavy-industrial-steel-building-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/how-steel-structures-packed-loaded-export/index.html (+8ms)
+08:28:27   ├─ /zh/blog/how-to-choose-steel-structure-manufacturer-china/index.html (+7ms)
+08:28:27   ├─ /zh/blog/how-to-read-steel-structure-drawings/index.html (+9ms)
+08:28:27   ├─ /zh/blog/how-to-steel-structure-cost/index.html (+11ms)
+08:28:27   ├─ /zh/blog/ibs-score-steel-building-malaysia/index.html (+10ms)
+08:28:27   ├─ /zh/blog/import-steel-building-vs-build-locally/index.html (+9ms)
+08:28:27   ├─ /zh/blog/import-steel-from-china-cost/index.html (+7ms)
+08:28:27   ├─ /zh/blog/labour-camp-steel-structure-guide/index.html (+5ms)
+08:28:27   ├─ /zh/blog/malaysia-indonesia-steel-building-parameters-checklist/index.html (+9ms)
+08:28:27   ├─ /zh/blog/mezzanine-in-existing-steel-building-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/mining-equipment-steel-structure-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/multi-storey-car-park-steel-structure-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/multi-storey-steel-frame-buildings-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/overhead-crane-workshop-design-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/palm-oil-mill-steel-structure-design-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/petrol-station-steel-canopy-design-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/portal-frame-vs-truss-steel-building/index.html (+8ms)
+08:28:27   ├─ /zh/blog/poultry-house-steel-structure-design/index.html (+9ms)
+08:28:27   ├─ /zh/blog/purlin-selection-c-vs-z/index.html (+9ms)
+08:28:27   ├─ /zh/blog/relocatable-steel-building-dismantle-reerect-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/school-building-steel-structure-guide/index.html (+6ms)
+08:28:27   ├─ /zh/blog/snow-load-steel-building-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-assembly-marking-match-marks/index.html (+16ms)
+08:28:27   ├─ /zh/blog/steel-building-bracing-systems/index.html (+12ms)
+08:28:27   ├─ /zh/blog/steel-building-equipment-foundations-guide/index.html (+27ms)
+08:28:27   ├─ /zh/blog/steel-building-extension-expansion-joints/index.html (+15ms)
+08:28:27   ├─ /zh/blog/steel-building-extension-guide/index.html (+29ms)
+08:28:27   ├─ /zh/blog/steel-building-insulation-condensation-guide/index.html (+13ms)
+08:28:27   ├─ /zh/blog/steel-building-lightning-protection/index.html (+26ms)
+08:28:27   ├─ /zh/blog/steel-building-maintenance-guide/index.html (+25ms)
+08:28:27   ├─ /zh/blog/steel-building-procurement-specification-guide/index.html (+23ms)
+08:28:27   ├─ /zh/blog/steel-building-roof-wall-cladding-systems-guide/index.html (+12ms)
+08:28:27   ├─ /zh/blog/steel-building-roof-waterproofing-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-column-base-anchor-bolt-design-guide/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-deck-composite-floor-guide/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-floor-vibration-human-comfort/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-grades-explained-q235-q345/index.html (+13ms)
+08:28:27   ├─ /zh/blog/steel-material-substitution-equivalent-approval/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-pipe-rack-structure/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-platforms-mezzanines-equipment-support-guide/index.html (+12ms)
+08:28:27   ├─ /zh/blog/steel-purlin-types-sizes-uses-guide/index.html (+13ms)
+08:28:27   ├─ /zh/blog/steel-storage-silo-guide/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-structure-anchor-bolt-installation-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-bolt-installation-guide/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-structure-building-lifespan-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-cargo-insurance-import-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-structure-column-grid-bay-spacing-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-corrosion-protection-coating-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-design-change-order-management/index.html (+12ms)
+08:28:27   ├─ /zh/blog/steel-structure-design-codes-comparison/index.html (+13ms)
+08:28:27   ├─ /zh/blog/steel-structure-detailing-shop-drawings-guide/index.html (+13ms)
+08:28:27   ├─ /zh/blog/steel-structure-doors-openings-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-structure-eave-height-clear-height-planning/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-erection-crane-selection/index.html (+12ms)
+08:28:27   ├─ /zh/blog/steel-structure-erection-marks-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-erection-mistakes-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-structure-export-documents-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-fabrication-drawings-documents-required/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-fabrication-process-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-fabrication-tolerances-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-factory-audit-checklist/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-fire-protection-coating-guide/index.html (+9ms)
+08:28:27   ├─ /zh/blog/steel-structure-fire-protection-guide/index.html (+15ms)
+08:28:27   ├─ /zh/blog/steel-structure-food-processing-plant-guide/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-structure-foundation-design-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-hs-code-classification/index.html (+11ms)
+08:28:27   ├─ /zh/blog/steel-structure-import-payment-terms-milestones/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-installation-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-metric-vs-imperial-drawings/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-mill-test-certificate-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-ndt-testing/index.html (+6ms)
+08:28:27   ├─ /zh/blog/steel-structure-packing-list-container-loading-plan-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-partition-walls/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-port-demurrage-detention/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-pre-shipment-inspection-guide/index.html (+6ms)
+08:28:27   ├─ /zh/blog/steel-structure-project-timeline-drawing-to-delivery/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-quotation-reading-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-quotation-validity-price-changes/index.html (+6ms)
+08:28:27   ├─ /zh/blog/steel-structure-receiving-unloading-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-rfq-quotation-checklist/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-roof-access-safety-guide/index.html (+5ms)
+08:28:27   ├─ /zh/blog/steel-structure-roof-drainage-guide/index.html (+6ms)
+08:28:27   ├─ /zh/blog/steel-structure-roof-solar-panel-structural-load/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-seismic-design-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-shipping-container-vs-breakbulk/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-site-acceptance-punch-list-guide/index.html (+7ms)
+08:28:27   ├─ /zh/blog/steel-structure-stairs-landings-guide/index.html (+6ms)
+08:28:27   ├─ /zh/blog/steel-structure-steel-sections-guide/index.html (+10ms)
+08:28:27   ├─ /zh/blog/steel-structure-surface-treatment-coating-guide/index.html (+8ms)
+08:28:27   ├─ /zh/blog/steel-structure-sustainability-recyclability/index.html (+21ms)
+08:28:27   ├─ /zh/blog/steel-structure-temporary-bracing-guide/index.html (+17ms)
+08:28:28   ├─ /zh/blog/steel-structure-theoretical-vs-actual-weight-guide/index.html (+13ms)
+08:28:28   ├─ /zh/blog/steel-structure-thermal-expansion-joints/index.html (+20ms)
+08:28:28   ├─ /zh/blog/steel-structure-ventilation-daylighting-guide/index.html (+19ms)
+08:28:28   ├─ /zh/blog/steel-structure-warranty-defect-liability/index.html (+11ms)
+08:28:28   ├─ /zh/blog/steel-structure-welding-quality-control-guide/index.html (+16ms)
+08:28:28   ├─ /zh/blog/steel-structure-wind-load-design-guide/index.html (+9ms)
+08:28:28   ├─ /zh/blog/steel-warehouse-cost-guide/index.html (+8ms)
+08:28:28   ├─ /zh/blog/textile-mill-steel-structure-guide/index.html (+9ms)
+08:28:28   ├─ /zh/blog/warehouse-loading-dock-design-guide/index.html (+10ms)
+08:28:28   ├─ /zh/blog/waste-to-energy-plant-steel-structure-guide/index.html (+9ms)
+08:28:28   └─ /zh/blog/water-treatment-plant-steel-structure-guide/index.html (+15ms)
+08:28:28 ▶ src/pages/zh/blog/gangjiegou-changfang-zaojia-zhinan/index.astro
+08:28:28   └─ /zh/blog/gangjiegou-changfang-zaojia-zhinan/index.html (+10ms)
+08:28:28 ▶ src/pages/zh/blog/gangjiegou-gongchang-xuanze-zhinan/index.astro
+08:28:28   └─ /zh/blog/gangjiegou-gongchang-xuanze-zhinan/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/blog/steel-structure-installation-mistakes/index.astro
+08:28:28   └─ /zh/blog/steel-structure-installation-mistakes/index.html (+26ms)
+08:28:28 ▶ src/pages/zh/blog/steel-structure-installation-process-guide/index.astro
+08:28:28   └─ /zh/blog/steel-structure-installation-process-guide/index.html (+15ms)
+08:28:28 ▶ src/pages/zh/commercial-public-steel-buildings/index.astro
+08:28:28   └─ /zh/commercial-public-steel-buildings/index.html (+12ms)
+08:28:28 ▶ src/pages/zh/components/fabricated-steel-beams-columns/index.astro
+08:28:28   └─ /zh/components/fabricated-steel-beams-columns/index.html (+8ms)
+08:28:28 ▶ src/pages/zh/components/index.astro
+08:28:28   └─ /zh/components/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/components/roof-wall-cladding-systems/index.astro
+08:28:28   └─ /zh/components/roof-wall-cladding-systems/index.html (+7ms)
+08:28:28 ▶ src/pages/zh/components/steel-purlins/index.astro
+08:28:28   └─ /zh/components/steel-purlins/index.html (+12ms)
+08:28:28 ▶ src/pages/zh/components/steel-trusses/index.astro
+08:28:28   └─ /zh/components/steel-trusses/index.html (+12ms)
+08:28:28 ▶ src/pages/zh/configurator/index.astro
+08:28:28   └─ /zh/configurator/index.html (+9ms)
+08:28:28 ▶ src/pages/zh/contact/index.astro
+08:28:28   └─ /zh/contact/index.html (+8ms)
+08:28:28 ▶ src/pages/zh/engineering-design/index.astro
+08:28:28   └─ /zh/engineering-design/index.html (+10ms)
+08:28:28 ▶ src/pages/zh/export-delivery/index.astro
+08:28:28   └─ /zh/export-delivery/index.html (+8ms)
+08:28:28 ▶ src/pages/zh/export-delivery/shipments/index.astro
+08:28:28   └─ /zh/export-delivery/shipments/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/faq/index.astro
+08:28:28   └─ /zh/faq/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/index.astro
+08:28:28   └─ /zh/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/installation-guidance/index.astro
+08:28:28   └─ /zh/installation-guidance/index.html (+9ms)
+08:28:28 ▶ src/pages/zh/manufacturing-quality/index.astro
+08:28:28   └─ /zh/manufacturing-quality/index.html (+12ms)
+08:28:28 ▶ src/pages/zh/markets/index.astro
+08:28:28   └─ /zh/markets/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/markets/indonesia/index.astro
+08:28:28   └─ /zh/markets/indonesia/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/markets/malaysia/index.astro
+08:28:28   └─ /zh/markets/malaysia/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/markets/singapore/index.astro
+08:28:28   └─ /zh/markets/singapore/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/markets/tanzania/index.astro
+08:28:28   └─ /zh/markets/tanzania/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/markets/thailand/index.astro
+08:28:28   └─ /zh/markets/thailand/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/markets/uae/index.astro
+08:28:28   └─ /zh/markets/uae/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/privacy/index.astro
+08:28:28   └─ /zh/privacy/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/products/custom-engineering/index.astro
+08:28:28   └─ /zh/products/custom-engineering/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/products/index.astro
+08:28:28   └─ /zh/products/index.html (+8ms)
+08:28:28 ▶ src/pages/zh/project-planning/index.astro
+08:28:28   └─ /zh/project-planning/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/projects/cnooc-pr6-pipe-rack/index.astro
+08:28:28   └─ /zh/projects/cnooc-pr6-pipe-rack/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/projects/cnpc-cracking-furnace/index.astro
+08:28:28   └─ /zh/projects/cnpc-cracking-furnace/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/cnpc-liquid-furnace/index.astro
+08:28:28   └─ /zh/projects/cnpc-liquid-furnace/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/projects/dongguan-huarun-center/index.astro
+08:28:28   └─ /zh/projects/dongguan-huarun-center/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/futian-bonded-zone-customs/index.astro
+08:28:28   └─ /zh/projects/futian-bonded-zone-customs/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/guangzhou-high-end-equipment-base/index.astro
+08:28:28   └─ /zh/projects/guangzhou-high-end-equipment-base/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/index.astro
+08:28:28   └─ /zh/projects/index.html (+7ms)
+08:28:28 ▶ src/pages/zh/projects/luohu-mixc-skybridge/index.astro
+08:28:28   └─ /zh/projects/luohu-mixc-skybridge/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/macau-city-of-dreams-phase2/index.astro
+08:28:28   └─ /zh/projects/macau-city-of-dreams-phase2/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/macau-londoner/index.astro
+08:28:28   └─ /zh/projects/macau-londoner/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/projects/qianhai-dreamfactory/index.astro
+08:28:28   └─ /zh/projects/qianhai-dreamfactory/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/projects/shantou-luxshare-electronics-center/index.astro
+08:28:28   └─ /zh/projects/shantou-luxshare-electronics-center/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/singapore-airport-t2-connect/index.astro
+08:28:28   └─ /zh/projects/singapore-airport-t2-connect/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/singapore-j102-mrt-station/index.astro
+08:28:28   └─ /zh/projects/singapore-j102-mrt-station/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/singapore-j107-mrt-station/index.astro
+08:28:28   └─ /zh/projects/singapore-j107-mrt-station/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/projects/singapore-mcc-innocentre/index.astro
+08:28:28   └─ /zh/projects/singapore-mcc-innocentre/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/singapore-sats-bup-centre/index.astro
+08:28:28   └─ /zh/projects/singapore-sats-bup-centre/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/projects/singapore/index.astro
+08:28:28   └─ /zh/projects/singapore/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/projects/xiegang-aviation-manufacturing/index.astro
+08:28:28   └─ /zh/projects/xiegang-aviation-manufacturing/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/yixian-biotech-manufacturing/index.astro
+08:28:28   └─ /zh/projects/yixian-biotech-manufacturing/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/projects/zhanjiang-logistics-port/index.astro
+08:28:28   └─ /zh/projects/zhanjiang-logistics-port/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/resources/index.astro
+08:28:28   └─ /zh/resources/index.html (+10ms)
+08:28:28 ▶ src/pages/zh/services/structural-steel-detailing/index.astro
+08:28:28   └─ /zh/services/structural-steel-detailing/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/solutions/index.astro
+08:28:28   └─ /zh/solutions/index.html (+7ms)
+08:28:28 ▶ src/pages/zh/special-custom-steel-structures/index.astro
+08:28:28   └─ /zh/special-custom-steel-structures/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/steel-mining-factory/index.astro
+08:28:28   └─ /zh/steel-mining-factory/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/steel-structure-quote/index.astro
+08:28:28   └─ /zh/steel-structure-quote/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/steel-supermarket-mall/index.astro
+08:28:28   └─ /zh/steel-supermarket-mall/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/steel-warehouse/index.astro
+08:28:28   └─ /zh/steel-warehouse/index.html (+4ms)
+08:28:28 ▶ src/pages/zh/steel-workshop/index.astro
+08:28:28   └─ /zh/steel-workshop/index.html (+6ms)
+08:28:28 ▶ src/pages/zh/terms/index.astro
+08:28:28   └─ /zh/terms/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/thank-you/index.astro
+08:28:28   └─ /zh/thank-you/index.html (+3ms)
+08:28:28 ▶ src/pages/zh/transportation-infrastructure-steel/index.astro
+08:28:28   └─ /zh/transportation-infrastructure-steel/index.html (+5ms)
+08:28:28 ▶ src/pages/zh/tx-quote/index.astro
+08:28:28   └─ /zh/tx-quote/index.html (+4ms)
+08:28:28 ✓ Completed in 3.76s.
+
+08:28:29 [build] 384 page(s) built in 27.36s
+08:28:29 [build] Complete!
+[check-en-cjk] PASS dist\en\configurator\index.html 本页自有内容（main / title / description）无中日韩字符残留（允许词：中赛钢构 / 中文 / 中）；共享外壳中日韩字符 9 处（未改动 EN 页同样存在，不计入判定）
+generate-routes: 383 routes -> functions\_routes.js

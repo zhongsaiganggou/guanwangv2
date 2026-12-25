@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-12-25T00:35:09.263Z",
+  "baseline": {
+    "ref": "main",
+    "commit": "ee35b52",
+    "html": 384,
+    "routes": 383,
+    "sitemapLocs": 374
+  },
+  "candidate": {
+    "ref": "feat/web-design-01-design-tool-entry",
+    "commit": "c1e6a07e7691edafd22fbd1e888b8fa07556a52f",
+    "html": 384,
+    "routes": 383,
+    "sitemapLocs": 374
+  },
+  "routes": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "setEqual": true
+  },
+  "sitemap": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "setEqual": true
+  },
+  "html": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "changedCount": 382,
+    "unchangedCount": 2,
+    "unchanged": [
+      "admin/index.html",
+      "oauth-callback.html"
+    ]
+  },
+  "directContentChangedUrls": [
+    "/zh/",
+    "/en/",
+    "/zh/configurator/",
+    "/en/configurator/",
+    "/zh/steel-workshop/",
+    "/en/steel-workshop/",
+    "/zh/steel-warehouse/",
+    "/en/steel-warehouse/",
+    "/zh/project-planning/",
+    "/en/project-planning/",
+    "/zh/engineering-design/",
+    "/en/engineering-design/",
+    "/zh/contact/",
+    "/en/contact/",
+    "/zh/steel-structure-quote/",
+    "/en/steel-structure-quote/"
+  ],
+  "directContentChangedCount": 16,
+  "productionModeSignals": {
+    "zh/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": false,
+      "buildFlags": null
+    },
+    "en/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": false,
+      "buildFlags": null
+    },
+    "zh/configurator/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "false",
+        "cfBranch": ""
+      }
+    },
+    "en/configurator/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "false",
+        "cfBranch": ""
+      }
+    },
+    "zh/contact/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "false",
+        "cfBranch": ""
+      }
+    },
+    "en/contact/index.html": {
+      "noindex": false,
+      "gtm": true,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "false",
+        "cfBranch": ""
+      }
+    }
+  },
+  "previewModeSignals": {
+    "zh/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": false,
+      "buildFlags": null
+    },
+    "en/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": false,
+      "buildFlags": null
+    },
+    "zh/configurator/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "true",
+        "cfBranch": ""
+      }
+    },
+    "en/configurator/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "true",
+        "cfBranch": ""
+      }
+    },
+    "zh/contact/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "true",
+        "cfBranch": ""
+      }
+    },
+    "en/contact/index.html": {
+      "noindex": true,
+      "gtm": false,
+      "ga": true,
+      "buildFlags": {
+        "isDev": "false",
+        "buildPreview": "true",
+        "cfBranch": ""
+      }
+    }
+  }
+}
