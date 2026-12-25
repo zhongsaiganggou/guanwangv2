@@ -56,6 +56,7 @@
 | 43 | 2026-12-23 | SSSS（拟，新加坡结构钢学会） | A | EN | 会员资格与名录问询邮件（Corporate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-ssss-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-23 回读会员页 200 与 2025 Corporate Application Form（PDF）：Corporate Member 面向「associated with structural steel production, design, fabrication or construction」的组织；会费 Entrance S$100 + 年费 S$1,000；需 Proposer + Seconder 各一名（含 Membership No.）；订阅年度固定 3 月 1 日–次年 2 月底；理事会审批；收件 info@ssss.org.sg 抄送 ssss_registry@cma.sg；不自动提交表单/邮件 |
 | 44 | 2026-12-21 | MSSA（拟，马来西亚结构钢协会） | A | EN | 会员资格与名录问询邮件（Institutional Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/about/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-mssa-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | **2026-12-24 补登**（12-21 轮草稿仅记于第十四节与 tracker，主表漏行，按原日期补入）：2026-12-21 回读 https://www.mssa.org.my/beamember.php 200：MSSA 1996 年 3 月成立、非营利；会员分 Honorary / Ordinary / Institutional / Associate / Student 五类；Institutional Membership 面向 legally constituted 的 firm / company / organisation；秘书处 Selayang, Selangor，Tel 03-6136 3333，Email resources@mssa.org.my；官网未公开会费与会员名录政策，邮件中询问；不自动提交表单/邮件 |
 | 45 | 2026-12-24 | MSI（拟，马来西亚钢铁学会） | A | EN | 会员资格与名录问询邮件（Associate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/manufacturing-quality/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-msi-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-24 回读会员页 200（34,721 字节）：会员分 Term Life / Ordinary / Associate 三类；Associate RM5,000 含前 2 年、后续 RM1,500/年；制造商须 MITI Manufacturing Licence（ML）；申请 = Application Form → Statutory Declaration → Board of Directors 审批 → Membership Payment；会员无投票权；会员咨询 shalini@malaysiasteelinstitute.com / +60 03-6208 4656；公开 Member Directory（40,389 字节）列 Term Life 15 / Ordinary 3 / Associate 17 家，含公司名、网站链接、产品、地址、入会日期；落地页以 /en/manufacturing-quality/ 为主（V2 报告建议页，2026-12-24 复核 200，/en/about/ 亦 200）；不自动提交表单/邮件 |
+| 46 | 2026-12-25 | LinkedIn（拟，库存队列下一稿） | B | EN + ZH | 马来西亚 CIDB 承包商注册与钢构安装（cidb-contractor-registration-steel-building-malaysia） | EN: https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-cidb-contractor-registration-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布；当前 blocked: login，待本人恢复登录） | 未发布，无观测 | 2,780 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-25 内置浏览器复核均 200；排期候选 2027-01-11（在报价单、出口单据、验厂三稿之后）；无新增事实数字 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -413,4 +414,19 @@
 - 渠道分级：不调整（LinkedIn 维持 blocked: login；其余渠道同前）。
 - 连续无可投递：12-15 至 12-24 共 **十轮** 0 新增（12-14 #39 之后无新链接）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，由本人决定。
 - 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② MSI 邮件是否发送（署名/职务；是否接受 Associate 会费 RM5,000 含前 2 年 + 后续 RM1,500/年；是否愿意办 Statutory Declaration；是否附公司简介/证书扫描件）；③ SSSS 邮件是否发送（署名/职务；是否接受 Entrance S$100 + 年费 S$1,000；是否有 SSSS 会员可作 Proposer/Seconder）；④ MSSA 邮件确认发送与署名/职务；⑤ BMAAK 会费 Ksh 20,000/年 是否接受；⑥ TheConstructor 投稿包是否提交；⑦ 简书 #36 草稿本人复核后点发布；⑧ BuildMost 是否值得本人注册（验证码属本人操作）。
+- Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。
+
+## 十八、2026-12-25 周五 机动单位 → 素材适配（LinkedIn CIDB 承包商注册帖）
+
+- 单位类型：周五机动，按本周渠道实际状态选**素材适配**；本轮新增外链 **0 条**，未登录平台、未发布内容、未提交表单、未发送邮件。
+- 渠道门禁（沿用 12-24 复核，本轮未重复登录）：LinkedIn 维持 blocked: login；简书为人工授权渠道且 #36 仍待本人点发布；CSDN 等级/标签/封面卡点未解；知乎暂停第二篇；Scribd 暂停；Telegraph 仅保留现有条目。Tier B 本周无可用会话/授权，Tier C 周二（12-22）刚回查无新增，故转素材适配。
+- 选定渠道/用途：LinkedIn 个人号库存稿（双语），列为队列下一稿，排期候选 2027-01-11（周一；报价单、出口单据、工厂验厂三份库存稿按原顺序待 LinkedIn 登录恢复后补发，本稿排在其后，LinkedIn ≤1 帖/周）。
+- 选题与理由：`cidb-contractor-registration-steel-building-malaysia` —— 延续 12-14 #39 的 CIDB 系列，但两者意图不重叠（#39 COA 讲进口批准路径；本篇讲谁有资格施工、注册类别与等级上限）；与库存稿主题（报价单、出口单据、验厂）不重复；已核对 `published-topics.md` 与外链台账，该 slug 未用于外链渠道。
+- 落地页复核（2026-12-25 内置浏览器真实打开，均正常加载，非 404、非 Preview）：EN `https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/`（标题 `CIDB Contractor Registration in Malaysia | Who Erects`）；ZH `https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/`（标题 `马来西亚 CIDB 承包商注册与钢构安装 | 谁有资格装`）。
+- 本轮产出：`drafts/linkedin-cidb-contractor-registration-bilingual.md` —— 正文 2,780 字符（LinkedIn 3,000 字符上限内），3 条链接（EN 文章、ZH 文章、WhatsApp），14 个中英双语话题标签；开头直接回答“供应商产品证书≠承包商 CIDB 注册”，列出三项并行核查与授标前五项核对，写清供应商职责与责任边界；事实全部取自该篇已上线文章，未新增客户/项目/面积/吨位/交期/价格/认证范围等数字；无禁用词、无微信、无个人 Gmail。
+- 链接形态/rel：未发布，无链接形态与 rel；发布后按 LinkedIn 普通帖规则 URL 自动成 `lnkd.in` 短链并走 `/safety/go` 包装，按 nofollow / 仅曝光记录。
+- 观测回填结论：本轮非观测轮，无新增观测；#39 LinkedIn 帖的 7 日存活回读仍受本机 linkedin.cn 重定向 / blocked login 影响，未取得新回读，状态维持。
+- 渠道分级：不调整（LinkedIn 维持 blocked: login；其余渠道同前）。
+- 连续无可投递：12-15 至 12-25 共 **十一轮** 0 新增（12-14 #39 之后无新外链）。按 SOP 再次建议「**暂停外链铺量，先集中恢复登录态 / 解除卡点**」，由本人决定；不自行降频、不换低质平台。
+- 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作），恢复后按队列补发库存稿；② 报价单、出口单据、验厂三稿的原排期是否顺延；③ MSI / SSSS / MSSA / BMAAK 外联邮件是否发送及署名/会费确认；④ TheConstructor 投稿包是否提交；⑤ 简书 #36 草稿本人复核后点发布；⑥ BuildMost 是否注册（验证码属本人操作）。
 - Git：仅 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀。
