@@ -1,7 +1,7 @@
 {
   "schema": "web-design-01/gtm-pending-config-v1",
   "preparedAt": "2026-12-25",
-  "status": "pending_publish_not_applied",
+  "status": "published_applied",
   "container": {
     "accountId": "6436409632",
     "accountName": "中赛钢构",
@@ -18,14 +18,22 @@
         "name": "GA4 配置 - 中赛官网",
         "type": "googtag",
         "measurementId": "G-KHMJM1QRCT",
-        "firingTriggerId": ["2147479573"],
+        "firingTriggerId": [
+          "2147479573"
+        ],
         "tagFiringOption": "oncePerEvent"
       }
     ],
     "customTriggers": 0,
     "customVariables": 0,
     "folders": 0,
-    "builtInVariables": ["pageUrl", "pageHostname", "pagePath", "referrer", "event"],
+    "builtInVariables": [
+      "pageUrl",
+      "pageHostname",
+      "pagePath",
+      "referrer",
+      "event"
+    ],
     "configuratorClickConfigured": false
   },
   "event": {
@@ -38,7 +46,13 @@
       "language": "页面语言 HTML lang：zh-CN | en",
       "destination": "目标域名 hostname：design.zhongsai-steelstructure.com"
     },
-    "mustNotContain": ["generate_lead", "lead_source", "email", "phone", "name"],
+    "mustNotContain": [
+      "generate_lead",
+      "lead_source",
+      "email",
+      "phone",
+      "name"
+    ],
     "leadConversion": false
   },
   "dataLayerPayloadExample": {
@@ -54,32 +68,64 @@
         "name": "DLV - source_page",
         "type": "v",
         "parameter": [
-          { "type": "template", "key": "name", "value": "source_page" },
-          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+          {
+            "type": "template",
+            "key": "name",
+            "value": "source_page"
+          },
+          {
+            "type": "boolean",
+            "key": "dataLayerVersion",
+            "value": "2"
+          }
         ]
       },
       {
         "name": "DLV - entry_position",
         "type": "v",
         "parameter": [
-          { "type": "template", "key": "name", "value": "entry_position" },
-          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+          {
+            "type": "template",
+            "key": "name",
+            "value": "entry_position"
+          },
+          {
+            "type": "boolean",
+            "key": "dataLayerVersion",
+            "value": "2"
+          }
         ]
       },
       {
         "name": "DLV - language",
         "type": "v",
         "parameter": [
-          { "type": "template", "key": "name", "value": "language" },
-          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+          {
+            "type": "template",
+            "key": "name",
+            "value": "language"
+          },
+          {
+            "type": "boolean",
+            "key": "dataLayerVersion",
+            "value": "2"
+          }
         ]
       },
       {
         "name": "DLV - destination",
         "type": "v",
         "parameter": [
-          { "type": "template", "key": "name", "value": "destination" },
-          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+          {
+            "type": "template",
+            "key": "name",
+            "value": "destination"
+          },
+          {
+            "type": "boolean",
+            "key": "dataLayerVersion",
+            "value": "2"
+          }
         ]
       }
     ],
@@ -90,8 +136,16 @@
         {
           "type": "equals",
           "parameter": [
-            { "type": "template", "key": "arg0", "value": "{{_event}}" },
-            { "type": "template", "key": "arg1", "value": "configurator_click" }
+            {
+              "type": "template",
+              "key": "arg0",
+              "value": "{{_event}}"
+            },
+            {
+              "type": "template",
+              "key": "arg1",
+              "value": "configurator_click"
+            }
           ]
         }
       ],
@@ -102,9 +156,21 @@
       "type": "gaawe",
       "firingTrigger": "Custom Event - configurator_click",
       "parameter": [
-        { "type": "template", "key": "eventName", "value": "configurator_click" },
-        { "type": "template", "key": "measurementIdOverride", "value": "G-KHMJM1QRCT" },
-        { "type": "boolean", "key": "sendEcommerceData", "value": "false" },
+        {
+          "type": "template",
+          "key": "eventName",
+          "value": "configurator_click"
+        },
+        {
+          "type": "template",
+          "key": "measurementIdOverride",
+          "value": "G-KHMJM1QRCT"
+        },
+        {
+          "type": "boolean",
+          "key": "sendEcommerceData",
+          "value": "false"
+        },
         {
           "type": "list",
           "key": "eventParameters",
@@ -112,29 +178,61 @@
             {
               "type": "map",
               "map": [
-                { "type": "template", "key": "name", "value": "source_page" },
-                { "type": "template", "key": "value", "value": "{{DLV - source_page}}" }
+                {
+                  "type": "template",
+                  "key": "name",
+                  "value": "source_page"
+                },
+                {
+                  "type": "template",
+                  "key": "value",
+                  "value": "{{DLV - source_page}}"
+                }
               ]
             },
             {
               "type": "map",
               "map": [
-                { "type": "template", "key": "name", "value": "entry_position" },
-                { "type": "template", "key": "value", "value": "{{DLV - entry_position}}" }
+                {
+                  "type": "template",
+                  "key": "name",
+                  "value": "entry_position"
+                },
+                {
+                  "type": "template",
+                  "key": "value",
+                  "value": "{{DLV - entry_position}}"
+                }
               ]
             },
             {
               "type": "map",
               "map": [
-                { "type": "template", "key": "name", "value": "language" },
-                { "type": "template", "key": "value", "value": "{{DLV - language}}" }
+                {
+                  "type": "template",
+                  "key": "name",
+                  "value": "language"
+                },
+                {
+                  "type": "template",
+                  "key": "value",
+                  "value": "{{DLV - language}}"
+                }
               ]
             },
             {
               "type": "map",
               "map": [
-                { "type": "template", "key": "name", "value": "destination" },
-                { "type": "template", "key": "value", "value": "{{DLV - destination}}" }
+                {
+                  "type": "template",
+                  "key": "name",
+                  "value": "destination"
+                },
+                {
+                  "type": "template",
+                  "key": "value",
+                  "value": "{{DLV - destination}}"
+                }
               ]
             }
           ]
@@ -144,14 +242,57 @@
     }
   },
   "publishPolicy": {
-    "appliedToContainer": false,
-    "published": false,
-    "reason": "本轮未获得修改或发布正式 GTM 容器的明确授权；仅提交待发布配置，现有容器标签未改动。",
+    "appliedToContainer": true,
+    "published": true,
+    "reason": "业务负责人已授权正式发布（WEB-DESIGN-01 FINAL 补充）；正式 GTM 容器已应用并发布，原待发布说明仅作历史配置存档。",
     "verificationAfterAuthorizedPublish": [
       "GTM Preview 模式中点击设计台入口，确认 configurator_click 触发且 4 个参数非空",
       "GA4 DebugView / Realtime 确认 configurator_click 到达属性 553028259 (G-KHMJM1QRCT)",
       "确认不产生 generate_lead / Meta Lead 事件",
       "确认现有 GA4 配置标签仍仅按原内置触发器正常触发，无重复 page_view"
+    ],
+    "publishedInitialVersionId": "3",
+    "publishedFinalVersionId": "4",
+    "publishedFinalVersionName": "WEB-DESIGN-01 FINAL - configurator_click page_language",
+    "publishedAt": "2026-12-25 (Asia/Shanghai)",
+    "verification": [
+      "正式站真实无痕浏览器点击设计台入口：16 个桌面入口页 + 5 个手机端代表页 + UTM 测试页的 dataLayer configurator_click 均为 event + source_page/entry_position/language/destination 精确 5 键（GTM 附加 gtm.uniqueEventId 除外），无 generate_lead / lead_source",
+      "GA4 实际 collect 请求：tid=G-KHMJM1QRCT、en=configurator_click；已收到 ep.source_page / ep.entry_position / ep.page_language / ep.destination",
+      "因 GA4 的 language 为内置浏览器语言保留参数，GA4 自定义事件参数使用 page_language 映射 dataLayer language（zh-CN / en）；数据层载荷仍保持 language 键名",
+      "2026-12-25 针对性真实点击复验：中文首页 ep.page_language=zh-CN，英文首页 ep.page_language=en，通过",
+      "未改变原有 GA4 配置标签（tagId 3），未新增 Lead/Conversions 关联；服务账号容器权限已恢复为 read"
     ]
+  },
+  "finalAppliedConfig": {
+    "containerPublicId": "GTM-KTPL3HPN",
+    "workspaceId": "4",
+    "variableIds": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "triggerId": "8",
+    "tagId": "9",
+    "tagType": "gaawe",
+    "measurementId": "G-KHMJM1QRCT",
+    "eventName": "configurator_click",
+    "dataLayerPayloadKeys": [
+      "event",
+      "source_page",
+      "entry_position",
+      "language",
+      "destination"
+    ],
+    "ga4EventParameters": {
+      "source_page": "{{DLV - source_page}}",
+      "entry_position": "{{DLV - entry_position}}",
+      "page_language": "{{DLV - language}} (maps dataLayer language; GA4 reserves language for browser language)",
+      "destination": "{{DLV - destination}}"
+    },
+    "tagFiringOption": "oncePerEvent",
+    "publishedVersionId": "4",
+    "publishedVersionName": "WEB-DESIGN-01 FINAL - configurator_click page_language",
+    "existingConfigTagId": "3"
   }
 }
