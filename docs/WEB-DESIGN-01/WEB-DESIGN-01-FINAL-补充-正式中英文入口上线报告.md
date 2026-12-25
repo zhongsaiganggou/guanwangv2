@@ -11,8 +11,8 @@
   - 英文官网：`https://zhongsai-steelstructure.com/en/`
   - 设计台入口：`https://design.zhongsai-steelstructure.com/workbench?lang=zh` / `https://design.zhongsai-steelstructure.com/workbench?lang=en`
 - Preview 部署：`ec9ed1d4-426d-45b2-adb1-e39029d2632c`（`https://ec9ed1d4.zhongsai-website-v2.pages.dev`）
-- 正式 Production 部署：`41cae56e-79fd-4cd5-a2b4-e987bac85c0b`（`https://41cae56e.zhongsai-website-v2.pages.dev`）
-- 正式域名当前规范部署（canonical deployment）：`41cae56e-79fd-4cd5-a2b4-e987bac85c0b`
+- 正式 Production 部署：初始部署 `41cae56e-79fd-4cd5-a2b4-e987bac85c0b`（`https://41cae56e.zhongsai-website-v2.pages.dev`）；当前正式域名规范部署 `859ffbf2-fc68-437b-bf9f-332d3ec4a3ad`（`https://859ffbf2.zhongsai-website-v2.pages.dev`，同为 commit `8c1a9d0`）
+- 正式域名当前规范部署（canonical deployment，验证时）：`859ffbf2-fc68-437b-bf9f-332d3ec4a3ad`
 - 正式上线时间：2026-12-25 09:28（部署创建）；正式域名规范部署切换完成约 09:40（Asia/Shanghai）
 - 结论：**正式上线完成并验收通过**。设计台入口已统一带 `?lang=zh|en`；真实无痕浏览器生产验收 687 checks / 0 failures；GTM 容器已发布最终版本 4，GA4 已实际收到 `configurator_click` 事件与页面语言参数。
 
@@ -104,7 +104,9 @@
 
 - 推送 `main@8c1a9d0` 后，Cloudflare Git 集成创建了 `github:push` 构建 `8ee6b077-a553-4162-88f7-3007fbcbc6d1`，该构建长期处于 `queued` 后消失；期间正式域名 canonical 仍指向旧部署 `56831218-3850-4ae3-8e60-8b6b0edc207b`（commit `8589d79`），导致自定义域名一度仍返回裸 `/workbench` 链接。
 - 通过 Cloudflare API 将正式域名规范部署切回已验收的 `41cae56e-79fd-4cd5-a2b4-e987bac85c0b`（与 `main@8c1a9d0` 一致），正式域名 `/zh/` 返回 5 个 `?lang=zh` 链接、`/en/` 返回 5 个 `?lang=en` 链接，已复核通过。
-- 注意：GitHub 后续推送可能再次触发 Cloudflare Git 集成构建；只要构建成功的源码仍为 `8c1a9d0` 或其后兼容提交，页面语言链接行为不变。若出现新的构建排队，canonical 保持为 `41cae56e` 时仍是已验收版本。
+- 随后 Cloudflare 规范部署为 `859ffbf2-fc68-437b-bf9f-332d3ec4a3ad`（同为 commit `8c1a9d0`），正式域名中英文入口链接复核仍为 5×`?lang=zh` / 5×`?lang=en`。
+- 文档提交 `53b6286` 推送 GitHub 后，Cloudflare Git 集成创建构建 `331768f8-a00a-4d80-942c-232f9c7783c9`（commit `53b6286`，仅 docs 变更，站点代码与 `8c1a9d0` 相同）；如该构建完成并成为规范部署，页面行为不变。
+- 注意：GitHub 后续推送可能再次触发 Cloudflare Git 集成构建；只要构建成功的源码仍为 `8c1a9d0` 或其后兼容提交，页面语言链接行为不变。若出现新的构建排队，canonical 保持为已验收部署时仍是正确版本。
 
 ---
 
@@ -117,7 +119,10 @@
 | 官网代码基线（合并前） | `1dba1b2` |
 | 自动发文提交（并行） | `8589d79` |
 | 本次发布提交 | `8c1a9d0` |
-| 本次 Production 部署 | `41cae56e-79fd-4cd5-a2b4-e987bac85c0b` |
+| 发布文档提交 | `53b6286` |
+| 本次初始 Production 部署 | `41cae56e-79fd-4cd5-a2b4-e987bac85c0b` |
+| 当前正式域名规范部署（同 commit `8c1a9d0`） | `859ffbf2-fc68-437b-bf9f-332d3ec4a3ad` |
+| 文档提交触发的 Git 构建（验证时构建中） | `331768f8-a00a-4d80-942c-232f9c7783c9`（commit `53b6286`） |
 | 前一个正式部署（旧链接版本） | `56831218-3850-4ae3-8e60-8b6b0edc207b` |
 | 本次 Preview | `ec9ed1d4-426d-45b2-adb1-e39029d2632c` |
 | GTM 当前已发布版本 | `4`（`WEB-DESIGN-01 FINAL - configurator_click page_language`） |
