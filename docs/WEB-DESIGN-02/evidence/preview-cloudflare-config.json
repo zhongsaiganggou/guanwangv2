@@ -1,0 +1,115 @@
+{
+  "fetchedAt": "2026-12-25T04:24:17.591Z",
+  "project": "zhongsai-website-v2",
+  "production_branch": "main",
+  "subdomain": "zhongsai-website-v2.pages.dev",
+  "domains": [
+    "zhongsai-website-v2.pages.dev",
+    "zhongsai-steelstructure.com"
+  ],
+  "latest_deployments": [],
+  "production": {
+    "envVars": {
+      "ADMIN_PASSWORD": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "FB_CAPI_ACCESS_TOKEN": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "GITHUB_CLIENT_ID": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "GITHUB_CLIENT_SECRET": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "GITHUB_CONTENT_TOKEN": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "LEAD_FILE_SIGNING_SECRET": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "LEAD_WEBHOOK_SECRET": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "LEAD_WEBHOOK_URL": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "MONITOR_TOKEN": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "PUBLIC_DESIGN_TOOL_ENABLED": {
+        "type": "plain_text",
+        "hasValue": true
+      },
+      "PUBLIC_GA_MEASUREMENT_ID": {
+        "type": "plain_text",
+        "hasValue": true
+      },
+      "TURNSTILE_SECRET_KEY": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "WECHAT_WORK_WEBHOOK_URL": {
+        "type": "secret_text",
+        "hasValue": false
+      }
+    },
+    "d1": {
+      "LEADS_DB": {
+        "id": "fadaebf1-1310-4512-9e8c-1cd415cf34eb"
+      }
+    },
+    "r2": {
+      "LEAD_FILES": {
+        "name": "zhongsai-lead-files"
+      }
+    },
+    "kv": [],
+    "compat": "2024-09-01"
+  },
+  "preview": {
+    "envVars": {
+      "LEAD_WEBHOOK_URL": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "PREVIEW_MODE": {
+        "type": "plain_text",
+        "hasValue": true
+      },
+      "PUBLIC_IS_PREVIEW": {
+        "type": "plain_text",
+        "hasValue": true
+      },
+      "TURNSTILE_SECRET_KEY": {
+        "type": "secret_text",
+        "hasValue": false
+      },
+      "WECHAT_WORK_WEBHOOK_URL": {
+        "type": "secret_text",
+        "hasValue": false
+      }
+    },
+    "d1": {
+      "LEADS_DB": {
+        "id": "631b29f3-1bf3-47fa-9573-2a6e29ad75e1"
+      }
+    },
+    "r2": {
+      "LEAD_FILES": {
+        "name": "zhongsai-lead-files-preview"
+      }
+    },
+    "kv": [],
+    "compat": "2024-09-01"
+  }
+}

@@ -1,0 +1,1365 @@
+---
+// ConfiguratorLanding.astro — /zh/configurator/ 与 /en/configurator/ 共用的在线建筑配置介绍页（WEB-DESIGN-02）
+// 15 项任务要求全部在首屏后 HTML 正文中可读：工具介绍、适用客户、用途、可调参数、三模式、
+// 使用步骤、无图纸起步、已有图纸联系、概念方案与正式设计区别、能力限制、人工沟通、制造出口能力、FAQ、双 CTA。
+// 不嵌入设计台、不改设计台；所有外链入口沿用 configurator-link.ts 与 configurator_click 口径。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DesignToolShowcase from './DesignToolShowcase.astro';
+import {
+  CONFIGURATOR_LINK_ATTRS,
+  configuratorCopy,
+  configuratorHref,
+  type ConfiguratorLang,
+} from '../data/configurator-link';
+
+interface Props { lang: ConfiguratorLang; }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const cfg = configuratorCopy(lang);
+const href = configuratorHref(lang);
+const disabled = !href;
+const site = 'https://zhongsai-steelstructure.com';
+const path = zh ? '/zh/configurator/' : '/en/configurator/';
+const canonical = `${site}${path}`;
+const quoteHref = zh ? '/zh/steel-structure-quote/' : '/en/steel-structure-quote/';
+const homeHref = zh ? '/zh/' : '/en/';
+
+const c = zh
+  ? {
+      title: '在线钢结构建筑配置工具｜概念方案示意｜中赛钢构',
+      description:
+        '免费使用中赛钢构在线建筑配置工具：按用途调整尺寸、门窗、夹层、吊车与雨棚，探索钢结构厂房或仓库初步方案。输出为概念示意，不等同正式工程设计。',
+      breadcrumbHome: '首页',
+      breadcrumbHere: '在线建筑配置',
+      eyebrow: '在线建筑配置工具',
+      h1: '在线配置钢结构建筑初步方案',
+      lead: '有建厂或建仓想法，还没有图纸？用中赛钢构在线建筑配置工具，按用途、尺寸与使用需求探索一版可视化建筑概念，再把想法交给我们讨论设计、制造与出口交付。',
+      heroPoints: [
+        ['工具定位', '前期方案沟通与体量示意'],
+        ['使用方式', '浏览器直接打开，无需注册登录'],
+        ['能力边界', '不替代正式工程设计、结构计算与当地审批'],
+      ],
+      primaryCta: cfg.cta,
+      secondaryCta: '已有图纸？提交项目需求',
+      conceptBadge: '建筑方案示意 · 概念性设计方案 · 非已建工程',
+      jumpNavLabel: '页面内容',
+      jump: [
+        ['#what', '工具是什么'],
+        ['#who', '适合谁'],
+        ['#uses', '建筑用途'],
+        ['#parameters', '可调参数'],
+        ['#how', '使用步骤'],
+        ['#difference', '方案与正式设计'],
+        ['#process', '制造与出口'],
+        ['#faq', '常见问题'],
+      ],
+      whatKicker: '01 · 工具定义',
+      whatH2: '它是什么，不是什么',
+      whatLead: '中赛钢构在线建筑配置工具是一个面向项目前期的三维建筑方案示意工具。它帮助您把“想建多大、做什么用、大概什么样子”变成可以沟通的可视化概念，而不是替代工程师出图或做结构计算。',
+      isTitle: '它可以帮助您',
+      isList: [
+        '按建筑用途探索厂房、仓库等单体建筑的体量与外观',
+        '调整主要尺寸、门窗、夹层、吊车与雨棚等选项，查看概念效果',
+        '在完整建筑、钢结构骨架与 X 光透视三种模式间切换，理解建筑与结构的关系',
+        '把模糊的建设想法整理成可讨论的方案，再进入正式技术沟通',
+      ],
+      isNotTitle: '它不提供',
+      isNotList: [
+        '不生成正式施工图、结构施工详图或可盖章图纸',
+        '不进行结构安全验算、荷载组合、抗震或基础设计',
+        '不给出准确报价、交期承诺或材料清单结论',
+        '不判断当地规范、许可、消防、审批或施工条件',
+      ],
+      whoKicker: '02 · 适用客户',
+      whoH2: '哪些客户适合先使用在线配置',
+      whoDesc: '在线配置适合项目前期“把需求说清”的阶段。不同起点的客户，可以选择不同路径，不必全部先使用设计台。',
+      whoCards: [
+        ['有土地、没有图纸', '先按地块条件与使用用途，探索建筑体量、长宽比例和外观，形成第一版讨论稿。'],
+        ['有初步想法、缺方案', '把产能、仓储或设备布局的直觉，转成可看见的建筑概念，便于内部沟通。'],
+        ['需要统一内部意见', '用同一套三维视图与团队、合作方讨论尺寸、门窗和内部配置方向。'],
+        ['已有图纸或 BOQ', '可直接提交图纸与项目需求进入技术评审和报价，不需要先做概念方案。'],
+      ],
+      whoLinkText: '已有图纸？直接提交项目需求',
+      usesKicker: '03 · 建筑用途',
+      usesH2: '支持探索哪些建筑用途',
+      usesDesc: '在线配置工具以常见单体钢结构建筑为起点。下列用途可作为概念沟通参考，最终结构方案需根据图纸、荷载、规范与场地条件确定。',
+      usesCards: [
+        ['工业厂房', '生产车间、装配车间、冶炼与重工业厂房', '/steel-workshop/'],
+        ['仓储物流', '仓库、配送中心、物流枢纽与高仓建筑', '/steel-warehouse/'],
+        ['农业养殖', '农业仓储、畜牧棚舍、温室与养殖建筑', '/agricultural-steel-buildings/'],
+        ['商业公共', '展厅、商超、车站配套与公共建筑钢架', '/commercial-public-steel-buildings/'],
+        ['矿业重工', '设备平台、管廊、输送结构与重载厂房', '/steel-mining-factory/'],
+        ['特种定制', '夹层平台、雨棚、异形与幕墙支撑结构', '/special-custom-steel-structures/'],
+      ],
+      usesLink: '查看对应建筑类型',
+      paramsKicker: '04 · 参数范围',
+      paramsH2: '当前可以调整的真实参数',
+      paramsDesc: '以下方向来自设计台公开版当前提供的主要配置项；具体控件、可填范围与预设选项以设计台实际界面为准，功能会持续迭代。',
+      paramsList: [
+        ['建筑尺寸', '按使用需求调整长度、宽度与檐口高度等主要体量参数。'],
+        ['门窗与开口', '设置工业门、人员门、窗等开口位置与数量，用于概念比例沟通。'],
+        ['夹层', '在概念体量中加入夹层选项，辅助讨论内部空间利用方向。'],
+        ['吊车', '在概念中考虑吊车布置选项；吊车型号、吨位与轨道荷载需在正式设计阶段核算。'],
+        ['雨棚', '为出入口或装卸区域加入雨棚选项，查看整体外观关系。'],
+        ['外观与围护', '查看金属屋面、墙面围护等外观配置对整体效果的影响。'],
+      ],
+      paramsNote: '注意：以上为概念配置项，不代表结构可行性或最终选型；任何结构构件、连接与基础均需由项目注册工程师按当地规范复核。',
+      howKicker: '05 · 使用步骤',
+      howH2: '如何使用在线配置工具',
+      howDesc: '无需安装软件，也无需注册账号。建议在电脑或手机浏览器中按以下顺序完成一版初步方案。',
+      howSteps: [
+        ['打开工具', '点击本页按钮，在新窗口打开公开版设计台；入口自动携带当前语言参数。'],
+        ['设置体量与用途', '先输入建筑长度、宽度、檐高等主要尺寸，再按厂房、仓库等用途调整门窗与雨棚。'],
+        ['切换三种模式检查', '在完整建筑、钢结构骨架与 X 光透视之间切换，确认外观与内部结构关系是否符合预期。'],
+        ['保存并联系中赛', '记录尺寸与选项或截图，把概念方案连同项目需求发给我们；需要正式评审时直接提交图纸或询价。'],
+      ],
+      howCta: '打开在线建筑配置工具',
+      howNote: '工具不会自动把方案发送给中赛，请主动提交项目需求或图纸。',
+      noDrawKicker: '06 · 从土地开始',
+      noDrawH2: '有土地但没有图纸，如何开始？',
+      noDrawDesc: '没有图纸并不意味着无法启动。先用概念方案把需求具体化，再让工程团队确认下一步需要哪些资料。',
+      noDrawSteps: [
+        ['确认地块与用途', '整理地块大致尺寸、计划用途、目标投产时间和已知限制条件（如进出道路、周边建筑）。'],
+        ['做一版概念方案', '用在线配置工具探索建筑体量、长宽比例、檐高、门窗与雨棚，记录您倾向的方案截图。'],
+        ['与中赛做需求沟通', '把概念方案与地块信息发给我们。中赛团队可回复初步方案方向与资料清单；测绘、地质、许可与基础设计由当地相关方负责。'],
+      ],
+      noDrawCta: '从地块与用途开始配置',
+      haveDrawKicker: '07 · 已有图纸',
+      haveDrawH2: '已有图纸，如何联系中赛？',
+      haveDrawDesc: '已有建筑图、结构图、BOQ 或工艺布局的客户，无需先使用在线配置工具，可直接进入项目技术评审与询价流程。',
+      haveDrawList: [
+        '建筑平面、立面或方案图（PDF / CAD 均可）',
+        '结构图纸、构件表或工程量清单 BOQ',
+        '建设地点、目标工期与运输港口',
+        '已知荷载条件：吊车、夹层、屋面附加荷载等',
+        '当地风、雪、抗震要求或适用规范说明（如有）',
+      ],
+      haveDrawCta: '提交图纸与项目需求',
+      diffKicker: '08 · 边界说明',
+      diffH2: '初步建筑方案与正式工程设计的区别',
+      diffDesc: '在线配置输出的是概念方案示意，用于前期沟通；正式工程设计需要由具备资质的工程师与设计团队完成，并满足项目所在地规范。',
+      diffHead: ['对比项', '在线配置概念方案', '正式工程设计'],
+      diffRows: [
+        ['主要用途', '前期沟通、体量与外观示意', '用于报批、深化、制造与施工'],
+        ['结构计算', '不包含', '由注册工程师完成荷载、结构与抗震计算'],
+        ['图纸深度', '三维概念视图，不含施工详图', '施工图、结构详图、节点与材料表'],
+        ['当地规范与审批', '不判断', '按当地规范设计并配合主管部门审批'],
+        ['报价依据', '不能作为准确报价依据', '依据图纸、工程量、材料与运输条件评估'],
+        ['责任主体', '中赛提供工具用于概念沟通', '当地注册工程师、设计团队与主管部门'],
+      ],
+      limitsKicker: '09 · 能力限制',
+      limitsH2: '工具能力与限制',
+      limitsDesc: '为了避免误解，请在使用前明确以下边界。',
+      limitsList: [
+        '在线配置工具是免费使用的概念方案工具，不是免费正式工程设计。',
+        '不自动生成正式施工图，也不提供结构安全验算或计算书。',
+        '不提供准确自动报价；报价需基于图纸、荷载、材料、运输与项目范围人工评审。',
+        '不保证概念方案可直接用于施工，也不代表当地审批可以通过。',
+        '模型为建筑方案示意，非已建工程案例，不代表任何具体项目或客户。',
+        '设计台功能与界面会持续更新，实际可调参数以公开版界面为准。',
+      ],
+      processKicker: '10 · 制造与交付衔接',
+      processH2: '从概念方案到制造与出口交付',
+      processDesc: '中赛钢构是钢结构制造与出口供应商：有 20 年钢结构经验、15 年出口经验、两个制造基地、约 10 万吨年产能、300+ 工人，产品销往 40+ 国家，具备 CE EN 1090、CSA CWB 与 CIDB 相关认证。在线配置只是前端沟通工具，后续由人工团队衔接。',
+      processSteps: [
+        ['需求沟通', '明确用途、尺寸、荷载条件与交付范围'],
+        ['工程协调与深化', '完成设计协调、节点深化与加工图复核'],
+        ['制造与质检', '切割、钻孔、组立、焊接、表面处理与检验'],
+        ['标记、包装与装柜', '构件编号、装箱单与装柜方案'],
+        ['出口协调', '单证、发运与交付排程'],
+        ['安装技术指导', '提供远程或书面安装技术支持'],
+      ],
+      scopeZsTitle: '中赛负责',
+      scopeZs: ['设计协调与深化', '制造与质检', '标记、包装与装柜', '出口协调', '安装技术指导'],
+      scopeLocalTitle: '当地负责',
+      scopeLocal: ['许可与注册工程师', '基础与土建', '本地人工与现场吊装', '主管部门申报'],
+      faqKicker: '11 · 常见问题',
+      faqH2: '关于在线建筑配置的常见问题',
+      faq: [
+        ['使用在线配置工具需要付费或注册吗？', '不需要注册或登录，在线配置工具可免费使用。免费指的是前期概念配置工具；正式工程设计、深化、结构计算与审批服务不在免费范围内。'],
+        ['生成的方案能直接拿去施工吗？', '不能。方案是概念性建筑示意，不包含结构计算、施工图和节点详图，不能作为施工依据。施工前必须由注册工程师与设计团队完成正式设计。'],
+        ['工具能给出准确报价吗？', '不能。报价取决于图纸、构件规格、荷载、材料、涂装、包装、运输与项目范围，需要人工评审；概念方案只能作为沟通起点。'],
+        ['工具会判断当地规范和审批要求吗？', '不会。风、雪、抗震、消防、许可与审批要求需由项目所在地的注册工程师与主管部门确认。'],
+        ['我有图纸，还需要先使用在线配置吗？', '不需要。已有图纸、BOQ 或工艺布局的客户可直接通过询价页面提交资料，进入技术评审与报价流程。'],
+        ['移动手机可以使用吗？', '可以在现代手机浏览器中打开设计台，但屏幕空间与操作体验会因设备而异；涉及较多参数调整时，建议优先使用电脑。'],
+        ['我的方案会自动发送给中赛吗？', '不会。工具不会自动传输方案数据；请截图或记录尺寸与选项，随项目需求或询价一起提交。'],
+        ['中赛钢构能承接哪些后续工作？', '中赛负责设计协调与深化、制造与质检、标记包装装柜、出口协调及安装技术指导；许可、基础土建、当地人工与主管部门申报由当地相关方负责。'],
+      ],
+      finalH2: '准备好把建设想法变成可讨论的方案了吗？',
+      finalDesc: '没有图纸，先在线探索一版概念方案；已有图纸，直接提交项目需求与报价。',
+      finalPrimary: '开始设计我的建筑',
+      finalSecondary: '提交图纸与项目需求',
+      finalQuote: '已有图纸？获取项目报价',
+      disclaimer: '建筑方案示意 · 3D 建筑配置演示 · 概念性设计方案，不代表已建工程、正式工程设计或施工图。',
+    }
+  : {
+      title: 'Online Steel Building Configurator | Concept Planning | ZhongSai',
+      description:
+        'Use ZhongSai\'s free-to-use online steel building configurator to explore a factory or warehouse concept. Adjust dimensions, openings, mezzanine, crane and canopy options. Concept only, not formal engineering design.',
+      breadcrumbHome: 'Home',
+      breadcrumbHere: 'Online Building Configurator',
+      eyebrow: 'ONLINE BUILDING CONFIGURATOR',
+      h1: 'Configure Your Steel Building Concept Online',
+      lead: 'Planning a factory or warehouse and still without drawings? Use ZhongSai\'s online building configurator to explore a visual building concept around intended use, dimensions and project needs, then discuss design, fabrication and export delivery with our team.',
+      heroPoints: [
+        ['What it is', 'An early-stage concept and massing tool'],
+        ['How to use', 'Open in a browser — no registration or login'],
+        ['Boundary', 'Not a substitute for formal design, structural calculation or local approvals'],
+      ],
+      primaryCta: cfg.cta,
+      secondaryCta: 'Already Have Drawings? Contact Our Team',
+      conceptBadge: 'Concept visual · Conceptual design · Not a built project',
+      jumpNavLabel: 'On this page',
+      jump: [
+        ['#what', 'What it is'],
+        ['#who', 'Who it is for'],
+        ['#uses', 'Building uses'],
+        ['#parameters', 'Adjustable options'],
+        ['#how', 'How to use'],
+        ['#difference', 'Concept vs formal design'],
+        ['#process', 'Fabrication & export'],
+        ['#faq', 'FAQ'],
+      ],
+      whatKicker: '01 · TOOL DEFINITION',
+      whatH2: 'What it is — and what it is not',
+      whatLead: 'ZhongSai\'s online building configurator is a 3D concept visualisation tool for early project discussions. It helps turn "how big, what for and what might it look like" into a shareable concept - not a replacement for engineering drawings or structural calculation.',
+      isTitle: 'What it helps you do',
+      isList: [
+        'Explore the massing and appearance of a single factory or warehouse building around its intended use',
+        'Adjust main dimensions, openings, mezzanine, crane and canopy options to review a concept',
+        'Switch between Full Building, Structural Frame and X-Ray views to understand the relationship between envelope and structure',
+        'Turn an early idea into a discussion-ready brief before formal technical review',
+      ],
+      isNotTitle: 'What it does not provide',
+      isNotList: [
+        'No formal construction drawings, fabrication details or stamped documents',
+        'No structural safety calculation, load combination, seismic or foundation design',
+        'No accurate quotation, delivery commitment or final material take-off',
+        'No assessment of local codes, permits, fire requirements, approvals or site conditions',
+      ],
+      whoKicker: '02 · WHO IT IS FOR',
+      whoH2: 'Who should start with the online configurator',
+      whoDesc: 'The configurator is designed for the early "clarify the brief" stage. Different starting points should take different routes - not every customer needs to start with the tool.',
+      whoCards: [
+        ['Land available, no drawings', 'Explore building massing, proportions and appearance around your site and intended use to create a first discussion reference.'],
+        ['An early idea, no scheme yet', 'Turn a rough idea about capacity, storage or equipment layout into a visible building concept for internal discussion.'],
+        ['Need to align stakeholders', 'Use one shared 3D view to discuss dimensions, openings and internal options with your team or partners.'],
+        ['Drawings or a BOQ already exist', 'Submit your drawings and project requirements directly for technical review and quotation — no need to configure a concept first.'],
+      ],
+      whoLinkText: 'Have drawings? Submit project requirements',
+      usesKicker: '03 · BUILDING USES',
+      usesH2: 'What building uses can you explore?',
+      usesDesc: 'The configurator starts from common single-building steel structures. The uses below are starting points for concept discussion; final solutions depend on drawings, loads, codes and site conditions.',
+      usesCards: [
+        ['Industrial workshop', 'Production, assembly, smelting and heavy-industry buildings', '/steel-workshop/'],
+        ['Warehousing & logistics', 'Warehouses, distribution centres, logistics hubs and high-bay storage', '/steel-warehouse/'],
+        ['Agriculture & livestock', 'Agricultural storage, livestock sheds, greenhouses and farm buildings', '/agricultural-steel-buildings/'],
+        ['Commercial & public', 'Showrooms, retail, transport buildings and public steel frames', '/commercial-public-steel-buildings/'],
+        ['Mining & heavy industry', 'Equipment platforms, pipe racks, conveying structures and heavy plants', '/steel-mining-factory/'],
+        ['Special & custom', 'Mezzanines, canopies, free-form structures and curtain-wall support', '/special-custom-steel-structures/'],
+      ],
+      usesLink: 'View building type',
+      paramsKicker: '04 · OPTION SCOPE',
+      paramsH2: 'What you can actually adjust today',
+      paramsDesc: 'The areas below reflect the main options currently available in the public design tool. Exact controls, ranges and presets depend on the live tool interface, which continues to evolve.',
+      paramsList: [
+        ['Building dimensions', 'Adjust length, width and eaves height to set the main building volume around your needs.'],
+        ['Doors, windows & openings', 'Place industrial doors, personnel doors and windows to discuss proportions and access.'],
+        ['Mezzanine', 'Add a mezzanine option to review internal space use at concept stage.'],
+        ['Crane', 'Include a crane provision option in the concept; crane model, capacity and rail loads must be verified during formal design.'],
+        ['Canopy', 'Add canopies over entrances or loading areas to review the overall appearance.'],
+        ['Envelope & appearance', 'Review how metal roof and wall cladding options affect the overall look.'],
+      ],
+      paramsNote: 'Note: these are concept options, not confirmation of structural feasibility or final selection. All members, connections and foundations must be verified by the project\'s registered engineer to local codes.',
+      howKicker: '05 · HOW TO USE',
+      howH2: 'How to use the online configurator',
+      howDesc: 'No software installation and no account required. Use the following sequence on a desktop or mobile browser to create a first concept.',
+      howSteps: [
+        ['Open the tool', 'Click the button on this page to open the public design tool in a new window. The link carries the current language.'],
+        ['Set volume and use', 'Enter length, width and eaves height first, then adjust openings and canopies for a factory, warehouse or other use.'],
+        ['Switch between three views', 'Toggle Full Building, Structural Frame and X-Ray views to check how the envelope relates to the internal steel frame.'],
+        ['Record and contact us', 'Save a screenshot or note your dimensions and options, then share the concept with your requirements. Send drawings directly when formal review is needed.'],
+      ],
+      howCta: 'Open the online building configurator',
+      howNote: 'The tool does not send your concept to ZhongSai automatically. Please submit your requirements or drawings separately.',
+      noDrawKicker: '06 · STARTING FROM LAND',
+      noDrawH2: 'Have land but no drawings? Start here.',
+      noDrawDesc: 'No drawings does not mean the project cannot move forward. Use a concept to make the brief concrete, then let our engineering team confirm what information is needed next.',
+      noDrawSteps: [
+        ['Confirm site and intended use', 'Note approximate site dimensions, planned use, target timeline and known constraints such as access roads and neighbouring buildings.'],
+        ['Create a first concept', 'Use the online configurator to explore massing, proportions, eaves height, openings and canopies; keep screenshots of the options you prefer.'],
+        ['Talk to ZhongSai', 'Send the concept and site information to us. Our team can reply with a preliminary direction and document list. Survey, geotechnical, permitting and foundation design remain with local parties.'],
+      ],
+      noDrawCta: 'Start from site and use',
+      haveDrawKicker: '07 · EXISTING DRAWINGS',
+      haveDrawH2: 'Have drawings? Contact ZhongSai directly.',
+      haveDrawDesc: 'If you already have architectural or structural drawings, a BOQ or a process layout, go straight to technical review and quotation. You do not need to use the configurator first.',
+      haveDrawList: [
+        'Architectural plans, elevations or scheme drawings (PDF / CAD)',
+        'Structural drawings, member schedule or bill of quantities',
+        'Project location, target schedule and destination port',
+        'Known load requirements: crane, mezzanine, rooftop additions, etc.',
+        'Local wind, snow and seismic requirements or applicable codes, if available',
+      ],
+      haveDrawCta: 'Submit drawings & project requirements',
+      diffKicker: '08 · BOUNDARY',
+      diffH2: 'Concept scheme vs formal engineering design',
+      diffDesc: 'The configurator output is a conceptual visual for early discussion. Formal engineering design must be completed by qualified engineers and designers and must satisfy local codes.',
+      diffHead: ['Item', 'Online concept scheme', 'Formal engineering design'],
+      diffRows: [
+        ['Main purpose', 'Early discussion, massing and appearance', 'Permitting, detailing, fabrication and construction'],
+        ['Structural calculation', 'Not included', 'Load, structural and seismic calculation by a registered engineer'],
+        ['Drawing depth', '3D concept views only, no construction details', 'Construction drawings, details, connections and material schedules'],
+        ['Local codes & approvals', 'Not assessed', 'Designed to local codes and coordinated with authorities'],
+        ['Pricing basis', 'Not a basis for an accurate quotation', 'Assessed from drawings, quantities, materials and transport'],
+        ['Responsibility', 'ZhongSai provides the tool for concept discussion', 'Local registered engineers, designers and authorities'],
+      ],
+      limitsKicker: '09 · LIMITATIONS',
+      limitsH2: 'Capabilities and limitations',
+      limitsDesc: 'Please note the following boundaries before use.',
+      limitsList: [
+        'The configurator is a free-to-use concept tool, not free formal engineering design.',
+        'It does not generate construction drawings or provide structural safety calculations.',
+        'It does not provide an accurate automatic quotation; pricing requires human review of drawings, loads, materials, transport and scope.',
+        'A concept scheme is not guaranteed to be buildable or to pass local approvals.',
+        'All visuals are conceptual building illustrations, not built projects or specific customer references.',
+        'Tool features and interface may change; current options are subject to the live public interface.',
+      ],
+      processKicker: '10 · FROM CONCEPT TO DELIVERY',
+      processH2: 'From concept scheme to fabrication and export',
+      processDesc: 'ZhongSai Steel Structure is a steel structure manufacturer and exporter: 20 years in steel structures, 15 years in export, two manufacturing bases, around 100,000 tonnes annual capacity, 300+ workers, served 40+ countries, with CE EN 1090, CSA CWB and CIDB certification. The configurator is only the front-end discussion tool; our human team handles everything after.',
+      processSteps: [
+        ['Requirement review', 'Clarify use, dimensions, loads and delivery scope'],
+        ['Engineering coordination & detailing', 'Design coordination, connection detailing and shop drawing review'],
+        ['Fabrication & QC', 'Cutting, drilling, assembly, welding, surface treatment and inspection'],
+        ['Marking, packing & loading', 'Member IDs, packing lists and container loading plans'],
+        ['Export coordination', 'Documents, shipping and delivery scheduling'],
+        ['Installation technical guidance', 'Remote or written installation support'],
+      ],
+      scopeZsTitle: 'ZhongSai scope',
+      scopeZs: ['Design coordination and detailing', 'Fabrication and QC', 'Marking, packing and loading', 'Export coordination', 'Installation technical guidance'],
+      scopeLocalTitle: 'Local scope',
+      scopeLocal: ['Permits and registered engineer', 'Foundations and civil works', 'Local labour and site erection', 'Authority submissions'],
+      faqKicker: '11 · FAQ',
+      faqH2: 'Frequently asked questions',
+      faq: [
+        ['Is the online configurator free or does it need registration?', 'No registration or login is required, and the configurator is free to use. "Free" refers to the early-stage concept tool; formal engineering design, detailing, structural calculation and approvals are separate services.'],
+        ['Can the scheme be used directly for construction?', 'No. It is a conceptual building visual without structural calculation, construction drawings or connection details. Formal design by a registered engineer and design team is required before construction.'],
+        ['Can the tool give an accurate quotation?', 'No. Quotation depends on drawings, member specifications, loads, materials, coating, packing, transport and scope, and requires human review. A concept is only a starting point for discussion.'],
+        ['Does it check local codes and approvals?', 'No. Wind, snow, seismic, fire, permit and approval requirements must be confirmed by locally registered engineers and authorities.'],
+        ['I already have drawings — should I use the configurator first?', 'No. Customers with drawings, a BOQ or a process layout can submit documents directly through the quote page for technical review and pricing.'],
+        ['Can I use it on a mobile phone?', 'The design tool can be opened in a modern mobile browser, but screen space and operation differ by device. A desktop is recommended when adjusting many parameters.'],
+        ['Will my scheme be sent to ZhongSai automatically?', 'No. The tool does not transfer scheme data automatically. Save a screenshot or note the dimensions and options, then submit them with your project inquiry.'],
+        ['What can ZhongSai handle after the concept stage?', 'ZhongSai handles design coordination and detailing, fabrication and QC, marking, packing and container loading, export coordination and installation technical guidance. Permits, foundations and civil works, local labour and authority submissions remain with local parties.'],
+      ],
+      finalH2: 'Ready to turn your building idea into a discussion-ready concept?',
+      finalDesc: 'No drawings yet? Explore a concept online. Drawings already in hand? Submit your requirements for review and quotation.',
+      finalPrimary: 'Start Designing Your Building',
+      finalSecondary: 'Submit drawings & project requirements',
+      finalQuote: 'Have drawings? Request a quote',
+      disclaimer: 'Concept visual · 3D building configurator demo · Conceptual design only — not a built project, formal engineering design or construction drawing.',
+    };
+
+const appUrl = 'https://design.zhongsai-steelstructure.com/workbench';
+const webPageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${canonical}#webpage`,
+  url: canonical,
+  name: c.title,
+  description: c.description,
+  inLanguage: zh ? 'zh-CN' : 'en',
+  isPartOf: { '@type': 'WebSite', '@id': `${site}/#website`, url: site },
+  about: { '@id': `${canonical}#app` },
+  mainEntity: { '@id': `${canonical}#app` },
+  publisher: { '@type': 'Organization', name: zh ? '中赛钢构' : 'ZhongSai Steel Structure', url: site },
+};
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  '@id': `${canonical}#app`,
+  name: zh ? '中赛钢构在线建筑配置工具' : 'ZhongSai Online Steel Building Configurator',
+  url: appUrl,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (modern web browser)',
+  browserRequirements: 'Requires a modern web browser with JavaScript enabled',
+  isAccessibleForFree: true,
+  inLanguage: [zh ? 'zh-CN' : 'en'],
+  description: zh
+    ? '用于项目前期的钢结构建筑概念方案配置工具，可调整尺寸、门窗、夹层、吊车与雨棚并查看完整建筑、钢结构骨架和 X 光透视模式。不提供正式工程设计或结构计算。'
+    : 'An early-stage steel building concept configurator for adjusting dimensions, openings, mezzanine, crane and canopy options and viewing Full Building, Structural Frame and X-Ray modes. Not formal engineering design or structural calculation.',
+  featureList: zh
+    ? ['建筑尺寸与体量概念配置', '门窗开口', '夹层选项', '吊车选项', '雨棚选项', '完整建筑 / 钢结构骨架 / X 光透视三模式查看']
+    : ['Concept building dimensions and massing', 'Door and window openings', 'Mezzanine option', 'Crane provision option', 'Canopy option', 'Full Building / Structural Frame / X-Ray views'],
+  provider: { '@type': 'Organization', name: zh ? '深圳市中赛钢结构进出口有限公司' : 'Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd.', url: site },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${canonical}#faq`,
+  mainEntity: c.faq.map(([q, a]) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+};
+---
+
+<BaseLayout
+  title={c.title}
+  description={c.description}
+  lang={lang}
+  canonical={canonical}
+  ogImage={`${site}/images/design-tool/v2/exterior-1600.webp`}
+  ogImageWidth={1600}
+  ogImageHeight={900}
+  schema={[webPageLd, appLd, faqLd]}
+>
+  <div class="cfg-page">
+    <section class="cfg-hero" aria-labelledby="cfg-h1">
+      <div class="container">
+        <nav class="cfg-crumb" aria-label={zh ? '面包屑' : 'Breadcrumb'}>
+          <a href={homeHref}>{c.breadcrumbHome}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{c.breadcrumbHere}</span>
+        </nav>
+        <div class="cfg-hero-grid">
+          <div class="cfg-hero-copy">
+            <p class="cfg-eyebrow"><span aria-hidden="true"></span>{c.eyebrow}</p>
+            <h1 id="cfg-h1">{c.h1}</h1>
+            <p class="cfg-lead">{c.lead}</p>
+            <div class="cfg-hero-actions">
+              <a
+                class:list={['btn', 'btn-primary', 'cfg-primary', { 'is-disabled': disabled }]}
+                href={href || undefined}
+                {...CONFIGURATOR_LINK_ATTRS}
+                data-configurator-link="true"
+                data-configurator-source="landing"
+                data-cfg-entry="hero"
+                aria-disabled={disabled ? 'true' : undefined}
+              >
+                <span>{c.primaryCta}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
+              </a>
+              <a class="cfg-secondary-btn" href={quoteHref} data-cfg-entry="hero-quote">
+                <span>{c.secondaryCta}</span><span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+            <p class="cfg-concept-note">{c.conceptBadge}</p>
+          </div>
+          <dl class="cfg-facts">
+            {c.heroPoints.map(([label, value]) => (
+              <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <nav class="cfg-jump" aria-label={c.jumpNavLabel}>
+          {c.jump.map(([anchor, label]) => <a href={anchor}>{label}</a>)}
+        </nav>
+      </div>
+    </section>
+
+    <DesignToolShowcase lang={lang} source="landing" sectionId="tool-demo" />
+
+    <section class="cfg-section" id="what">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.whatKicker}</p>
+          <h2>{c.whatH2}</h2>
+          <p>{c.whatLead}</p>
+        </div>
+        <div class="cfg-two-col">
+          <div class="cfg-panel cfg-panel--yes">
+            <h3>{c.isTitle}</h3>
+            <ul class="cfg-checks">
+              {c.isList.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+          <div class="cfg-panel cfg-panel--no">
+            <h3>{c.isNotTitle}</h3>
+            <ul class="cfg-crosses">
+              {c.isNotList.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--white" id="who">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.whoKicker}</p>
+          <h2>{c.whoH2}</h2>
+          <p>{c.whoDesc}</p>
+        </div>
+        <div class="cfg-card-grid cfg-card-grid--4">
+          {c.whoCards.map(([title, desc], i) => (
+            <article class="cfg-card">
+              <span class="cfg-card-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{title}</h3>
+              <p>{desc}</p>
+            </article>
+          ))}
+        </div>
+        <p class="cfg-inline-link"><a href={quoteHref}>{c.whoLinkText} <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <section class="cfg-section" id="uses">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.usesKicker}</p>
+          <h2>{c.usesH2}</h2>
+          <p>{c.usesDesc}</p>
+        </div>
+        <div class="cfg-card-grid cfg-card-grid--3">
+          {c.usesCards.map(([title, desc, slug]) => (
+            <a class="cfg-use-card" href={`${zh ? '/zh' : '/en'}${slug}`}>
+              <h3>{title}</h3>
+              <p>{desc}</p>
+              <span class="cfg-use-more">{c.usesLink} <span aria-hidden="true">→</span></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--ink" id="parameters">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.paramsKicker}</p>
+          <h2>{c.paramsH2}</h2>
+          <p>{c.paramsDesc}</p>
+        </div>
+        <div class="cfg-param-grid">
+          {c.paramsList.map(([name, desc], i) => (
+            <div class="cfg-param">
+              <span class="cfg-param-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{name}</h3>
+              <p>{desc}</p>
+            </div>
+          ))}
+        </div>
+        <p class="cfg-params-note">{c.paramsNote}</p>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--white" id="how">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.howKicker}</p>
+          <h2>{c.howH2}</h2>
+          <p>{c.howDesc}</p>
+        </div>
+        <ol class="cfg-steps">
+          {c.howSteps.map(([title, desc], i) => (
+            <li>
+              <span class="cfg-step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{title}</h3>
+                <p>{desc}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <div class="cfg-inline-actions">
+          <a
+            class:list={['btn', 'btn-primary', 'cfg-primary', { 'is-disabled': disabled }]}
+            href={href || undefined}
+            {...CONFIGURATOR_LINK_ATTRS}
+            data-configurator-link="true"
+            data-configurator-source="landing"
+            data-cfg-entry="how"
+            aria-disabled={disabled ? 'true' : undefined}
+          >
+            <span>{c.howCta}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
+          </a>
+          <p class="cfg-small-note">{c.howNote}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section" id="no-drawings">
+      <div class="container">
+        <div class="cfg-split">
+          <div class="cfg-section-head cfg-section-head--left">
+            <p class="cfg-kicker">{c.noDrawKicker}</p>
+            <h2>{c.noDrawH2}</h2>
+            <p>{c.noDrawDesc}</p>
+            <a
+              class:list={['btn', 'btn-primary', 'cfg-primary', { 'is-disabled': disabled }]}
+              href={href || undefined}
+              {...CONFIGURATOR_LINK_ATTRS}
+              data-configurator-link="true"
+              data-configurator-source="landing"
+              data-cfg-entry="no-drawings"
+              aria-disabled={disabled ? 'true' : undefined}
+            >
+              <span>{c.noDrawCta}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
+            </a>
+          </div>
+          <ol class="cfg-mini-steps">
+            {c.noDrawSteps.map(([title, desc], i) => (
+              <li>
+                <span>{String(i + 1).padStart(2, '0')}</span>
+                <div><h3>{title}</h3><p>{desc}</p></div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--white" id="have-drawings">
+      <div class="container">
+        <div class="cfg-split cfg-split--reverse">
+          <div class="cfg-section-head cfg-section-head--left">
+            <p class="cfg-kicker">{c.haveDrawKicker}</p>
+            <h2>{c.haveDrawH2}</h2>
+            <p>{c.haveDrawDesc}</p>
+            <a class="cfg-secondary-btn cfg-secondary-btn--dark" href={quoteHref} data-cfg-entry="have-drawings">
+              <span>{c.haveDrawCta}</span><span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="cfg-doc-panel">
+            <h3>{zh ? '建议准备的资料' : 'Useful documents to prepare'}</h3>
+            <ul class="cfg-checks">
+              {c.haveDrawList.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section" id="difference">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.diffKicker}</p>
+          <h2>{c.diffH2}</h2>
+          <p>{c.diffDesc}</p>
+        </div>
+        <div class="cfg-table-wrap">
+          <table class="cfg-compare">
+            <thead>
+              <tr>{c.diffHead.map((h) => <th scope="col">{h}</th>)}</tr>
+            </thead>
+            <tbody>
+              {c.diffRows.map((row) => (
+                <tr>{row.map((cell, i) => (i === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>))}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--white" id="limits">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.limitsKicker}</p>
+          <h2>{c.limitsH2}</h2>
+          <p>{c.limitsDesc}</p>
+        </div>
+        <ul class="cfg-limit-grid">
+          {c.limitsList.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="cfg-section cfg-section--ink" id="process">
+      <div class="container">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.processKicker}</p>
+          <h2>{c.processH2}</h2>
+          <p>{c.processDesc}</p>
+        </div>
+        <ol class="cfg-process-strip">
+          {c.processSteps.map(([title, desc], i) => (
+            <li>
+              <span>{String(i + 1).padStart(2, '0')}</span>
+              <h3>{title}</h3>
+              <p>{desc}</p>
+            </li>
+          ))}
+        </ol>
+        <div class="cfg-scope">
+          <div>
+            <h3>{c.scopeZsTitle}</h3>
+            <ul>{c.scopeZs.map((item) => <li>{item}</li>)}</ul>
+          </div>
+          <div>
+            <h3>{c.scopeLocalTitle}</h3>
+            <ul>{c.scopeLocal.map((item) => <li>{item}</li>)}</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-section" id="faq">
+      <div class="container cfg-faq-wrap">
+        <div class="cfg-section-head">
+          <p class="cfg-kicker">{c.faqKicker}</p>
+          <h2>{c.faqH2}</h2>
+        </div>
+        <div class="cfg-faq">
+          {c.faq.map(([q, a]) => (
+            <details>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="cfg-final" aria-labelledby="cfg-final-h2">
+      <div class="container cfg-final-grid">
+        <div>
+          <h2 id="cfg-final-h2">{c.finalH2}</h2>
+          <p>{c.finalDesc}</p>
+          <p class="cfg-final-disclaimer">{c.disclaimer}</p>
+        </div>
+        <div class="cfg-final-actions">
+          <a
+            class:list={['btn', 'btn-primary', 'cfg-primary', { 'is-disabled': disabled }]}
+            href={href || undefined}
+            {...CONFIGURATOR_LINK_ATTRS}
+            data-configurator-link="true"
+            data-configurator-source="landing"
+            data-cfg-entry="final"
+            aria-disabled={disabled ? 'true' : undefined}
+          >
+            <span>{c.finalPrimary}</span>{!disabled && <span class="arrow" aria-hidden="true">↗</span>}
+          </a>
+          <a class="cfg-secondary-btn" href={quoteHref} data-cfg-entry="final-quote">
+            <span>{c.finalSecondary}</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .cfg-page {
+    background: #f5f2ea;
+    color: #0b1a28;
+  }
+  .cfg-page :global(.container) { position: relative; }
+  .cfg-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 34px 0 clamp(34px, 4.2vw, 56px);
+    background:
+      radial-gradient(ellipse 46% 80% at 88% 8%, rgba(184, 134, 59, 0.16), transparent 68%),
+      linear-gradient(180deg, #f7f4ed 0%, #f1ede3 100%);
+    border-bottom: 1px solid #ddd7ca;
+  }
+  .cfg-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(11, 26, 40, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 26, 40, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: linear-gradient(90deg, rgba(0,0,0,.8), transparent 72%);
+    mask-image: linear-gradient(90deg, rgba(0,0,0,.8), transparent 72%);
+    pointer-events: none;
+  }
+  .cfg-crumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 24px;
+    color: #5a646c;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+  .cfg-crumb a { color: #35485c; text-decoration: none; }
+  .cfg-crumb a:hover { color: #7a5418; }
+  .cfg-crumb span:last-child { color: #35485c; }
+  .cfg-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.8fr);
+    gap: clamp(28px, 4vw, 64px);
+    align-items: end;
+  }
+  .cfg-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    color: #7a5418;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  .cfg-eyebrow span {
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    background: #b8863b;
+  }
+  .cfg-hero h1 {
+    margin: 0 0 18px;
+    max-width: 17em;
+    color: #0b1a28;
+    font-size: clamp(2rem, 4.1vw, 3.35rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  html[lang='en'] .cfg-hero h1 {
+    max-width: 18em;
+    font-size: clamp(1.95rem, 3.75vw, 3.05rem);
+    letter-spacing: -0.03em;
+  }
+  .cfg-lead {
+    margin: 0;
+    max-width: 62ch;
+    color: #35485c;
+    font-size: 16px;
+    line-height: 1.78;
+  }
+  .cfg-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 22px;
+    margin-top: 26px;
+  }
+  .cfg-primary {
+    min-height: 50px;
+    padding: 0 22px;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  html[lang='en'] .cfg-primary { font-size: 13px; }
+  .cfg-primary.is-disabled { opacity: .55; pointer-events: none; }
+  .cfg-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 4px;
+    color: #0b1a28;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.45;
+    text-decoration: none;
+    border-bottom: 1px solid #b8863b;
+    transition: color .2s ease, border-color .2s ease;
+  }
+  .cfg-secondary-btn:hover { color: #7a5418; border-bottom-color: #7a5418; }
+  .cfg-secondary-btn--dark { margin-top: 22px; }
+  .cfg-concept-note {
+    margin: 16px 0 0;
+    color: #646d74;
+    font-size: 11.5px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+  .cfg-facts {
+    display: grid;
+    gap: 1px;
+    margin: 0;
+    background: #d6cfbf;
+    border: 1px solid #d6cfbf;
+  }
+  .cfg-facts div {
+    padding: 16px 18px;
+    background: rgba(255, 253, 248, 0.88);
+  }
+  .cfg-facts dt {
+    margin-bottom: 4px;
+    color: #7a5418;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .cfg-facts dd {
+    margin: 0;
+    color: #243746;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .cfg-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid #d9d2c4;
+  }
+  .cfg-jump a {
+    color: #35485c;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .cfg-jump a:hover { color: #7a5418; border-bottom-color: #b8863b; }
+
+  .cfg-section { padding: clamp(52px, 6vw, 88px) 0; }
+  .cfg-section--white { background: #fffdf8; border-top: 1px solid #e6e0d3; border-bottom: 1px solid #e6e0d3; }
+  .cfg-section--ink {
+    background: #0b1a28;
+    color: #f5f2ea;
+  }
+  .cfg-section-head {
+    max-width: 72ch;
+    margin-bottom: clamp(26px, 3.4vw, 42px);
+  }
+  .cfg-section-head--left { margin-bottom: 0; }
+  .cfg-kicker {
+    margin: 0 0 10px;
+    color: #7a5418;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+  .cfg-section--ink .cfg-kicker { color: #d2a55f; }
+  .cfg-section h2 {
+    margin: 0 0 14px;
+    color: inherit;
+    font-size: clamp(1.55rem, 2.9vw, 2.35rem);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  .cfg-section h3 { margin: 0; font-size: 1rem; line-height: 1.4; }
+  .cfg-section-head > p:last-child {
+    margin: 0;
+    color: #465767;
+    font-size: 14.5px;
+    line-height: 1.78;
+  }
+  .cfg-section--ink .cfg-section-head > p:last-child { color: rgba(245, 242, 234, 0.76); }
+
+  .cfg-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .cfg-panel {
+    padding: clamp(20px, 2.4vw, 30px);
+    border: 1px solid #d8d1c2;
+    background: #fffdf8;
+  }
+  .cfg-panel h3 { margin-bottom: 14px; font-size: 1.05rem; }
+  .cfg-panel--yes { border-top: 3px solid #7f9a6e; }
+  .cfg-panel--no { border-top: 3px solid #b8863b; background: #fbf7ee; }
+  .cfg-panel ul,
+  .cfg-doc-panel ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cfg-panel li,
+  .cfg-doc-panel li {
+    position: relative;
+    padding-left: 22px;
+    color: #35485c;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .cfg-checks li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #4e7045;
+    font-weight: 700;
+  }
+  .cfg-crosses li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #9a6a26;
+    font-weight: 700;
+  }
+  .cfg-card-grid { display: grid; gap: 12px; }
+  .cfg-card-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cfg-card-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cfg-card {
+    position: relative;
+    padding: 22px 20px;
+    background: #f8f5ee;
+    border: 1px solid #ddd6c8;
+  }
+  .cfg-card-num {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #b07c33;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+  .cfg-card h3 { margin-bottom: 8px; font-size: 15px; }
+  .cfg-card p { margin: 0; color: #465767; font-size: 13px; line-height: 1.68; }
+  .cfg-inline-link { margin: 20px 0 0; }
+  .cfg-inline-link a {
+    color: #0b1a28;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid #b8863b;
+    padding-bottom: 3px;
+  }
+  .cfg-inline-link a:hover { color: #7a5418; }
+  .cfg-use-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 168px;
+    padding: 22px 20px;
+    background: #f8f5ee;
+    border: 1px solid #ddd6c8;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease, background-color .2s ease;
+  }
+  .cfg-use-card:hover { border-color: #b8863b; background: #fffdf8; transform: translateY(-2px); }
+  .cfg-use-card h3 { font-size: 15.5px; }
+  .cfg-use-card p { margin: 0; flex: 1; color: #465767; font-size: 13px; line-height: 1.65; }
+  .cfg-use-more { color: #7a5418; font-size: 11.5px; font-weight: 700; letter-spacing: .02em; }
+
+  .cfg-param-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    background: rgba(245, 242, 234, 0.14);
+    border: 1px solid rgba(245, 242, 234, 0.14);
+  }
+  .cfg-param {
+    padding: 22px 20px 24px;
+    background: #0d1f31;
+  }
+  .cfg-param-num {
+    display: block;
+    margin-bottom: 10px;
+    color: #d2a55f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .12em;
+  }
+  .cfg-param h3 { margin-bottom: 7px; color: #f5f2ea; font-size: 15px; }
+  .cfg-param p { margin: 0; color: rgba(245, 242, 234, 0.7); font-size: 13px; line-height: 1.68; }
+  .cfg-params-note {
+    margin: 18px 0 0;
+    color: rgba(245, 242, 234, 0.62);
+    font-size: 12.5px;
+    line-height: 1.7;
+    max-width: 90ch;
+  }
+  .cfg-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cfg-steps li {
+    position: relative;
+    padding: 20px 18px 18px;
+    border: 1px solid #ddd6c8;
+    background: #f8f5ee;
+  }
+  .cfg-step-num {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #b07c33;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+  }
+  .cfg-steps h3, .cfg-mini-steps h3 { margin-bottom: 6px; font-size: 14.5px; }
+  .cfg-steps p, .cfg-mini-steps p { margin: 0; color: #465767; font-size: 13px; line-height: 1.68; }
+  .cfg-inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 22px;
+    margin-top: 26px;
+  }
+  .cfg-small-note { margin: 0; color: #646d74; font-size: 12px; line-height: 1.55; }
+  .cfg-split {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(28px, 4.4vw, 64px);
+    align-items: start;
+  }
+  .cfg-split--reverse { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
+  .cfg-split .cfg-section-head h2 { margin-bottom: 14px; }
+  .cfg-split .cfg-section-head .cfg-primary { margin-top: 22px; }
+  .cfg-mini-steps {
+    display: grid;
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: #d8d1c2;
+    border: 1px solid #d8d1c2;
+  }
+  .cfg-mini-steps li {
+    display: flex;
+    gap: 16px;
+    padding: 20px 22px;
+    background: #fffdf8;
+  }
+  .cfg-mini-steps li > span {
+    flex: none;
+    color: #b07c33;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    padding-top: 3px;
+  }
+  .cfg-doc-panel {
+    padding: clamp(20px, 2.6vw, 30px);
+    background: #f4f0e6;
+    border: 1px solid #d8d1c2;
+    border-top: 3px solid #b8863b;
+  }
+  .cfg-doc-panel h3 { margin-bottom: 14px; font-size: 15px; }
+  .cfg-table-wrap { overflow-x: auto; border: 1px solid #d8d1c2; background: #fffdf8; }
+  .cfg-compare {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .cfg-compare th,
+  .cfg-compare td {
+    padding: 13px 16px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #e6e0d3;
+  }
+  .cfg-compare thead th {
+    background: #0b1a28;
+    color: #f5f2ea;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .04em;
+  }
+  .cfg-compare thead th:nth-child(2) { color: #e3c48c; }
+  .cfg-compare tbody th {
+    width: 20%;
+    color: #0b1a28;
+    font-weight: 700;
+    background: #f8f5ee;
+  }
+  .cfg-compare tbody tr:last-child th,
+  .cfg-compare tbody tr:last-child td { border-bottom: 0; }
+  .cfg-limited { color: #465767; }
+  .cfg-section--white .cfg-compare tbody td { color: #35485c; }
+  .cfg-limit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cfg-limit-grid li {
+    position: relative;
+    padding: 16px 18px 16px 40px;
+    background: #f8f5ee;
+    border: 1px solid #ddd6c8;
+    color: #35485c;
+    font-size: 13.5px;
+    line-height: 1.65;
+  }
+  .cfg-limit-grid li::before {
+    content: '!';
+    position: absolute;
+    left: 16px;
+    top: 17px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #b8863b;
+    color: #7a5418;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .cfg-process-strip {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1px;
+    margin: 0 0 26px;
+    padding: 0;
+    list-style: none;
+    background: rgba(245, 242, 234, 0.14);
+    border: 1px solid rgba(245, 242, 234, 0.14);
+  }
+  .cfg-process-strip li { padding: 18px 14px; background: #0d1f31; }
+  .cfg-process-strip span {
+    display: block;
+    margin-bottom: 10px;
+    color: #d2a55f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .12em;
+  }
+  .cfg-process-strip h3 { margin-bottom: 6px; color: #f5f2ea; font-size: 13px; line-height: 1.4; }
+  .cfg-process-strip p { margin: 0; color: rgba(245, 242, 234, 0.64); font-size: 11.5px; line-height: 1.55; }
+  .cfg-scope {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .cfg-scope > div {
+    padding: 20px 22px;
+    border: 1px solid rgba(245, 242, 234, 0.16);
+    background: rgba(7, 19, 31, 0.44);
+  }
+  .cfg-scope h3 { margin-bottom: 10px; color: #e3c48c; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  .cfg-scope ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; }
+  .cfg-scope li { color: rgba(245, 242, 234, 0.76); font-size: 13px; line-height: 1.6; }
+
+  .cfg-faq-wrap { max-width: 1040px; }
+  .cfg-faq { border-top: 1px solid #d8d1c2; }
+  .cfg-faq details { border-bottom: 1px solid #d8d1c2; }
+  .cfg-faq summary {
+    position: relative;
+    padding: 18px 44px 18px 2px;
+    color: #0b1a28;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+  }
+  .cfg-faq summary::-webkit-details-marker { display: none; }
+  .cfg-faq summary::after {
+    content: '+';
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #b8863b;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+  }
+  .cfg-faq details[open] summary::after { content: '−'; }
+  .cfg-faq details p {
+    margin: 0;
+    padding: 0 44px 20px 2px;
+    color: #465767;
+    font-size: 14px;
+    line-height: 1.78;
+  }
+  .cfg-final {
+    padding: clamp(42px, 5vw, 68px) 0;
+    background:
+      radial-gradient(ellipse 55% 80% at 85% 20%, rgba(184, 134, 59, 0.24), transparent 70%),
+      #0b1a28;
+    color: #f5f2ea;
+  }
+  .cfg-final-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) auto;
+    gap: 28px 48px;
+    align-items: center;
+  }
+  .cfg-final h2 {
+    margin: 0 0 10px;
+    max-width: 22em;
+    color: #f5f2ea;
+    font-size: clamp(1.5rem, 2.7vw, 2.2rem);
+    line-height: 1.2;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+  }
+  .cfg-final p { margin: 0; color: rgba(245, 242, 234, 0.74); font-size: 14px; line-height: 1.7; }
+  .cfg-final .cfg-final-disclaimer { margin-top: 12px; color: rgba(245, 242, 234, 0.46); font-size: 11px; }
+  .cfg-final-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: min(100%, 290px);
+  }
+  .cfg-final-actions .cfg-secondary-btn { color: rgba(245, 242, 234, 0.88); border-bottom-color: rgba(210, 165, 95, 0.6); }
+  .cfg-final-actions .cfg-secondary-btn:hover { color: #e3c48c; }
+  .cfg-final-actions .cfg-primary { width: 100%; justify-content: space-between; }
+  .cfg-page a:focus-visible,
+  .cfg-page summary:focus-visible {
+    outline: 2px solid #b8863b;
+    outline-offset: 3px;
+  }
+  .cfg-section--ink a:focus-visible,
+  .cfg-final a:focus-visible { outline-color: #e3c48c; }
+
+  @media (max-width: 1100px) {
+    .cfg-hero-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+    .cfg-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cfg-card-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfg-param-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfg-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfg-process-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cfg-final-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 760px) {
+    .cfg-hero { padding-top: 24px; }
+    .cfg-crumb { margin-bottom: 16px; }
+    .cfg-hero h1,
+    html[lang='en'] .cfg-hero h1 { font-size: clamp(1.75rem, 8vw, 2.35rem); margin-bottom: 14px; }
+    .cfg-lead { font-size: 14.5px; line-height: 1.72; }
+    .cfg-hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .cfg-hero-actions .cfg-primary { width: 100%; justify-content: space-between; }
+    .cfg-secondary-btn { font-size: 13px; }
+    .cfg-facts { grid-template-columns: minmax(0, 1fr); }
+    .cfg-facts div { padding: 12px 14px; }
+    .cfg-jump { gap: 6px 16px; margin-top: 22px; }
+    .cfg-two-col { grid-template-columns: minmax(0, 1fr); }
+    .cfg-card-grid--4, .cfg-card-grid--3 { grid-template-columns: minmax(0, 1fr); }
+    .cfg-card { padding: 18px 16px; }
+    .cfg-use-card { min-height: 0; }
+    .cfg-param-grid { grid-template-columns: minmax(0, 1fr); }
+    .cfg-steps { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .cfg-steps li { padding: 16px 14px; }
+    .cfg-split, .cfg-split--reverse { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .cfg-split .cfg-section-head .cfg-primary { width: 100%; justify-content: space-between; }
+    .cfg-mini-steps li { padding: 16px 14px; gap: 12px; }
+    .cfg-limit-grid { grid-template-columns: minmax(0, 1fr); }
+    .cfg-process-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfg-scope { grid-template-columns: minmax(0, 1fr); }
+    .cfg-faq summary { font-size: 14px; padding: 15px 38px 15px 0; }
+    .cfg-faq details p { padding: 0 10px 16px 0; font-size: 13.5px; line-height: 1.7; }
+    .cfg-final { padding: 38px 0 44px; }
+    .cfg-final-actions { width: 100%; align-items: stretch; }
+    .cfg-final-actions .cfg-primary { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cfg-use-card { transition: none; }
+  }
+</style>

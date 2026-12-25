@@ -24,6 +24,8 @@ interface Props {
   articleModifiedTime?: string;
   noindex?: boolean;
   singleLanguage?: boolean;
+  /** 页面专属结构化数据（WebPage / WebApplication / FAQPage 等）；品牌实体与面包屑仍由布局统一输出 */
+  schema?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
 
 const {
@@ -39,7 +41,9 @@ const {
   articleModifiedTime,
   noindex = false,
   singleLanguage = false,
+  schema,
 } = Astro.props;
+const extraSchema = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const currentPath = Astro.url.pathname;
 const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
 const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
@@ -90,6 +94,9 @@ const faqLd = !effectiveNoindex && pageFaq?.length
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
   {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
   {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+  {extraSchema.map((item) => (
+    <script type="application/ld+json" set:html={JSON.stringify(item)} />
+  ))}
   <script is:inline src="/scripts/motion-c9.js" defer></script>
 </head>
 <body class="site-d" data-phase="23-c">

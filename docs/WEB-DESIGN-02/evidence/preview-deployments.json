@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-25T04:24:28.258Z",
+  "deployments": [
+    {
+      "id": "7f4bcd8f-2c63-4d71-ac20-1f3b90b99f7a",
+      "short": "7f4bcd8f",
+      "environment": "preview",
+      "branch": "feat/web-design-02-design-entry",
+      "commit": "61a3af7de7",
+      "dirty": true,
+      "created_on": "2026-12-25T04:09:28.718163Z",
+      "url": "https://7f4bcd8f.zhongsai-website-v2.pages.dev",
+      "aliases": [
+        "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev"
+      ],
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "76684cc5-50d5-4e5f-a7e5-ca06dd20e882",
+      "short": "76684cc5",
+      "environment": "production",
+      "branch": "main",
+      "commit": "61a3af7de7",
+      "dirty": false,
+      "created_on": "2026-12-25T02:43:30.518729Z",
+      "url": "https://76684cc5.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:idle",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:idle"
+      ]
+    },
+    {
+      "id": "17f746a7-2d54-4616-9792-7a7c12442332",
+      "short": "17f746a7",
+      "environment": "production",
+      "branch": "main",
+      "commit": "662ebdeaa2",
+      "dirty": false,
+      "created_on": "2026-12-25T02:06:41.591384Z",
+      "url": "https://17f746a7.zhongsai-website-v2.pages.dev",
+      "aliases": [
+        "https://zhongsai-steelstructure.com"
+      ],
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "331768f8-a00a-4d80-942c-232f9c7783c9",
+      "short": "331768f8",
+      "environment": "production",
+      "branch": "main",
+      "commit": "53b62864a1",
+      "dirty": false,
+      "created_on": "2026-12-25T01:55:30.456665Z",
+      "url": "https://331768f8.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:success",
+        "initialize:success",
+        "clone_repo:success",
+        "build:success",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "859ffbf2-fc68-437b-bf9f-332d3ec4a3ad",
+      "short": "859ffbf2",
+      "environment": "production",
+      "branch": "main",
+      "commit": "8c1a9d0ddc",
+      "dirty": false,
+      "created_on": "2026-12-25T01:52:48.125976Z",
+      "url": "https://859ffbf2.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "41cae56e-79fd-4cd5-a2b4-e987bac85c0b",
+      "short": "41cae56e",
+      "environment": "production",
+      "branch": "main",
+      "commit": "8c1a9d0ddc",
+      "dirty": false,
+      "created_on": "2026-12-25T01:28:28.021391Z",
+      "url": "https://41cae56e.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "56831218-3850-4ae3-8e60-8b6b0edc207b",
+      "short": "56831218",
+      "environment": "production",
+      "branch": "main",
+      "commit": "8589d7964c",
+      "dirty": false,
+      "created_on": "2026-12-25T01:21:13.246023Z",
+      "url": "https://56831218.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:success",
+        "initialize:success",
+        "clone_repo:success",
+        "build:success",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "19f840cd-88a4-442c-810a-a30b1474685b",
+      "short": "19f840cd",
+      "environment": "production",
+      "branch": "main",
+      "commit": "1dba1b2547",
+      "dirty": true,
+      "created_on": "2026-12-25T01:20:17.370705Z",
+      "url": "https://19f840cd.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "ec9ed1d4-426d-45b2-adb1-e39029d2632c",
+      "short": "ec9ed1d4",
+      "environment": "preview",
+      "branch": "fix/web-design-01-final-lang-entry",
+      "commit": "1913e49161",
+      "dirty": true,
+      "created_on": "2026-12-25T01:19:58.391256Z",
+      "url": "https://ec9ed1d4.zhongsai-website-v2.pages.dev",
+      "aliases": [
+        "https://fix-web-design-01-final-lang.zhongsai-website-v2.pages.dev"
+      ],
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "aeb34e25-93c7-41ce-8701-153f307c168d",
+      "short": "aeb34e25",
+      "environment": "production",
+      "branch": "main",
+      "commit": "1dba1b2547",
+      "dirty": true,
+      "created_on": "2026-12-25T01:16:08.571671Z",
+      "url": "https://aeb34e25.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "6783b8b9-492a-4b3d-96ae-ec5c604df7b9",
+      "short": "6783b8b9",
+      "environment": "production",
+      "branch": "main",
+      "commit": "1dba1b2547",
+      "dirty": false,
+      "created_on": "2026-12-25T01:14:46.156858Z",
+      "url": "https://6783b8b9.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    },
+    {
+      "id": "b0db9829-ed91-46d6-8ee4-8c0704177318",
+      "short": "b0db9829",
+      "environment": "production",
+      "branch": "main",
+      "commit": "1dba1b2547",
+      "dirty": false,
+      "created_on": "2026-12-25T01:11:43.77143Z",
+      "url": "https://b0db9829.zhongsai-website-v2.pages.dev",
+      "aliases": null,
+      "stages": [
+        "queued:active",
+        "initialize:idle",
+        "clone_repo:idle",
+        "build:idle",
+        "deploy:success"
+      ]
+    }
+  ]
+}

@@ -1,21 +1,20 @@
-// configurator-link.ts — 中赛钢构智能设计台（3D 在线设计）唯一配置源
+// configurator-link.ts — 中赛钢构智能设计台（3D 在线建筑配置）唯一配置源
 //
-// 2026-12-24 WEB-DESIGN-01：
-//   1. 设计台已改为独立子域名公开版：https://design.zhongsai-steelstructure.com/workbench
-//   2. 全站入口（顶部导航 / 首页展示模块 / 首屏次级 CTA / 产品与规划页面 / 联系与询盘页 / 页脚 /
-//      /zh|en/configurator/ 落地页）统一从本文件取地址、开关与文案，不在各页面写死。
-//   3. 功能开关由构建环境变量 PUBLIC_DESIGN_TOOL_ENABLED 控制：
-//      未设置或为 'true' → 开启；设为 'false' → 全站入口降级为不可点击的关闭态（便于回滚）。
+// 2026-12-24 WEB-DESIGN-01：设计台改为独立子域名公开版。
+// 2026-12-25 WEB-DESIGN-02：
+//   1. 文案从“免费设计软件”改为“概念方案配置工具”，不承诺正式工程设计、施工图、准确报价或结构验算；
+//   2. 三模式素材升级为同一栋示例建筑的高质量方案示意（完整建筑 / 钢结构骨架 / X 光透视），
+//      在素材与页面中均标注“建筑方案示意 / 3D 建筑配置演示 / 概念性设计方案”；
+//   3. 链接协议固定为 https://design.zhongsai-steelstructure.com/workbench?lang=zh|en，
+//      不新增 type/template/尺寸/用途等未支持参数；UTM 白名单由 configurator-track.js 合并。
 //
-// 链接参数（2026-12-25 WEB-DESIGN-01 FINAL 补充）：
-//   设计台公开版已支持 ?lang=zh / ?lang=en，中英文入口统一由本文件按页面语言生成；
-//   运行时合法 UTM / 广告归因参数由 configurator-track.js 用 URLSearchParams 合并，页面不直接硬编码。
+// 功能开关：PUBLIC_DESIGN_TOOL_ENABLED=false 关闭；未设置或其它值默认开启。
 
 export const CONFIGURATOR_BASE = 'https://design.zhongsai-steelstructure.com/workbench';
 
 export type ConfiguratorLang = 'zh' | 'en';
 
-/** 分析事件 configurator_click 的来源分类（与 tests 及 GTM 规划共用，不随页面文案改动） */
+/** 分析事件 configurator_click 的来源分类（沿用 WEB-DESIGN-01 口径） */
 export type ConfiguratorSource =
   | 'home_module'
   | 'hero'
@@ -45,59 +44,96 @@ export function configuratorHref(lang: ConfiguratorLang): string {
 /** 外链统一打开方式：新窗口 + 断开 opener 引用 */
 export const CONFIGURATOR_LINK_ATTRS = { target: '_blank', rel: 'noopener noreferrer' } as const;
 
-/** 三张真实设计台素材：同一栋示例厂房（60 × 30 × 8 m）的完整建筑 / 钢结构骨架 / X 光透视 */
+/**
+ * 三张同一栋示例建筑的概念方案示意（WEB-DESIGN-02）：
+ * 同一建筑体量、观察角度、门窗位置、场地与光照；标注“建筑方案示意”，不冒充已建工程。
+ */
 export const DESIGN_TOOL_IMAGES = {
   exterior: {
     key: 'exterior',
-    src: '/images/design-tool/building-exterior-1200.webp',
+    src: '/images/design-tool/v2/exterior-1000.webp',
     avifSet:
-      '/images/design-tool/building-exterior-800.avif 800w, /images/design-tool/building-exterior-1200.avif 1200w',
+      '/images/design-tool/v2/exterior-640.avif 640w, /images/design-tool/v2/exterior-1000.avif 1000w, /images/design-tool/v2/exterior-1600.avif 1600w',
     webpSet:
-      '/images/design-tool/building-exterior-800.webp 800w, /images/design-tool/building-exterior-1200.webp 1200w',
-    width: 1200,
-    height: 594,
+      '/images/design-tool/v2/exterior-640.webp 640w, /images/design-tool/v2/exterior-1000.webp 1000w, /images/design-tool/v2/exterior-1600.webp 1600w',
+    width: 1600,
+    height: 900,
     title: { zh: '完整建筑', en: 'Full Building' },
     alt: {
-      zh: '智能设计台实时生成的钢结构厂房完整建筑三维效果图',
-      en: 'Real-time 3D view of a complete steel factory building generated in the design tool',
+      zh: '同一栋示例钢结构工业厂房的完整建筑方案示意渲染图，可见金属屋面、压型钢板墙面与门窗',
+      en: 'Concept render of a complete example steel industrial building, showing the metal roof, profiled wall cladding and openings',
     },
-    note: { zh: '屋面、墙面、门窗与雨棚同步预览', en: 'Roof, walls, openings and canopies in one view' },
+    note: { zh: '屋面、墙面、门窗与整体比例同步预览', en: 'Roof, walls, openings and overall proportions in one view' },
   },
   frame: {
     key: 'frame',
-    src: '/images/design-tool/steel-frame-1200.webp',
+    src: '/images/design-tool/v2/frame-1000.webp',
     avifSet:
-      '/images/design-tool/steel-frame-800.avif 800w, /images/design-tool/steel-frame-1200.avif 1200w',
+      '/images/design-tool/v2/frame-640.avif 640w, /images/design-tool/v2/frame-1000.avif 1000w, /images/design-tool/v2/frame-1600.avif 1600w',
     webpSet:
-      '/images/design-tool/steel-frame-800.webp 800w, /images/design-tool/steel-frame-1200.webp 1200w',
-    width: 1200,
-    height: 594,
+      '/images/design-tool/v2/frame-640.webp 640w, /images/design-tool/v2/frame-1000.webp 1000w, /images/design-tool/v2/frame-1600.webp 1600w',
+    width: 1600,
+    height: 900,
     title: { zh: '钢结构骨架', en: 'Structural Frame' },
     alt: {
-      zh: '同一栋厂房在智能设计台中的钢结构骨架三维视图，可见钢柱、钢梁与檩条',
-      en: '3D structural frame view of the same factory building in the design tool, showing columns, beams and purlins',
+      zh: '同一栋示例建筑在钢结构骨架模式下的方案示意渲染图，可见钢柱、钢梁、檩条与支撑',
+      en: 'Concept render of the same example building in structural frame mode, showing steel columns, beams, purlins and bracing',
     },
-    note: { zh: '柱、梁、檩条与支撑一眼看清', en: 'Columns, beams, purlins and bracing at a glance' },
+    note: { zh: '柱、梁、檩条与支撑的空间关系一眼看清', en: 'Columns, beams, purlins and bracing at a glance' },
   },
   xray: {
     key: 'xray',
-    src: '/images/design-tool/xray-view-1200.webp',
+    src: '/images/design-tool/v2/xray-1000.webp',
     avifSet:
-      '/images/design-tool/xray-view-800.avif 800w, /images/design-tool/xray-view-1200.avif 1200w',
+      '/images/design-tool/v2/xray-640.avif 640w, /images/design-tool/v2/xray-1000.avif 1000w, /images/design-tool/v2/xray-1600.avif 1600w',
     webpSet:
-      '/images/design-tool/xray-view-800.webp 800w, /images/design-tool/xray-view-1200.webp 1200w',
-    width: 1200,
-    height: 594,
+      '/images/design-tool/v2/xray-640.webp 640w, /images/design-tool/v2/xray-1000.webp 1000w, /images/design-tool/v2/xray-1600.webp 1600w',
+    width: 1600,
+    height: 900,
     title: { zh: 'X 光透视', en: 'X-Ray View' },
     alt: {
-      zh: '同一栋厂房在智能设计台中的 X 光透视三维视图，同时显示建筑外轮廓与内部钢结构',
-      en: '3D X-ray view of the same factory building in the design tool, showing the building envelope and internal steel structure together',
+      zh: '同一栋示例建筑在 X 光透视模式下的方案示意渲染图，半透明外壳内可见内部钢结构',
+      en: 'Concept render of the same example building in X-ray mode, showing the internal steel frame inside a translucent envelope',
     },
-    note: { zh: '同时核对建筑外观与内部结构', en: 'Check the envelope and structure together' },
+    note: { zh: '同时核对建筑外观与内部结构关系', en: 'Check the envelope and internal structure together' },
   },
 } as const;
 
 export type DesignToolImageKey = keyof typeof DESIGN_TOOL_IMAGES;
+
+/** 首页与落地页三模式切换说明（集中管理，按钮与说明同步） */
+export const DESIGN_TOOL_MODES = [
+  {
+    key: 'exterior',
+    num: '01',
+    title: { zh: '完整建筑', en: 'Full Building' },
+    short: { zh: '查看建筑外形与围护', en: 'Envelope & overall look' },
+    body: {
+      zh: '先看建筑整体：屋面形式、墙面围护、门窗位置与体量比例。适合在还没有图纸时，把“想建多大、做什么用”变成可讨论的外观参考。',
+      en: 'Start with the whole building: roof form, wall cladding, opening positions and proportions. Useful when drawings are not ready and the brief still needs a visual reference.',
+    },
+  },
+  {
+    key: 'frame',
+    num: '02',
+    title: { zh: '钢结构骨架', en: 'Structural Frame' },
+    short: { zh: '查看柱、梁、檩条与支撑', en: 'Columns, beams, purlins, bracing' },
+    body: {
+      zh: '隐去屋面与墙面，查看钢柱、钢梁、檩条和支撑的空间关系，帮助您把使用需求（跨度感、层高感、内部空间）说得更具体。',
+      en: 'Hide the cladding to see how columns, beams, purlins and bracing are arranged, so you can describe spatial needs such as clear span and height more concretely.',
+    },
+  },
+  {
+    key: 'xray',
+    num: '03',
+    title: { zh: 'X 光透视', en: 'X-Ray View' },
+    short: { zh: '外观与结构同屏对照', en: 'Envelope and frame together' },
+    body: {
+      zh: '半透明外壳与内部钢结构同屏对照，便于说明建筑外观和内部结构的关系；这一视图是概念演示，不是结构计算或施工图。',
+      en: 'Compare a translucent envelope with the internal steel frame in one view. This is a conceptual demonstration, not structural calculation or construction drawings.',
+    },
+  },
+] as const;
 
 /** 预留短视频能力：填入 src 后首图自动渐进增强为静音循环视频，静态图/低性能/省流/减动效自动回退 */
 export const DESIGN_TOOL_VIDEO: { src: string; poster: string } = {
@@ -106,7 +142,7 @@ export const DESIGN_TOOL_VIDEO: { src: string; poster: string } = {
 };
 
 export interface ConfiguratorCopy {
-  /** 顶部导航词条（中文「在线设计」/ 英文「3D Building Designer」） */
+  /** 顶部导航词条 */
   nav: string;
   /** 首页展示模块 eyebrow */
   homeLabel: string;
@@ -114,15 +150,17 @@ export interface ConfiguratorCopy {
   homeH2: string;
   /** 首页展示模块说明 */
   homeDesc: string;
-  /** 首页展示模块 / 页面主 CTA */
+  /** 主 CTA */
   cta: string;
-  /** 首页展示模块辅助说明（三项能力用 · 分隔） */
+  /** 辅助说明 */
   hint: string;
-  /** 首屏次级 CTA 文案 */
+  /** 首屏入口 A 文案 */
   heroCta: string;
-  /** 展示素材下方的真实示例说明 */
+  /** 首屏入口 B（已有图纸）文案 */
+  heroHaveDrawings: string;
+  /** 展示素材下方的示例与概念标注 */
   sampleNote: string;
-  /** 首页展示模块三张图的栏目标签 */
+  /** 首页展示模式栏目标签 */
   galleryLabel: string;
   /** 落地页 H1 / 正文 / meta */
   landingH1: string;
@@ -136,66 +174,68 @@ export interface ConfiguratorCopy {
 const CONFIGURATOR_COPY: Record<ConfiguratorLang, ConfiguratorCopy> = {
   zh: {
     nav: '在线设计',
-    homeLabel: '3D 在线设计',
-    homeH2: '没有图纸？先设计您的钢结构建筑',
+    homeLabel: '3D 建筑配置演示',
+    homeH2: '有建厂想法，还没有图纸？先看看您的钢结构建筑方案。',
     homeDesc:
-      '自由调整建筑尺寸、门窗、夹层、吊车及雨棚，实时查看建筑三维效果，让您的建设想法变成可视化建筑方案。',
-    cta: '免费开始设计我的建筑',
-    hint: '无需注册 · 无需登录 · 实时三维设计',
-    heroCta: '免费3D设计我的建筑',
-    sampleNote: '真实设计台界面 · 示例方案 60 × 30 × 8 m · 1,800 m²',
-    galleryLabel: '同一栋示例厂房的三种真实视图',
-    landingH1: '免费在线设计您的钢结构建筑',
+      '根据建筑用途、尺寸与使用需求，在线探索钢结构厂房或仓库的初步方案，再与中赛钢构沟通设计、制造及出口交付。',
+    cta: '开始设计我的建筑',
+    hint: '免费使用在线配置工具 · 无需注册登录 · 输出为概念方案示意',
+    heroCta: '开始设计我的建筑',
+    heroHaveDrawings: '已有图纸？提交项目需求',
+    sampleNote: '建筑方案示意 · 3D 建筑配置演示 · 非已建工程',
+    galleryLabel: '同一栋示例建筑的三种展示模式',
+    landingH1: '在线配置钢结构建筑初步方案',
     landingBody:
-      '在浏览器中调整建筑尺寸、门窗、夹层、吊车及雨棚，实时查看钢结构建筑三维效果；无需注册，无需登录。',
+      '根据建筑用途、尺寸和使用需求，在中赛钢构在线建筑配置工具中探索钢结构厂房或仓库的初步建筑方案，再与我们的团队沟通设计、制造及出口交付。工具输出为概念方案示意，不等同于正式工程设计、施工图、结构计算或准确报价。',
     metaDescription:
-      '中赛钢构 3D 在线设计工具：无需注册或登录，在浏览器中调整钢结构建筑尺寸、门窗、夹层、吊车及雨棚，实时查看三维效果。',
+      '中赛钢构在线钢结构建筑配置工具：按用途调整尺寸、门窗、夹层、吊车与雨棚，探索厂房或仓库初步方案。概念示意，不替代正式工程设计。',
     offCta: '暂未开放',
-    offNote: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+    offNote: '3D 在线建筑配置工具暂未开放，请通过联系页面获取项目支持。',
   },
   en: {
-    nav: '3D Building Designer',
-    homeLabel: '3D ONLINE DESIGN',
-    homeH2: 'Design Your Steel Building in 3D',
+    nav: '3D Configurator',
+    homeLabel: '3D BUILDING CONFIGURATOR',
+    homeH2: 'Plan Your Steel Building Before You Build',
     homeDesc:
-      'Customize your building dimensions, doors, windows, mezzanines, cranes and canopies. Explore your preliminary building concept in an interactive 3D configurator.',
+      'Explore an initial steel building concept based on your intended use, dimensions and project needs, then discuss design, fabrication and export delivery with ZhongSai Steel Structure.',
     cta: 'Start Designing Your Building',
-    hint: 'No Registration · No Login · Real-Time 3D Design',
-    heroCta: 'Design My Building in 3D',
-    sampleNote: 'Real design-tool view · Sample 60 × 30 × 8 m · 1,800 m²',
-    galleryLabel: 'Three real views of the same sample factory building',
-    landingH1: 'Design Your Steel Building in 3D — Free Online Tool',
+    hint: 'Free-to-use configurator · No registration or login · Concept scheme only',
+    heroCta: 'Start Designing Your Building',
+    heroHaveDrawings: 'Already Have Drawings? Contact Our Team',
+    sampleNote: 'Concept visual · 3D building configurator demo · Not a built project',
+    galleryLabel: 'Three views of the same example building',
+    landingH1: 'Configure Your Steel Building Concept Online',
     landingBody:
-      'Adjust building dimensions, doors, windows, mezzanines, cranes and canopies in your browser and explore your steel building concept in real time. No registration, no login.',
+      'Use ZhongSai’s online building configurator to explore an initial concept for a steel factory or warehouse based on intended use, dimensions and project needs, then discuss design, fabrication and export delivery with our team. The output is a conceptual scheme, not formal engineering design, construction drawings, structural calculation or an accurate quotation.',
     metaDescription:
-      'ZhongSai Steel Structure 3D online designer: no registration or login. Adjust building dimensions, doors, windows, mezzanines, cranes and canopies and preview the building in real time.',
+      'Explore an initial steel factory or warehouse concept with ZhongSai’s online building configurator. Adjust dimensions, openings, mezzanine, crane and canopy options. Concept only, not formal engineering design.',
     offCta: 'Not yet available',
-    offNote: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
+    offNote: 'The 3D building configurator is not yet publicly available. Please use the contact page for project support.',
   },
 };
 
-/** 关闭态覆盖：只覆盖需要呈现“暂未开放”的位置；导航词条仍保持「在线设计 / 3D Building Designer」 */
+/** 关闭态覆盖：只覆盖需要呈现“暂未开放”的位置；导航词条仍保持「在线设计 / 3D Configurator」 */
 const CONFIGURATOR_OFF_COPY: Record<ConfiguratorLang, Partial<ConfiguratorCopy>> = {
   zh: {
-    homeH2: '3D 在线设计暂未开放',
-    homeDesc: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+    homeH2: '3D 在线建筑配置暂未开放',
+    homeDesc: '3D 在线建筑配置工具暂未开放，请通过联系页面获取项目支持。',
     cta: '暂未开放',
-    heroCta: '3D 在线设计暂未开放',
+    heroCta: '在线建筑配置暂未开放',
     hint: '',
-    landingH1: '3D 在线设计暂未开放',
-    landingBody: '3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
-    metaDescription: '中赛钢构 3D 在线设计工具暂未开放，请通过联系页面获取项目支持。',
+    landingH1: '在线建筑配置工具暂未开放',
+    landingBody: '3D 在线建筑配置工具暂未开放，请通过联系页面获取项目支持。',
+    metaDescription: '中赛钢构 3D 在线建筑配置工具暂未开放，请通过联系页面获取项目支持。',
   },
   en: {
-    homeH2: '3D Building Designer — Coming Soon',
-    homeDesc: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
+    homeH2: '3D Building Configurator — Coming Soon',
+    homeDesc: 'The 3D building configurator is not yet publicly available. Please use the contact page for project support.',
     cta: 'Not yet available',
-    heroCta: '3D Designer Coming Soon',
+    heroCta: '3D Configurator Coming Soon',
     hint: '',
-    landingH1: '3D Building Designer — Coming Soon',
-    landingBody: 'The 3D design tool is not yet publicly available. Please use the contact page for project support.',
+    landingH1: 'Online Building Configurator — Coming Soon',
+    landingBody: 'The 3D building configurator is not yet publicly available. Please use the contact page for project support.',
     metaDescription:
-      'ZhongSai Steel Structure 3D online designer is not yet publicly available. Please use the contact page for project support.',
+      'ZhongSai Steel Structure’s 3D building configurator is not yet publicly available. Please use the contact page for project support.',
   },
 };
 
@@ -209,72 +249,174 @@ export function configuratorCopy(lang: ConfiguratorLang): ConfiguratorCopyResolv
 }
 
 /** 页面场景化文案（集中管理，各页面按 key 取用，避免散落硬编码） */
-export type DesignToolPromoKey = 'workshop' | 'warehouse' | 'planning' | 'engineering' | 'contact' | 'quote';
+export type DesignToolPromoKey =
+  | 'workshop'
+  | 'warehouse'
+  | 'planning'
+  | 'engineering'
+  | 'contact'
+  | 'quote'
+  | 'industrial'
+  | 'logistics'
+  | 'mezzanine'
+  | 'projects'
+  | 'country'
+  | 'article';
 
 export interface DesignToolPromoCopy {
   title: string;
   desc: string;
+  /** 场景化主 CTA；缺省用全局 cta */
+  cta?: string;
+  /** 场景化备注，提醒概念方案边界 */
+  note?: string;
 }
 
 const DESIGN_TOOL_PROMO_COPY: Record<DesignToolPromoKey, Record<ConfiguratorLang, DesignToolPromoCopy>> = {
   workshop: {
     zh: {
-      title: '先设计厂房尺寸，再发送询价',
-      desc: '在浏览器中调整跨度、檐高、门窗等主要参数，实时查看三维效果；把方案作为项目沟通的起点。',
+      title: '先配置厂房尺寸，再发送询价',
+      desc: '按工艺需求调整跨度、长度、檐高与门窗，先得到可讨论的初步方案；已有图纸的客户可直接进入询价。',
+      cta: '配置厂房初步方案',
     },
     en: {
-      title: 'Size your factory in 3D, then request a quote',
-      desc: 'Adjust span, eaves height, openings and other main options in your browser, preview the building in real time, and use it to start the conversation.',
+      title: 'Size your factory concept, then request a quote',
+      desc: 'Adjust span, length, eaves height and openings around your process needs to start a discussion. If drawings are ready, go straight to a quote request.',
+      cta: 'Configure a factory concept',
     },
   },
   warehouse: {
     zh: {
-      title: '先模拟仓库布局，再确认方案',
-      desc: '调整仓库长度、宽度、檐高与门窗，实时查看三维建筑效果，让仓储项目需求更容易说清。',
+      title: '先模拟仓库体量与布局，再确认方案',
+      desc: '调整长度、宽度、檐高、门窗与雨棚，查看仓储建筑外观与内部结构关系；现有仓库图纸可直接发送询价。',
+      cta: '配置仓库初步方案',
     },
     en: {
-      title: 'Model your warehouse layout in 3D first',
-      desc: 'Adjust length, width, eaves height and openings and preview the warehouse in real time, making storage requirements easier to communicate.',
+      title: 'Shape your warehouse concept before design starts',
+      desc: 'Adjust length, width, eaves height, openings and canopy to review the envelope and internal frame. Warehouse drawings can be sent directly for a quote.',
+      cta: 'Configure a warehouse concept',
     },
   },
   planning: {
     zh: {
-      title: '还没有图纸？先用 3D 把想法画出来',
-      desc: '在浏览器里设置建筑尺寸与主要配置，先得到可讨论的三维建筑方案，再和我们确认结构选型与报价条件。',
+      title: '还没有图纸？先把建设想法可视化',
+      desc: '用建筑配置工具探索尺寸与主要配置，得到可用于沟通的初步方案，再与中赛确认结构范围与报价输入。',
+      cta: '开始配置建筑方案',
     },
     en: {
-      title: 'No drawings yet? Start with a 3D concept',
-      desc: 'Set building dimensions and main options in your browser to create a discussion-ready 3D concept before we confirm structural scope and quotation inputs.',
+      title: 'No drawings yet? Turn the brief into a concept view',
+      desc: 'Explore dimensions and main options in the configurator to create a discussion-ready concept, then confirm structural scope and quotation inputs with ZhongSai.',
+      cta: 'Start a building concept',
     },
   },
   engineering: {
     zh: {
-      title: '方案初期，先用 3D 明确建筑条件',
-      desc: '进入深化设计前，用可视化三维方案确认建筑尺寸、门窗与内部配置，减少前期沟通反复。',
+      title: '进入深化前，先把建筑条件对齐',
+      desc: '用概念方案确认建筑体量、门窗与内部配置，减少前期反复；正式设计、结构计算与施工图仍由注册工程师及设计团队负责。',
+      cta: '先做方案示意',
     },
     en: {
-      title: 'Clarify the building brief in 3D before detailing',
-      desc: 'Before detailed design begins, use a visual 3D concept to align on dimensions, openings and internal options, reducing back-and-forth.',
+      title: 'Align the building brief before detailing',
+      desc: 'Use a concept view to align on massing, openings and internal options. Formal design, structural calculation and construction drawings remain the responsibility of registered engineers.',
+      cta: 'Create a concept view',
     },
   },
   contact: {
     zh: {
-      title: '还没有图纸？先做一版 3D 方案',
-      desc: '提交询盘前，可在浏览器里直接设计钢结构建筑，实时查看三维效果，再把方案或想法发给我们。',
+      title: '还没有图纸？可以先配置一版方案再来聊',
+      desc: '在线配置初步方案后，再把想法或图纸提交给我们；已有图纸的客户请继续直接填写下方询盘表单。',
+      cta: '去配置初步方案',
     },
     en: {
-      title: 'No drawings yet? Create a quick 3D concept',
-      desc: 'Before sending your enquiry, design a steel building in your browser, preview it in 3D and share the concept with our team.',
+      title: 'No drawings yet? Create a concept, then talk to us',
+      desc: 'Configure an initial scheme and share it with our team. If you already have drawings, continue directly with the inquiry form below.',
+      cta: 'Open the configurator',
     },
   },
   quote: {
     zh: {
-      title: '提交询价前，先试试 3D 设计',
-      desc: '用真实设计台快速调整建筑尺寸与配置，查看三维效果；已有图纸或初步想法都欢迎继续提交询价。',
+      title: '已有图纸可直接询价；没有图纸可先做方案',
+      desc: '图纸、BOQ 与建设需求均可直接提交。尚未形成图纸的客户，可先用在线配置工具把体量、尺寸与用途说清。',
+      cta: '先配置方案，再补充询价',
     },
     en: {
-      title: 'Try the 3D designer before requesting a quote',
-      desc: 'Adjust building dimensions and options in the real design tool and preview the result in 3D; drawings and preliminary ideas are both welcome.',
+      title: 'Have drawings? Request a quote. No drawings? Start with a concept.',
+      desc: 'Send drawings, a BOQ or a written brief directly. If the project is still at idea stage, use the configurator to clarify size, use and layout first.',
+      cta: 'Configure first, then request a quote',
+    },
+  },
+  industrial: {
+    zh: {
+      title: '重载与工业厂房：先讨论体量与内部空间',
+      desc: '结合设备布置、行车与层高需求先探索建筑体量示意；涉及荷载、基础与结构安全的判断，需由项目注册工程师基于图纸与当地规范完成。',
+      cta: '配置工业厂房初步方案',
+    },
+    en: {
+      title: 'Heavy-duty and industrial plants: start with massing and internal space',
+      desc: 'Explore a conceptual building envelope around equipment, crane and height needs. Loads, foundations and structural safety must be assessed by the project’s registered engineer using drawings and local codes.',
+      cta: 'Configure an industrial concept',
+    },
+  },
+  logistics: {
+    zh: {
+      title: '物流仓储建筑：先看大净空与装卸布局',
+      desc: '以货架、通道、月台与高仓需求为起点，探索建筑长度、宽度、檐高和门窗配置的初步关系；实际方案以正式设计为准。',
+      cta: '配置仓储建筑初步方案',
+    },
+    en: {
+      title: 'Logistics and storage: review clear height and loading layout',
+      desc: 'Start from racking, aisles, docks and high-bay needs to explore building length, width, eaves height and openings. Final solutions remain subject to formal design.',
+      cta: 'Configure a storage building concept',
+    },
+  },
+  mezzanine: {
+    zh: {
+      title: '夹层、平台与雨棚：先看空间关系',
+      desc: '在主要建筑体量中加入夹层、平台或雨棚等选项做初步示意，便于沟通使用需求；具体节点、荷载与连接由正式深化设计确定。',
+      cta: '探索夹层与平台方案',
+    },
+    en: {
+      title: 'Mezzanines, platforms and canopies: see the spatial fit first',
+      desc: 'Add mezzanine, platform or canopy options to a conceptual building view to communicate intended use. Connections, loads and details are confirmed in formal detailing.',
+      cta: 'Explore a mezzanine concept',
+    },
+  },
+  projects: {
+    zh: {
+      title: '有类似项目想法？先配置一版初步方案',
+      desc: '参考同类型建筑的体量与布局，在浏览器里探索您的项目条件，再把想法交给中赛团队做技术评审；已有项目图纸可直接询价。',
+      cta: '按项目想法配置方案',
+    },
+    en: {
+      title: 'Planning a similar project? Start with a concept view',
+      desc: 'Use a comparable building type as a starting point to explore your own dimensions and layout, then bring the idea to ZhongSai for technical review. Existing drawings can go straight to a quote request.',
+      cta: 'Configure your project concept',
+    },
+  },
+  country: {
+    zh: {
+      title: '海外项目：先把建筑需求说清楚',
+      desc: '在线配置工具只用于初步建筑方案沟通，不判断当地规范、许可或审批要求；这些事项需由项目所在地的注册工程师与主管部门确认。',
+      cta: '先配置初步建筑方案',
+      note: '概念方案示意，不替代当地规范审查与正式工程设计。',
+    },
+    en: {
+      title: 'Overseas projects: clarify the building brief first',
+      desc: 'The configurator is for early-stage building concept discussion only. It does not assess local codes, permits or approvals, which must be confirmed by locally registered engineers and authorities.',
+      cta: 'Start with a building concept',
+      note: 'Concept visual only — not a substitute for local code review or formal engineering design.',
+    },
+  },
+  article: {
+    zh: {
+      title: '看完文章，先用配置工具理清自己的需求',
+      desc: '把文章里的尺寸、用途与布局思路带进在线配置工具，形成一张可讨论的初步建筑方案；需要正式评审时，直接发送图纸或项目需求。',
+      cta: '试试在线配置',
+    },
+    en: {
+      title: 'After reading, clarify your own brief with the configurator',
+      desc: 'Apply the dimensions, use and layout ideas from this article to build a discussion-ready concept. When you need formal review, send your drawings or project requirements directly.',
+      cta: 'Try the configurator',
     },
   },
 };

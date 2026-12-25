@@ -2,6 +2,7 @@
 // LegacyArticleLayout.astro - Legacy preserved article page layout
 // Used for P0 blog URLs that must keep their original path and return HTTP 200
 import BaseLayout from './BaseLayout.astro';
+import DesignToolPromo from '../components/DesignToolPromo.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 
 interface Props {
@@ -106,6 +107,9 @@ const resourcesLabel = isEN ? 'Resources' : '技术资源';
         </div>
       </section>
     )}
+
+    <!-- Concept configurator entry (article context) -->
+    <DesignToolPromo lang={lang} context="article" source="article" variant="compact" />
 
     <!-- Quote CTA -->
     <section class="legacy-cta">

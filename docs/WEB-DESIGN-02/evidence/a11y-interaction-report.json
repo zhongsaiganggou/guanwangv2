@@ -1,0 +1,263 @@
+{
+  "base": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev",
+  "url": "/zh/",
+  "startedAt": "2026-12-25T04:28:39.328Z",
+  "steps": [
+    {
+      "step": "initial",
+      "active": "BODY.",
+      "outline": "none 3px rgb(245, 242, 234)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "true",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "false",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": true,
+          "hidden": "false"
+        },
+        {
+          "k": "frame",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "xray",
+          "active": false,
+          "hidden": "true"
+        }
+      ],
+      "title": "完整建筑",
+      "num": "01/01",
+      "body": "先看建筑整体：屋面形式、墙面围护、门窗位置与体量比例。适合在还没有图纸时，把“想"
+    },
+    {
+      "step": "real-mouse-click:frame",
+      "active": "tab:frame",
+      "outline": "none 3px rgb(255, 253, 247)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "true",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "false",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "frame",
+          "active": true,
+          "hidden": "false"
+        },
+        {
+          "k": "xray",
+          "active": false,
+          "hidden": "true"
+        }
+      ],
+      "title": "钢结构骨架",
+      "num": "02/02",
+      "body": "隐去屋面与墙面，查看钢柱、钢梁、檩条和支撑的空间关系，帮助您把使用需求（跨度感、"
+    },
+    {
+      "step": "real-mouse-click:xray",
+      "active": "tab:xray",
+      "outline": "none 3px rgb(255, 253, 247)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "true",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "frame",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "xray",
+          "active": true,
+          "hidden": "false"
+        }
+      ],
+      "title": "X 光透视",
+      "num": "03/03",
+      "body": "半透明外壳与内部钢结构同屏对照，便于说明建筑外观和内部结构的关系；这一视图是概念"
+    },
+    {
+      "step": "real-key-arrowleft-from-xray",
+      "active": "tab:frame",
+      "outline": "solid 2px rgb(227, 196, 140)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "true",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "false",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "frame",
+          "active": true,
+          "hidden": "false"
+        },
+        {
+          "k": "xray",
+          "active": false,
+          "hidden": "true"
+        }
+      ],
+      "title": "钢结构骨架",
+      "num": "02/02",
+      "body": "隐去屋面与墙面，查看钢柱、钢梁、檩条和支撑的空间关系，帮助您把使用需求（跨度感、"
+    }
+  ],
+  "keyboard": {
+    "tabReachedTab": {
+      "tabsPressed": 1,
+      "tab": "xray",
+      "active": "tab:xray",
+      "outline": "solid 2px rgb(227, 196, 140)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "true",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "false",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "frame",
+          "active": true,
+          "hidden": "false"
+        },
+        {
+          "k": "xray",
+          "active": false,
+          "hidden": "true"
+        }
+      ],
+      "title": "钢结构骨架",
+      "num": "02/02",
+      "body": "隐去屋面与墙面，查看钢柱、钢梁、檩条和支撑的空间关系，帮助您把使用需求（跨度感、"
+    },
+    "afterRealArrowRight": {
+      "active": "tab:exterior",
+      "outline": "solid 2px rgb(227, 196, 140)",
+      "tabs": [
+        {
+          "k": "exterior",
+          "pressed": "true",
+          "tabIndex": 0
+        },
+        {
+          "k": "frame",
+          "pressed": "false",
+          "tabIndex": 0
+        },
+        {
+          "k": "xray",
+          "pressed": "false",
+          "tabIndex": 0
+        }
+      ],
+      "frames": [
+        {
+          "k": "exterior",
+          "active": true,
+          "hidden": "false"
+        },
+        {
+          "k": "frame",
+          "active": false,
+          "hidden": "true"
+        },
+        {
+          "k": "xray",
+          "active": false,
+          "hidden": "true"
+        }
+      ],
+      "title": "完整建筑",
+      "num": "01/01",
+      "body": "先看建筑整体：屋面形式、墙面围护、门窗位置与体量比例。适合在还没有图纸时，把“想"
+    }
+  },
+  "frameCount": 9,
+  "endedAt": "2026-12-25T04:28:42.940Z"
+}

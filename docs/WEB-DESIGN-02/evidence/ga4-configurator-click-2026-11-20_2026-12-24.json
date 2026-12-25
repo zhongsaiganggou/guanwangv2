@@ -1,0 +1,21 @@
+{
+  "dimensionHeaders": [
+    {
+      "name": "date"
+    },
+    {
+      "name": "eventName"
+    }
+  ],
+  "metricHeaders": [
+    {
+      "name": "eventCount",
+      "type": "TYPE_INTEGER"
+    }
+  ],
+  "metadata": {
+    "currencyCode": "CNY",
+    "timeZone": "Asia/Shanghai"
+  },
+  "kind": "analyticsData#runReport"
+}

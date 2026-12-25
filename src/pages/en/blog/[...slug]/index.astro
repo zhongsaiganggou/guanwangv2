@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import { getBlogCover } from '../../../../data/blogCovers';
+import DesignToolPromo from '../../../../components/DesignToolPromo.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => {
@@ -188,6 +189,8 @@ const articleJsonLd = {
             <a href="/en/contact/#quote-form" class="btn btn-primary">Send Project Requirements</a>
           </div>
         </footer>
+
+        <DesignToolPromo lang="en" context="article" source="article" variant="compact" />
 
         {related.length > 0 && (
           <section class="article-related" aria-label="Related reading">

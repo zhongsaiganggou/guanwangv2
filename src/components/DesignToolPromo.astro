@@ -25,6 +25,9 @@ const cfg = configuratorCopy(lang);
 const href = configuratorHref(lang);
 const enabled = Boolean(href);
 const promo = designToolPromoCopy(context, lang);
+const promoLabel = promo.cta || cfg.cta;
+const quoteHref = lang === 'zh' ? '/zh/steel-structure-quote/' : '/en/steel-structure-quote/';
+const secondaryLabel = lang === 'zh' ? '已有图纸？提交项目需求' : 'Have drawings? Contact our team';
 const headingId = `design-tool-promo-${context}-title`;
 ---
 
@@ -52,9 +55,13 @@ const headingId = `design-tool-promo-${context}-title`;
               data-configurator-source={source}
               aria-disabled={enabled ? undefined : 'true'}
             >
-              <span>{cfg.cta}</span>
+              <span>{promoLabel}</span>
               {enabled && <span class="dt-arrow" aria-hidden="true">↗</span>}
             </a>
+            <a class="dt-promo-secondary" href={quoteHref}>
+              <span>{secondaryLabel}</span><span aria-hidden="true">→</span>
+            </a>
+            {promo.note && <span class="dt-promo-note">{promo.note}</span>}
             {cfg.hint && <span class="dt-promo-hint">{cfg.hint}</span>}
           </div>
         </div>
@@ -87,9 +94,13 @@ const headingId = `design-tool-promo-${context}-title`;
             data-configurator-source={source}
             aria-disabled={enabled ? undefined : 'true'}
           >
-            <span>{cfg.cta}</span>
+            <span>{promoLabel}</span>
             {enabled && <span class="dt-arrow" aria-hidden="true">↗</span>}
           </a>
+          <a class="dt-promo-secondary dt-promo-secondary--light" href={quoteHref}>
+            <span>{secondaryLabel}</span><span aria-hidden="true">→</span>
+          </a>
+          {promo.note && <span class="dt-promo-note dt-promo-note--light">{promo.note}</span>}
           {cfg.hint && <span class="dt-promo-hint dt-promo-hint--light">{cfg.hint}</span>}
         </div>
       </div>
@@ -200,6 +211,32 @@ const headingId = `design-tool-promo-${context}-title`;
   .dt-promo-hint--light {
     color: #5a646c;
   }
+  .dt-promo-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: 2px;
+    color: rgba(245, 242, 234, 0.82);
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.45;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(210, 165, 95, 0.55);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .dt-promo-secondary:hover { color: #e3c48c; border-bottom-color: #e3c48c; }
+  .dt-promo-secondary--light {
+    color: #35485c;
+    border-bottom-color: rgba(122, 84, 24, 0.45);
+  }
+  .dt-promo-secondary--light:hover { color: #7a5418; border-bottom-color: #7a5418; }
+  .dt-promo-secondary:focus-visible { outline: 2px solid #e3c48c; outline-offset: 3px; }
+  .dt-promo-note {
+    color: rgba(245, 242, 234, 0.52);
+    font-size: 10.5px;
+    line-height: 1.5;
+  }
+  .dt-promo-note--light { color: #646d74; }
   .dt-promo-cta {
     display: inline-flex;
     align-items: center;

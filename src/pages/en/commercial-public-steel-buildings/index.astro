@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
@@ -381,7 +382,9 @@ const canonical = 'https://zhongsai-steelstructure.com/en/commercial-public-stee
   </section>
 
   <!-- Quote Form -->
-  <section id="quote" class="detail-section">
+  <DesignToolPromo lang="en" context="planning" source="planning" />
+
+<section id="quote" class="detail-section">
     <div class="container">
       <QuoteForm lang="en" />
     </div>
