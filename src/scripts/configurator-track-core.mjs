@@ -17,21 +17,25 @@ export function normalizeConfiguratorSource(value) {
   return CONFIGURATOR_SOURCES.includes(value) ? value : 'other';
 }
 
+function destinationHost(href) {
+  try {
+    return new URL(String(href || '')).hostname;
+  } catch {
+    return String(href || '');
+  }
+}
+
 /**
+ * 最终事件口径（WEB-DESIGN-01 补01）：
+ * source_page / entry_position / language / destination，均不带 PII。
  * 只生成独立事件 configurator_click，不携带 generate_lead / lead 相关字段。
- * 测试与 QA 以 dataLayer 中是否出现 generate_lead 校验点击设计台不会污染询盘转化。
  */
-export function buildConfiguratorClickPayload({ source, ctaText, href, pagePath, pageLanguage }) {
-  const cleanText = String(ctaText || '')
-    .trim()
-    .replace(/\s+/g, ' ')
-    .slice(0, 100);
+export function buildConfiguratorClickPayload({ source, href, pagePath, language }) {
   return {
     event: CONFIGURATOR_EVENT_NAME,
-    configurator_source: normalizeConfiguratorSource(source),
-    cta_text: cleanText || 'Design tool',
-    link_url: String(href || ''),
-    page_path: String(pagePath || '/'),
-    page_language: String(pageLanguage || ''),
+    source_page: String(pagePath || '/'),
+    entry_position: normalizeConfiguratorSource(source),
+    language: String(language || ''),
+    destination: destinationHost(href),
   };
 }

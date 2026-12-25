@@ -1,0 +1,157 @@
+{
+  "schema": "web-design-01/gtm-pending-config-v1",
+  "preparedAt": "2026-12-25",
+  "status": "pending_publish_not_applied",
+  "container": {
+    "accountId": "6436409632",
+    "accountName": "中赛钢构",
+    "containerId": "326876399",
+    "containerName": "中赛钢构官网",
+    "publicId": "GTM-KTPL3HPN",
+    "workspaceId": "3",
+    "workspaceName": "Default Workspace"
+  },
+  "existingSnapshot": {
+    "tags": [
+      {
+        "tagId": "3",
+        "name": "GA4 配置 - 中赛官网",
+        "type": "googtag",
+        "measurementId": "G-KHMJM1QRCT",
+        "firingTriggerId": ["2147479573"],
+        "tagFiringOption": "oncePerEvent"
+      }
+    ],
+    "customTriggers": 0,
+    "customVariables": 0,
+    "folders": 0,
+    "builtInVariables": ["pageUrl", "pageHostname", "pagePath", "referrer", "event"],
+    "configuratorClickConfigured": false
+  },
+  "event": {
+    "name": "configurator_click",
+    "ga4EventName": "configurator_click",
+    "measurementId": "G-KHMJM1QRCT",
+    "parameters": {
+      "source_page": "页面路径（location.pathname），与官网现有表单/外链事件 source_page 口径一致",
+      "entry_position": "入口位置白名单：home_module | hero | nav | footer | product | planning | contact | landing | other",
+      "language": "页面语言 HTML lang：zh-CN | en",
+      "destination": "目标域名 hostname：design.zhongsai-steelstructure.com"
+    },
+    "mustNotContain": ["generate_lead", "lead_source", "email", "phone", "name"],
+    "leadConversion": false
+  },
+  "dataLayerPayloadExample": {
+    "event": "configurator_click",
+    "source_page": "/zh/",
+    "entry_position": "hero",
+    "language": "zh-CN",
+    "destination": "design.zhongsai-steelstructure.com"
+  },
+  "toCreate": {
+    "variables": [
+      {
+        "name": "DLV - source_page",
+        "type": "v",
+        "parameter": [
+          { "type": "template", "key": "name", "value": "source_page" },
+          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+        ]
+      },
+      {
+        "name": "DLV - entry_position",
+        "type": "v",
+        "parameter": [
+          { "type": "template", "key": "name", "value": "entry_position" },
+          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+        ]
+      },
+      {
+        "name": "DLV - language",
+        "type": "v",
+        "parameter": [
+          { "type": "template", "key": "name", "value": "language" },
+          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+        ]
+      },
+      {
+        "name": "DLV - destination",
+        "type": "v",
+        "parameter": [
+          { "type": "template", "key": "name", "value": "destination" },
+          { "type": "boolean", "key": "dataLayerVersion", "value": "2" }
+        ]
+      }
+    ],
+    "trigger": {
+      "name": "Custom Event - configurator_click",
+      "type": "customEvent",
+      "customEventFilter": [
+        {
+          "type": "equals",
+          "parameter": [
+            { "type": "template", "key": "arg0", "value": "{{_event}}" },
+            { "type": "template", "key": "arg1", "value": "configurator_click" }
+          ]
+        }
+      ],
+      "notes": "仅匹配 dataLayer 事件 configurator_click；不改变现有 GA4 配置标签及其他营销标签。"
+    },
+    "tag": {
+      "name": "GA4 Event - configurator_click",
+      "type": "gaawe",
+      "firingTrigger": "Custom Event - configurator_click",
+      "parameter": [
+        { "type": "template", "key": "eventName", "value": "configurator_click" },
+        { "type": "template", "key": "measurementIdOverride", "value": "G-KHMJM1QRCT" },
+        { "type": "boolean", "key": "sendEcommerceData", "value": "false" },
+        {
+          "type": "list",
+          "key": "eventParameters",
+          "list": [
+            {
+              "type": "map",
+              "map": [
+                { "type": "template", "key": "name", "value": "source_page" },
+                { "type": "template", "key": "value", "value": "{{DLV - source_page}}" }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                { "type": "template", "key": "name", "value": "entry_position" },
+                { "type": "template", "key": "value", "value": "{{DLV - entry_position}}" }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                { "type": "template", "key": "name", "value": "language" },
+                { "type": "template", "key": "value", "value": "{{DLV - language}}" }
+              ]
+            },
+            {
+              "type": "map",
+              "map": [
+                { "type": "template", "key": "name", "value": "destination" },
+                { "type": "template", "key": "value", "value": "{{DLV - destination}}" }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": "只发送 configurator_click 自定义事件；不配置任何 Lead/Conversions 关联。"
+    }
+  },
+  "publishPolicy": {
+    "appliedToContainer": false,
+    "published": false,
+    "reason": "本轮未获得修改或发布正式 GTM 容器的明确授权；仅提交待发布配置，现有容器标签未改动。",
+    "verificationAfterAuthorizedPublish": [
+      "GTM Preview 模式中点击设计台入口，确认 configurator_click 触发且 4 个参数非空",
+      "GA4 DebugView / Realtime 确认 configurator_click 到达属性 553028259 (G-KHMJM1QRCT)",
+      "确认不产生 generate_lead / Meta Lead 事件",
+      "确认现有 GA4 配置标签仍仅按原内置触发器正常触发，无重复 page_view"
+    ]
+  }
+}

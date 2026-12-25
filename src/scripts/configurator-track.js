@@ -12,10 +12,9 @@ if (!window.__configuratorTrackBound) {
       if (!link || !link.getAttribute('href')) return;
       const payload = buildConfiguratorClickPayload({
         source: link.getAttribute('data-configurator-source'),
-        ctaText: link.textContent || '',
         href: link.href,
         pagePath: location.pathname,
-        pageLanguage: document.documentElement.lang || '',
+        language: document.documentElement.lang || '',
       });
       try {
         (window.dataLayer = window.dataLayer || []).push(payload);

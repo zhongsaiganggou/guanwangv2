@@ -7,21 +7,19 @@ import {
   buildConfiguratorClickPayload,
 } from '../src/scripts/configurator-track-core.mjs';
 
-test('configurator_click payload carries source, text, URL and page context', () => {
+test('configurator_click payload carries final four parameters', () => {
   const payload = buildConfiguratorClickPayload({
     source: 'home_module',
-    ctaText: '  免费开始设计我的建筑 \n ',
     href: 'https://design.zhongsai-steelstructure.com/workbench',
     pagePath: '/zh/',
-    pageLanguage: 'zh-CN',
+    language: 'zh-CN',
   });
   assert.equal(payload.event, CONFIGURATOR_EVENT_NAME);
   assert.equal(payload.event, 'configurator_click');
-  assert.equal(payload.configurator_source, 'home_module');
-  assert.equal(payload.cta_text, '免费开始设计我的建筑');
-  assert.equal(payload.link_url, 'https://design.zhongsai-steelstructure.com/workbench');
-  assert.equal(payload.page_path, '/zh/');
-  assert.equal(payload.page_language, 'zh-CN');
+  assert.equal(payload.source_page, '/zh/');
+  assert.equal(payload.entry_position, 'home_module');
+  assert.equal(payload.language, 'zh-CN');
+  assert.equal(payload.destination, 'design.zhongsai-steelstructure.com');
 });
 
 test('unknown or missing source falls back to other; all expected sources are accepted', () => {
@@ -33,21 +31,19 @@ test('unknown or missing source falls back to other; all expected sources are ac
   }
 });
 
-test('configurator click payload never carries lead/conversion fields', () => {
+test('configurator click payload has exact keys and never carries lead/conversion fields', () => {
   const payload = buildConfiguratorClickPayload({
     source: 'hero',
-    ctaText: '免费3D设计我的建筑',
     href: 'https://design.zhongsai-steelstructure.com/workbench',
-    pagePath: '/zh/',
-    pageLanguage: 'zh-CN',
+    pagePath: '/en/',
+    language: 'en',
   });
   assert.deepEqual(Object.keys(payload).sort(), [
-    'configurator_source',
-    'cta_text',
+    'destination',
+    'entry_position',
     'event',
-    'link_url',
-    'page_language',
-    'page_path',
+    'language',
+    'source_page',
   ]);
   assert.equal('generate_lead' in payload, false);
   assert.equal('lead_source' in payload, false);
