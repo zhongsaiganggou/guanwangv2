@@ -2,7 +2,8 @@
 
 - 工作区：`D:\zhongsai-worktrees\web-experience-01`（worktree，主仓 `D:\中赛钢构官网\zhongsai-website-v2`）
 - 分支：`feature/web-experience-01`｜基线：`4828962`（WEB-INTEGRATION-01 tip）｜origin/main：`61a3af7`
-- 本专项提交：`17222c0`（+ 收口提交，见下）
+- 本专项提交：`17222c0`（首页+报告+证据）→ `5973355`（性能优化+报告06/10/11/12/14+perf/func/viewport/录屏证据）
+- 对应 Preview Deployment：`894fb4c8`（alias feature-web-experience-01）
 
 ## 一、代码变更清单（4828962..17222c0，259 文件 / +6770 / -10）
 
