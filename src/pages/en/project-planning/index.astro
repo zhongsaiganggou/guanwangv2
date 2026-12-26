@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - English Project Planning (pre-drawing stage landing page)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 
@@ -99,7 +100,7 @@ const audiences = [
 <BaseLayout title={title} description={description} lang={lang} canonical={canonical}>
   <!-- 01 / Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-aerial-panorama.jpg');"></div>
+    <HeroBg src="/images/company/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Planning stage · Start from the site and the use</span>

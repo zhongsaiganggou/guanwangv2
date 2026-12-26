@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - 中文 制造与质量控制页面（detail 体系重构版）
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
@@ -140,7 +141,7 @@ const relatedLinks = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-overview-9819.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/factory-overview-9819.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="hub-breadcrumb"><a href="/zh/">首页</a><span>/</span><span>制造与质量</span></div>

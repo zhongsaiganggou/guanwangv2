@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - English About Us Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import '../../../styles/hub.css';
@@ -84,7 +85,7 @@ const certifications = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg')"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="hub-breadcrumb">

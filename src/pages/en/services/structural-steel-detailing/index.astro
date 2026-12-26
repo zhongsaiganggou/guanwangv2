@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-st
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-steel-beam-fabrication.jpg');"></div>
+    <HeroBg src="/images/company/factory-steel-beam-fabrication.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Detailing · Shop Drawings · Fabrication</span>

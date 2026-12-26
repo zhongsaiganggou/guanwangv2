@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 const title = 'Steel Structure Supplier for Singapore | ZhongSai';
 const description = 'Steel design, detailing, fabrication and export delivery for Singapore projects, including LTA MRT stations and Changi Airport facilities.';
 const lang = 'en';
@@ -7,7 +8,7 @@ const lang = 'en';
 
 <BaseLayout title={title} description={description} lang={lang}>
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/projects/overseas/singapore-cr101-depot.jpg');"></div>
+    <HeroBg src="/images/projects/overseas/singapore-cr101-depot.jpg" variant="detail" />
     <div class="container">
       <div class="detail-hero-content">
         <h1>Steel Structure Solutions for Projects in Singapore</h1>

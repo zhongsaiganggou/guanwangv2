@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import '../../../../styles/detail.css';
 
@@ -11,7 +12,7 @@ const description = '面向大跨度工业厂房、仓库与公共建筑的钢�
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/components/steel-truss-hero.jpg');"></div>
+    <HeroBg src="/images/components/steel-truss-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">项目钢结构 · 钢桁架结构</span>

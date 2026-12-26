@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - 客户需求导向 -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/app-warehouse-logistics-hero.jpg');"></div>
+    <HeroBg src="/images/products/app-warehouse-logistics-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">钢结构仓库 · 物流仓储</span>

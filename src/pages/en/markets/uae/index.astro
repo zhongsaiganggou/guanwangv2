@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import '../../../../styles/detail.css';
 
 const title = 'Steel Structure Supplier for UAE Projects | ZhongSai';
@@ -11,7 +12,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=Hello,%20I%20have%20a%20steel
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- 1. Hero / Direct Answer -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">UAE Market</span>

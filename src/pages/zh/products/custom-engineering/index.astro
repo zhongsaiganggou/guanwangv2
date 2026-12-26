@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import ExportDeliveryCTA from '../../../../components/ExportDeliveryCTA.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
@@ -14,7 +15,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/products/custom-engine
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-steel-beam-fabrication.jpg');"></div>
+    <HeroBg src="/images/company/factory-steel-beam-fabrication.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">按图加工 · 定制制造</span>

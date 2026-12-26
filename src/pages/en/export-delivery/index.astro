@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - English Export Delivery Page (detail system rebuild)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
@@ -105,7 +106,7 @@ const relatedLinks = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/export/loading-truck_web.jpg')"></div>
+    <HeroBg src="/images/export/loading-truck_web.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="detail-breadcrumb">
