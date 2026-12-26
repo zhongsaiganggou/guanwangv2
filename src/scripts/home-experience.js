@@ -38,12 +38,16 @@
 
   /* ---------- reveal ---------- */
   var revealEls = [].slice.call(doc.querySelectorAll('.zx-reveal'));
+  var revealAll = function () { revealEls.forEach(function (el) { el.classList.add('is-in'); }); };
   if ('IntersectionObserver' in window && !RM) {
     var ro = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); ro.unobserve(en.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    }, { threshold: 0.08, rootMargin: '0px 0px -4% 0px' });
     revealEls.forEach(function (el) { ro.observe(el); });
-  } else { revealEls.forEach(function (el) { el.classList.add('is-in'); }); }
+    // 安全兜底：后台标签页/快滚/bfcache 等极端情况下不长期留白
+    window.setTimeout(revealAll, 6000);
+    window.addEventListener('pageshow', function (e) { if (e.persisted) revealAll(); });
+  } else { revealAll(); }
 
   /* ---------- hero parallax + counters + scroll cue ---------- */
   var heroMedia = doc.querySelector('.zx-hero-media');
@@ -105,6 +109,7 @@
         }, RM ? 0 : 140);
       };
       pre.src = url;
+      pre.onerror = function () { if (req === solReq && solImg) solImg.style.opacity = '1'; };
     } else if (solImg && item.dataset.alt) {
       solImg.alt = item.dataset.alt;
     }
@@ -153,19 +158,69 @@
   function filtered() { return caseState.filter === 'all' ? CASES : CASES.filter(function (c) { return c.cat === caseState.filter; }); }
   var caseImgs = [].slice.call(doc.querySelectorAll('.zx-case-visual img'));
   var elMeta = doc.getElementById('zxCaseMeta'), elTitle = doc.getElementById('zxCaseTitle'), elSpecs = doc.getElementById('zxCaseSpecs'), elScope = doc.getElementById('zxCaseScope'), elCount = doc.getElementById('zxCaseCount'), elLink = doc.getElementById('zxCaseLink'), elTag = doc.getElementById('zxCaseTag');
+
+  // 共享图片兜底：缩略 WebP 失败时回退原图 JPG（仅重试一次，绝不无限循环）
+  var fallbackBound = typeof WeakSet !== 'undefined' ? new WeakSet() : null;
+  function bindImgFallback(img) {
+    if (!img || (fallbackBound && fallbackBound.has(img))) return;
+    if (fallbackBound) fallbackBound.add(img);
+    img.addEventListener('error', function () {
+      var full = img.getAttribute('data-full');
+      if (full && img.getAttribute('data-used-full') !== '1') {
+        img.setAttribute('data-used-full', '1');
+        img.setAttribute('src', full);
+      }
+    });
+  }
+  function ensureImgSrc(img) {
+    if (img && !img.getAttribute('src') && img.getAttribute('data-src')) img.setAttribute('src', img.getAttribute('data-src'));
+  }
+  // 仅当目标图已就绪（或加载完成）才切换 is-active；慢网下保留上一张可见图，杜绝空白框
+  function showWhenLoaded(img, imgs, token, getToken, onApply) {
+    if (!img) { if (onApply) onApply(); return; }
+    bindImgFallback(img);
+    var apply = function () {
+      if (token !== getToken()) return;
+      imgs.forEach(function (it) { it.classList.toggle('is-active', it === img); });
+      if (onApply) onApply();
+    };
+    if (img.complete && img.naturalWidth > 0) { apply(); return; }
+    ensureImgSrc(img);
+    if (img.complete && img.naturalWidth > 0) { apply(); return; }
+    img.addEventListener('load', apply, { once: true });
+  }
+  function preloadThumbsIdle(imgs) {
+    if (!imgs.length || conn.saveData || (conn.effectiveType && /(^|-)2g$/.test(conn.effectiveType))) return;
+    var idx = 0;
+    function step() {
+      if (idx >= imgs.length) return;
+      var url = imgs[idx++].getAttribute('data-src');
+      if (url) { var pre = new Image(); pre.src = url; }
+      window.setTimeout(step, 120);
+    }
+    window.setTimeout(step, 300);
+  }
+
   function renderCase() {
     var list = filtered(); if (!list.length) return;
     caseState.idx = (caseState.idx + list.length) % list.length;
     var c = list[caseState.idx];
-    caseImgs.forEach(function (img) { var on = img.getAttribute('data-slug') === c.slug; if (on && !img.getAttribute('src') && img.getAttribute('data-src')) img.setAttribute('src', img.getAttribute('data-src')); img.classList.toggle('is-active', on); });
-    if (elMeta) elMeta.textContent = c.meta;
-    if (elTitle) elTitle.textContent = c.name;
-    if (elTag) elTag.textContent = c.tag;
-    if (elScope) elScope.textContent = c.scope;
-    if (elCount) elCount.textContent = (caseState.idx + 1) + ' / ' + list.length;
-    if (elLink) elLink.setAttribute('href', c.href);
-    if (elSpecs) { elSpecs.innerHTML = ''; c.specs.forEach(function (s) { var d = doc.createElement('div'); d.className = 'zx-case-spec'; d.innerHTML = '<dt></dt><dd></dd>'; d.querySelector('dt').textContent = s.label; d.querySelector('dd').textContent = s.value; elSpecs.appendChild(d); }); }
+    var target = null;
+    caseImgs.forEach(function (img) { if (img.getAttribute('data-slug') === c.slug) target = img; });
+    var req = ++caseImgReq;
+    var applyMeta = function () {
+      if (elMeta) elMeta.textContent = c.meta;
+      if (elTitle) elTitle.textContent = c.name;
+      if (elTag) elTag.textContent = c.tag;
+      if (elScope) elScope.textContent = c.scope;
+      if (elCount) elCount.textContent = (caseState.idx + 1) + ' / ' + list.length;
+      if (elLink) elLink.setAttribute('href', c.href);
+      if (elSpecs) { elSpecs.innerHTML = ''; c.specs.forEach(function (s) { var d = doc.createElement('div'); d.className = 'zx-case-spec'; d.innerHTML = '<dt></dt><dd></dd>'; d.querySelector('dt').textContent = s.label; d.querySelector('dd').textContent = s.value; elSpecs.appendChild(d); }); }
+    };
+    if (target) showWhenLoaded(target, caseImgs, req, function () { return caseImgReq; }, applyMeta);
+    else applyMeta();
   }
+  var caseImgReq = 0;
   var tabs = [].slice.call(doc.querySelectorAll('.zx-case-tab'));
   tabs.forEach(function (tab) { tab.addEventListener('click', function () { tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); }); caseState.filter = tab.dataset.filter; caseState.idx = 0; renderCase(); }); });
   var prev = doc.getElementById('zxCasePrev'), next = doc.getElementById('zxCaseNext');
@@ -178,12 +233,34 @@
   var mfgImgs = [].slice.call(doc.querySelectorAll('.zx-mfg-visual img'));
   var mfgFill = doc.getElementById('zxMfgFill');
   var mfgNum = doc.getElementById('zxMfgNum');
+  var mfgImgReq = 0;
   function setMfg(i) {
     mfgSteps.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
-    mfgImgs.forEach(function (img, k) { var on = k === i; if (on && !img.getAttribute('src') && img.getAttribute('data-src')) img.setAttribute('src', img.getAttribute('data-src')); img.classList.toggle('is-active', on); });
+    var target = mfgImgs[i];
+    if (target) { var req = ++mfgImgReq; showWhenLoaded(target, mfgImgs, req, function () { return mfgImgReq; }); }
     if (mfgFill) mfgFill.style.height = ((i + 1) / mfgSteps.length * 100) + '%';
     if (mfgNum) mfgNum.textContent = ('0' + (i + 1)).slice(-2);
   }
+  // 展厅与制造区接近视口后再空闲预载小尺寸缩略图（保护首屏 LCP，兼顾慢网切换）
+  (function idlePreloadGalleries() {
+    if (!('IntersectionObserver' in window)) return;
+    var jobs = [
+      { sel: '.zx-case-visual', imgs: caseImgs },
+      { sel: '.zx-mfg-visual', imgs: mfgImgs },
+    ];
+    jobs.forEach(function (job) {
+      var host = doc.querySelector(job.sel);
+      if (!host) return;
+      var po = new IntersectionObserver(function (en) {
+        if (!en[0].isIntersecting) return;
+        po.disconnect();
+        var run = function () { preloadThumbsIdle(job.imgs); };
+        if ('requestIdleCallback' in window) window.requestIdleCallback(run, { timeout: 1500 });
+        else run();
+      }, { rootMargin: '400px 0px' });
+      po.observe(host);
+    });
+  })();
   if (mfgSteps.length) {
     setMfg(0);
     if ('IntersectionObserver' in window) {

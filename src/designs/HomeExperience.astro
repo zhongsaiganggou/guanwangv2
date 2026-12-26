@@ -153,7 +153,7 @@ const T = c ? {
   fallbackNote: '交互模型加载失败，已保留静态示意。您仍可在线配置或提交图纸。',
   solLabel: '建筑用途', solH2: '从建筑类型开始，<br>不从产品清单开始。',
   solLead: '七类建筑用途对应完整的在线方案列表，每类说明结构范围与交付文件。',
-  solFeatureCap: "工业厂房与生产建筑", solFeatureDesc: solMeta[0].desc, solCta: '查看此类方案详情', wxClose: '关闭二维码浮层', support: '在线客服',
+  solFeatureCap: "工业厂房与生产建筑", solFeatureDesc: solMeta[0].desc, solCta: '查看此类方案详情', wxClose: '关闭二维码浮层', support: '联系我们',
   caseLabel: '代表工程', caseH2: '六个项目，<br>三个行业，同一标准。',
   caseLead: '真实工程记录。吨位、高度与范围按制造数据复核后呈现。',
   caseScopeLabel: '中赛范围', caseAll: '全部项目', casePrev: '上一个', caseNext: '下一个',
@@ -204,7 +204,7 @@ const T = c ? {
   fallbackNote: 'The interactive model failed to load; the static view is kept. You can still configure online or submit drawings.',
   solLabel: 'Building applications', solH2: 'Start from the building type,<br>not a product list.',
   solLead: 'Seven building applications map to the full online solutions list, each stating structural scope and deliverables.',
-  solFeatureCap: "Industrial Plants & Production Buildings", solFeatureDesc: solMeta[0].desc, solCta: 'View solutions for this type', wxClose: 'Close QR popover', support: 'Online support',
+  solFeatureCap: "Industrial Plants & Production Buildings", solFeatureDesc: solMeta[0].desc, solCta: 'View solutions for this type', wxClose: 'Close QR popover', support: 'Contact Us',
   caseLabel: 'Featured projects', caseH2: 'Six projects,<br>three sectors, one standard.',
   caseLead: 'Real project records. Tonnage, height and scope verified against manufacturing data.',
   caseScopeLabel: 'ZhongSai scope', caseAll: 'All projects', casePrev: 'Previous', caseNext: 'Next',
@@ -452,19 +452,19 @@ const buildI18n = c ? {
       </div>
       <div class="zx-case-stage zx-reveal">
         <div class="zx-case-visual">
-          <span class="zx-case-tag" id="zxCaseTag"></span>
-          {cases.map((cs, i) => (<img data-slug={cs.slug} data-src={thumb(cs.image)} src={i === 0 ? thumb(cs.image) : undefined} alt={cs.name} loading="lazy" decoding="async" />))}
+          <span class="zx-case-tag" id="zxCaseTag">{cases[0].tag}</span>
+          {cases.map((cs, i) => (<img class:list={{ 'is-active': i === 0 }} data-slug={cs.slug} data-src={thumb(cs.image)} data-full={cs.image} src={i === 0 ? thumb(cs.image) : undefined} alt={cs.name} loading="lazy" decoding="async" width="960" height="600" />))}
         </div>
         <div class="zx-case-info">
-          <p class="zx-case-meta" id="zxCaseMeta"></p>
-          <h3 id="zxCaseTitle"></h3>
-          <dl class="zx-case-specs" id="zxCaseSpecs"></dl>
-          <p class="zx-case-scope"><strong style="color:var(--zs-on-dark)">{T.caseScopeLabel}：</strong><span id="zxCaseScope"></span></p>
+          <p class="zx-case-meta" id="zxCaseMeta">{cases[0].meta}</p>
+          <h3 id="zxCaseTitle">{cases[0].name}</h3>
+          <dl class="zx-case-specs" id="zxCaseSpecs">{cases[0].specs.map((sp) => (<div class="zx-case-spec"><dt>{sp.label}</dt><dd>{sp.value}</dd></div>))}</dl>
+          <p class="zx-case-scope"><strong style="color:var(--zs-on-dark)">{T.caseScopeLabel}：</strong><span id="zxCaseScope">{cases[0].scope}</span></p>
           <div class="zx-case-nav">
             <button class="zx-case-arrow" type="button" id="zxCasePrev" aria-label={T.casePrev}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></button>
             <button class="zx-case-arrow" type="button" id="zxCaseNext" aria-label={T.caseNext}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></button>
-            <span class="zx-case-count" id="zxCaseCount"></span>
-            <a class="zx-case-link" id="zxCaseLink" href={u('projects/')}><span>{T.caseAll}</span><span aria-hidden="true">→</span></a>
+            <span class="zx-case-count" id="zxCaseCount">1 / {cases.length}</span>
+            <a class="zx-case-link" id="zxCaseLink" href={cases[0].href}><span>{T.caseAll}</span><span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -484,7 +484,7 @@ const buildI18n = c ? {
         <div class="zx-mfg-sticky">
           <div class="zx-mfg-visual">
             <div class="zx-mfg-progress" aria-hidden="true"><div class="zx-mfg-progress-fill" id="zxMfgFill"></div></div>
-            {mfg.map((m, i) => (<img class:list={{ 'is-active': i === 0 }} data-src={thumb(m.img)} src={i === 0 ? thumb(m.img) : undefined} alt={m[lang][0]} loading="lazy" decoding="async" />))}
+            {mfg.map((m, i) => (<img class:list={{ 'is-active': i === 0 }} data-src={thumb(m.img)} data-full={m.img} src={i === 0 ? thumb(m.img) : undefined} alt={m[lang][0]} loading="lazy" decoding="async" width="900" height="1125" />))}
             <span class="zx-mfg-stepnum zx-num" id="zxMfgNum" aria-hidden="true">01</span>
           </div>
         </div>
@@ -587,12 +587,12 @@ const buildI18n = c ? {
 
 <aside class="zx-rail" aria-label={T.railAria}>
   <a class="zx-rail-btn" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WA_BRAND}/></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="#25D366" aria-hidden="true"><path d={WA_BRAND}/></svg>
     <span class="zx-rail-label">{T.wa}</span>
   </a>
   <div class="zx-rail-wx" id="zxRailWx">
     <button class="zx-rail-btn" type="button" id="zxWxBtn" aria-haspopup="dialog" aria-controls="zxWxPanel" aria-expanded="false" aria-label={T.wxOpen}>
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WX_BRAND}/></svg>
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="#07C160" aria-hidden="true"><path d={WX_BRAND}/></svg>
       <span class="zx-rail-label">{T.wx}</span>
     </button>
     <div class="zx-rail-panel" id="zxWxPanel" role="dialog" aria-label={T.wxPanelAria} hidden>
@@ -603,25 +603,28 @@ const buildI18n = c ? {
     </div>
   </div>
   <a class="zx-rail-btn" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <span class="zx-rail-label">{T.mail}</span>
   </a>
-  <a class="zx-rail-btn" href={u('contact/')} aria-label={T.support}>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-4"></path><rect x="2.5" y="12.5" width="4" height="6" rx="1.2"></rect><rect x="17.5" y="12.5" width="4" height="6" rx="1.2"></rect></svg>
+  <a class="zx-rail-btn" href={u('contact/')} aria-label={T.support} title={T.support}>
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="#1F4A70" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
     <span class="zx-rail-label">{T.support}</span>
   </a>
 </aside>
 
 <!-- 底部移动联系栏（≤1023） -->
 <div class="zx-mobilebar" role="group" aria-label={T.barAria}>
-  <a class="zx-mb-cell zx-mb-brand" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WA_BRAND}/></svg><span>{T.wa}</span>
+  <a class="zx-mb-cell" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#25D366" aria-hidden="true"><path d={WA_BRAND}/></svg><span>{T.wa}</span>
   </a>
-  <button class="zx-mb-cell zx-mb-brand" type="button" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={T.wxOpen}>
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WX_BRAND}/></svg><span>{T.wx}</span>
+  <button class="zx-mb-cell" type="button" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={T.wxOpen}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#07C160" aria-hidden="true"><path d={WX_BRAND}/></svg><span>{T.wx}</span>
   </button>
   <a class="zx-mb-cell" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg><span>{T.mail}</span>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{T.mail}</span>
+  </a>
+  <a class="zx-mb-cell" href={u('contact/')} aria-label={T.support} title={T.support}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#1F4A70" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span>{T.support}</span>
   </a>
 </div>
 
