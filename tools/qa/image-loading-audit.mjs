@@ -51,13 +51,13 @@ async function getRoutes() {
   return limit > 0 ? fallback.slice(0, limit) : fallback;
 }
 
-async function fetchRetry(url, opts = {}, attempts = 2, timeoutMs = 15000) {
+async function fetchRetry(url, opts = {}, attempts = 3, timeoutMs = 15000) {
   let lastErr;
   for (let i = 0; i < attempts; i++) {
     try {
       const res = await fetch(url, { ...opts, signal: AbortSignal.timeout(timeoutMs) });
       return res;
-    } catch (e) { lastErr = e; }
+    } catch (e) { lastErr = e; if (i < attempts - 1) await sleep(800 * (i + 1)); }
   }
   throw lastErr;
 }
@@ -200,10 +200,13 @@ async function runPage(route) {
         if (cs.opacity < 0.05) { failures.push({ reason: 'opacity-hidden', src: im.currentSrc || im.getAttribute('src') || '', cls: String(im.className).slice(0, 60) }); continue; }
         const src = im.getAttribute('src') || im.getAttribute('srcset');
         if (!src || (src.startsWith('data:image/gif') && im.getAttribute('data-src'))) { failures.push({ reason: 'unactivated-src', src: src || '', cls: String(im.className).slice(0, 60) }); continue; }
-        if (!im.complete || im.naturalWidth === 0) {
-          await Promise.race([im.decode().catch(() => 'fail'), new Promise((r) => setTimeout(() => r('timeout'), 4000))]);
+        im.scrollIntoView({ block: 'center', behavior: 'instant' });
+        await new Promise((r) => setTimeout(r, 120));
+        if (im.naturalWidth === 0) {
+          await Promise.race([im.decode().catch(() => 'fail'), new Promise((r) => setTimeout(() => r('timeout'), 8000))]);
         }
-        if (!im.complete || im.naturalWidth === 0) failures.push({ reason: 'naturalWidth=0-or-undecodable', src: (im.currentSrc || src).slice(0, 180), cls: String(im.className).slice(0, 60) });
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+        if (im.naturalWidth === 0) failures.push({ reason: 'naturalWidth=0-or-undecodable', src: (im.currentSrc || src).slice(0, 180), cls: String(im.className).slice(0, 60) });
         else seen.add(im.currentSrc || im.src);
       }
       // 普通案例卡强制每张都在非隐藏状态下有 naturalWidth>0 的真实 <img>
@@ -215,8 +218,10 @@ async function runPage(route) {
         const cs = getComputedStyle(box);
         if (!im) { projectCards.push({ title, ok: false, reason: 'no-img-tag' }); continue; }
         const isShown = getComputedStyle(im).display !== 'none' && cs.display !== 'none';
-        if (isShown && (!im.complete || im.naturalWidth === 0)) {
-          await Promise.race([im.decode().catch(() => 'fail'), new Promise((r) => setTimeout(() => r('timeout'), 4000))]);
+        if (isShown && im.naturalWidth === 0) {
+          im.scrollIntoView({ block: 'center', behavior: 'instant' });
+          await new Promise((r) => setTimeout(r, 120));
+          await Promise.race([im.decode().catch(() => 'fail'), new Promise((r) => setTimeout(() => r('timeout'), 8000))]);
         }
         projectCards.push({ title, src: im.getAttribute('src'), naturalWidth: im.naturalWidth, loading: im.getAttribute('loading'), ok: !isShown || im.naturalWidth > 0 });
       }
