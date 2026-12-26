@@ -223,7 +223,7 @@ const relatedLinks = [
         {mfgSteps.map((step, i) => (
           <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
             <div class="mfg-img">
-              <img src={step.img} alt={step.alt} loading={i < 2 ? "eager" : "lazy"} width="400" height="220">
+              <img src={step.img} alt={step.alt} loading="lazy" width="400" height="220">
               <span class="mfg-num">{step.num}</span>
             </div>
             <div class="mfg-body">
