@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:00:46.076Z",
+ "generatedAt": "2026-12-25T09:02:44.903Z",
  "results": [
   {
    "id": "butlermfg",
@@ -396,3 +396,198 @@
    "mobileOverflow": 0
   },
   {
+   "id": "threejs",
+   "url": "https://threejs.org/",
+   "cat": "webgl-showcase",
+   "deep": false,
+   "desktop": {
+    "title": "Three.js – JavaScript 3D Library",
+    "h1": "three.js r188",
+    "h1size": "18px",
+    "fonts": [
+     "\"Roboto Mono\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 0,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "igloo",
+   "url": "https://igloo.inc/",
+   "cat": "webgl-showcase",
+   "deep": true,
+   "desktop": {
+    "title": "Igloo Inc.",
+    "h1": null,
+    "h1size": null,
+    "fonts": [
+     "\"Times New Roman\""
+    ],
+    "sections": 0,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": null,
+    "navLinks": [],
+    "stickyNav": 0,
+    "runningAnimations": 1,
+    "docHeight": 900,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 0,
+    "to": 0,
+    "smoothed": false
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 590
+  },
+  {
+   "id": "framer",
+   "url": "https://www.framer.com/",
+   "cat": "modern-saas",
+   "deep": true,
+   "desktop": {
+    "title": "Framer: Free website builder and AI design agent",
+    "h1": "Framer is the pro website builder with a world-class design agent",
+    "h1size": "54px",
+    "fonts": [
+     "sans-serif",
+     "\"GT Walsheim Medium\""
+    ],
+    "sections": 6,
+    "videos": [
+     {
+      "src": "framerusercontent.com/assets/ejDJI6YCqjhk88qIQ858e36L04E.mp4",
+      "autoplay": false,
+      "muted": true,
+      "loop": true
+     }
+    ],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "Framer",
+     "Platform",
+     "Solutions",
+     "Resources",
+     "Enterprise",
+     "Pricing",
+     "Log in",
+     "Sign up",
+     "Copy logo SVG",
+     "Brand guidelines"
+    ],
+    "stickyNav": 0,
+    "runningAnimations": 20,
+    "docHeight": 12438,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "hover": {
+    "hover": "no-target"
+   },
+   "scrollBehavior": {
+    "from": 8085,
+    "to": 8685,
+    "smoothed": true
+   },
+   "mobileMenu": "no-toggle-found",
+   "mobileOverflow": 0
+  },
+  {
+   "id": "vercel",
+   "url": "https://vercel.com/",
+   "cat": "modern-saas",
+   "deep": false,
+   "desktop": {
+    "title": "Agentic Infrastructure - Vercel",
+    "h1": "Agentic Infrastructure",
+    "h1size": "64px",
+    "fonts": [
+     "GeistSans"
+    ],
+    "sections": 10,
+    "videos": [],
+    "canvas": 0,
+    "heroBg": "none",
+    "navLinks": [
+     "AI SDK",
+     "AI Gateway",
+     "Sandbox",
+     "Passport",
+     "Connect",
+     "eve",
+     "Build and deploy",
+     "Vercel CI",
+     "Fluid Compute",
+     "Content Delivery"
+    ],
+    "stickyNav": 1,
+    "runningAnimations": 0,
+    "docHeight": 5333,
+    "libs": {
+     "gsap": false,
+     "scrollTrigger": false,
+     "three": false,
+     "lenis": false,
+     "locomotive": false,
+     "barba": false,
+     "swiper": false,
+     "next": false,
+     "nuxt": false,
+     "webflow": false,
+     "react": false
+    }
+   },
+   "mobileMenu": "opened",
+   "mobileOverflow": 0
+  }
+ ]
+}

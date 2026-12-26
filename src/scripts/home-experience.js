@@ -102,7 +102,7 @@
     var list = filtered(); if (!list.length) return;
     caseState.idx = (caseState.idx + list.length) % list.length;
     var c = list[caseState.idx];
-    caseImgs.forEach(function (img) { var on = img.getAttribute('data-slug') === c.slug; img.classList.toggle('is-active', on); });
+    caseImgs.forEach(function (img) { var on = img.getAttribute('data-slug') === c.slug; if (on && !img.getAttribute('src') && img.getAttribute('data-src')) img.setAttribute('src', img.getAttribute('data-src')); img.classList.toggle('is-active', on); });
     if (elMeta) elMeta.textContent = c.meta;
     if (elTitle) elTitle.textContent = c.name;
     if (elTag) elTag.textContent = c.tag;
@@ -125,7 +125,7 @@
   var mfgNum = doc.getElementById('zxMfgNum');
   function setMfg(i) {
     mfgSteps.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
-    mfgImgs.forEach(function (img, k) { img.classList.toggle('is-active', k === i); });
+    mfgImgs.forEach(function (img, k) { var on = k === i; if (on && !img.getAttribute('src') && img.getAttribute('data-src')) img.setAttribute('src', img.getAttribute('data-src')); img.classList.toggle('is-active', on); });
     if (mfgFill) mfgFill.style.height = ((i + 1) / mfgSteps.length * 100) + '%';
     if (mfgNum) mfgNum.textContent = ('0' + (i + 1)).slice(-2);
   }

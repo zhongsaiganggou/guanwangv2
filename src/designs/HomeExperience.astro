@@ -47,6 +47,7 @@ const filterKey: Record<string, string> = {
   'cnpc-cracking-furnace': 'energy', 'cnooc-pr6-pipe-rack': 'energy',
   'zhanjiang-logistics-port': 'building', 'shantou-luxshare-electronics-center': 'building',
 };
+const thumb = (p: string) => '/images/home-exp/' + p.split('/').pop()!.replace(/\.(jpg|jpeg|png|webp)$/i, '') + '-900.webp';
 const cases = featuredSlugs.map(slug => {
   const p = projects.find(x => x.slug === slug)!;
   return {
@@ -219,7 +220,7 @@ const buildI18n = c ? {
   <SEOHead title={title} description={description} lang={lang} noindex={isPreview} />
   <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
   <script is:inline>document.documentElement.className += ' js';</script>
-  <link rel="preload" as="image" href="/images/home-v3/plant-aerial-1920.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="/images/home-v3/plant-aerial-1100.jpg" imagesrcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" imagesizes="100vw" fetchpriority="high" />
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
@@ -269,7 +270,7 @@ const buildI18n = c ? {
   <!-- S1 · 电影感首屏 -->
   <section class="zx-hero" id="top">
     <div class="zx-hero-media" aria-hidden="true">
-      <img src="/images/home-v3/plant-aerial-1920.jpg" width="1920" height="864" fetchpriority="high" decoding="async" alt={T.heroAlt} />
+      <img src="/images/home-v3/plant-aerial-1920.jpg" srcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" sizes="100vw" width="1920" height="864" fetchpriority="high" decoding="async" alt={T.heroAlt} />
     </div>
     <div class="zx-hero-scrim" aria-hidden="true"></div>
     <div class="zx-hero-grid" aria-hidden="true"></div>
@@ -378,7 +379,7 @@ const buildI18n = c ? {
       <div class="zx-sol">
         <div class="zx-sol-feature zx-reveal">
           <div class="zx-sol-feature-img">
-            <img id="zxSolImg" src={solutions[0].img} alt={T.solFeatureCap} loading="lazy" decoding="async" />
+            <img id="zxSolImg" src={thumb(solutions[0].img)} alt={T.solFeatureCap} loading="lazy" decoding="async" />
             <div class="zx-sol-feature-cap">
               <h3 id="zxSolTitle">{T.solFeatureCap}</h3>
               <p id="zxSolDesc">{T.solFeatureDesc}</p>
@@ -387,7 +388,7 @@ const buildI18n = c ? {
         </div>
         <div class="zx-sol-list zx-reveal" style="--zd:120ms">
           {solutions.map((s, i) => (
-            <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} data-img={s.img} data-title={s[lang][0]} data-desc={s[lang][1]}>
+            <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} data-img={thumb(s.img)} data-title={s[lang][0]} data-desc={s[lang][1]}>
               <span class="zx-sol-idx">{('0' + (i + 1)).slice(-2)}</span>
               <span><span class="zx-sol-name">{s[lang][0]}</span><span class="zx-sol-scope">{s[lang][1]}</span></span>
               <span class="zx-sol-arrow" aria-hidden="true">→</span>
@@ -414,7 +415,7 @@ const buildI18n = c ? {
       <div class="zx-case-stage zx-reveal">
         <div class="zx-case-visual">
           <span class="zx-case-tag" id="zxCaseTag"></span>
-          {cases.map(cs => (<img data-slug={cs.slug} src={cs.image} alt={cs.name} loading="lazy" decoding="async" />))}
+          {cases.map((cs, i) => (<img data-slug={cs.slug} data-src={thumb(cs.image)} src={i === 0 ? thumb(cs.image) : undefined} alt={cs.name} loading="lazy" decoding="async" />))}
         </div>
         <div class="zx-case-info">
           <p class="zx-case-meta" id="zxCaseMeta"></p>
@@ -445,7 +446,7 @@ const buildI18n = c ? {
         <div class="zx-mfg-sticky">
           <div class="zx-mfg-visual">
             <div class="zx-mfg-progress" aria-hidden="true"><div class="zx-mfg-progress-fill" id="zxMfgFill"></div></div>
-            {mfg.map((m, i) => (<img class:list={{ 'is-active': i === 0 }} src={m.img} alt={m[lang][0]} loading="lazy" decoding="async" />))}
+            {mfg.map((m, i) => (<img class:list={{ 'is-active': i === 0 }} data-src={thumb(m.img)} src={i === 0 ? thumb(m.img) : undefined} alt={m[lang][0]} loading="lazy" decoding="async" />))}
             <span class="zx-mfg-stepnum zx-num" id="zxMfgNum" aria-hidden="true">01</span>
           </div>
         </div>
@@ -469,7 +470,7 @@ const buildI18n = c ? {
     <div class="zx-container zx-wide">
       <div class="zx-export">
         <div class="zx-export-img zx-reveal">
-          <img src="/images/export/loading-truck_web.jpg" alt={c ? '钢构件装柜出口发运' : 'Steel members loaded for export shipment'} loading="lazy" decoding="async" />
+          <img src={thumb('/images/export/loading-truck_web.jpg')} alt={c ? '钢构件装柜出口发运' : 'Steel members loaded for export shipment'} loading="lazy" decoding="async" />
         </div>
         <div class="zx-reveal" style="--zd:120ms">
           <p class="zx-label">{T.expLabel}</p>

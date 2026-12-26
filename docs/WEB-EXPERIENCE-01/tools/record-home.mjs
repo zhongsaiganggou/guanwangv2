@@ -29,42 +29,42 @@ await send('Page.navigate',{url:`${BASE}/${LANG}/`}); await sleep(4000);
 await send('Page.startScreencast',{format:'jpeg',quality:70,maxWidth:W,maxHeight:H,everyFrame:true});
 const scroll=async(sel,extra=900)=>{ await ev(`const e=document.querySelector('${sel}'); if(e) e.scrollIntoView({block:'start',behavior:'instant'}); window.scrollBy(0,-70); await new Promise(r=>setTimeout(r,${extra})); return 1;`); };
 const wait=ms=>sleep(ms);
-try{
-  if(JOURNEY==='full'||JOURNEY==='3d'){
-    await wait(1500);
-    await scroll('#building'); await wait(800);
-    await ev(`document.getElementById('zxStageLoad').click(); await new Promise(r=>setTimeout(r,4000)); return 1;`);
-    // drag rotate
-    await ev(`const cv=document.querySelector('#zxStage canvas'); const r=cv.getBoundingClientRect(); const cx=r.left+r.width/2, cy=r.top+r.height/2;
-      const opt=(x,y)=>({bubbles:true,cancelable:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',button:0,buttons:1});
-      cv.dispatchEvent(new PointerEvent('pointerdown',opt(cx,cy))); await new Promise(r=>setTimeout(r,120));
-      for(let i=1;i<=10;i++){ cv.dispatchEvent(new PointerEvent('pointermove',opt(cx+i*14,cy-i*3))); await new Promise(r=>setTimeout(r,60)); }
-      cv.dispatchEvent(new PointerEvent('pointerup',opt(cx+140,cy-30))); await new Promise(r=>setTimeout(r,700)); return 1;`);
-    for(const m of ['frame','xray','complete']){ await ev(`[...document.querySelectorAll('.zx-mode')].find(b=>b.dataset.mode==='${m}').click(); await new Promise(r=>setTimeout(r,900)); return 1;`); }
-    for(let i=0;i<6;i++){ await ev(`[...document.querySelectorAll('.zx-asm-step')][${i}].click(); await new Promise(r=>setTimeout(r,700)); return 1;`); }
-    await ev(`document.getElementById('zxReset').click(); await new Promise(r=>setTimeout(r,700)); return 1;`);
-  }
-  if(JOURNEY==='full'||JOURNEY==='cases'){
-    await scroll('#solutions'); await wait(700);
-    await ev(`[...document.querySelectorAll('.zx-sol-item')][2].dispatchEvent(new MouseEvent('mouseenter',{bubbles:true})); await new Promise(r=>setTimeout(r,800)); return 1;`);
-    await scroll('#projects'); await wait(800);
-    await ev(`document.getElementById('zxCaseNext').click(); await new Promise(r=>setTimeout(r,800)); return 1;`);
-    await ev(`document.getElementById('zxCaseNext').click(); await new Promise(r=>setTimeout(r,800)); return 1;`);
-    await ev(`[...document.querySelectorAll('.zx-case-tab')].find(b=>b.dataset.filter==='infra').click(); await new Promise(r=>setTimeout(r,900)); return 1;`);
-    await ev(`[...document.querySelectorAll('.zx-case-tab')].find(b=>b.dataset.filter==='all').click(); await new Promise(r=>setTimeout(r,700)); return 1;`);
-  }
-  if(JOURNEY==='full'||JOURNEY==='mfg'){
-    await scroll('#manufacturing'); await wait(700);
-    for(let i=0;i<6;i++){ await ev(`[...document.querySelectorAll('.zx-mfg-step')][${i}].scrollIntoView({block:'center',behavior:'instant'}); await new Promise(r=>setTimeout(r,800)); return 1;`); }
-    await scroll('#export'); await wait(700);
-    await scroll('#inquiry'); await wait(900);
-  }
-  if(JOURNEY==='full' && MODE==='mobile'){
-    await ev(`window.scrollTo(0,0); await new Promise(r=>setTimeout(r,600)); document.getElementById('zxToggle').click(); await new Promise(r=>setTimeout(r,900)); return 1;`);
-    await ev(`document.querySelector('.zx-drawer-close').click(); await new Promise(r=>setTimeout(r,600)); return 1;`);
-  }
-  if(JOURNEY==='full'){ await ev(`window.scrollTo(0,document.body.scrollHeight); await new Promise(r=>setTimeout(r,1200)); return 1;`); }
-}catch(e){ console.log('JOURNEY_ERR',String(e).slice(0,200)); }
+const step=async(name,fn)=>{ try{ await fn(); }catch(e){ console.log('STEP_ERR',name,String(e).slice(0,120)); } };
+const load3D=async()=>{ await ev(`const b=document.getElementById('zxStageLoad'); if(b) b.click(); return 1;`).catch(()=>{});
+  for(let i=0;i<30;i++){ await sleep(500); const has=await ev(`return !!document.querySelector('#zxStage canvas');`).catch(()=>false); if(has) return true; } return false; };
+await step('hero',()=>wait(1500));
+if(JOURNEY==='full'||JOURNEY==='3d'){
+  await step('scroll-building',()=>scroll('#building'));
+  const ok=await load3D(); console.log('3d loaded',ok);
+  await step('drag',()=>ev(`const cv=document.querySelector('#zxStage canvas'); if(!cv) return 0; const r=cv.getBoundingClientRect(); const cx=r.left+r.width/2, cy=r.top+r.height/2;
+    const opt=(x,y)=>({bubbles:true,cancelable:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',button:0,buttons:1});
+    cv.dispatchEvent(new PointerEvent('pointerdown',opt(cx,cy))); await new Promise(r=>setTimeout(r,120));
+    for(let i=1;i<=10;i++){ cv.dispatchEvent(new PointerEvent('pointermove',opt(cx+i*14,cy-i*3))); await new Promise(r=>setTimeout(r,60)); }
+    cv.dispatchEvent(new PointerEvent('pointerup',opt(cx+140,cy-30))); await new Promise(r=>setTimeout(r,700)); return 1;`));
+  for(const m of ['frame','xray','complete']){ await step('mode-'+m,()=>ev(`const b=[...document.querySelectorAll('.zx-mode')].find(b=>b.dataset.mode==='${m}'); if(b)b.click(); await new Promise(r=>setTimeout(r,900)); return 1;`)); }
+  for(let i=0;i<6;i++){ await step('asm-'+i,()=>ev(`const s=[...document.querySelectorAll('.zx-asm-step')][${i}]; if(s)s.click(); await new Promise(r=>setTimeout(r,700)); return 1;`)); }
+  await step('reset',()=>ev(`const b=document.getElementById('zxReset'); if(b)b.click(); await new Promise(r=>setTimeout(r,700)); return 1;`));
+}
+if(JOURNEY==='full'||JOURNEY==='cases'){
+  await step('scroll-solutions',()=>scroll('#solutions'));
+  await step('sol-hover',()=>ev(`const it=[...document.querySelectorAll('.zx-sol-item')][2]; if(it)it.dispatchEvent(new MouseEvent('mouseenter',{bubbles:true})); await new Promise(r=>setTimeout(r,800)); return 1;`));
+  await step('scroll-projects',()=>scroll('#projects'));
+  await step('case-next1',()=>ev(`const b=document.getElementById('zxCaseNext'); if(b)b.click(); await new Promise(r=>setTimeout(r,800)); return 1;`));
+  await step('case-next2',()=>ev(`const b=document.getElementById('zxCaseNext'); if(b)b.click(); await new Promise(r=>setTimeout(r,800)); return 1;`));
+  await step('case-filter-infra',()=>ev(`const b=[...document.querySelectorAll('.zx-case-tab')].find(b=>b.dataset.filter==='infra'); if(b)b.click(); await new Promise(r=>setTimeout(r,900)); return 1;`));
+  await step('case-filter-all',()=>ev(`const b=[...document.querySelectorAll('.zx-case-tab')].find(b=>b.dataset.filter==='all'); if(b)b.click(); await new Promise(r=>setTimeout(r,700)); return 1;`));
+}
+if(JOURNEY==='full'||JOURNEY==='mfg'){
+  await step('scroll-mfg',()=>scroll('#manufacturing'));
+  for(let i=0;i<6;i++){ await step('mfg-'+i,()=>ev(`const s=[...document.querySelectorAll('.zx-mfg-step')][${i}]; if(s)s.scrollIntoView({block:'center',behavior:'instant'}); await new Promise(r=>setTimeout(r,800)); return 1;`)); }
+  await step('scroll-export',()=>scroll('#export'));
+  await step('scroll-inquiry',()=>scroll('#inquiry'));
+}
+if(JOURNEY==='full' && MODE==='mobile'){
+  await step('drawer-open',()=>ev(`window.scrollTo(0,0); await new Promise(r=>setTimeout(r,600)); const b=document.getElementById('zxToggle'); if(b)b.click(); await new Promise(r=>setTimeout(r,900)); return 1;`));
+  await step('drawer-close',()=>ev(`const b=document.querySelector('.zx-drawer-close'); if(b)b.click(); await new Promise(r=>setTimeout(r,600)); return 1;`));
+}
+if(JOURNEY==='full'){ await step('bottom',()=>ev(`window.scrollTo(0,document.body.scrollHeight); await new Promise(r=>setTimeout(r,1200)); return 1;`)); }
 await sleep(800);
 await send('Page.stopScreencast'); await sleep(500);
 console.log('frames',frames);

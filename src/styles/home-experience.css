@@ -306,8 +306,8 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
 .zx-rail-label { position:absolute; right:calc(100% + 10px); top:50%; transform:translateY(-50%); white-space:nowrap; background:var(--zs-ink); color:var(--zs-on-dark); font-size:var(--zs-fs-12); padding:6px 11px; opacity:0; pointer-events:none; transition:opacity .2s; border:1px solid var(--zs-on-dark-line); }
 .zx-rail-btn:hover .zx-rail-label { opacity:1; }
 .zx-rail-wx { position:relative; }
-.zx-rail-panel { position:absolute; right:calc(100% + 12px); top:50%; transform:translateY(-50%); background:var(--zs-surface); border:1px solid var(--zs-line); padding:16px; display:flex; gap:14px; opacity:0; visibility:hidden; transition:opacity .25s, visibility .25s; box-shadow:var(--zs-shadow-2); }
-.zx-rail-wx:hover .zx-rail-panel, .zx-rail-wx:focus-within .zx-rail-panel { opacity:1; visibility:visible; }
+.zx-rail-panel { position:absolute; right:calc(100% + 12px); top:50%; transform:translateY(-50%); background:var(--zs-surface); border:1px solid var(--zs-line); padding:16px; display:none; gap:14px; box-shadow:var(--zs-shadow-2); }
+.zx-rail-wx:hover .zx-rail-panel, .zx-rail-wx:focus-within .zx-rail-panel { display:flex; }
 .zx-rail-qr { margin:0; text-align:center; }
 .zx-rail-qr img { width:120px; height:120px; }
 .zx-rail-qr figcaption { font-size:var(--zs-fs-12); color:var(--zs-text); margin-top:8px; }
