@@ -5,6 +5,8 @@
   'use strict';
   var doc = document;
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches || doc.documentElement.getAttribute('data-rm') === '1';
+  var conn = navigator.connection || {};
+  var LOW = !!(conn.saveData || (navigator.deviceMemory && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4));
 
   /* ---------- header solid ---------- */
   var header = doc.getElementById('zxHeader');
@@ -78,16 +80,69 @@
   var solImg = doc.getElementById('zxSolImg');
   var solTitle = doc.getElementById('zxSolTitle');
   var solDesc = doc.getElementById('zxSolDesc');
+  var solCta = doc.getElementById('zxSolCta');
+  var solFeature = doc.querySelector('.zx-sol-feature');
+  var solReq = 0;
   function setSol(item) {
-    solItems.forEach(function (i) { i.classList.toggle('is-active', i === item); });
-    if (solImg && item.dataset.img) { solImg.style.opacity = '0'; setTimeout(function () { solImg.src = item.dataset.img; solImg.alt = item.dataset.title || solImg.alt; solImg.style.opacity = '1'; }, 200); }
-    if (solTitle) solTitle.textContent = item.dataset.title || '';
-    if (solDesc) solDesc.textContent = item.dataset.desc || '';
+    if (!item) return;
+    solItems.forEach(function (i) {
+      var on = i === item;
+      i.classList.toggle('is-active', on);
+      if (on) i.setAttribute('aria-current', 'true'); else i.removeAttribute('aria-current');
+    });
+    if (solTitle) solTitle.textContent = item.getAttribute('data-title') || '';
+    if (solDesc) solDesc.textContent = item.getAttribute('data-desc') || '';
+    if (solCta && item.getAttribute('href')) solCta.setAttribute('href', item.getAttribute('href'));
+    if (solImg && item.dataset.img && solImg.getAttribute('src') !== item.dataset.img) {
+      var req = ++solReq, url = item.dataset.img, alt = item.getAttribute('data-alt') || item.dataset.title || '';
+      var pre = new Image();
+      pre.onload = function () {
+        if (req !== solReq) return;
+        solImg.style.opacity = '0';
+        setTimeout(function () {
+          if (req !== solReq) return;
+          solImg.src = url; solImg.alt = alt; solImg.style.opacity = '1';
+        }, RM ? 0 : 140);
+      };
+      pre.src = url;
+    } else if (solImg && item.dataset.alt) {
+      solImg.alt = item.dataset.alt;
+    }
   }
+  // 接近方案区时在后台空闲预载 7 张场景图，避免首次跨境加载导致快速划过图片滞后于标题
+  (function preloadSolImages() {
+    if (!solItems.length || !('IntersectionObserver' in window) || conn.saveData) return;
+    var preloaded = false;
+    var sobs = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting || preloaded) return;
+      preloaded = true; sobs.disconnect();
+      var urls = solItems.map(function (it) { return it.dataset.img; }).filter(Boolean);
+      var idx = 0;
+      function next() {
+        if (idx >= urls.length) return;
+        var im = new Image();
+        im.onload = im.onerror = function () { setTimeout(next, 60); };
+        im.src = urls[idx++];
+      }
+      next();
+    }, { rootMargin: '600px' });
+    sobs.observe(solFeature || solItems[0]);
+  })();
   solItems.forEach(function (item) {
-    item.addEventListener('mouseenter', function () { setSol(item); });
+    item.addEventListener('mouseenter', function () { if (window.innerWidth >= 1024) setSol(item); });
     item.addEventListener('focus', function () { setSol(item); });
-    item.addEventListener('click', function (e) { if (window.innerWidth < 1024) { /* mobile: follow link */ } else { e.preventDefault(); setSol(item); } });
+    item.addEventListener('click', function (e) {
+      var isMobileLayout = window.innerWidth < 1024;
+      if (isMobileLayout && !item.classList.contains('is-active')) {
+        e.preventDefault();
+        setSol(item);
+        if (solFeature) solFeature.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'nearest' });
+      } else if (!isMobileLayout) {
+        e.preventDefault();
+        setSol(item);
+      }
+      // mobile 第二次点击已激活项（或直接点特色卡 CTA）进入该类真实分类页
+    });
   });
 
   /* ---------- case gallery ---------- */
@@ -171,6 +226,7 @@
       var i18n = window.__ZX_BUILD_I18N || {};
       var v = m.initBuildingViewer(stage, {
         reducedMotion: RM,
+        lowPower: LOW,
         i18n: i18n,
         onPick: function (d) { if (compName) compName.textContent = d.name; if (compDesc) compDesc.textContent = d.desc; },
       });
@@ -182,11 +238,70 @@
       if (window.console) console.warn('3D viewer unavailable, static poster kept:', err);
     });
   }
-  if (loadBtn) loadBtn.addEventListener('click', loadViewer);
-  // 进入视口后预热（不自动加载，保留用户控制与性能）
+  if (loadBtn) {
+    loadBtn.addEventListener('click', loadViewer);
+    loadBtn.addEventListener('pointerenter', function () { import('./building-viewer.js').catch(function () {}); }, { once: true });
+  }
+  // 进入视口附近后在空闲时段预热 3D JS 模块代码（不初始化 WebGL、不占首屏网络），WebGL 仍由用户点击触发
   if (stage && 'IntersectionObserver' in window) {
-    var so = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { stage.classList.add('is-near'); so.disconnect(); } }, { rootMargin: '200px' });
+    var warmed = false;
+    var so = new IntersectionObserver(function (en) {
+      if (en[0].isIntersecting) {
+        stage.classList.add('is-near');
+        if (!warmed && !LOW && !(conn.saveData)) {
+          warmed = true;
+          var warm = function () { import('./building-viewer.js').catch(function () {}); };
+          if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 2000 }); else setTimeout(warm, 800);
+        }
+        so.disconnect();
+      }
+    }, { rootMargin: '200px' });
     so.observe(stage);
+  }
+
+  /* ---------- desktop rail WeChat independent QR popover ---------- */
+  var wxGroup = doc.getElementById('zxRailWx'), wxBtn = doc.getElementById('zxWxBtn'), wxPanel = doc.getElementById('zxWxPanel'), wxCloseBtn = doc.getElementById('zxWxClose');
+  if (wxGroup && wxBtn && wxPanel) {
+    var wxTimer = null, wxLoaded = false, wxPinned = false, wxSkipFocus = false;
+    var loadQrImgs = function () {
+      if (wxLoaded) return;
+      wxLoaded = true;
+      wxPanel.querySelectorAll('img[data-src]').forEach(function (im) { im.setAttribute('src', im.getAttribute('data-src')); });
+    };
+    var openWx = function () {
+      if (wxTimer) { clearTimeout(wxTimer); wxTimer = null; }
+      loadQrImgs();
+      wxPanel.hidden = false;
+      wxBtn.setAttribute('aria-expanded', 'true');
+    };
+    var closeWx = function () {
+      if (wxTimer) { clearTimeout(wxTimer); wxTimer = null; }
+      wxPanel.hidden = true;
+      wxBtn.setAttribute('aria-expanded', 'false');
+    };
+    wxGroup.addEventListener('mouseenter', function () { if (window.matchMedia('(hover: hover)').matches) openWx(); });
+    wxGroup.addEventListener('mouseleave', function () {
+      if (window.matchMedia('(hover: hover)').matches && !wxPinned) {
+        if (wxTimer) clearTimeout(wxTimer);
+        wxTimer = setTimeout(function () { if (!wxPinned) closeWx(); }, 200);
+      }
+    });
+    wxGroup.addEventListener('focusin', function () { if (wxSkipFocus) return; openWx(); });
+    wxGroup.addEventListener('focusout', function (e) { if (!wxGroup.contains(e.relatedTarget)) { wxPinned = false; closeWx(); } });
+    wxBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (window.matchMedia('(hover: none)').matches) {
+        // 触屏无 hover 设备（如 ≥1024 平板）打开全屏大图弹窗，支持长按识别二维码
+        var mbOpener = doc.querySelector('.zx-mobilebar [data-wx-open]');
+        if (mbOpener) { wxPinned = false; closeWx(); mbOpener.click(); return; }
+      }
+      // 桌面：Hover 只预览，Click 钉住保持打开；再次点击或 Esc/外部点击关闭
+      if (wxPinned && !wxPanel.hidden) { wxPinned = false; closeWx(); } else { wxPinned = true; openWx(); }
+    });
+    var focusWxBtnNoOpen = function () { wxSkipFocus = true; wxBtn.focus(); wxSkipFocus = false; };
+    if (wxCloseBtn) wxCloseBtn.addEventListener('click', function (e) { e.stopPropagation(); wxPinned = false; closeWx(); focusWxBtnNoOpen(); });
+    doc.addEventListener('click', function (e) { if (!wxPanel.hidden && !wxGroup.contains(e.target)) { wxPinned = false; closeWx(); } });
+    doc.addEventListener('keydown', function (e) { if ((e.key === 'Escape' || e.key === 'Esc') && !wxPanel.hidden) { wxPinned = false; closeWx(); focusWxBtnNoOpen(); } });
   }
 
   /* ---------- back to top ---------- */

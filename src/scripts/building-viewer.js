@@ -12,10 +12,10 @@ const CLAD = 0xcfd6da;       // 围护板
 const CONCRETE = 0x8d8d86;
 
 export function initBuildingViewer(container, opts = {}) {
-  const { onPick, onReady, reducedMotion = false } = opts;
+  const { onPick, onReady, reducedMotion = false, lowPower = false } = opts;
   const width = container.clientWidth, height = container.clientHeight;
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setPixelRatio(lowPower ? Math.min(window.devicePixelRatio, 1.25) : Math.min(window.devicePixelRatio, 2));
   renderer.setSize(width, height);
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;

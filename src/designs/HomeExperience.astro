@@ -3,12 +3,12 @@
 // 复用 SEOHead / WeChatQrOverlay / nav-items / configurator-link / seo-structure / projects-data。
 // 保护：URL、Title、Meta、H1、canonical、hreflang、Organization/WebSite JSON-LD、询盘三路径与全部联系入口。
 // 交互：沉浸 Hero、3D 结构浏览器（按需）、方案联动、案例动态展厅、制造工序滚动叙事。
-import '../styles/home-v3-tokens.css';
-import '../styles/home-experience.css';
+import tokensCss from '../styles/home-v3-tokens.css?inline';
+import experienceCss from '../styles/home-experience.css?inline';
 import SEOHead from '../components/SEOHead.astro';
 import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
-import { mainNav, type NavItem } from '../data/nav-items';
+import { mainNav, CATEGORY_PATHS, CATEGORY_LABELS, type NavItem } from '../data/nav-items';
 import { configuratorCopy, configuratorHref, CONFIGURATOR_LINK_ATTRS } from '../data/configurator-link';
 import { projects } from '../data/projects-data';
 
@@ -70,15 +70,50 @@ const caseTabs = [
 ];
 
 /* ---- 建筑用途（编辑式联动）---- */
-const solutions = [
-  { img: '/images/products/01-industrial.jpg', href: u('steel-workshop/'), zh: ['工业厂房与生产建筑', '钢结构车间、生产线厂房与多层工业建筑'], en: ['Industrial Workshops & Plants', 'Steel workshops, production lines and multi-storey industrial buildings'] },
-  { img: '/images/products/04-warehouse-logistics.jpg', href: u('steel-warehouse/'), zh: ['仓储与物流建筑', '大跨度仓库、物流中心与配送园区'], en: ['Warehouses & Logistics', 'Long-span warehouses, logistics centres and distribution parks'] },
-  { img: '/images/products/02-mining-energy.jpg', href: u('solutions/'), zh: ['矿业、能源与重工业', '选矿厂房、管廊、设备框架与重型结构'], en: ['Mining, Energy & Heavy Industry', 'Process plants, pipe racks, equipment frames and heavy structures'] },
-  { img: '/images/products/05-agriculture-special.jpg', href: u('solutions/'), zh: ['农业与养殖建筑', '畜禽舍、温室与农业仓储钢结构'], en: ['Agricultural & Livestock', 'Poultry and cattle sheds, greenhouses and agricultural storage'] },
-  { img: '/images/products/03-commercial-public.jpg', href: u('solutions/'), zh: ['商业与公共建筑', '商业综合体、公共场馆与多层钢框架'], en: ['Commercial & Public', 'Commercial complexes, public venues and multi-storey steel frames'] },
-  { img: '/images/projects/overseas/clean/t2-kingpost.jpg', href: u('projects/singapore-airport-t2-connect/'), zh: ['交通与基础设施', '机场、地铁、车站与桥梁钢结构'], en: ['Transport & Infrastructure', 'Airports, metro, stations and bridge steelwork'] },
-  { img: '/images/products/06-custom-engineering.jpg', href: u('special-custom-steel-structures/'), zh: ['特种与定制钢结构', '异形、大跨度与复杂定制构件'], en: ['Special & Custom Steel', 'Complex, long-span and bespoke fabricated members'] },
+const solMeta = [
+  {
+    key: 'workshop', scope: c ? '钢结构车间、生产线厂房与多层工业建筑' : 'Steel workshops, production lines and multi-storey industrial buildings',
+    desc: c ? '大跨度钢结构厂房、生产车间、装配车间、冶炼钢厂、混凝土搅拌站，支持行车、设备布局、通风与重载需求。' : 'Large-span factory buildings, production and assembly workshops, smelters and concrete batching plants, meeting crane, equipment layout, ventilation and heavy-load requirements.',
+    alt: c ? '钢结构生产车间内部实景：钢柱、钢屋架与黄色桥式行车构成的工业生产空间' : 'Steel production workshop interior with structural steel columns, roof framing and overhead bridge cranes',
+  },
+  {
+    key: 'warehouse', scope: c ? '大跨度仓库、物流中心与配送园区' : 'Long-span warehouses, logistics centres and distribution parks',
+    desc: c ? '钢结构仓库、配送中心、物流枢纽、装卸平台、雨棚、停车棚，支持大净空、货架布局、保温与高仓存储需求。' : 'Steel warehouses, distribution centres, logistics hubs, loading platforms, canopies and carports, for large clear height, racking layout, insulation and high-bay storage.',
+    alt: c ? '钢结构物流仓库外观：带连续装卸月台雨棚与大净空库门的外立面' : 'Steel warehouse exterior with loading dock canopies and wide clear-span bays',
+  },
+  {
+    key: 'mining', scope: c ? '选矿厂房、输送廊道与设备框架' : 'Process plants, pipe racks, equipment frames and heavy structures',
+    desc: c ? '矿山输送结构、电厂钢架、石油管架、设备支撑平台、重工业建筑钢结构、烟囱、料仓，面向重载、振动与恶劣环境设计。' : 'Mine conveying structures, power plant steelwork, petrochemical pipe racks, equipment support platforms, heavy industrial buildings, chimneys and silos, designed for heavy loads, vibration and harsh environments.',
+    alt: c ? '矿区带式输送机廊道钢桁架与转载站塔架结构' : 'Mine belt conveyor gallery steel truss and transfer station tower structure',
+  },
+  {
+    key: 'agri', scope: c ? '畜禽舍、养殖园区与农业仓储' : 'Livestock sheds, farm complexes and agricultural storage',
+    desc: c ? '农业仓储建筑、畜牧棚舍、养鸡场、养牛场、养猪场、温室钢架，考虑通风、防潮、耐腐蚀与使用环境要求。' : 'Agricultural storage buildings, livestock sheds, poultry, cattle and pig farms, greenhouse steel frames, designed for ventilation, damp resistance, corrosion and the operating environment.',
+    alt: c ? '规模化农业养殖园区航拍：成排钢结构畜舍、饲料筒仓与场区道路' : 'Aerial view of a large livestock farm complex with rows of steel shed buildings and feed silos',
+  },
+  {
+    key: 'commercial', scope: c ? '商业综合体、公共场馆与大跨屋盖' : 'Commercial complexes, public venues and long-span roofs',
+    desc: c ? '钢结构购物中心、超市、展厅、汽车 4S 店、医院、学校、酒店、写字楼、博物馆、体育馆，支持大跨度、灵活布局与公共安全要求。' : 'Shopping centres, supermarkets, showrooms, car dealerships, hospitals, schools, hotels, offices, museums and gymnasiums, with large spans, flexible layouts and public-safety requirements.',
+    alt: c ? '体育馆公共建筑大跨度钢网架屋盖与看台空间内部' : 'Gymnasium and public venue interior with long-span steel space-frame roof over spectator stands',
+  },
+  {
+    key: 'transport', scope: c ? '钢桥、机场、车站与市政钢结构' : 'Steel bridges, airports, stations and municipal steelwork',
+    desc: c ? '钢桥梁、人行天桥、飞机库、地铁高铁钢结构、码头港口钢结构、候车亭、隔音屏、高速公路龙门架，按工程规格加工制造。' : 'Steel bridges, pedestrian bridges, aircraft hangars, metro and high-speed rail structures, port and harbour steelwork, shelters, noise barriers and highway gantries, fabricated to project specification.',
+    alt: c ? '跨河钢桁架桥梁：公路桥面与多跨钢桁架承重结构' : 'Steel truss bridge spanning a river with highway deck and multi-span truss girders',
+  },
+  {
+    key: 'special', scope: c ? '阁楼平台、钢夹层与异形定制构件' : 'Mezzanine platforms, steel floors and bespoke steelwork',
+    desc: c ? '异形与双扭曲钢结构、旋转楼梯、LED 显示屏支撑钢架、雨棚结构、夹层、钢平台、幕墙支撑框架、建筑造型钢结构，按图纸定制加工。' : 'Free-form and double-curved steelwork, spiral stairs, LED screen support frames, canopies, mezzanines, steel platforms, curtain-wall support frames and architectural steelwork, fabricated to custom drawings.',
+    alt: c ? '多层钢结构阁楼平台与钢夹层：格栅楼板、钢楼梯与安全栏杆系统' : 'Multi-level steel mezzanine platform and intermediate floors with grating decks, steel stairs and safety railings',
+  },
 ];
+const solCats = solutionsItem.columns[0].items;
+const solutions = solMeta.map((m, i) => ({
+  ...m,
+  href: solCats[i].href,
+  title: solCats[i].label,
+  img: '/images/home-exp/v2/sol-' + m.key + '.avif',
+}));
 
 /* ---- 制造工序（滚动叙事）---- */
 const mfg = [
@@ -118,7 +153,7 @@ const T = c ? {
   fallbackNote: '交互模型加载失败，已保留静态示意。您仍可在线配置或提交图纸。',
   solLabel: '建筑用途', solH2: '从建筑类型开始，<br>不从产品清单开始。',
   solLead: '七类建筑用途对应完整的在线方案列表，每类说明结构范围与交付文件。',
-  solFeatureCap: '工业厂房与生产建筑', solFeatureDesc: '钢结构车间、生产线厂房与多层工业建筑',
+  solFeatureCap: "工业厂房与生产建筑", solFeatureDesc: solMeta[0].desc, solCta: '查看此类方案详情', wxClose: '关闭二维码浮层', support: '在线客服',
   caseLabel: '代表工程', caseH2: '六个项目，<br>三个行业，同一标准。',
   caseLead: '真实工程记录。吨位、高度与范围按制造数据复核后呈现。',
   caseScopeLabel: '中赛范围', caseAll: '全部项目', casePrev: '上一个', caseNext: '下一个',
@@ -169,7 +204,7 @@ const T = c ? {
   fallbackNote: 'The interactive model failed to load; the static view is kept. You can still configure online or submit drawings.',
   solLabel: 'Building applications', solH2: 'Start from the building type,<br>not a product list.',
   solLead: 'Seven building applications map to the full online solutions list, each stating structural scope and deliverables.',
-  solFeatureCap: 'Industrial Workshops & Plants', solFeatureDesc: 'Steel workshops, production lines and multi-storey industrial buildings',
+  solFeatureCap: "Industrial Plants & Production Buildings", solFeatureDesc: solMeta[0].desc, solCta: 'View solutions for this type', wxClose: 'Close QR popover', support: 'Online support',
   caseLabel: 'Featured projects', caseH2: 'Six projects,<br>three sectors, one standard.',
   caseLead: 'Real project records. Tonnage, height and scope verified against manufacturing data.',
   caseScopeLabel: 'ZhongSai scope', caseAll: 'All projects', casePrev: 'Previous', caseNext: 'Next',
@@ -218,9 +253,11 @@ const buildI18n = c ? {
 <html lang={c ? 'zh-CN' : 'en'}>
 <head>
   <SEOHead title={title} description={description} lang={lang} noindex={isPreview} />
-  <link rel="icon" type="image/png" href="/images/logo-official-transparent.png" />
+  <link rel="icon" type="image/svg+xml" href="/images/logo-zs-mark.svg" />
+  <link rel="alternate icon" type="image/png" href="/images/logo-zs-mark-64.png" />
   <script is:inline>document.documentElement.className += ' js';</script>
-  <link rel="preload" as="image" href="/images/home-v3/plant-aerial-1100.jpg" imagesrcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" imagesizes="100vw" fetchpriority="high" />
+  <style is:inline set:html={tokensCss + '\n' + experienceCss}></style>
+  <link rel="preload" as="image" type="image/webp" href="/images/home-exp/v2/hero-960.webp" imagesrcset="/images/home-exp/v2/hero-640.webp 640w, /images/home-exp/v2/hero-960.webp 960w, /images/home-exp/v2/hero-1366.webp 1366w, /images/home-exp/v2/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high" />
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
@@ -233,7 +270,7 @@ const buildI18n = c ? {
 <header class="zx-header" id="zxHeader">
   <div class="zx-header-inner">
     <a class="zx-brand" href={base} aria-label={T.brand}>
-      <img src="/images/logo-horizontal-white-clean.png" alt="" width="359" height="38" decoding="async" />
+      <img src="/images/logo-zs-dark-bg.svg" alt="" width="232" height="50" fetchpriority="high" decoding="async" />
       <span class="zx-sr">{T.brand}</span>
     </a>
     <nav class="zx-nav" aria-label={c ? '主导航' : 'Main navigation'}>
@@ -270,15 +307,15 @@ const buildI18n = c ? {
   <!-- S1 · 电影感首屏 -->
   <section class="zx-hero" id="top">
     <div class="zx-hero-media" aria-hidden="true">
-      <img src="/images/home-v3/plant-aerial-1920.jpg" srcset="/images/home-v3/plant-aerial-1100.jpg 1100w, /images/home-v3/plant-aerial-1920.jpg 1920w" sizes="100vw" width="1920" height="864" fetchpriority="high" decoding="async" alt={T.heroAlt} />
+      <img src="/images/home-exp/v2/hero-1366.webp" srcset="/images/home-exp/v2/hero-640.webp 640w, /images/home-exp/v2/hero-960.webp 960w, /images/home-exp/v2/hero-1366.webp 1366w, /images/home-exp/v2/hero-1920.webp 1920w" sizes="100vw" width="1920" height="820" fetchpriority="high" decoding="async" alt={T.heroAlt} />
     </div>
     <div class="zx-hero-scrim" aria-hidden="true"></div>
     <div class="zx-hero-grid" aria-hidden="true"></div>
     <div class="zx-hero-inner">
-      <p class="zx-hero-eyebrow zx-reveal"><span class="zx-dot" aria-hidden="true"></span><span class="zx-label" style="color:var(--zs-brass-light)">{T.heroEyebrow}</span></p>
-      <h1 class="zx-reveal" style="--zd:80ms" set:html={T.heroH1}></h1>
-      <p class="zx-hero-lead zx-reveal" style="--zd:160ms">{T.heroLead}</p>
-      <div class="zx-paths zx-reveal" style="--zd:240ms" role="group" aria-label={T.pathAria}>
+      <p class="zx-hero-eyebrow zx-hero-in"><span class="zx-dot" aria-hidden="true"></span><span class="zx-label" style="color:var(--zs-brass-light)">{T.heroEyebrow}</span></p>
+      <h1 class="zx-hero-in" set:html={T.heroH1}></h1>
+      <p class="zx-hero-lead zx-hero-in">{T.heroLead}</p>
+      <div class="zx-paths zx-hero-in" role="group" aria-label={T.pathAria}>
         <a class:list={['zx-path', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="hero" data-hero-path="design" aria-disabled={cfgHref ? undefined : 'true'}>
           <span class="zx-path-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8 20.5 7.4v9.2L12 21.2 3.5 16.6V7.4L12 2.8Z"></path><path d="M3.5 7.4 12 12l8.5-4.6M12 12v9.2"></path></svg></span>
           <span class="zx-path-copy">
@@ -298,7 +335,7 @@ const buildI18n = c ? {
           <span class="zx-path-arrow" aria-hidden="true">→</span>
         </a>
       </div>
-      <a class="zx-hero-more zx-reveal" style="--zd:320ms" href={u('projects/')}><span>{T.heroMore}</span><span aria-hidden="true">→</span></a>
+      <a class="zx-hero-more zx-hero-in" href={u('projects/')}><span>{T.heroMore}</span><span aria-hidden="true">→</span></a>
     </div>
     <div class="zx-scroll-cue" aria-hidden="true"><span>{T.scroll}</span><span class="zx-line"></span></div>
     <div class="zx-hero-stats">
@@ -323,9 +360,9 @@ const buildI18n = c ? {
         <div class="zx-stage" id="zxStage">
           <div class="zx-stage-poster" aria-hidden="true">
             <picture>
-              <source type="image/avif" srcset="/images/design-tool/exterior-1600.avif" />
-              <source type="image/webp" srcset="/images/design-tool/exterior-1600.webp" />
-              <img src="/images/design-tool/exterior-1000.webp" alt="" loading="lazy" decoding="async" />
+              <source type="image/avif" srcset="/images/design-tool/v2/exterior-640.avif 640w, /images/design-tool/v2/exterior-1000.avif 1000w" sizes="(max-width: 1023px) 100vw, 58vw" />
+              <source type="image/webp" srcset="/images/design-tool/v2/exterior-640.webp 640w, /images/design-tool/v2/exterior-1000.webp 1000w" sizes="(max-width: 1023px) 100vw, 58vw" />
+              <img src="/images/design-tool/v2/exterior-1000.webp" alt="" loading="lazy" decoding="async" />
             </picture>
           </div>
           <span class="zx-stage-badge">{T.buildBadge}</span>
@@ -379,18 +416,19 @@ const buildI18n = c ? {
       <div class="zx-sol">
         <div class="zx-sol-feature zx-reveal">
           <div class="zx-sol-feature-img">
-            <img id="zxSolImg" src={thumb(solutions[0].img)} alt={T.solFeatureCap} loading="lazy" decoding="async" />
+            <img id="zxSolImg" src={solutions[0].img} alt={solutions[0].alt} width="960" height="720" loading="lazy" decoding="async" />
             <div class="zx-sol-feature-cap">
-              <h3 id="zxSolTitle">{T.solFeatureCap}</h3>
-              <p id="zxSolDesc">{T.solFeatureDesc}</p>
+              <h3 id="zxSolTitle">{solutions[0].title}</h3>
+              <p id="zxSolDesc">{solutions[0].desc}</p>
+              <a id="zxSolCta" class="zx-sol-cta" href={solutions[0].href}><span>{T.solCta}</span><span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
         <div class="zx-sol-list zx-reveal" style="--zd:120ms">
           {solutions.map((s, i) => (
-            <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} data-img={thumb(s.img)} data-title={s[lang][0]} data-desc={s[lang][1]}>
+            <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} aria-current={i === 0 ? 'true' : undefined} data-img={s.img} data-alt={s.alt} data-title={s.title} data-desc={s.desc}>
               <span class="zx-sol-idx">{('0' + (i + 1)).slice(-2)}</span>
-              <span><span class="zx-sol-name">{s[lang][0]}</span><span class="zx-sol-scope">{s[lang][1]}</span></span>
+              <span><span class="zx-sol-name">{s.title}</span><span class="zx-sol-scope">{s.scope}</span></span>
               <span class="zx-sol-arrow" aria-hidden="true">→</span>
             </a>
           ))}
@@ -518,7 +556,7 @@ const buildI18n = c ? {
   <div class="zx-container zx-wide">
     <div class="zx-footer-grid">
       <div>
-        <p class="zx-footer-brand">ZHONGSAI STEEL</p>
+        <p class="zx-footer-logo"><a href={base} aria-label={T.brand}><img src="/images/logo-zs-dark-bg.svg" alt={T.brand} width="232" height="50" loading="lazy" decoding="async" /></a></p>
         <p class="zx-footer-desc">{T.footerDesc}</p>
       </div>
       <nav class="zx-footer-nav" aria-label={T.footerNav}>
@@ -547,25 +585,30 @@ const buildI18n = c ? {
   </div>
 </footer>
 
-<!-- 右侧悬浮联系（≥1024） -->
 <aside class="zx-rail" aria-label={T.railAria}>
   <a class="zx-rail-btn" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WA_BRAND}/></svg>
     <span class="zx-rail-label">{T.wa}</span>
   </a>
-  <div class="zx-rail-wx">
-    <button class="zx-rail-btn" type="button" data-wx-btn aria-haspopup="true" aria-expanded="false" aria-label={T.wxOpen}>
+  <div class="zx-rail-wx" id="zxRailWx">
+    <button class="zx-rail-btn" type="button" id="zxWxBtn" aria-haspopup="dialog" aria-controls="zxWxPanel" aria-expanded="false" aria-label={T.wxOpen}>
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={WX_BRAND}/></svg>
       <span class="zx-rail-label">{T.wx}</span>
     </button>
-    <div class="zx-rail-panel" role="group" aria-label={T.wxPanelAria}>
-      <figure class="zx-rail-qr"><img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption></figure>
-      <figure class="zx-rail-qr"><img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption></figure>
+    <div class="zx-rail-panel" id="zxWxPanel" role="dialog" aria-label={T.wxPanelAria} hidden>
+      <button class="zx-rail-panel-close" type="button" id="zxWxClose" aria-label={T.wxClose}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-iris.png" width="180" height="180" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption></figure>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-export.png" width="180" height="180" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption></figure>
+      <p class="zx-rail-qr-hint">{T.wxHint}</p>
     </div>
   </div>
   <a class="zx-rail-btn" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect><path d="m3.6 6.4 8.4 6.3 8.4-6.3"></path></svg>
     <span class="zx-rail-label">{T.mail}</span>
+  </a>
+  <a class="zx-rail-btn" href={u('contact/')} aria-label={T.support}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-4"></path><rect x="2.5" y="12.5" width="4" height="6" rx="1.2"></rect><rect x="17.5" y="12.5" width="4" height="6" rx="1.2"></rect></svg>
+    <span class="zx-rail-label">{T.support}</span>
   </a>
 </aside>
 
@@ -589,7 +632,7 @@ const buildI18n = c ? {
   <button class="zx-drawer-scrim" type="button" data-drawer-close tabindex="-1" aria-label={T.close}></button>
   <div class="zx-drawer-panel" role="dialog" aria-modal="true" aria-label={T.menu}>
     <div class="zx-drawer-head">
-      <span class="zx-drawer-brand">{T.brand}</span>
+      <span class="zx-drawer-brand"><img src="/images/logo-zs-dark-bg.svg" alt={T.brand} width="232" height="50" decoding="async" /></span>
       <button class="zx-drawer-close" type="button" data-drawer-close aria-label={T.close}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg></button>
     </div>
     <nav class="zx-drawer-nav" aria-label={c ? '移动导航' : 'Mobile navigation'}>
