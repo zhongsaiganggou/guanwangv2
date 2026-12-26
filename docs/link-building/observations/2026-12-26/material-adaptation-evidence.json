@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-26",
+  "weekday": "Saturday",
+  "unitType": "material-adaptation (Saturday, 0 new backlinks)",
+  "gitBase": "4c150ac4d02d962a496c473e928027b725afb1e6",
+  "landingPages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/blog/steel-structure-ndt-testing/",
+      "status": 200,
+      "bytes": 69546,
+      "title": "NDT for Steel Structures: UT, MT & Weld Testing | ZhongSai",
+      "canonicalSelf": true,
+      "robots": "index, follow",
+      "method": "Invoke-WebRequest GET desktop Chrome UA"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/blog/steel-structure-ndt-testing/",
+      "status": 200,
+      "bytes": 67147,
+      "title": "钢结构无损检测（NDT）：超声波、磁粉与焊缝检验 | 中赛钢构",
+      "canonicalSelf": true,
+      "robots": "index, follow",
+      "method": "Invoke-WebRequest GET desktop Chrome UA"
+    }
+  ],
+  "gscCache": {
+    "file": "docs/gsc-history/gsc-queries-2026-12-18.json",
+    "window": "2026-11-21 ~ 2026-12-18",
+    "queries": [
+      {
+        "query": "non destructive testing for steel structures",
+        "impressions": 244,
+        "clicks": 0,
+        "position": 59.1
+      },
+      {
+        "query": "non destructive testing of steel structures",
+        "impressions": 38,
+        "clicks": 0,
+        "position": 56.1
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "path": "docs/link-building/drafts/linkedin-ndt-testing-bilingual.md",
+      "bodyChars": 2680,
+      "links": 3,
+      "hashtags": 14
+    },
+    {
+      "path": "docs/link-building/drafts/jianshu-ndt-testing-zh.txt",
+      "chars": 3377,
+      "paragraphs": 50,
+      "links": 2
+    },
+    {
+      "path": "docs/link-building/drafts/pdf-layout-ndt-testing-en.html",
+      "pdfPath": "docs/link-building/drafts/pdf-layout-ndt-testing-en.pdf",
+      "pdfPages": 5,
+      "pdfBytes": 1052139,
+      "note": "General PDF layout source only; Scribd paused, do not upload to Scribd"
+    }
+  ],
+  "bannedWordCheck": "PASS (0 matches in publishable body / layout HTML)"
+}
