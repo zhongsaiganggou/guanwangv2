@@ -155,3 +155,14 @@
 - **可达性初筛（仅首页 HTTP 状态，未进入深度探测、未绕过）**：tradekey.com 403（Apache Forbidden，带完整浏览器请求头仍 403）；archiexpo.com 403；structurae.net 403；businesslist.my / businesslist.co.ke / businesslist.com.ng 403，businesslist.com.my 域名不解析。仅登记避免重复探测，403 不直接判死。
 - **IndustryStock**：`/en/register` 仍 403（Cloudflare 挑战），免费 Basic 资格仍未核实，未绕过。
 - **结论**：0 新增外链、0 目录提交；Hotfrog / UAE / WhatLaunched / NextGenTools 均无公开页；本轮仅新增候选登记（BuildMost）。证据见 `observations/2026-12-22/directory-recheck.md`、`http-check.json`。
+
+## 十、2026-12-27 周日 观测回检（目录相关条目）
+
+- **Hotfrog**：公开页第 9 次 404（11-27、12-01、12-04、12-06、12-08、12-15、12-20、12-22、12-27），标题 `404 | Not Found - Hotfrog US Business Directory`；后台仍 Pending。60 天窗口约至 2027-01-19，继续低频观察、不重复提交。
+- **Yellow Pages UAE**：`/uae/zhongsai` 200（`index, follow`，canonical 自身），正文 `1 results for Zhongsai Suppliers In UAE`，唯一结果仍是 Timpex Global General Trading，无我方条目；不能把路由页当作已上线。
+- **go4WorldBusiness**：首页 200；未登录、未触碰人机验证，无公开条目 URL，状态不变。
+- **Link Centre**：profile 200、`index, follow`、canonical 自身；2 条官网链接仍无 `rel`（dofollow）→ 仍是唯一可索引的 dofollow 目录资产。
+- **WhatLaunched**：sitemap 4 个子表合计 7,287 条 URL，`zhongsai` 命中 0；仍 Pending（Launch 2027-04-25）。
+- **NextGenTools**：`?s=zhongsai` 为通用目录首页（标题 NextGenTools），HTML 中 `zhongsai` 0 次；仍 Airtable 人工审核。
+- **Telegraph（非目录，附记）**：本轮恢复可达（200、`index, follow`、canonical 自身），但官网链接为 `rel="nofollow"`，结论由 dofollow 降为 nofollow 曝光；按 SOP §9 仅保留、不再新增。
+- 证据：`observations/2026-12-27/http-check.json`、`audit-report.md`。
