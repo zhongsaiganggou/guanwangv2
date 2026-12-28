@@ -1,0 +1,3587 @@
+{
+  "startedAt": "2026-12-25T04:25:21.365Z",
+  "prod": "https://zhongsai-steelstructure.com",
+  "preview": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev",
+  "runs": 3,
+  "env": "headless Chrome local, cold cache, same machine/network; 3 runs median (ttfb/fcp/lcp/cls/longTasks), transfer avg",
+  "cases": {
+    "zh-home-desktop": {
+      "path": "/zh/",
+      "viewport": "1440x900",
+      "prod": [
+        {
+          "lcp": 2900,
+          "lcpEl": "H1.h1",
+          "fcp": 2900,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 74,
+          "ttfb": 835,
+          "domContentLoaded": 3749,
+          "load": 5864,
+          "requests": 23,
+          "transferKB": 817,
+          "encodedKB": 812,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 571286
+            },
+            "fetch": {
+              "count": 1,
+              "tr": 0
+            },
+            "beacon": {
+              "count": 1,
+              "tr": 0
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 2561
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1809
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 3023
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 3527
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 3026
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 3377
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1251
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1255
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1811
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2334
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 397
+            }
+          ],
+          "wallMs": 9396
+        },
+        {
+          "lcp": 1940,
+          "lcpEl": "H1.h1",
+          "fcp": 1940,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 82,
+          "ttfb": 471,
+          "domContentLoaded": 2980,
+          "load": 2980,
+          "requests": 24,
+          "transferKB": 870,
+          "encodedKB": 864,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 13,
+              "tr": 625763
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1175
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 692
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 747
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1055
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1260
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1903
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2202
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2837
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1633
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1388
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 848
+            }
+          ],
+          "wallMs": 6507
+        },
+        {
+          "lcp": 1384,
+          "lcpEl": "H1.h1",
+          "fcp": 1384,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 76,
+          "ttfb": 427,
+          "domContentLoaded": 2347,
+          "load": 3762,
+          "requests": 24,
+          "transferKB": 870,
+          "encodedKB": 864,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 13,
+              "tr": 625763
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1392
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 964
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1112
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1330
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1417
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1628
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1709
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2092
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 766
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 769
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 433
+            }
+          ],
+          "wallMs": 7279
+        }
+      ],
+      "preview": [
+        {
+          "lcp": 2288,
+          "lcpEl": "H1.h1",
+          "fcp": 2288,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 760,
+          "domContentLoaded": 2839,
+          "load": 2840,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215557
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1776
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 836
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 843
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 1324
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1532
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1877
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1880
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1952
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 2108
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2237
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2524
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1009
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1151
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 652
+            }
+          ],
+          "wallMs": 6356
+        },
+        {
+          "lcp": 1624,
+          "lcpEl": "H1.h1",
+          "fcp": 1624,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 434,
+          "domContentLoaded": 1599,
+          "load": 1721,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215499
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 666
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 510
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 704
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 956
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 596
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 958
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1379
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1333
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1514
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1787
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2038
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 958
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1332
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1289
+            }
+          ],
+          "wallMs": 5247
+        },
+        {
+          "lcp": 1716,
+          "lcpEl": "H1.h1",
+          "fcp": 1716,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 409,
+          "domContentLoaded": 1697,
+          "load": 2385,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215557
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 754
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 694
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 803
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 697
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 727
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 727
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1281
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1141
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1229
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1996
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2099
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1354
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1604
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 912
+            }
+          ],
+          "wallMs": 5911
+        }
+      ]
+    },
+    "zh-home-mobile": {
+      "path": "/zh/",
+      "viewport": "390x844 mobile@3x",
+      "prod": [
+        {
+          "lcp": 1604,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1604,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 87,
+          "ttfb": 467,
+          "domContentLoaded": 2682,
+          "load": 2756,
+          "requests": 21,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 817
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1004
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 949
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1086
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1168
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1415
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1500
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1859
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1908
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2034
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 934
+            }
+          ],
+          "wallMs": 6278
+        },
+        {
+          "lcp": 1456,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1276,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 96,
+          "ttfb": 603,
+          "domContentLoaded": 2044,
+          "load": 2857,
+          "requests": 21,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 800
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 616
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 780
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1072
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1333
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1599
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1601
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2063
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1778
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 1780
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1002
+            }
+          ],
+          "wallMs": 6371
+        },
+        {
+          "lcp": 1276,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1100,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 90,
+          "ttfb": 392,
+          "domContentLoaded": 1254,
+          "load": 3321,
+          "requests": 22,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "fetch": {
+              "count": 1,
+              "tr": 0
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 833
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 816
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 957
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1112
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 960
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1305
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1967
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1580
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1803
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2020
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 349
+            }
+          ],
+          "wallMs": 6848
+        }
+      ],
+      "preview": [
+        {
+          "lcp": 1096,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 932,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 204,
+          "domContentLoaded": 1678,
+          "load": 1678,
+          "requests": 20,
+          "transferKB": 1043,
+          "encodedKB": 1037,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215503
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 12,
+              "tr": 800417
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 813
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 756
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 757
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 1351
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1366
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1580
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1929
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 2068
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1399
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1680
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2068
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2143
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1223
+            }
+          ],
+          "wallMs": 5199
+        },
+        {
+          "lcp": 1372,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1360,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 423,
+          "domContentLoaded": 2190,
+          "load": 2263,
+          "requests": 20,
+          "transferKB": 1043,
+          "encodedKB": 1037,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215501
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 12,
+              "tr": 800417
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 712
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 493
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 672
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 954
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 938
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 772
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1323
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1427
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1710
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1711
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1783
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2033
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1080
+            }
+          ],
+          "wallMs": 5777
+        },
+        {
+          "lcp": 1156,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1132,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 411,
+          "domContentLoaded": 1278,
+          "load": 1278,
+          "requests": 20,
+          "transferKB": 1043,
+          "encodedKB": 1037,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215545
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 12,
+              "tr": 800417
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 693
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 1425
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 1158
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 1450
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 884
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1161
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1450
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1161
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1454
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1588
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2050
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2323
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1248
+            }
+          ],
+          "wallMs": 4797
+        }
+      ]
+    },
+    "en-home-desktop": {
+      "path": "/en/",
+      "viewport": "1440x900",
+      "prod": [
+        {
+          "lcp": 2084,
+          "lcpEl": "H1.h1",
+          "fcp": 2084,
+          "cls": 0,
+          "shifts": 1,
+          "longTasks": 1,
+          "longTaskMs": 87,
+          "ttfb": 1398,
+          "domContentLoaded": 2543,
+          "load": 4186,
+          "requests": 24,
+          "transferKB": 870,
+          "encodedKB": 864,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 13,
+              "tr": 625763
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 930
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1009
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 901
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1147
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1488
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1595
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1598
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1817
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 431
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 427
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 893
+            }
+          ],
+          "wallMs": 7713
+        },
+        {
+          "lcp": 660,
+          "lcpEl": "H1.h1",
+          "fcp": 660,
+          "cls": 0,
+          "shifts": 1,
+          "longTasks": 1,
+          "longTaskMs": 88,
+          "ttfb": 249,
+          "domContentLoaded": 1977,
+          "load": 3951,
+          "requests": 24,
+          "transferKB": 870,
+          "encodedKB": 864,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 13,
+              "tr": 625763
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 945
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1136
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1144
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1148
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1616
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 2148
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1345
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1614
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 2147
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 2147
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 415
+            }
+          ],
+          "wallMs": 7477
+        },
+        {
+          "lcp": 832,
+          "lcpEl": "H1.h1",
+          "fcp": 832,
+          "cls": 0,
+          "shifts": 1,
+          "longTasks": 1,
+          "longTaskMs": 82,
+          "ttfb": 415,
+          "domContentLoaded": 2534,
+          "load": 3529,
+          "requests": 24,
+          "transferKB": 870,
+          "encodedKB": 864,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 13,
+              "tr": 625763
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 879
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1106
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1194
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1509
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1631
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1245
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2615
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2364
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1891
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1728
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 411
+            }
+          ],
+          "wallMs": 7042
+        }
+      ],
+      "preview": [
+        {
+          "lcp": 1220,
+          "lcpEl": "H1.h1",
+          "fcp": 1220,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 412,
+          "domContentLoaded": 1280,
+          "load": 1281,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215560
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 683
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 331
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 583
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 716
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 809
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 926
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 662
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1016
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1644
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1707
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1293
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1643
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2234
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1546
+            }
+          ],
+          "wallMs": 4801
+        },
+        {
+          "lcp": 832,
+          "lcpEl": "H1.h1",
+          "fcp": 832,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 217,
+          "domContentLoaded": 1306,
+          "load": 1306,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215557
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1053
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 1215
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 1215
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2540
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1709
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 2540
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1742
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1804
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 2540
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1934
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2125
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 1214
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1211
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 720
+            }
+          ],
+          "wallMs": 4830
+        },
+        {
+          "lcp": 616,
+          "lcpEl": "H1.h1",
+          "fcp": 616,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 219,
+          "domContentLoaded": 1706,
+          "load": 1706,
+          "requests": 22,
+          "transferKB": 957,
+          "encodedKB": 951,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215491
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 14,
+              "tr": 712540
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 907
+            },
+            {
+              "n": "v2/exterior-1000.avif",
+              "t": "img",
+              "kb": 33,
+              "dur": 1751
+            },
+            {
+              "n": "v2/frame-1000.avif",
+              "t": "img",
+              "kb": 47,
+              "dur": 1751
+            },
+            {
+              "n": "v2/xray-1000.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 1751
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 2293
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1792
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 2228
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1878
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 2293
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2313
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 3031
+            },
+            {
+              "n": "contact/wechat-qr-iris.png",
+              "t": "img",
+              "kb": 35,
+              "dur": 550
+            },
+            {
+              "n": "contact/wechat-qr-export.png",
+              "t": "img",
+              "kb": 52,
+              "dur": 1111
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1172
+            }
+          ],
+          "wallMs": 5233
+        }
+      ]
+    },
+    "en-home-mobile": {
+      "path": "/en/",
+      "viewport": "390x844 mobile@3x",
+      "prod": [
+        {
+          "lcp": 1456,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1112,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 69,
+          "ttfb": 585,
+          "domContentLoaded": 2318,
+          "load": 3217,
+          "requests": 21,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 830
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1022
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 956
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1229
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1178
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1350
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1951
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1951
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2131
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2135
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 545
+            }
+          ],
+          "wallMs": 6734
+        },
+        {
+          "lcp": 1396,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 728,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 80,
+          "ttfb": 379,
+          "domContentLoaded": 2977,
+          "load": 3480,
+          "requests": 22,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "fetch": {
+              "count": 1,
+              "tr": 0
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 977
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1157
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1812
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1344
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1528
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1610
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2041
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2258
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 2259
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2338
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 595
+            }
+          ],
+          "wallMs": 7005
+        },
+        {
+          "lcp": 1448,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1448,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 1,
+          "longTaskMs": 89,
+          "ttfb": 255,
+          "domContentLoaded": 1521,
+          "load": 2201,
+          "requests": 21,
+          "transferKB": 825,
+          "encodedKB": 820,
+          "byType": {
+            "link": {
+              "count": 2,
+              "tr": 212941
+            },
+            "script": {
+              "count": 6,
+              "tr": 4139
+            },
+            "img": {
+              "count": 10,
+              "tr": 580188
+            },
+            "xmlhttprequest": {
+              "count": 1,
+              "tr": 300
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1008
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 969
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 776
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1299
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1075
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1538
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1302
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1738
+            },
+            {
+              "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1741
+            },
+            {
+              "n": "workshop/automatic-cutting-line-grid-800.avif",
+              "t": "img",
+              "kb": 42,
+              "dur": 2029
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1250
+            }
+          ],
+          "wallMs": 5727
+        }
+      ],
+      "preview": [
+        {
+          "lcp": 1564,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1104,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 203,
+          "domContentLoaded": 1749,
+          "load": 1750,
+          "requests": 19,
+          "transferKB": 1004,
+          "encodedKB": 999,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215545
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 11,
+              "tr": 760548
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 1103
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 590
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 653
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1244
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1247
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1250
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 1326
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1562
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1612
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1620
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1678
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1088
+            }
+          ],
+          "wallMs": 5263
+        },
+        {
+          "lcp": 1688,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 1688,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 892,
+          "domContentLoaded": 2557,
+          "load": 2557,
+          "requests": 19,
+          "transferKB": 1004,
+          "encodedKB": 999,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215545
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 11,
+              "tr": 760548
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 615
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 485
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 623
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 770
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 801
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 885
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1230
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1362
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 1383
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1667
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 1587
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 753
+            }
+          ],
+          "wallMs": 6075
+        },
+        {
+          "lcp": 1112,
+          "lcpEl": "IMG.hero-bg",
+          "fcp": 784,
+          "cls": 0,
+          "shifts": 0,
+          "longTasks": 0,
+          "longTaskMs": 0,
+          "ttfb": 411,
+          "domContentLoaded": 1888,
+          "load": 2062,
+          "requests": 19,
+          "transferKB": 1004,
+          "encodedKB": 999,
+          "byType": {
+            "link": {
+              "count": 3,
+              "tr": 215501
+            },
+            "script": {
+              "count": 3,
+              "tr": 4238
+            },
+            "img": {
+              "count": 11,
+              "tr": 760548
+            },
+            "other": {
+              "count": 1,
+              "tr": 47696
+            }
+          },
+          "resources": [
+            {
+              "n": "home-v3/hero-1536.jpg",
+              "t": "link",
+              "kb": 197,
+              "dur": 666
+            },
+            {
+              "n": "v2/exterior-1600.avif",
+              "t": "img",
+              "kb": 75,
+              "dur": 855
+            },
+            {
+              "n": "v2/frame-1600.avif",
+              "t": "img",
+              "kb": 96,
+              "dur": 1121
+            },
+            {
+              "n": "v2/xray-1600.avif",
+              "t": "img",
+              "kb": 85,
+              "dur": 1301
+            },
+            {
+              "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+              "t": "img",
+              "kb": 50,
+              "dur": 1552
+            },
+            {
+              "n": "workshop/workshop-cross-bay-grid-800.avif",
+              "t": "img",
+              "kb": 69,
+              "dur": 1967
+            },
+            {
+              "n": "workshop/cnc-drilling-line-grid-800.avif",
+              "t": "img",
+              "kb": 70,
+              "dur": 1743
+            },
+            {
+              "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+              "t": "img",
+              "kb": 48,
+              "dur": 1904
+            },
+            {
+              "n": "workshop/coated-girders-row-grid-800.avif",
+              "t": "img",
+              "kb": 57,
+              "dur": 2054
+            },
+            {
+              "n": "workshop/gantry-crane-columns-grid-800.avif",
+              "t": "img",
+              "kb": 39,
+              "dur": 1811
+            },
+            {
+              "n": "home-v3/eng-kingpost-1750.jpg",
+              "t": "img",
+              "kb": 124,
+              "dur": 2315
+            },
+            {
+              "n": "images/logo-official-transparent.png",
+              "t": "other",
+              "kb": 47,
+              "dur": 1014
+            }
+          ],
+          "wallMs": 5580
+        }
+      ]
+    }
+  },
+  "summary": {
+    "zh-home-desktop": {
+      "viewport": "1440x900",
+      "prod": {
+        "ttfb": 471,
+        "fcp": 1940,
+        "lcp": 1940,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 76,
+        "load": 3762,
+        "requests": 24,
+        "transferKB": 852.3,
+        "lcpEl": "H1.h1",
+        "byType": {
+          "link": {
+            "count": 2,
+            "tr": 212941
+          },
+          "script": {
+            "count": 6,
+            "tr": 4139
+          },
+          "img": {
+            "count": 13,
+            "tr": 625763
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "tr": 300
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 1392
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 964
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 1112
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1330
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1417
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1628
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1709
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 2092
+          },
+          {
+            "n": "contact/wechat-qr-iris.png",
+            "t": "img",
+            "kb": 35,
+            "dur": 766
+          },
+          {
+            "n": "contact/wechat-qr-export.png",
+            "t": "img",
+            "kb": 52,
+            "dur": 769
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 433
+          }
+        ]
+      },
+      "preview": {
+        "ttfb": 434,
+        "fcp": 1716,
+        "lcp": 1716,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "load": 2385,
+        "requests": 22,
+        "transferKB": 957,
+        "lcpEl": "H1.h1",
+        "byType": {
+          "link": {
+            "count": 3,
+            "tr": 215557
+          },
+          "script": {
+            "count": 3,
+            "tr": 4238
+          },
+          "img": {
+            "count": 14,
+            "tr": 712540
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 754
+          },
+          {
+            "n": "v2/frame-1000.avif",
+            "t": "img",
+            "kb": 47,
+            "dur": 694
+          },
+          {
+            "n": "v2/exterior-1000.avif",
+            "t": "img",
+            "kb": 33,
+            "dur": 803
+          },
+          {
+            "n": "v2/xray-1000.avif",
+            "t": "img",
+            "kb": 42,
+            "dur": 697
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 727
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 727
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1281
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1141
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1229
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1996
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 2099
+          },
+          {
+            "n": "contact/wechat-qr-iris.png",
+            "t": "img",
+            "kb": 35,
+            "dur": 1354
+          },
+          {
+            "n": "contact/wechat-qr-export.png",
+            "t": "img",
+            "kb": 52,
+            "dur": 1604
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 912
+          }
+        ]
+      }
+    },
+    "zh-home-mobile": {
+      "viewport": "390x844 mobile@3x",
+      "prod": {
+        "ttfb": 467,
+        "fcp": 1276,
+        "lcp": 1456,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 90,
+        "load": 2857,
+        "requests": 21,
+        "transferKB": 825,
+        "lcpEl": "IMG.hero-bg",
+        "byType": {
+          "link": {
+            "count": 2,
+            "tr": 212941
+          },
+          "script": {
+            "count": 6,
+            "tr": 4139
+          },
+          "img": {
+            "count": 10,
+            "tr": 580188
+          },
+          "fetch": {
+            "count": 1,
+            "tr": 0
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "tr": 300
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 833
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 816
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 957
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 1112
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 960
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1305
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1967
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 1580
+          },
+          {
+            "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1803
+          },
+          {
+            "n": "workshop/automatic-cutting-line-grid-800.avif",
+            "t": "img",
+            "kb": 42,
+            "dur": 2020
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 349
+          }
+        ]
+      },
+      "preview": {
+        "ttfb": 411,
+        "fcp": 1132,
+        "lcp": 1156,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "load": 1678,
+        "requests": 20,
+        "transferKB": 1043,
+        "lcpEl": "IMG.hero-bg",
+        "byType": {
+          "link": {
+            "count": 3,
+            "tr": 215545
+          },
+          "script": {
+            "count": 3,
+            "tr": 4238
+          },
+          "img": {
+            "count": 12,
+            "tr": 800417
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 693
+          },
+          {
+            "n": "v2/exterior-1600.avif",
+            "t": "img",
+            "kb": 75,
+            "dur": 1425
+          },
+          {
+            "n": "v2/frame-1600.avif",
+            "t": "img",
+            "kb": 96,
+            "dur": 1158
+          },
+          {
+            "n": "v2/xray-1600.avif",
+            "t": "img",
+            "kb": 85,
+            "dur": 1450
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 884
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 1161
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1450
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1161
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1454
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1588
+          },
+          {
+            "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 2050
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 2323
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 1248
+          }
+        ]
+      }
+    },
+    "en-home-desktop": {
+      "viewport": "1440x900",
+      "prod": {
+        "ttfb": 415,
+        "fcp": 832,
+        "lcp": 832,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 87,
+        "load": 3951,
+        "requests": 24,
+        "transferKB": 870,
+        "lcpEl": "H1.h1",
+        "byType": {
+          "link": {
+            "count": 2,
+            "tr": 212941
+          },
+          "script": {
+            "count": 6,
+            "tr": 4139
+          },
+          "img": {
+            "count": 13,
+            "tr": 625763
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "tr": 300
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 879
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 1106
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 1194
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1509
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1631
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1245
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 2615
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 2364
+          },
+          {
+            "n": "contact/wechat-qr-iris.png",
+            "t": "img",
+            "kb": 35,
+            "dur": 1891
+          },
+          {
+            "n": "contact/wechat-qr-export.png",
+            "t": "img",
+            "kb": 52,
+            "dur": 1728
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 411
+          }
+        ]
+      },
+      "preview": {
+        "ttfb": 219,
+        "fcp": 832,
+        "lcp": 832,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "load": 1306,
+        "requests": 22,
+        "transferKB": 957,
+        "lcpEl": "H1.h1",
+        "byType": {
+          "link": {
+            "count": 3,
+            "tr": 215491
+          },
+          "script": {
+            "count": 3,
+            "tr": 4238
+          },
+          "img": {
+            "count": 14,
+            "tr": 712540
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 907
+          },
+          {
+            "n": "v2/exterior-1000.avif",
+            "t": "img",
+            "kb": 33,
+            "dur": 1751
+          },
+          {
+            "n": "v2/frame-1000.avif",
+            "t": "img",
+            "kb": 47,
+            "dur": 1751
+          },
+          {
+            "n": "v2/xray-1000.avif",
+            "t": "img",
+            "kb": 42,
+            "dur": 1751
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 2293
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1792
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 2228
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1878
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 2293
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 2313
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 3031
+          },
+          {
+            "n": "contact/wechat-qr-iris.png",
+            "t": "img",
+            "kb": 35,
+            "dur": 550
+          },
+          {
+            "n": "contact/wechat-qr-export.png",
+            "t": "img",
+            "kb": 52,
+            "dur": 1111
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 1172
+          }
+        ]
+      }
+    },
+    "en-home-mobile": {
+      "viewport": "390x844 mobile@3x",
+      "prod": {
+        "ttfb": 379,
+        "fcp": 1112,
+        "lcp": 1448,
+        "cls": 0,
+        "longTasks": 1,
+        "longTaskMs": 80,
+        "load": 3217,
+        "requests": 21,
+        "transferKB": 825,
+        "lcpEl": "IMG.hero-bg",
+        "byType": {
+          "link": {
+            "count": 2,
+            "tr": 212941
+          },
+          "script": {
+            "count": 6,
+            "tr": 4139
+          },
+          "img": {
+            "count": 10,
+            "tr": 580188
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "tr": 300
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 1008
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 969
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 776
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1299
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1075
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 1538
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1302
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 1738
+          },
+          {
+            "n": "workshop/h-beam-assembly-machine-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1741
+          },
+          {
+            "n": "workshop/automatic-cutting-line-grid-800.avif",
+            "t": "img",
+            "kb": 42,
+            "dur": 2029
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 1250
+          }
+        ]
+      },
+      "preview": {
+        "ttfb": 411,
+        "fcp": 1104,
+        "lcp": 1564,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0,
+        "load": 2062,
+        "requests": 19,
+        "transferKB": 1004,
+        "lcpEl": "IMG.hero-bg",
+        "byType": {
+          "link": {
+            "count": 3,
+            "tr": 215501
+          },
+          "script": {
+            "count": 3,
+            "tr": 4238
+          },
+          "img": {
+            "count": 11,
+            "tr": 760548
+          },
+          "other": {
+            "count": 1,
+            "tr": 47696
+          }
+        },
+        "topResources": [
+          {
+            "n": "home-v3/hero-1536.jpg",
+            "t": "link",
+            "kb": 197,
+            "dur": 666
+          },
+          {
+            "n": "v2/exterior-1600.avif",
+            "t": "img",
+            "kb": 75,
+            "dur": 855
+          },
+          {
+            "n": "v2/frame-1600.avif",
+            "t": "img",
+            "kb": 96,
+            "dur": 1121
+          },
+          {
+            "n": "v2/xray-1600.avif",
+            "t": "img",
+            "kb": 85,
+            "dur": 1301
+          },
+          {
+            "n": "workshop/workshop-fabrication-bay-grid-800.avif",
+            "t": "img",
+            "kb": 50,
+            "dur": 1552
+          },
+          {
+            "n": "workshop/workshop-cross-bay-grid-800.avif",
+            "t": "img",
+            "kb": 69,
+            "dur": 1967
+          },
+          {
+            "n": "workshop/cnc-drilling-line-grid-800.avif",
+            "t": "img",
+            "kb": 70,
+            "dur": 1743
+          },
+          {
+            "n": "workshop/box-girder-welding-sparks-grid-800.avif",
+            "t": "img",
+            "kb": 48,
+            "dur": 1904
+          },
+          {
+            "n": "workshop/coated-girders-row-grid-800.avif",
+            "t": "img",
+            "kb": 57,
+            "dur": 2054
+          },
+          {
+            "n": "workshop/gantry-crane-columns-grid-800.avif",
+            "t": "img",
+            "kb": 39,
+            "dur": 1811
+          },
+          {
+            "n": "home-v3/eng-kingpost-1750.jpg",
+            "t": "img",
+            "kb": 124,
+            "dur": 2315
+          },
+          {
+            "n": "images/logo-official-transparent.png",
+            "t": "other",
+            "kb": 47,
+            "dur": 1014
+          }
+        ]
+      }
+    }
+  }
+}

@@ -747,6 +747,12 @@ html[data-rm="1"] .cr-label { transform: translate(0, -50%); transition: opacity
   position: absolute;
   inset: 0;
   z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero-bg img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -766,7 +772,7 @@ html[data-rm="1"] .cr-label { transform: translate(0, -50%); transition: opacity
   display: flex;
   align-items: flex-end;
   padding-top: calc(var(--zs-header-h) + 8px);
-  padding-bottom: calc(96px + max(28px, 12vh));
+  padding-bottom: calc(96px + clamp(24px, 4vh, 44px));
 }
 .hero-copy { width: min(100%, 62rem); max-width: 62rem; }
 .hero-copy > * { max-width: 46ch; }
@@ -814,6 +820,165 @@ html[lang="en"] .hero-lead { max-width: 56ch; }
   border-bottom-color: var(--zs-brass);
 }
 html[lang="en"] .hero-sublink { letter-spacing: 0; }
+/* 首屏双入口（2026-12-25 WEB-DESIGN-02）：A 没有图纸→在线配置 / B 已有图纸→直接询价 */
+.hero-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: clamp(22px, 3.2vh, 34px);
+  max-width: 46rem;
+}
+.hero-copy > .hero-paths { max-width: 46rem; }
+.hero-path {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 108px;
+  padding: 16px 16px 15px;
+  color: var(--zs-on-dark);
+  text-decoration: none;
+  border: 1px solid rgba(245,242,234,.24);
+  background: rgba(11,26,40,.58);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition:
+    border-color var(--zs-dur-2) var(--zs-ease-out),
+    background-color var(--zs-dur-2) var(--zs-ease-out),
+    transform var(--zs-dur-2) var(--zs-ease-out);
+}
+.hero-path--design {
+  border-color: rgba(210,165,95,.72);
+  background: linear-gradient(135deg, rgba(184,134,59,.22) 0%, rgba(11,26,40,.68) 62%);
+}
+.hero-path--design::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  width: 54px;
+  height: 2px;
+  background: var(--zs-brass);
+}
+.hero-path:hover,
+.hero-path:focus-visible {
+  border-color: var(--zs-brass-light);
+  background: rgba(16,36,55,.78);
+  transform: translateY(-2px);
+}
+.hero-path--design:hover,
+.hero-path--design:focus-visible {
+  background: linear-gradient(135deg, rgba(184,134,59,.3) 0%, rgba(11,26,40,.76) 66%);
+}
+.hero-path:focus-visible { outline: 2px solid var(--zs-brass-light); outline-offset: 3px; }
+.hero-path.is-disabled { opacity: .55; pointer-events: none; }
+.hero-path-ico {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-top: 1px;
+  border: 1px solid rgba(210,165,95,.48);
+  color: var(--zs-brass-light);
+  background: rgba(7,19,31,.42);
+}
+.hero-path-ico svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hero-path--quote .hero-path-ico {
+  border-color: rgba(245,242,234,.28);
+  color: rgba(245,242,234,.86);
+}
+.hero-path-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.hero-path-kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  color: rgba(245,242,234,.66);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+.hero-path--design .hero-path-kicker { color: var(--zs-brass-light); }
+.hero-path-tag {
+  padding: 2px 5px;
+  border: 1px solid rgba(210,165,95,.42);
+  color: var(--zs-brass-light);
+  font-size: 9px;
+  letter-spacing: .08em;
+  line-height: 1.2;
+}
+.hero-path--quote .hero-path-tag {
+  border-color: rgba(245,242,234,.22);
+  color: rgba(245,242,234,.64);
+}
+.hero-path-title {
+  display: block;
+  color: var(--zs-on-dark);
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.34;
+  letter-spacing: -.005em;
+}
+html[lang="en"] .hero-path-title { font-size: 14px; line-height: 1.35; }
+.hero-path-note {
+  display: block;
+  color: rgba(245,242,234,.6);
+  font-size: 11.5px;
+  line-height: 1.45;
+  letter-spacing: .015em;
+}
+.hero-path-arrow {
+  margin-left: auto;
+  align-self: center;
+  flex: none;
+  color: var(--zs-brass-light);
+  font-size: 17px;
+  line-height: 1;
+  transition: transform var(--zs-dur-2) var(--zs-ease-out);
+}
+.hero-path:hover .hero-path-arrow { transform: translate(2px, -2px); }
+.hero-path--quote .hero-path-arrow {
+  color: rgba(245,242,234,.82);
+  transform: none;
+}
+.hero-path--quote:hover .hero-path-arrow { transform: translateX(3px); }
+.hero-projects {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-bottom: 3px;
+  color: rgba(245,242,234,.8);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(245,242,234,.24);
+  transition: color var(--zs-dur-2) var(--zs-ease-out), border-color var(--zs-dur-2) var(--zs-ease-out);
+}
+.hero-projects:hover,
+.hero-projects:focus-visible {
+  color: var(--zs-brass-light);
+  border-bottom-color: var(--zs-brass);
+}
+.hero-projects:focus-visible { outline: 2px solid var(--zs-brass-light); outline-offset: 3px; }
+.hero-projects .arrow { transition: transform var(--zs-dur-2) var(--zs-ease-out); }
+.hero-projects:hover .arrow { transform: translateX(3px); }
 /* 首屏数据轨 */
 .data-rail {
   position: absolute;
@@ -1904,6 +2069,30 @@ html[lang="en"] .header-actions { margin-left: auto; }
   }
 .hero-actions .tlink::after { display: none; }
 .hero-sublink { margin-top: 10px; font-size: var(--zs-fs-12); }
+.hero-paths {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-top: 18px;
+    max-width: none;
+  }
+.hero-copy > .hero-paths { max-width: none; }
+.hero-path {
+    align-items: center;
+    min-height: 0;
+    padding: 11px 12px;
+    gap: 10px;
+  }
+.hero-path:hover, .hero-path:focus-visible { transform: none; }
+.hero-path-ico { width: 32px; height: 32px; }
+.hero-path-ico svg { width: 16px; height: 16px; }
+.hero-path-copy { gap: 2px; }
+.hero-path-kicker { font-size: 9.5px; gap: 3px 6px; }
+.hero-path-tag { font-size: 8.5px; padding: 1px 4px; }
+.hero-path-title,
+  html[lang="en"] .hero-path-title { font-size: 14.5px; line-height: 1.3; }
+.hero-path-note { font-size: 11px; line-height: 1.35; }
+.hero-path-arrow { font-size: 15px; }
+.hero-projects { margin-top: 12px; font-size: 12.5px; }
 .data-rail { height: 168px; }
 .rail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, 1fr); }
 .rail-cell { padding: 8px 12px; border-left: 1px solid var(--zs-on-dark-line); }

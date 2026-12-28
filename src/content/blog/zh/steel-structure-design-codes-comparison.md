@@ -86,7 +86,7 @@ EN 1993 是欧洲规范体系的一部分，适用于欧盟各国，并被中东
 
 Eurocode 3 比 GB 或 AISC 更加模块化，分为通用规则、防火、疲劳、节点等多个部分。阿联酋、沙特、尼日利亚、肯尼亚等国的项目常参考欧洲规范，有时附带修改分项系数的国家附录。
 
-![Tekla 结构模型与节点深化设计](/images/engineering/tekla-model.jpg)
+![Tekla 结构模型与节点深化设计](/images/engineering/tekla-model.webp)
 
 ## 钢材牌号对应
 

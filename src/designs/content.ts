@@ -27,9 +27,9 @@ export const brand = {
 };
 
 export const certs = [
-  { code: 'CE EN 1090', label: { en: 'Execution Class 1–3', zh: '执行等级 1–3' } },
-  { code: 'CIDB', label: { en: 'Malaysia, IBS', zh: '马来西亚 CIDB' } },
-  { code: 'ISO 3834-2', label: { en: 'Welding quality', zh: '焊接质量体系' } },
+  { code: 'CE EN 1090-1', label: { en: 'Up to EXC2 · partner-held', zh: '最高 EXC2 · 合作持证' } },
+  { code: 'CIDB IBS', label: { en: 'Malaysia · partner-held', zh: '马来西亚 · 合作持证' } },
+  { code: 'ISO 3834-2', label: { en: 'Welding quality · partner-held', zh: '焊接质量 · 合作持证' } },
 ];
 
 export const solutions = [

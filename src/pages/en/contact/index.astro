@@ -2,7 +2,6 @@
 // ZhongSai V2 - English Contact / Project Inquiry Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
-import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'en';
@@ -37,7 +36,7 @@ const supportItems = [
         </div>
       </div>
       <div class="contact-hero-visual">
-        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="ZhongSai steel structure manufacturing facility" width="600" height="450" loading="eager">
+        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="ZhongSai steel structure manufacturing facility" width="600" height="450" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -50,7 +49,8 @@ const supportItems = [
   </section>
 
   <!-- 3D online design: after the quote form, before support scope — a low-weight strip for visitors without drawings -->
-  <DesignToolPromo lang="en" context="contact" source="contact" variant="compact" />
+
+
 
   <!-- Section 03: What ZhongSai Supports + Boundary + Contact Cards -->
   <section class="hub-section">
@@ -103,6 +103,7 @@ const supportItems = [
         </a>
       </div>
       <p class="email-hint">Click the email to write directly, or tap “Copy” and paste the address into your mailbox.</p>
+      <p class="email-hint">Planning resources: <a href="/en/configurator/">explore a steel building concept online</a> or read our <a href="/en/blog/how-steel-structures-packed-loaded-export/">packing and container loading guide</a>.</p>
     </div>
   </section>
 

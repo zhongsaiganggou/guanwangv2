@@ -58,7 +58,7 @@ translationKey: "steel-structure-detailing-shop-drawings-guide"
 - **数据可导出**——模型可导出 IFC 用于协调，也可导出 NC/DSTV 给车间设备。
 - **修改更快**——设计变更在模型中改一次，自动更新图纸和清单。
 
-![深化设计使用的真实 Tekla 钢结构三维模型](/images/engineering/tekla-model.jpg)
+![深化设计使用的真实 Tekla 钢结构三维模型](/images/engineering/tekla-model.webp)
 
 ## 深化设计流程——分步说明
 
@@ -77,7 +77,7 @@ translationKey: "steel-structure-detailing-shop-drawings-guide"
 
 ![加工图深化阶段](/images/engineering/workflow/step-05-shop-detailing.jpg)
 
-![图纸审批阶段——评审与版本控制](/images/engineering/workflow/step-06-drawing-approval.jpg)
+![图纸审批阶段——评审与版本控制](/images/engineering/workflow/step-06-drawing-approval.webp)
 
 以上三张为出口项目深化流程中的真实工作照片：节点设计、加工图深化与图纸审批。
 

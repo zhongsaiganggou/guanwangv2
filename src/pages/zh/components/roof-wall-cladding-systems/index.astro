@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import '../../../../styles/detail.css';
 
@@ -12,7 +13,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/components/roof-wall-c
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/components/finished-steel-members-stacked.jpg');"></div>
+    <HeroBg src="/images/components/finished-steel-members-stacked.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">屋面 · 墙面 · 围护系统</span>

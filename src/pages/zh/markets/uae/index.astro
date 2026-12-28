@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import '../../../../styles/detail.css';
 
 const title = '阿联酋钢结构供应商与出口交付｜中赛钢构';
@@ -11,7 +12,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- 1. Hero / 直接回答 -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">阿联酋市场</span>
@@ -147,7 +148,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
       </div>
       <div class="image-text-block">
         <div class="itb-image">
-          <img src="/images/engineering/tekla-model.jpg" alt="中赛钢构工程部门使用 Tekla 进行钢结构三维建模与深化" loading="lazy" width="720" height="360" />
+          <img src="/images/engineering/tekla-model.webp" alt="中赛钢构工程部门使用 Tekla 进行钢结构三维建模与深化" loading="lazy" width="720" height="360" />
         </div>
         <div class="itb-content">
           <h3>按项目逐项确认，投产前锁定参数</h3>
@@ -175,7 +176,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
       </div>
       <div class="uae-evidence-grid">
         <figure class="uae-ev">
-          <img src="/images/manufacturing/real/assembly-welding-9821.jpg" alt="中赛中国制造基地内钢结构组立与焊接作业" loading="lazy" width="480" height="220" />
+          <img src="/images/manufacturing/real/assembly-welding-9821.webp" alt="中赛中国制造基地内钢结构组立与焊接作业" loading="lazy" width="480" height="220" />
           <figcaption>钢结构组立与焊接——中赛制造能力</figcaption>
         </figure>
         <figure class="uae-ev">
@@ -187,7 +188,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E
           <figcaption>表面处理与涂装后的干膜厚度检测</figcaption>
         </figure>
       </div>
-      <p class="uae-cert-line">质量按文件化流程管理，焊接质量参照 ISO 3834 原则；项目需要时可按 EN 1090 提供 CE 标识钢结构制造。材质单、焊接记录与检验报告可纳入项目文件包，供顾问审核。</p>
+      <p class="uae-cert-line">质量按文件化流程管理，焊接质量参照 ISO 3834 原则；项目需要时通过所列持证人协调 EN 1090-1（最高 EXC2）钢结构制造，持证人、范围与有效期按项目对照证书原件确认。材质单、焊接记录与检验报告可纳入项目文件包，供顾问审核。</p>
     </div>
   </section>
 

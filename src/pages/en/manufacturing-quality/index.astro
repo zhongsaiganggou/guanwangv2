@@ -1,14 +1,15 @@
 ---
 // ZhongSai V2 - English Manufacturing & Quality Page (detail system rebuild)
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
 
 const lang = 'en';
-const title = 'Steel Fabrication & Quality Control | ZhongSai';
-const description = 'Optimized container loading can reduce freight cost in suitable projects, though actual savings vary by project. ZhongSai is not a standard SKU steel supplier.';
+const title = 'Steel Structure Manufacturing & Quality Control | ZhongSai';
+const description = 'Overseas steel structure fabrication and quality control: drawing review, cutting, fit-up and welding, dimensional checks, coating, marking and export packing.';
 const canonical = 'https://zhongsai-steelstructure.com/en/manufacturing-quality/';
 
 const heroStrip = ['Drawing Review', 'Material Preparation', 'Fabrication & Welding', 'Quality Control', 'Export Delivery Preparation'];
@@ -32,21 +33,21 @@ const mfgSteps = [
     num: '01',
     title: 'Material Preparation',
     desc: 'Plates, sections and supporting materials are received, identified against grade requirements and supported by mill certificates where available; traceability records are maintained per project.',
-    img: '/images/company/factory-yard-gantry-crane.jpg',
+    img: '/images/company/factory-yard-gantry-crane.webp',
     alt: 'Factory yard with gantry crane for steel material storage'
   },
   {
     num: '02',
     title: 'Cutting & Drilling',
     desc: 'CNC cutting and drilling equipment processes steel plates and sections according to shop drawings, with dimensional accuracy and hole positioning controlled.',
-    img: '/images/manufacturing/real/cutting-prep-9809.jpg',
+    img: '/images/manufacturing/real/cutting-prep-9809.webp',
     alt: 'CNC cutting and material preparation at ZhongSai factory'
   },
   {
     num: '03',
     title: 'Fit-up & Welding',
     desc: 'Components are assembled and welded according to approved drawings and applicable project process requirements, with fit-up and welding distortion controlled.',
-    img: '/images/manufacturing/real/assembly-welding-9821.jpg',
+    img: '/images/manufacturing/real/assembly-welding-9821.webp',
     alt: 'H-beam assembly and welding production line'
   },
   {
@@ -118,37 +119,12 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'ISO 3834-2', desc: 'Comprehensive quality requirements for fusion welding', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: '2026-08-25 – 2029-08-24' },
-  { name: 'EN 1090 EXC1–EXC3', desc: 'CE/CPR factory production control for structural steel components', holder: 'Huizhou Donghong Steel Structure Co., Ltd.', valid: 'Issued 2026-08-26' },
-  { name: 'CIDB IBS', desc: 'Malaysian Industrialised Building System registration (Distributor category)', holder: 'CFS Trading & Construction Sdn. Bhd. / Huizhou Huijing factory', valid: '2026-01-23 – 2027-01-23' }
+  { name: 'EN 1090-1 CE (EXC2)', desc: 'Structural steel components, EN 1090-1:2009+A1:2011, execution class up to EXC2', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)', no: '1381-CPR-902', valid: 'Conditional — valid while the harmonised standard and manufacturing/FPC conditions remain unchanged, subject to surveillance audits' },
+  { name: 'ISO 3834-2', desc: 'Fusion welding of steel structures, EN ISO 3834-2:2021', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)', no: '24/1028-3834', valid: '2024-01-10 – 2027-01-09' },
+  { name: 'CIDB IBS', desc: 'Metal Framing System – Bridge and Structural Steel Components (Distributor category)', holder: 'CFS TRADING & CONSTRUCTION SDN. BHD. (1582006-U); registered factory: HUIZHOU HUIJING STEEL STRUCTURE CO., LTD. (Boluo, Huizhou)', no: 'IBS231/039', valid: '2026-01-23 – 2027-01-23' }
 ];
 
-const faqs = [
-  {
-    q: 'Can ZhongSai manufacture based on client-issued drawings?',
-    a: 'Yes. ZhongSai can fabricate steel structures based on client-issued structural drawings, general arrangement drawings and shop drawings. We can also support shop detailing coordination before production where required by the project. All fabrication is based on approved drawings and project technical specifications.'
-  },
-  {
-    q: 'Can you support shop detailing before production?',
-    a: 'Yes. ZhongSai can support structural detailing and shop drawing coordination as part of the project scope, including connection detailing, member scheduling and fabrication drawing preparation. The specific scope of detailing responsibility is determined per project contract and drawing requirements.'
-  },
-  {
-    q: 'How do you control steel fabrication quality?',
-    a: 'Quality control is organized by manufacturing stage: material grade and certificate verification at incoming inspection, dimensional and hole position checks after cutting, geometry and fit-up verification during assembly, visual and project-required NDT during welding, surface preparation and coating inspection after treatment, and final dimensional and marking verification before packing. Specific inspection methods and acceptance criteria are per project technical requirements.'
-  },
-  {
-    q: 'Can complex steel structures be trial assembled before shipment?',
-    a: 'Trial assembly or partial pre-assembly can be arranged for complex trusses, platforms, special connections and infrastructure structures where required by the project. Not all projects require full trial assembly. The need and scope of trial assembly are determined based on project complexity, client requirements and contract specifications.'
-  },
-  {
-    q: 'How are components marked for overseas installation?',
-    a: 'Components are marked and numbered based on shop drawings, installation sequence requirements and project identification systems. Each component is identified with its drawing reference, member ID and packing group. This helps overseas installation teams correctly identify, locate and erect components according to the installation sequence, reducing site confusion and errors.'
-  },
-  {
-    q: 'Do you provide local construction?',
-    a: 'ZhongSai provides design/detailing coordination, steel structure fabrication, export supply and technical installation guidance. Local civil works, foundation construction, on-site labor installation and local government approvals are normally handled by local contractors or the project owner\'s appointed construction team. Specific scope is determined per project contract.'
-  }
-];
+
 
 const relatedLinks = [
   { name: 'Engineering Design', href: '/en/engineering-design/', desc: 'Structural coordination, shop detailing and connection engineering supporting fabrication.' },
@@ -165,7 +141,7 @@ const relatedLinks = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-overview-9819.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/factory-overview-9819.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="hub-breadcrumb"><a href="/en/">Home</a><span>/</span><span>Manufacturing &amp; Quality</span></div>
@@ -247,7 +223,7 @@ const relatedLinks = [
         {mfgSteps.map((step, i) => (
           <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
             <div class="mfg-img">
-              <img src={step.img} alt={step.alt} loading={i < 2 ? "eager" : "lazy"} width="400" height="220">
+              <img src={step.img} alt={step.alt} loading="lazy" width="400" height="220">
               <span class="mfg-num">{step.num}</span>
             </div>
             <div class="mfg-body">
@@ -370,7 +346,7 @@ const relatedLinks = [
         </figure>
       </div>
       <div style="margin-top: 24px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13.5px; line-height: 1.7;"><strong>Important:</strong> The specific corrosion protection system is determined based on project environment, corrosion category, client specification, local standards and design life requirements. We do not apply a one-size-fits-all coating system to all projects, and do not commit to a fixed protection life without project engineering analysis.</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>Note:</strong> These certificates are held by the third-party certificate holders named above and are not certificates issued to Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd. Holder, certificate number, scope and validity are confirmed against the original certificates; applicability to a specific project is confirmed before quotation.</p>
       </div>
     </div>
   </section>
@@ -414,7 +390,7 @@ const relatedLinks = [
           <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
             <h4>{cert.name}</h4>
             <p>{cert.desc}</p>
-            <span class="cert-meta">Holder: {cert.holder} · {cert.valid}</span>
+            <span class="cert-meta">Certificate No.: {cert.no} · Holder: {cert.holder} · Validity: {cert.valid}</span>
           </div>
         ))}
       </div>
@@ -548,17 +524,78 @@ const relatedLinks = [
         <p>Common questions about ZhongSai steel structure fabrication, quality control and export delivery.</p>
       </div>
       <div class="detail-faq">
-        {faqs.map((faq, i) => (
-          <div class={`faq-item reveal reveal-delay-${(i % 4) + 1}`}>
+          <div class="faq-item reveal reveal-delay-1">
             <button class="faq-question" aria-expanded="false">
-              {faq.q}
+              Can ZhongSai manufacture based on client-issued drawings?
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              <div class="faq-answer-inner">{faq.a}</div>
+              <div class="faq-answer-inner">Yes. ZhongSai can fabricate steel structures based on client-issued structural drawings, general arrangement drawings and shop drawings. We can also support shop detailing coordination before production where required by the project. All fabrication is based on approved drawings and project technical specifications.</div>
             </div>
           </div>
-        ))}
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              Can you support shop detailing before production?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes. ZhongSai can support structural detailing and shop drawing coordination as part of the project scope, including connection detailing, member scheduling and fabrication drawing preparation. The specific scope of detailing responsibility is determined per project contract and drawing requirements.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              How do you control steel fabrication quality?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Quality control is organized by manufacturing stage: material grade and certificate verification at incoming inspection, dimensional and hole position checks after cutting, geometry and fit-up verification during assembly, visual and project-required NDT during welding, surface preparation and coating inspection after treatment, and final dimensional and marking verification before packing. Specific inspection methods and acceptance criteria are per project technical requirements.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              Can complex steel structures be trial assembled before shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Trial assembly or partial pre-assembly can be arranged for complex trusses, platforms, special connections and infrastructure structures where required by the project. Not all projects require full trial assembly. The need and scope of trial assembly are determined based on project complexity, client requirements and contract specifications.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <button class="faq-question" aria-expanded="false">
+              How are components marked for overseas installation?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Components are marked and numbered based on shop drawings, installation sequence requirements and project identification systems. Each component is identified with its drawing reference, member ID and packing group. This helps overseas installation teams correctly identify, locate and erect components according to the installation sequence, reducing site confusion and errors.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <button class="faq-question" aria-expanded="false">
+              Do you provide local construction?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">ZhongSai provides design/detailing coordination, steel structure fabrication, export supply and technical installation guidance. Local civil works, foundation construction, on-site labor installation and local government approvals are normally handled by local contractors or the project owner's appointed construction team. Specific scope is determined per project contract.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <button class="faq-question" aria-expanded="false">
+              What quality records can be provided with the shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Documentation is agreed at quotation and confirmed against the project specification. Typical records can include material certificates, inspection records, packing lists and other project-required quality documents. The exact document package, language and number of copies are confirmed before production.</div>
+            </div>
+          </div>
+          <div class="faq-item reveal reveal-delay-4">
+            <button class="faq-question" aria-expanded="false">
+              Can a third-party inspection be arranged before shipment?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes. The buyer or its appointed inspection agency can carry out inspection at the manufacturing base. ZhongSai can coordinate access, inspection timing and the required quality records. Inspection scope, fees and notice period are agreed in the contract.</div>
+            </div>
+          </div>
       </div>
     </div>
   </section>

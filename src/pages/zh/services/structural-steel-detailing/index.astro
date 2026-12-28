@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
 
-const title = '钢结构深化设计与加工图服务 | 中赛钢构';
-const description = '中赛钢构提供钢结构深化设计与加工图服务，包括加工图、制造图纸和图纸审核协调，基于项目图纸和技术要求为钢结构制造和出口项目提供支持。';
+const title = '钢结构深化设计与加工图服务｜加工图、制造图与图纸审核｜中赛钢构';
+const description = '钢结构深化与加工图服务：依据已批准的结构设计，提供加工图、制造图、构件与节点详图、图纸审核协调及构件编号信息，支持工厂制造与出口。';
 const lang = 'zh';
 const canonical = 'https://zhongsai-steelstructure.com/zh/services/structural-steel-detailing/';
 ---
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/services/structural-st
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-steel-beam-fabrication.jpg');"></div>
+    <HeroBg src="/images/company/factory-steel-beam-fabrication.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">深化设计 · 加工图 · 制造</span>
@@ -94,7 +95,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/services/structural-st
       </div>
       <div class="image-text-block" style="margin-top: 48px;">
         <div class="itb-image">
-          <img src="/images/manufacturing/real/steel-welding-assembly-9822.jpg" alt="加工图支持数控切割和焊接制造" loading="lazy">
+          <img src="/images/manufacturing/real/steel-welding-assembly-9822.webp" alt="加工图支持数控切割和焊接制造" loading="lazy">
         </div>
         <div class="itb-content">
           <h3>加工图如何支持制造</h3>
@@ -360,6 +361,28 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/services/structural-st
           <div class="faq-answer" id="faq-detailing-zh-04" hidden>
             <div class="faq-answer-inner">
               <p>制造图纸基于确认的结构图、项目技术规格、连接要求、材料要求和约定的项目范围完成。如果某些信息尚未提供，中赛钢构可以审核现有文件，并识别制造图纸完成前可能需要补充的其他信息。</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-detailing-zh-05">
+            <span>深化设计文件包通常包含哪些内容？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-detailing-zh-05" hidden>
+            <div class="faq-answer-inner">
+              <p>深化设计文件包通常包括加工图、制造图、构件与连接节点详图、构件清单或编号表，以及与项目团队协调的图纸版本。具体交付清单、图纸格式和审核阶段在工作开始前按项目范围约定。</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-detailing-zh-06">
+            <span>中赛可以提供结构设计或盖章图纸吗？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-detailing-zh-06" hidden>
+            <div class="faq-answer-inner">
+              <p>中赛提供钢结构深化设计与制造协调，不提供结构设计认证或盖章结构图。结构设计、设计计算及当地专业签章由项目具备资质的结构工程师负责。深化设计依据已批准的设计文件和项目技术规格开展。</p>
             </div>
           </div>
         </div>

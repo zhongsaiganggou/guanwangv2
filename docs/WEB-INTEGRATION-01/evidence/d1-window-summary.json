@@ -1,0 +1,50 @@
+[
+  {
+    "win": "7d",
+    "total": 1,
+    "test_rows": 0,
+    "real_rows": 1,
+    "real_drawings": 0,
+    "real_wh_fail": 0
+  },
+  {
+    "win": "prev7",
+    "total": 0,
+    "test_rows": null,
+    "real_rows": null,
+    "real_drawings": null,
+    "real_wh_fail": null
+  },
+  {
+    "win": "28d",
+    "total": 2,
+    "test_rows": 0,
+    "real_rows": 2,
+    "real_drawings": 1,
+    "real_wh_fail": 0
+  },
+  {
+    "win": "prev28",
+    "total": 12,
+    "test_rows": 1,
+    "real_rows": 11,
+    "real_drawings": 10,
+    "real_wh_fail": 0
+  },
+  {
+    "win": "90d",
+    "total": 29,
+    "test_rows": 10,
+    "real_rows": 19,
+    "real_drawings": 16,
+    "real_wh_fail": 1
+  },
+  {
+    "win": "prev90",
+    "total": 21,
+    "test_rows": 0,
+    "real_rows": 21,
+    "real_drawings": 17,
+    "real_wh_fail": 2
+  }
+]

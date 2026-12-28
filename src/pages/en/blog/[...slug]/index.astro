@@ -2,6 +2,9 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import { getBlogCover } from '../../../../data/blogCovers';
+import DesignToolPromo from '../../../../components/DesignToolPromo.astro';
+import DesignToolInline from '../../../../components/DesignToolInline.astro';
+import { articleDesignToolTier } from '../../../../data/configurator-link';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => {
@@ -43,6 +46,7 @@ const cover = getBlogCover(post.data.coverImage);
 
 // 从post.id中提取slug，格式为 en/slug.md 或 zh/slug.md
 const slug = post.id.replace(/^en\//, '').replace(/\.md$/, '');
+const promoArticleTier = articleDesignToolTier(slug);
 
 const seoTitle = post.data.seoTitle || `${post.data.title} | ZhongSai`;
 const metaDescription = post.data.metaDescription || post.data.excerpt || '';
@@ -188,6 +192,13 @@ const articleJsonLd = {
             <a href="/en/contact/#quote-form" class="btn btn-primary">Send Project Requirements</a>
           </div>
         </footer>
+
+        {promoArticleTier === 'B' && (
+          <DesignToolPromo lang="en" context="article" source="article" variant="compact" tier="B" />
+        )}
+        {promoArticleTier === 'C' && (
+          <DesignToolInline lang="en" source="article" />
+        )}
 
         {related.length > 0 && (
           <section class="article-related" aria-label="Related reading">

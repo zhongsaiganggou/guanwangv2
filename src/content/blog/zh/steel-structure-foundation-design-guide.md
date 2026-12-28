@@ -43,7 +43,7 @@ translationKey: "steel-structure-foundation-design-guide"
 
 基础尺寸过小，地基应力超过容许值，建筑会不均匀沉降。锚栓位置偏差，柱底板孔位对不上。基础顶面标高错误，钢柱长度不匹配。
 
-![工厂内钢柱底板与锚栓孔](/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg)
+![工厂内钢柱底板与锚栓孔](/images/blog/overhead-crane-workshop-design/crane-column-detail.webp)
 
 *工厂内加工完成的钢柱底板，带加劲肋和锚栓孔。柱底板是钢框架与混凝土基础之间的连接界面。*
 

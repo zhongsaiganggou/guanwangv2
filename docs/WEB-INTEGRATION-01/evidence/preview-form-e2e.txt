@@ -1,0 +1,26 @@
+WEB-INTEGRATION-01 Preview form E2E evidence
+Date: 2026-12-25 (Asia/Shanghai)
+Preview: https://80456a97.zhongsai-website-v2.pages.dev
+
+[1] Browser automation check (built-in browser + local Chrome headless/visible)
+- /en/contact/ form loads on Preview; form id=quote-form-form; all fields filled; no real submission occurred.
+- Turnstile widget renders container (data-rendered=true) but produces no iframe/token (window.turnstile undefined; no cf-turnstile-response).
+- Same behavior observed on production https://zhongsai-steelstructure.com/en/contact/ in the same built-in browser (token=0, no iframe).
+- Therefore no submit click was executed (not bypassing verification). Per task rule: no password/OTP/scan/doc substitution and no CAPTCHA bypass.
+- Evidence: evidence/preview-form-e2e.json, evidence/preview-form-e2e.log, evidence/screenshots/preview-form-e2e-blocked.png
+
+[2] API boundary check without token (no DB write path)
+POST https://80456a97.zhongsai-website-v2.pages.dev/api/project-inquiry -> 400 {"success":false,"code":"TURNSTILE_MISSING","message":"Verification token is required"}
+
+[3] Cloudflare Pages project config (wrangler pages download config zhongsai-website-v2, temp copy)
+- Preview default env: PREVIEW_MODE="true", PUBLIC_IS_PREVIEW="true"; D1 LEADS_DB=631b29f3-1bf3-47fa-9573-2a6e29ad75e1 (zhongsai-leads-preview); R2 bucket=zhongsai-lead-files-preview.
+- Production env: D1 LEADS_DB=fadaebf1-1310-4512-9e8c-1cd415cf34eb (zhongsai-leads); R2 bucket=zhongsai-lead-files.
+- Note: downloaded config shows Preview D1 database_name field "LEADS_DB" (wrangler export quirk); database_id matches preview DB.
+
+[4] D1 counts (before/after boundary check; no write)
+- PRODUCTION (zhongsai-leads): total=50, test_rows=10, latest=2026-12-20 00:59:47
+- PREVIEW (zhongsai-leads-preview): total=11, test_rows=11, latest=2026-12-07 10:33:04
+
+[5] Conclusion
+- Preview form E2E blocked by Turnstile token not being issued in this automation/network environment (also fails identically on production). No submission was sent; no test record was written to Production or Preview D1.
+- Required to close: a human-run browser session manually completes Turnstile and submits the synthetic Preview form; then verify preview D1 test_record=1/test_rows increment and production D1 unchanged.

@@ -1,0 +1,64 @@
+---
+// DesignToolInline.astro — C 级页面的轻量设计台文字链接（WEB-INTEGRATION-01）
+// 仅用于低相关但可能处于前期规划阶段的页面；不插入大型视觉板块，不干扰主 CTA / 表单。
+import {
+  CONFIGURATOR_LINK_ATTRS,
+  configuratorHref,
+  type ConfiguratorLang,
+  type ConfiguratorSource,
+} from '../data/configurator-link';
+
+interface Props {
+  lang: ConfiguratorLang;
+  source?: ConfiguratorSource;
+}
+const { lang, source = 'planning' } = Astro.props;
+const href = configuratorHref(lang);
+const enabled = Boolean(href);
+const isZh = lang === 'zh';
+---
+
+{enabled && (
+  <aside class="dt-inline" data-design-tool-inline data-design-tool-tier="C">
+    <div class="container">
+      <p>
+        <span>{isZh ? '正在规划新的钢结构建筑？可先用在线 3D 配置工具探索初步体量与布局（概念方案示意）。' : 'Planning a new steel building? Start with the online 3D configurator to explore an initial massing and layout (concept scheme only).'}</span>
+        <a
+          href={href}
+          {...CONFIGURATOR_LINK_ATTRS}
+          data-configurator-link="true"
+          data-configurator-source={source}
+        >{isZh ? '打开 3D 配置工具' : 'Open the 3D configurator'}<span aria-hidden="true"> ↗</span></a>
+      </p>
+    </div>
+  </aside>
+)}
+
+<style>
+  .dt-inline {
+    padding: 18px 0;
+    background: #f7f5ef;
+    border-top: 1px solid #e4dfd3;
+    border-bottom: 1px solid #e4dfd3;
+  }
+  .dt-inline p {
+    margin: 0;
+    color: #47545f;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .dt-inline a {
+    margin-left: 6px;
+    color: #7a5418;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .dt-inline a:hover { color: #0b1a28; }
+  .dt-inline a:focus-visible { outline: 2px solid #7a5418; outline-offset: 3px; }
+  @media (max-width: 760px) {
+    .dt-inline { padding: 14px 0; }
+    .dt-inline p { font-size: 12.5px; }
+    .dt-inline a { display: inline-block; margin-left: 0; }
+  }
+</style>

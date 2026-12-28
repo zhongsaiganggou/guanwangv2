@@ -1,0 +1,25 @@
+﻿persona_id,persona,stage_id,stage,core_need,typical_questions,key_pages,current_cta,gap,persona_need_p
+A,业主/投资人/使用方（无完整图纸）,S1,需求触发与认知,意识到需要钢结构建筑或供应商,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,home、market pages、行业解决方案页,浏览方案→查看案例/制造,品牌信任证据需一致性核实；国家页深度不均,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S2,可行性/方案研究,确认建筑形式、跨度、用途和大概路径,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,solution pages、steel-trusses、components、configurator,尝试3D设计器/查看方案,configurator 薄页（<180 units）与 CTA 识别问题，需设计侧修复,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S3,设计与规范,荷载/风/抗震/防腐/标准与详图,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,blog design clusters、resources、detailing services,阅读指南→提交图纸评审,技术词高曝光低点击（detailing shop drawings 619 imp/0 click）,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S4,图纸与深化,加工图、节点、材料清单和界面协调,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,structural-steel-detailing、manufacturing-quality、FAQ,发送图纸/WhatsApp,需更清晰交付物清单与责任边界；本轮已补 2 条 FAQ,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S5,报价与供应商比较,报价口径、包含范围、交期、单证、质量记录,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,steel-structure-quote、contact、manufacturing-quality、market pages,提交表单/WhatsApp/邮件,报价页仅少数内部链接；询价表单事件 28d 1 次提交、前周期 9 次，需排查流量与表单,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S6,下单与生产准备,批准图纸、技术规格、检验计划、包装计划,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,manufacturing-quality、export-delivery、FAQ、blog 质检/装柜,确认订单→提交技术规格,缺少项目交付清单下载/检查表；证书声明 P0 待核实,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S7,制造/质检/物流,进度、检验、装柜、单证与物流衔接,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,manufacturing-quality 31 图、export-delivery、shipments、blog installation/container,查看制造证据/联系项目团队,装柜/船期视频与案例证据可进一步结构化；部分博客内链错误,方案与投资信心
+A,业主/投资人/使用方（无完整图纸）,S8,安装/验收/复购,安装图、编号、技术澄清、验收与后续项目,成本怎么算、需要哪些参数、没有图纸能不能做、交付范围,installation cluster、faq、projects、contact,获取安装技术指导→再次询盘,锚栓/安装类 query 图片意图强，需图文与步骤清单；无当地施工团队口径要清晰,方案与投资信心
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S1,需求触发与认知,意识到需要钢结构建筑或供应商,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,home、market pages、行业解决方案页,浏览方案→查看案例/制造,品牌信任证据需一致性核实；国家页深度不均,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S2,可行性/方案研究,确认建筑形式、跨度、用途和大概路径,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,solution pages、steel-trusses、components、configurator,尝试3D设计器/查看方案,configurator 薄页（<180 units）与 CTA 识别问题，需设计侧修复,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S3,设计与规范,荷载/风/抗震/防腐/标准与详图,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,blog design clusters、resources、detailing services,阅读指南→提交图纸评审,技术词高曝光低点击（detailing shop drawings 619 imp/0 click）,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S4,图纸与深化,加工图、节点、材料清单和界面协调,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,structural-steel-detailing、manufacturing-quality、FAQ,发送图纸/WhatsApp,需更清晰交付物清单与责任边界；本轮已补 2 条 FAQ,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S5,报价与供应商比较,报价口径、包含范围、交期、单证、质量记录,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,steel-structure-quote、contact、manufacturing-quality、market pages,提交表单/WhatsApp/邮件,报价页仅少数内部链接；询价表单事件 28d 1 次提交、前周期 9 次，需排查流量与表单,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S6,下单与生产准备,批准图纸、技术规格、检验计划、包装计划,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,manufacturing-quality、export-delivery、FAQ、blog 质检/装柜,确认订单→提交技术规格,缺少项目交付清单下载/检查表；证书声明 P0 待核实,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S7,制造/质检/物流,进度、检验、装柜、单证与物流衔接,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,manufacturing-quality 31 图、export-delivery、shipments、blog installation/container,查看制造证据/联系项目团队,装柜/船期视频与案例证据可进一步结构化；部分博客内链错误,技术合规与交付确定性
+B,EPC/承包商/开发商采购（有图纸或BOQ）,S8,安装/验收/复购,安装图、编号、技术澄清、验收与后续项目,能否按图制造、深化能力、证书/质检记录、装柜、港口、责任边界,installation cluster、faq、projects、contact,获取安装技术指导→再次询盘,锚栓/安装类 query 图片意图强，需图文与步骤清单；无当地施工团队口径要清晰,技术合规与交付确定性
+C,贸易商/经销商/中间商,S1,需求触发与认知,意识到需要钢结构建筑或供应商,MOQ/项目制、定制、包装、单证、能否配合终端客户,home、market pages、行业解决方案页,浏览方案→查看案例/制造,品牌信任证据需一致性核实；国家页深度不均,项目配合与文件效率
+C,贸易商/经销商/中间商,S2,可行性/方案研究,确认建筑形式、跨度、用途和大概路径,MOQ/项目制、定制、包装、单证、能否配合终端客户,solution pages、steel-trusses、components、configurator,尝试3D设计器/查看方案,configurator 薄页（<180 units）与 CTA 识别问题，需设计侧修复,项目配合与文件效率
+C,贸易商/经销商/中间商,S3,设计与规范,荷载/风/抗震/防腐/标准与详图,MOQ/项目制、定制、包装、单证、能否配合终端客户,blog design clusters、resources、detailing services,阅读指南→提交图纸评审,技术词高曝光低点击（detailing shop drawings 619 imp/0 click）,项目配合与文件效率
+C,贸易商/经销商/中间商,S4,图纸与深化,加工图、节点、材料清单和界面协调,MOQ/项目制、定制、包装、单证、能否配合终端客户,structural-steel-detailing、manufacturing-quality、FAQ,发送图纸/WhatsApp,需更清晰交付物清单与责任边界；本轮已补 2 条 FAQ,项目配合与文件效率
+C,贸易商/经销商/中间商,S5,报价与供应商比较,报价口径、包含范围、交期、单证、质量记录,MOQ/项目制、定制、包装、单证、能否配合终端客户,steel-structure-quote、contact、manufacturing-quality、market pages,提交表单/WhatsApp/邮件,报价页仅少数内部链接；询价表单事件 28d 1 次提交、前周期 9 次，需排查流量与表单,项目配合与文件效率
+C,贸易商/经销商/中间商,S6,下单与生产准备,批准图纸、技术规格、检验计划、包装计划,MOQ/项目制、定制、包装、单证、能否配合终端客户,manufacturing-quality、export-delivery、FAQ、blog 质检/装柜,确认订单→提交技术规格,缺少项目交付清单下载/检查表；证书声明 P0 待核实,项目配合与文件效率
+C,贸易商/经销商/中间商,S7,制造/质检/物流,进度、检验、装柜、单证与物流衔接,MOQ/项目制、定制、包装、单证、能否配合终端客户,manufacturing-quality 31 图、export-delivery、shipments、blog installation/container,查看制造证据/联系项目团队,装柜/船期视频与案例证据可进一步结构化；部分博客内链错误,项目配合与文件效率
+C,贸易商/经销商/中间商,S8,安装/验收/复购,安装图、编号、技术澄清、验收与后续项目,MOQ/项目制、定制、包装、单证、能否配合终端客户,installation cluster、faq、projects、contact,获取安装技术指导→再次询盘,锚栓/安装类 query 图片意图强，需图文与步骤清单；无当地施工团队口径要清晰,项目配合与文件效率

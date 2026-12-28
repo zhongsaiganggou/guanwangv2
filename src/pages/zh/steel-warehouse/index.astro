@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - 客户需求导向 -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/app-warehouse-logistics-hero.jpg');"></div>
+    <HeroBg src="/images/products/app-warehouse-logistics-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">钢结构仓库 · 物流仓储</span>
@@ -255,11 +256,11 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
             <figcaption>仓库内双梁桥式行车沿牛腿轨道运行</figcaption>
           </figure>
           <figure class="media-tile">
-            <img src="/images/blog/overhead-crane-workshop-design/crane-runway-girder.jpg" alt="吊车梁、行车轨道与柱子牛腿的螺栓连接节点" loading="lazy">
+            <img src="/images/blog/overhead-crane-workshop-design/crane-runway-girder.webp" alt="吊车梁、行车轨道与柱子牛腿的螺栓连接节点" loading="lazy">
             <figcaption>吊车梁轨道与牛腿连接节点</figcaption>
           </figure>
           <figure class="media-tile">
-            <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg" alt="行车荷载下加固钢柱、牛腿托架与柱脚底板" loading="lazy">
+            <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="行车荷载下加固钢柱、牛腿托架与柱脚底板" loading="lazy">
             <figcaption>行车荷载下加固柱与柱脚</figcaption>
           </figure>
         </div>
@@ -455,7 +456,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
       </div>
       <div class="project-grid">
         <a href="/zh/projects/zhanjiang-logistics-port/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering-clean.jpg" alt="湛江综合物流港项目" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">物流仓储</span>
             <h3>湛江综合物流港项目</h3>
@@ -466,7 +467,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
           </div>
         </a>
         <a href="/zh/projects/guangzhou-high-end-equipment-base/" class="project-card reveal reveal-delay-2">
-          <div class="project-img" style="background-image: url('/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg" alt="广州高端装备研发生产基地" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">产业园区</span>
             <h3>广州高端装备研发生产基地</h3>
@@ -477,7 +478,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
           </div>
         </a>
         <a href="/zh/projects/shantou-luxshare-electronics-center/" class="project-card reveal reveal-delay-3">
-          <div class="project-img" style="background-image: url('/images/projects/shantou-luxshare-precision-electronics-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shantou-luxshare-precision-electronics-aerial-rendering-clean.jpg" alt="立讯精密电子信息产业中心" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">产业园区</span>
             <h3>立讯精密电子信息产业中心</h3>
@@ -488,7 +489,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
           </div>
         </a>
         <a href="/zh/projects/xiegang-aviation-manufacturing/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering-clean.jpg" alt="谢岗通用航空制造项目" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">工业制造</span>
             <h3>谢岗通用航空制造项目</h3>

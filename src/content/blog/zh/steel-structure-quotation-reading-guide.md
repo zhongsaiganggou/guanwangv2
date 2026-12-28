@@ -133,7 +133,7 @@ translationKey: "steel-structure-quotation-reading-guide"
 | 包装与出口 | 按约定条款完成标识、包装、装柜与出口单证 | 进口清关、关税、目的港费用 |
 | 现场 | 提供安装技术指导 | 基础、安装人工、吊车、现场安全、许可 |
 
-![加工前的加工图批复](/images/engineering/workflow/step-06-drawing-approval.jpg)
+![加工前的加工图批复](/images/engineering/workflow/step-06-drawing-approval.webp)
 
 *图纸批复会冻结范围。图纸未批复前做的报价对比，比的是假设。*
 

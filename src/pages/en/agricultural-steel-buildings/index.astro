@@ -1,10 +1,11 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
 const title = 'Agricultural & Livestock Steel Buildings | ZhongSai';
-const description = 'Steel buildings engineered for poultry farms, cattle barns, livestock facilities, agricultural storage and farm applications, with ventilation and CE marking.';
+const description = 'Steel buildings for poultry houses, cattle barns, pig farms and farm storage: project-based framing with ventilation, insulation and corrosion protection options.';
 const lang = 'en';
 const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-buildings/';
 ---
@@ -12,12 +13,12 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - Agriculture Capability -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/agri/hero-complex.jpg');"></div>
+    <HeroBg src="/images/products/agri/hero-complex.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Agriculture · Livestock Steel Structure</span>
       <h1>Steel Structures for Agriculture and Livestock Projects</h1>
-      <p class="lead">Steel buildings engineered for poultry farms, cattle barns, livestock facilities, agricultural storage and other farm applications, with ventilation, insulation and corrosion protection adapted to project conditions. From design detailing to fabrication and export, we deliver cost-effective farm building steel structures.</p>
+      <p class="lead">Steel buildings for poultry farms, cattle barns, livestock facilities, agricultural storage and other farm applications, with ventilation, insulation and corrosion protection adapted to project conditions. From detailing to fabrication and export, we supply farm building steel structures based on approved project drawings and specifications.</p>
       <div class="hero-capabilities">
         <div class="cap-item">
           <span class="cap-icon">🏗️</span>
@@ -60,7 +61,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
       <div class="section-heading reveal">
         <p class="section-index">Applications</p>
         <h2>Typical Agricultural and Livestock Steel Building Applications</h2>
-        <p>Steel structures provide durable, cost-effective and fast-to-erect building solutions for a wide range of agricultural and livestock applications, from animal housing to farm storage and equipment facilities.</p>
+        <p>Steel frames give agricultural projects an adaptable structural system for wide, column-free internal spaces, equipment layouts and future changes. The structural scheme, ventilation strategy and corrosion protection are selected for the project's climate, animals, feeding equipment and local requirements.</p>
       </div>
       <div class="app-grid">
         <div class="app-card reveal reveal-delay-1">
@@ -231,7 +232,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
       <div class="section-heading reveal">
         <p class="section-index">Cattle Barns</p>
         <h2>Steel Cattle Barns</h2>
-        <p>Cattle barns and livestock shelters require large, open spaces with natural ventilation, shade and appropriate drainage. Steel structures provide durable, cost-effective framing for dairy, beef and feedlot operations.</p>
+        <p>Cattle barns and livestock shelters require large, open spaces with natural ventilation, shade and appropriate drainage. Steel framing provides clear spans and straightforward adaptation to layout and ventilation requirements for dairy, beef and feedlot operations.</p>
       </div>
       <div class="image-text-block reverse">
         <div class="itb-image">
@@ -421,7 +422,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
         <div class="itb-content">
           <h3>Available Enclosure Configuration Options</h3>
           <ul>
-            <li><strong>Metal sheet</strong> — cost-effective single-skin roof and wall panels for open or naturally ventilated agricultural buildings</li>
+            <li><strong>Metal sheet</strong> — single-skin roof and wall panels for open or naturally ventilated agricultural buildings</li>
             <li><strong>Sandwich panel</strong> — insulated composite panels (PU, rock wool, EPS) for temperature-controlled and insulated livestock buildings</li>
             <li><strong>Insulated panels</strong> — various insulation thicknesses and core materials per thermal requirements and climate conditions</li>
             <li><strong>Translucent panels</strong> — natural lighting panels in roof or walls where appropriate, reducing daytime lighting energy needs</li>
@@ -487,7 +488,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
       </div>
       <div class="project-grid">
         <a href="/en/projects/guangzhou-high-end-equipment-base/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg" alt="Guangzhou High-End Equipment Base" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Large-Span Industrial</span>
             <h3>Guangzhou High-End Equipment Base</h3>
@@ -498,7 +499,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
           </div>
         </a>
         <a href="/en/projects/xiegang-aviation-manufacturing/" class="project-card reveal reveal-delay-2">
-          <div class="project-img" style="background-image: url('/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering-clean.jpg" alt="Xiegang Aviation Manufacturing" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial Manufacturing</span>
             <h3>Xiegang Aviation Manufacturing</h3>
@@ -509,7 +510,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
           </div>
         </a>
         <a href="/en/projects/zhanjiang-logistics-port/" class="project-card reveal reveal-delay-3">
-          <div class="project-img" style="background-image: url('/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering-clean.jpg" alt="Zhanjiang Logistics Port" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Large-Span Warehouse</span>
             <h3>Zhanjiang Logistics Port</h3>
@@ -520,7 +521,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
           </div>
         </a>
         <a href="/en/projects/shantou-luxshare-electronics-center/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/shantou-luxshare-precision-electronics-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shantou-luxshare-precision-electronics-aerial-rendering-clean.jpg" alt="Luxshare Precision Electronics Center" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial Park</span>
             <h3>Luxshare Precision Electronics Center</h3>
@@ -593,7 +594,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/agricultural-steel-bui
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Yes. Steel structures are widely used for poultry houses, cattle barns, pig farms and other livestock facilities. Steel portal frames provide large-span, column-free interiors ideal for animal housing and equipment layout. With appropriate ventilation, insulation and corrosion-resistant surface treatment, steel buildings provide durable, cost-effective and fast-to-erect solutions for agricultural applications.
+              Yes. Steel structures are widely used for poultry houses, cattle barns, pig farms and other livestock facilities. Steel portal frames provide large-span, column-free interiors ideal for animal housing and equipment layout. With appropriate ventilation, insulation and corrosion-resistant surface treatment, steel frames offer a practical structural solution for agricultural applications; the final system depends on project design, climate and site conditions.
             </div>
           </div>
         </div>

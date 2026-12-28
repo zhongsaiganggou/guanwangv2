@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
@@ -12,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/special-custom-steel-s
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/special/hero-twisted-structure.jpg');"></div>
+    <HeroBg src="/images/products/special/hero-twisted-structure.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Special · Custom Steel Structure</span>
@@ -276,7 +278,9 @@ const canonical = 'https://zhongsai-steelstructure.com/en/special-custom-steel-s
   </section>
 
   <!-- Quote Form -->
-  <section id="quote" class="detail-section">
+  <DesignToolPromo lang="en" context="mezzanine" source="product" variant="compact" tier="B" />
+
+<section id="quote" class="detail-section">
     <div class="container">
       <QuoteForm lang="en" />
     </div>

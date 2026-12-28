@@ -1,0 +1,1344 @@
+{
+  "verifiedAt": "2026-12-25T04:29:57.856Z",
+  "preview": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev",
+  "prod": "https://zhongsai-steelstructure.com",
+  "previewPages": {
+    "/zh/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/",
+      "status": 200,
+      "ms": 660,
+      "bytes": 63248,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "description": "中赛钢构是钢结构出口制造商，提供结构设计支持、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导，并提供在线建筑配置工具探索初步方案。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 5,
+      "designLinksWithLang": 5,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "hero",
+        "home_module",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/",
+      "status": 200,
+      "ms": 223,
+      "bytes": 71457,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "ZhongSai Steel Structure | Design, Fabrication &amp; Export",
+      "description": "Integrated structural steel design support, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong — plus an online building configurator for early concepts.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 5,
+      "designLinksWithLang": 5,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "hero",
+        "home_module",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/configurator/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/configurator/",
+      "status": 200,
+      "ms": 234,
+      "bytes": 70806,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "在线钢结构建筑配置工具｜概念方案示意｜中赛钢构",
+      "description": "免费使用中赛钢构在线建筑配置工具：按用途调整尺寸、门窗、夹层、吊车与雨棚，探索钢结构厂房或仓库初步方案。输出为概念示意，不等同正式工程设计。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/configurator/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebPage",
+        "WebSite",
+        "Organization",
+        "WebApplication",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 8,
+      "designLinksWithLang": 8,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "landing",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/configurator/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/configurator/",
+      "status": 200,
+      "ms": 228,
+      "bytes": 84958,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Online Steel Building Configurator | Concept Planning | ZhongSai",
+      "description": "Use ZhongSai's free-to-use online steel building configurator to explore a factory or warehouse concept. Adjust dimensions, openings, mezzanine, crane and canopy options. Concept only, not formal engineering design.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/configurator/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebPage",
+        "WebSite",
+        "Organization",
+        "WebApplication",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 8,
+      "designLinksWithLang": 8,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "landing",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/steel-workshop/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/steel-workshop/",
+      "status": 200,
+      "ms": 231,
+      "bytes": 154140,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Steel Structure Workshop | Industrial Steel Buildings",
+      "description": "Steel structure workshops and industrial buildings engineered, fabricated and exported from China. ZhongSai supports structural detailing,...",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/steel-workshop/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "product",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/steel-warehouse/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/steel-warehouse/",
+      "status": 200,
+      "ms": 262,
+      "bytes": 157533,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Steel Structure Warehouse | Logistics &amp; Storage Buildings",
+      "description": "Steel structure warehouses and logistics buildings engineered, fabricated and exported from China. ZhongSai supports structural detailing,...",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/steel-warehouse/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "product",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/steel-workshop/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/steel-workshop/",
+      "status": 200,
+      "ms": 235,
+      "bytes": 137122,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "钢结构厂房厂家｜工业厂房设计、制造与出口｜中赛钢构",
+      "description": "中赛钢构提供钢结构厂房、工业车间的设计深化、生产加工、装柜出口及海外安装技术指导，适用于制造工厂、加工车间及带行车工业建筑。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/steel-workshop/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "product",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/steel-warehouse/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/steel-warehouse/",
+      "status": 200,
+      "ms": 263,
+      "bytes": 138786,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "钢结构仓库厂家｜物流仓储建筑设计、制造与出口｜中赛钢构",
+      "description": "中赛钢构提供钢结构仓库、物流仓储建筑的设计深化、生产加工、装柜出口及海外安装技术指导，适用于物流中心、配送仓库、工业仓储及带行车仓储建筑。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/steel-warehouse/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "product",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/contact/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/contact/",
+      "status": 200,
+      "ms": 264,
+      "bytes": 114734,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "钢结构项目询盘｜提交图纸与工程需求｜中赛钢构",
+      "description": "与中赛钢构沟通您的钢结构项目。上传图纸或提交项目需求，由自有设计与交付团队进行初步工程评审。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/contact/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "contact",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/contact/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/contact/",
+      "status": 200,
+      "ms": 235,
+      "bytes": 124159,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Send Steel Drawings to ZhongSai | Steel Structure Inquiry",
+      "description": "Send steel drawings or project requirements to ZhongSai. Our in-house engineers review them, then support fabrication, packing and export delivery.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/contact/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "contact",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/blog/steel-structure-installation-process-guide/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/blog/steel-structure-installation-process-guide/",
+      "status": 200,
+      "ms": 241,
+      "bytes": 119075,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "钢结构安装流程 8 个阶段：工期、责任与验收清单｜中赛钢构",
+      "description": "海外钢结构安装分八个阶段：基础核验、钢柱吊装、主梁、支撑、次结构、围护、终紧与验收。附前置条件表、责任边界表与 12 项验收清单，看清每一步谁做、卡在哪。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/steel-structure-installation-process-guide/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Article",
+        "Organization",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BlogPosting",
+        "WebPage",
+        "Organization",
+        "Organization",
+        "ImageObject",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "article",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/blog/steel-structure-installation-process-guide/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/blog/steel-structure-installation-process-guide/",
+      "status": 200,
+      "ms": 234,
+      "bytes": 141102,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Steel Installation Process: 8 Stages, Duties, Acceptance",
+      "description": "Steel building installation in 8 stages, from foundations to acceptance: prerequisites, who does what, and a 12-point checklist before handover.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/steel-structure-installation-process-guide/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Article",
+        "Organization",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BlogPosting",
+        "WebPage",
+        "Organization",
+        "Organization",
+        "ImageObject",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "article",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/commercial-public-steel-buildings/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/commercial-public-steel-buildings/",
+      "status": 200,
+      "ms": 222,
+      "bytes": 133101,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "商业与公共钢结构建筑｜大跨度空间设计、制造与出口｜中赛钢构",
+      "description": "中赛钢构提供商业与公共钢结构建筑解决方案，覆盖购物中心、展厅、汽车4S店、医院、学校、酒店、写字楼及体育场馆，支持大跨度设计、灵活布局与公共安全标准。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/commercial-public-steel-buildings/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/commercial-public-steel-buildings/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/commercial-public-steel-buildings/",
+      "status": 200,
+      "ms": 255,
+      "bytes": 141806,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Commercial &amp; Public Steel Buildings | ZhongSai",
+      "description": "ZhongSai Steel Structure delivers steel structure solutions for commercial and public buildings — including shopping centers, showrooms, auto 4S stores.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/commercial-public-steel-buildings/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/markets/malaysia/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/markets/malaysia/",
+      "status": 200,
+      "ms": 215,
+      "bytes": 44546,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "马来西亚钢结构项目供应｜设计深化、制造与出口交付｜中赛钢构",
+      "description": "中赛钢构为马来西亚项目提供钢结构设计深化、制造加工、出口交付及安装技术指导，服务工业厂房、仓储物流和矿业设施。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/markets/malaysia/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/markets/malaysia/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/markets/malaysia/",
+      "status": 200,
+      "ms": 243,
+      "bytes": 50432,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Steel Structure Supplier for Malaysia | ZhongSai",
+      "description": "Structural steel engineering, detailing, fabrication, export delivery and installation support for projects in Malaysia: industrial, warehouse and mining.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/markets/malaysia/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/projects/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/zh/projects/",
+      "status": 200,
+      "ms": 403,
+      "bytes": 127422,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "精选钢结构项目案例 | 中赛钢构制造参考",
+      "description": "精选钢结构项目案例，展示中赛在钢结构制造、加工、工程配合及项目交付方面的实际能力，覆盖物流仓储、工业制造、商业公共及石化能源等应用。网站展示的项目资料依据现有项目记录整理，具体合作范围及技术信息以项目实际资料为准。了解钢构件包装、装柜、出口资料协调及海外交付支持，包括出口单证协调与海外安装技术指导。",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/projects/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/en/projects/": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/en/projects/",
+      "status": 200,
+      "ms": 239,
+      "bytes": 136934,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": "noindex, nofollow",
+      "location": null,
+      "title": "Selected Steel Structure Projects | ZhongSai References",
+      "description": "Explore selected ZhongSai Steel Structure project references across logistics, industrial manufacturing, commercial, public and energy-related steel...",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/projects/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "planning",
+        "footer"
+      ],
+      "formCount": 1,
+      "turnstileSiteKeys": [
+        "0x4AAAAAAEqsUE0gIcgV1fbT"
+      ],
+      "v2Images": 1,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/robots.txt": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/robots.txt",
+      "status": 200,
+      "ms": 227,
+      "bytes": 85,
+      "contentType": "text/plain; charset=utf-8",
+      "xRobotsTag": "noindex",
+      "location": null,
+      "bodyStart": "User-agent: * Allow: / Sitemap: https://zhongsai-steelstructure.com/sitemap.xml "
+    },
+    "/sitemap-index.xml": {
+      "url": "https://feat-web-design-02-design-en.zhongsai-website-v2.pages.dev/sitemap-index.xml",
+      "status": 404,
+      "ms": 218,
+      "bytes": 40315,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "location": null,
+      "title": "Page Not Found | ZhongSai Steel Structure",
+      "description": "The requested page could not be found.",
+      "metaRobots": "noindex, follow",
+      "canonical": "https://zhongsai-steelstructure.com/404/",
+      "hreflangs": 2,
+      "h1Count": 1,
+      "jsonLdTypes": [],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag("
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 3,
+      "designLinksWithLang": 3,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 0,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    }
+  },
+  "prodPages": {
+    "/zh/": {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "status": 200,
+      "ms": 753,
+      "bytes": 63875,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "location": null,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "description": "中赛钢构是钢结构出口制造商，提供结构设计、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导。",
+      "metaRobots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag(",
+        "googletagmanager",
+        "GTM-KTPL3HPN",
+        "googletagmanager",
+        "GTM-KTPL3HPN"
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 5,
+      "designLinksWithLang": 5,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "hero",
+        "home_module",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 15,
+      "containsFreeOnlineTool": true,
+      "containsRiskWords": false
+    },
+    "/en/": {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "status": 200,
+      "ms": 304,
+      "bytes": 71257,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "location": null,
+      "title": "ZhongSai Steel Structure | Design, Fabrication &amp; Export",
+      "description": "Integrated structural steel design, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong.",
+      "metaRobots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag(",
+        "googletagmanager",
+        "GTM-KTPL3HPN",
+        "googletagmanager",
+        "GTM-KTPL3HPN"
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 5,
+      "designLinksWithLang": 5,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "hero",
+        "home_module",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 15,
+      "containsFreeOnlineTool": false,
+      "containsRiskWords": false
+    },
+    "/zh/configurator/": {
+      "url": "https://zhongsai-steelstructure.com/zh/configurator/",
+      "status": 200,
+      "ms": 293,
+      "bytes": 48473,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "location": null,
+      "title": "3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "description": "中赛钢构 3D 在线设计工具：无需注册或登录，在浏览器中调整钢结构建筑尺寸、门窗、夹层、吊车及雨棚，实时查看三维效果。",
+      "metaRobots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/configurator/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag(",
+        "googletagmanager",
+        "GTM-KTPL3HPN",
+        "G-KHMJM1QRCT",
+        "googletagmanager",
+        "GTM-KTPL3HPN"
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=zh"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "landing",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 15,
+      "containsFreeOnlineTool": true,
+      "containsRiskWords": false
+    },
+    "/en/configurator/": {
+      "url": "https://zhongsai-steelstructure.com/en/configurator/",
+      "status": 200,
+      "ms": 553,
+      "bytes": 51592,
+      "contentType": "text/html; charset=utf-8",
+      "xRobotsTag": null,
+      "location": null,
+      "title": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+      "description": "ZhongSai Steel Structure 3D online designer: no registration or login. Adjust building dimensions, doors, windows, mezzanines, cranes and canopies and preview the building in real time.",
+      "metaRobots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/configurator/",
+      "hreflangs": 3,
+      "h1Count": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "hasGTMLiteral": true,
+      "gtmMatches": [
+        "gtag(",
+        "gtag(",
+        "googletagmanager",
+        "GTM-KTPL3HPN",
+        "G-KHMJM1QRCT",
+        "googletagmanager",
+        "GTM-KTPL3HPN"
+      ],
+      "designLinks": [
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en",
+        "https://design.zhongsai-steelstructure.com/workbench?lang=en"
+      ],
+      "designLinkCount": 4,
+      "designLinksWithLang": 4,
+      "designLinksBadParams": [],
+      "designLinkSources": [
+        "nav",
+        "landing",
+        "footer"
+      ],
+      "formCount": 0,
+      "turnstileSiteKeys": [],
+      "v2Images": 0,
+      "legacyDesignToolImages": 15,
+      "containsFreeOnlineTool": true,
+      "containsRiskWords": false
+    }
+  },
+  "assets": {
+    "results": {
+      "/images/design-tool/v2/exterior-640.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "13702",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/exterior-640.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "21640",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/exterior-1000.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "33167",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/exterior-1000.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "52222",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/exterior-1600.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "76566",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/exterior-1600.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "124544",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-640.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "22962",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-640.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "32468",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-1000.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "47504",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-1000.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "69666",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-1600.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "98338",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/frame-1600.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "151666",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-640.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "20746",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-640.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "28532",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-1000.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "42700",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-1000.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "61658",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-1600.avif": {
+        "status": 200,
+        "ct": "image/avif",
+        "len": "87032",
+        "cache": "public, max-age=86400, must-revalidate"
+      },
+      "/images/design-tool/v2/xray-1600.webp": {
+        "status": 200,
+        "ct": "image/webp",
+        "len": "133768",
+        "cache": "public, max-age=86400, must-revalidate"
+      }
+    }
+  },
+  "summary": {
+    "htmlPagesChecked": 18,
+    "ok200": 18,
+    "noindexHeader": 18,
+    "metaNoindex": 18,
+    "gtmLeaks": [
+      "/zh/",
+      "/en/",
+      "/zh/configurator/",
+      "/en/configurator/",
+      "/en/steel-workshop/",
+      "/en/steel-warehouse/",
+      "/zh/steel-workshop/",
+      "/zh/steel-warehouse/",
+      "/zh/contact/",
+      "/en/contact/",
+      "/zh/blog/steel-structure-installation-process-guide/",
+      "/en/blog/steel-structure-installation-process-guide/",
+      "/zh/commercial-public-steel-buildings/",
+      "/en/commercial-public-steel-buildings/",
+      "/zh/markets/malaysia/",
+      "/en/markets/malaysia/",
+      "/zh/projects/",
+      "/en/projects/"
+    ],
+    "badPages": [],
+    "assetCount": 18,
+    "assetBad": [],
+    "allDesignLinksLang": true,
+    "designLinksBadParams": [],
+    "prodStillOldHero": {
+      "zh": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "en": "ZhongSai Steel Structure | Design, Fabrication &amp; Export",
+      "configTitleZh": "3D 在线设计｜免费设计您的钢结构建筑｜中赛钢构",
+      "configTitleEn": "3D Building Designer | Design Your Steel Building in 3D | ZhongSai",
+      "zhHasGTM": true
+    }
+  }
+}

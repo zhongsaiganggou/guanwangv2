@@ -777,12 +777,12 @@
   white-space: nowrap;
   background: #fff;
   color: var(--d-ink);
-  border: 1px solid rgba(11,26,40,.22);
+  border: 1px solid rgba(11,26,40,.12);
   border-radius: 50%;
-  box-shadow: 0 8px 22px rgba(4,13,22,.14);
-  opacity: .85;
+  box-shadow: 0 8px 22px rgba(4,13,22,.13), 0 1px 3px rgba(4,13,22,.06);
+  opacity: 1;
   transition: width 220ms var(--zs-ease), border-radius 220ms var(--zs-ease), background 180ms ease,
-    color 180ms ease, opacity 180ms ease;
+    color 180ms ease, box-shadow 180ms ease;
 }
 .dD .float-btn .float-label {
   display: none;
@@ -798,18 +798,21 @@
   padding: 0 18px;
   justify-content: flex-start;
   border-radius: 25px;
-  background: var(--d-paper);
+  background: #fff;
+  border-color: rgba(11,26,40,.22);
+  box-shadow: 0 12px 28px rgba(4,13,22,.18);
   opacity: 1;
 }
 .dD .float-btn:hover .float-label,
 .dD .float-btn:focus-visible .float-label { display: inline; }
 .dD .float-wa-img { width: 30px; height: 30px; flex: 0 0 auto; }
-.dD .float-wa-svg { width: 22px; height: 22px; flex: 0 0 auto; color: #1f8f4e; }
-.dD .float-wx-btn svg { color: #1a5c9e; }
+.dD .float-wa-svg { width: 22px; height: 22px; flex: 0 0 auto; color: #25D366; }
+.dD .float-wx-btn svg { color: #07C160; }
 
-.dD .float-email svg { color: var(--d-steel); }
+.dD .float-email svg { color: #2563EB; }
+.dD .float-contact svg { fill: #1F4A70; }
 
-.dD .float-email { box-shadow: 0 8px 22px rgba(4,13,22,.14); }
+.dD .float-email { box-shadow: 0 8px 22px rgba(4,13,22,.13); }
 
 /* 微信：桌面 hover / focus-within 弹出双码面板；面板向左展开（轨道贴右边） */
 .dD .d-float-wx { position: relative; display: flex; align-items: center; }
@@ -895,10 +898,11 @@
   position: fixed;
   left: 0; right: 0; bottom: 0;
   z-index: 120;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
   height: 64px;
-  background: var(--d-ink);
-  border-top: 1px solid rgba(184,134,59,.55);
+  background: #ffffff;
+  border-top: 1px solid rgba(11,26,40,.12);
+  box-shadow: 0 -6px 22px rgba(4,13,22,.08);
   padding-bottom: env(safe-area-inset-bottom);
   transform: translateY(0);
   transition: transform 160ms ease;
@@ -906,16 +910,15 @@
 .dD .d-mobile-cta.is-keyboard { transform: translateY(calc(100% + 8px)); }
 .dD .d-mobile-cta a,
 .dD .d-mobile-cta .mobile-cta-btn {
-  display: flex; align-items: center; justify-content: center; gap: 5px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
   height: 100%;
-  color: #fff;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .03em;
-  text-transform: uppercase;
-  border-right: 1px solid rgba(255,255,255,.12);
-  opacity: .85;
-  transition: opacity 180ms ease;
+  color: #1a2f42;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  border-right: 1px solid rgba(11,26,40,.08);
+  opacity: 1;
+  transition: background-color 180ms ease;
 }
 .dD .d-mobile-cta .mobile-cta-btn {
   width: 100%;
@@ -929,12 +932,16 @@
 .dD .d-mobile-cta a:hover,
 .dD .d-mobile-cta a:focus-visible,
 .dD .d-mobile-cta .mobile-cta-btn:hover,
-.dD .d-mobile-cta .mobile-cta-btn:focus-visible { opacity: 1; }
+.dD .d-mobile-cta .mobile-cta-btn:focus-visible { opacity: 1; background: #f8fafc; color: #1a2f42; }
 .dD .d-mobile-cta a:last-of-type { border-right: 0; }
-.dD .d-mobile-cta .mobile-cta-whatsapp { background: #1f8f4e; }
-.dD .d-mobile-cta .mobile-cta-wechat { background: #1a5c9e; }
-.dD .d-mobile-cta .mobile-cta-email { background: #0f2233; color: rgba(255,255,255,.82); }
-.dD .d-mobile-cta .mobile-cta-email svg { color: var(--d-brass-light); }
+.dD .d-mobile-cta .mobile-cta-whatsapp { background: #ffffff; color: #1a2f42; }
+.dD .d-mobile-cta .mobile-cta-wechat { background: #ffffff; color: #1a2f42; }
+.dD .d-mobile-cta .mobile-cta-email { background: #ffffff; color: #1a2f42; }
+.dD .d-mobile-cta .mobile-cta-whatsapp svg { color: #25D366; }
+.dD .d-mobile-cta .mobile-cta-wechat svg { color: #07C160; }
+.dD .d-mobile-cta .mobile-cta-email svg { color: #2563EB; }
+.dD .d-mobile-cta .mobile-cta-contact { background: #ffffff; color: #1a2f42; }
+.dD .d-mobile-cta .mobile-cta-contact svg { fill: #1F4A70; }
 
 
 /* ------------------------------------------------------------- responsive */
@@ -1091,8 +1098,10 @@
 }
 @media (max-width: 380px) {
   .dD .d-hero h1 { font-size: 1.78rem; line-height: .97; }
-  .dD .d-mobile-cta a { font-size: 8px; gap: 3px; letter-spacing: .01em; }
-  .dD .d-mobile-cta { grid-template-columns: 1fr 1fr 1fr; }
+  .dD .d-mobile-cta a,
+  .dD .d-mobile-cta .mobile-cta-btn { font-size: 11px; gap: 4px; letter-spacing: .01em; }
+  .dD .d-mobile-cta svg { width: 19px; height: 19px; }
+  .dD .d-mobile-cta { grid-template-columns: repeat(4, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,16 +1,16 @@
 ---
-title: "Anchor Bolt Installation: Setting, Grouting & Tolerances"
+title: "Anchor Bolt Installation: Setting Out, Grouting & Tolerances"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Anchor Bolt Installation: Setting, Grouting & Tolerances"
-metaDescription: "How anchor bolts are set, checked and grouted at steel column bases: cast-in vs post-installed options, tolerance checks, marking and packing."
+seoTitle: "Anchor Bolt Installation: Setting Out, Grouting & Tolerances"
+metaDescription: "How to set out and install anchor bolts for steel columns: bolt cages and templates, pre-pour checks, base plate grouting, tolerances and export packing."
 h1: "Anchor Bolt Installation for Steel Columns: Setting, Grouting and Tolerances"
 excerpt: "Anchor bolt installation for a steel building runs through three checkpoints: the bolt cage and setting template before the pour, position, level and protrusion checks while the concrete is still workable, and levelling and grouting of the base plate after the column is plumb. The tolerances that decide whether the frame lines up come from the approved drawings and the project specification, not from a universal number."
 coverImage: "/images/blog/steel-structure-anchor-bolt-installation-guide/cover.jpg"
 coverImageAlt: "Anchor bolt cage with setting template before concrete pour (illustrative concept image)"
 publishedAt: "2026-10-10"
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-25"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -18,6 +18,8 @@ translationKey: "steel-structure-anchor-bolt-installation-guide"
 ---Anchor bolt installation for a steel building runs through three checkpoints: the bolt cage and setting template go into the formwork before the concrete pour; position, level and thread protrusion are verified while the concrete is still workable; and the column base plate is levelled and grouted after the column is plumb. The tolerances that decide whether the frame lines up come from the approved drawings and the project specification, not from a universal number. Foundation design, the pour and the setting are normally the local team's scope; the steel supplier provides the bolt layout, the bolts when they are in scope, and installation technical guidance.
 
 This guide covers the fixing options, the setting sequence, the tolerance checks, grouting, and how bolt groups are marked and packed for an export shipment.
+
+**Short answer:** Set out the anchor bolts from the approved grid and bolt schedule, fix each bolt group with a rigid cage and template, re-check position, level and thread protrusion before and during the pour, then level and grout the base plate after the column is plumb. Use the project drawing and specification for acceptance tolerances.
 
 ## Part 1: Why anchor bolt setting decides the erection
 

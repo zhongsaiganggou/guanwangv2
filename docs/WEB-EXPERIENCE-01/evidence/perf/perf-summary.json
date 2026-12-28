@@ -1,0 +1,301 @@
+{
+ "method": "Lighthouse 12.8.2, only-categories=performance; mobile simulate throttling 3 runs median (zh 2 runs); desktop single run.",
+ "preview": "https://feature-web-experience-01.zhongsai-website-v2.pages.dev",
+ "prod": "https://zhongsai-steelstructure.com",
+ "pages": {
+  "en-home-mobile": {
+   "runs": 3,
+   "url": "https://zhongsai-steelstructure.com/en/",
+   "form": "mobile",
+   "perfMedian": 0.64,
+   "lcpMedianMs": 5067.1015,
+   "clsMedian": 0,
+   "tbtMedianMs": 304.5,
+   "fcpMedianMs": 4603.2625,
+   "siMedianMs": 5288.663684013271,
+   "totalBytesMedian": 1122998,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     7866.4975,
+     2008.3365,
+     5067.1015
+    ],
+    "perf": [
+     0.45,
+     0.89,
+     0.64
+    ],
+    "totalBytes": [
+     1123035,
+     1122997,
+     1122998
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.45,
+     "lcpMs": 7866.4975,
+     "cls": 0,
+     "tbtMs": 758.5,
+     "fcpMs": 4668.3135,
+     "siMs": 5288.663684013271,
+     "totalBytes": 1123035,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.89,
+     "lcpMs": 2008.3365,
+     "cls": 0,
+     "tbtMs": 304.5,
+     "fcpMs": 1924.3365,
+     "siMs": 4159.18685196254,
+     "totalBytes": 1122997,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.64,
+     "lcpMs": 5067.1015,
+     "cls": 0,
+     "tbtMs": 242.49999999999955,
+     "fcpMs": 4603.2625,
+     "siMs": 5500.4032120186685,
+     "totalBytes": 1122998,
+     "lcpSelector": null
+    }
+   ]
+  },
+  "en-home-mobile-NEW": {
+   "runs": 3,
+   "url": "https://feature-web-experience-01.zhongsai-website-v2.pages.dev/en/",
+   "form": "mobile",
+   "perfMedian": 0.73,
+   "lcpMedianMs": 3854.884,
+   "clsMedian": 0,
+   "tbtMedianMs": 314,
+   "fcpMedianMs": 3183.368,
+   "siMedianMs": 5220.232492000292,
+   "totalBytesMedian": 783765,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     8653.400000000001,
+     3854.884,
+     3052.351
+    ],
+    "perf": [
+     0.51,
+     0.77,
+     0.73
+    ],
+    "totalBytes": [
+     783765,
+     783201,
+     784003
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.51,
+     "lcpMs": 8653.400000000001,
+     "cls": 0,
+     "tbtMs": 314,
+     "fcpMs": 6988.720000000001,
+     "siMs": 7968.554107987524,
+     "totalBytes": 783765,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.77,
+     "lcpMs": 3854.884,
+     "cls": 0,
+     "tbtMs": 163,
+     "fcpMs": 3183.368,
+     "siMs": 5220.232492000292,
+     "totalBytes": 783201,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.73,
+     "lcpMs": 3052.351,
+     "cls": 0,
+     "tbtMs": 489.0340000000001,
+     "fcpMs": 3052.351,
+     "siMs": 5043.486833990656,
+     "totalBytes": 784003,
+     "lcpSelector": null
+    }
+   ]
+  },
+  "zh-home-mobile": {
+   "runs": 2,
+   "url": "https://zhongsai-steelstructure.com/zh/",
+   "form": "mobile",
+   "perfMedian": 0.55,
+   "lcpMedianMs": 5969.9794999999995,
+   "clsMedian": 0,
+   "tbtMedianMs": 962.5000000000005,
+   "fcpMedianMs": 4669.0785,
+   "siMedianMs": 5712.452316015684,
+   "totalBytesMedian": 1123601,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     5969.9794999999995,
+     5858.9935000000005
+    ],
+    "perf": [
+     0.55,
+     0.47
+    ],
+    "totalBytes": [
+     1123438,
+     1123601
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.55,
+     "lcpMs": 5969.9794999999995,
+     "cls": 0,
+     "tbtMs": 396.5,
+     "fcpMs": 4669.0785,
+     "siMs": 5712.452316015684,
+     "totalBytes": 1123438,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.47,
+     "lcpMs": 5858.9935000000005,
+     "cls": 0,
+     "tbtMs": 962.5000000000005,
+     "fcpMs": 3740.7175,
+     "siMs": 4626.114986007272,
+     "totalBytes": 1123601,
+     "lcpSelector": null
+    }
+   ]
+  },
+  "zh-home-mobile-NEW": {
+   "runs": 2,
+   "url": "https://feature-web-experience-01.zhongsai-website-v2.pages.dev/zh/",
+   "form": "mobile",
+   "perfMedian": 0.71,
+   "lcpMedianMs": 8601.895,
+   "clsMedian": 0,
+   "tbtMedianMs": 465.6210000000001,
+   "fcpMedianMs": 6947.5160000000005,
+   "siMedianMs": 7454.138377854257,
+   "totalBytesMedian": 784134,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     5108.846,
+     8601.895
+    ],
+    "perf": [
+     0.71,
+     0.46
+    ],
+    "totalBytes": [
+     744486,
+     784134
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.71,
+     "lcpMs": 5108.846,
+     "cls": 0,
+     "tbtMs": 154.5,
+     "fcpMs": 3120.047,
+     "siMs": 4867.555139996695,
+     "totalBytes": 744486,
+     "lcpSelector": null
+    },
+    {
+     "perf": 0.46,
+     "lcpMs": 8601.895,
+     "cls": 0,
+     "tbtMs": 465.6210000000001,
+     "fcpMs": 6947.5160000000005,
+     "siMs": 7454.138377854257,
+     "totalBytes": 784134,
+     "lcpSelector": null
+    }
+   ]
+  },
+  "en-home-desktop": {
+   "runs": 1,
+   "url": "https://zhongsai-steelstructure.com/en/",
+   "form": "desktop",
+   "perfMedian": 0.85,
+   "lcpMedianMs": 1593.6029999999998,
+   "clsMedian": 0.0001622809933375774,
+   "tbtMedianMs": 12.5,
+   "fcpMedianMs": 1593.6029999999998,
+   "siMedianMs": 2088.358118989652,
+   "totalBytesMedian": 1414064,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     1593.6029999999998
+    ],
+    "perf": [
+     0.85
+    ],
+    "totalBytes": [
+     1414064
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.85,
+     "lcpMs": 1593.6029999999998,
+     "cls": 0.0001622809933375774,
+     "tbtMs": 12.5,
+     "fcpMs": 1593.6029999999998,
+     "siMs": 2088.358118989652,
+     "totalBytes": 1414064,
+     "lcpSelector": null
+    }
+   ]
+  },
+  "en-home-desktop-NEW": {
+   "runs": 1,
+   "url": "https://feature-web-experience-01.zhongsai-website-v2.pages.dev/en/",
+   "form": "desktop",
+   "perfMedian": 0.65,
+   "lcpMedianMs": 3169.7920000000004,
+   "clsMedian": 0.007478967317031096,
+   "tbtMedianMs": 19,
+   "fcpMedianMs": 3169.7920000000004,
+   "siMedianMs": 3169.7920000000004,
+   "totalBytesMedian": 896090,
+   "lcpSelector": null,
+   "ranges": {
+    "lcpMs": [
+     3169.7920000000004
+    ],
+    "perf": [
+     0.65
+    ],
+    "totalBytes": [
+     896090
+    ]
+   },
+   "raw": [
+    {
+     "perf": 0.65,
+     "lcpMs": 3169.7920000000004,
+     "cls": 0.007478967317031096,
+     "tbtMs": 19,
+     "fcpMs": 3169.7920000000004,
+     "siMs": 3169.7920000000004,
+     "totalBytes": 896090,
+     "lcpSelector": null
+    }
+   ]
+  }
+ }
+}

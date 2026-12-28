@@ -1,0 +1,658 @@
+---
+// HomeExperience — WEB-EXPERIENCE-01 电影感工业编辑式首页（中英双语）。
+// 复用 SEOHead / WeChatQrOverlay / nav-items / configurator-link / seo-structure / projects-data。
+// 保护：URL、Title、Meta、H1、canonical、hreflang、Organization/WebSite JSON-LD、询盘三路径与全部联系入口。
+// 交互：沉浸 Hero、3D 结构浏览器（按需）、方案联动、案例动态展厅、制造工序滚动叙事。
+import tokensCss from '../styles/home-v3-tokens.css?inline';
+import experienceCss from '../styles/home-experience.css?inline';
+import SEOHead from '../components/SEOHead.astro';
+import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
+import { mainNav, CATEGORY_PATHS, CATEGORY_LABELS, type NavItem } from '../data/nav-items';
+import { configuratorCopy, configuratorHref, CONFIGURATOR_LINK_ATTRS } from '../data/configurator-link';
+import { projects } from '../data/projects-data';
+
+interface Props { lang: 'en' | 'zh'; }
+const { lang } = Astro.props;
+const c = lang === 'zh';
+const base = c ? '/zh/' : '/en/';
+const u = (p: string) => base + p;
+const altLangHref = c ? '/en/' : '/zh/';
+const quoteHref = u('steel-structure-quote/');
+const cfg = configuratorCopy(lang);
+const cfgHref = configuratorHref(lang);
+const navItems = mainNav(lang, '#solutions');
+const solutionsItem = navItems.find((i): i is Extract<NavItem, { kind: 'dropdown' }> => i.kind === 'dropdown')!;
+const plainNav = navItems.filter((i): i is Extract<NavItem, { kind: 'link' }> => i.kind === 'link');
+const isPreview = import.meta.env.PUBLIC_IS_PREVIEW === 'true';
+const orgLd = buildOrganizationJsonLd();
+const websiteLd = buildWebSiteJsonLd(lang);
+const year = new Date().getFullYear();
+const title = c
+  ? '中赛钢构｜钢结构设计、深化、制造与出口交付'
+  : 'ZhongSai Steel Structure | Design, Fabrication & Export';
+const description = c
+  ? '中赛钢构是钢结构出口制造商，提供结构设计支持、深化出图、工厂制造、包装装柜、出口运输与海外安装技术指导，并提供在线建筑配置工具探索初步方案。'
+  : 'Integrated structural steel design support, detailing, fabrication and export delivery for international projects, with manufacturing bases in Dongguan and Huizhou, Guangdong — plus an online building configurator for early concepts.';
+
+const WA_BRAND = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z';
+const WX_BRAND = 'M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z';
+const gtmInit = 'window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\'js\', new Date());';
+const waHref = 'https://wa.me/8613192007378?text=%E6%82%A8%E5%A5%BD%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84%EF%BC%8C%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E9%92%A2%E7%BB%93%E6%9E%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E6%83%B3%E6%B2%9F%E9%80%9A%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E3%80%82';
+
+/* ---- 案例展厅：从 projects-data 取真实事实，仅调整展示 ---- */
+const featuredSlugs = ['singapore-airport-t2-connect', 'cnpc-cracking-furnace', 'cnooc-pr6-pipe-rack', 'singapore-j102-mrt-station', 'zhanjiang-logistics-port', 'shantou-luxshare-electronics-center'];
+const filterKey: Record<string, string> = {
+  'singapore-airport-t2-connect': 'infra', 'singapore-j102-mrt-station': 'infra',
+  'cnpc-cracking-furnace': 'energy', 'cnooc-pr6-pipe-rack': 'energy',
+  'zhanjiang-logistics-port': 'building', 'shantou-luxshare-electronics-center': 'building',
+};
+const thumb = (p: string) => '/images/home-exp/' + p.split('/').pop()!.replace(/\.(jpg|jpeg|png|webp)$/i, '') + '-900.webp';
+const cases = featuredSlugs.map(slug => {
+  const p = projects.find(x => x.slug === slug)!;
+  return {
+    slug,
+    name: p.name[lang],
+    meta: p.category[lang] + ' · ' + p.location[lang],
+    tag: p.heroLabel ? p.heroLabel[lang] : (c ? '工程记录' : 'Project record'),
+    cat: filterKey[slug],
+    image: p.image,
+    href: u('projects/' + slug + '/'),
+    scope: p.zhongSaiScope[lang],
+    specs: p.params.slice(0, 4).map(pr => ({ label: pr.label[lang], value: pr.value[lang] })),
+  };
+});
+const caseTabs = [
+  { key: 'all', label: c ? '全部' : 'All' },
+  { key: 'energy', label: c ? '能源石化' : 'Energy & Petrochemical' },
+  { key: 'infra', label: c ? '交通基础设施' : 'Transport & Infrastructure' },
+  { key: 'building', label: c ? '工业与物流' : 'Industrial & Logistics' },
+];
+
+/* ---- 建筑用途（编辑式联动）---- */
+const solMeta = [
+  {
+    key: 'workshop', scope: c ? '钢结构车间、生产线厂房与多层工业建筑' : 'Steel workshops, production lines and multi-storey industrial buildings',
+    desc: c ? '大跨度钢结构厂房、生产车间、装配车间、冶炼钢厂、混凝土搅拌站，支持行车、设备布局、通风与重载需求。' : 'Large-span factory buildings, production and assembly workshops, smelters and concrete batching plants, meeting crane, equipment layout, ventilation and heavy-load requirements.',
+    alt: c ? '钢结构生产车间内部实景：钢柱、钢屋架与黄色桥式行车构成的工业生产空间' : 'Steel production workshop interior with structural steel columns, roof framing and overhead bridge cranes',
+  },
+  {
+    key: 'warehouse', scope: c ? '大跨度仓库、物流中心与配送园区' : 'Long-span warehouses, logistics centres and distribution parks',
+    desc: c ? '钢结构仓库、配送中心、物流枢纽、装卸平台、雨棚、停车棚，支持大净空、货架布局、保温与高仓存储需求。' : 'Steel warehouses, distribution centres, logistics hubs, loading platforms, canopies and carports, for large clear height, racking layout, insulation and high-bay storage.',
+    alt: c ? '钢结构物流仓库外观：带连续装卸月台雨棚与大净空库门的外立面' : 'Steel warehouse exterior with loading dock canopies and wide clear-span bays',
+  },
+  {
+    key: 'mining', scope: c ? '选矿厂房、输送廊道与设备框架' : 'Process plants, pipe racks, equipment frames and heavy structures',
+    desc: c ? '矿山输送结构、电厂钢架、石油管架、设备支撑平台、重工业建筑钢结构、烟囱、料仓，面向重载、振动与恶劣环境设计。' : 'Mine conveying structures, power plant steelwork, petrochemical pipe racks, equipment support platforms, heavy industrial buildings, chimneys and silos, designed for heavy loads, vibration and harsh environments.',
+    alt: c ? '矿区带式输送机廊道钢桁架与转载站塔架结构' : 'Mine belt conveyor gallery steel truss and transfer station tower structure',
+  },
+  {
+    key: 'agri', scope: c ? '畜禽舍、养殖园区与农业仓储' : 'Livestock sheds, farm complexes and agricultural storage',
+    desc: c ? '农业仓储建筑、畜牧棚舍、养鸡场、养牛场、养猪场、温室钢架，考虑通风、防潮、耐腐蚀与使用环境要求。' : 'Agricultural storage buildings, livestock sheds, poultry, cattle and pig farms, greenhouse steel frames, designed for ventilation, damp resistance, corrosion and the operating environment.',
+    alt: c ? '规模化农业养殖园区航拍：成排钢结构畜舍、饲料筒仓与场区道路' : 'Aerial view of a large livestock farm complex with rows of steel shed buildings and feed silos',
+  },
+  {
+    key: 'commercial', scope: c ? '商业综合体、公共场馆与大跨屋盖' : 'Commercial complexes, public venues and long-span roofs',
+    desc: c ? '钢结构购物中心、超市、展厅、汽车 4S 店、医院、学校、酒店、写字楼、博物馆、体育馆，支持大跨度、灵活布局与公共安全要求。' : 'Shopping centres, supermarkets, showrooms, car dealerships, hospitals, schools, hotels, offices, museums and gymnasiums, with large spans, flexible layouts and public-safety requirements.',
+    alt: c ? '体育馆公共建筑大跨度钢网架屋盖与看台空间内部' : 'Gymnasium and public venue interior with long-span steel space-frame roof over spectator stands',
+  },
+  {
+    key: 'transport', scope: c ? '钢桥、机场、车站与市政钢结构' : 'Steel bridges, airports, stations and municipal steelwork',
+    desc: c ? '钢桥梁、人行天桥、飞机库、地铁高铁钢结构、码头港口钢结构、候车亭、隔音屏、高速公路龙门架，按工程规格加工制造。' : 'Steel bridges, pedestrian bridges, aircraft hangars, metro and high-speed rail structures, port and harbour steelwork, shelters, noise barriers and highway gantries, fabricated to project specification.',
+    alt: c ? '跨河钢桁架桥梁：公路桥面与多跨钢桁架承重结构' : 'Steel truss bridge spanning a river with highway deck and multi-span truss girders',
+  },
+  {
+    key: 'special', scope: c ? '阁楼平台、钢夹层与异形定制构件' : 'Mezzanine platforms, steel floors and bespoke steelwork',
+    desc: c ? '异形与双扭曲钢结构、旋转楼梯、LED 显示屏支撑钢架、雨棚结构、夹层、钢平台、幕墙支撑框架、建筑造型钢结构，按图纸定制加工。' : 'Free-form and double-curved steelwork, spiral stairs, LED screen support frames, canopies, mezzanines, steel platforms, curtain-wall support frames and architectural steelwork, fabricated to custom drawings.',
+    alt: c ? '多层钢结构阁楼平台与钢夹层：格栅楼板、钢楼梯与安全栏杆系统' : 'Multi-level steel mezzanine platform and intermediate floors with grating decks, steel stairs and safety railings',
+  },
+];
+const solCats = solutionsItem.columns[0].items;
+const solutions = solMeta.map((m, i) => ({
+  ...m,
+  href: solCats[i].href,
+  title: solCats[i].label,
+  img: '/images/home-exp/v2/sol-' + m.key + '.avif',
+}));
+
+/* ---- 制造工序（滚动叙事）---- */
+const mfg = [
+  { img: '/images/home-v3/mfg-1-cnc-cutting.jpg', zh: ['切割与钻孔', '按加工图数控切割、钻孔与坡口加工，尺寸在下料阶段即受控。', 'CNC CUTTING'], en: ['Cutting & Drilling', 'CNC cutting, drilling and edge preparation to shop drawings — dimensions controlled at the nesting stage.', 'CNC CUTTING'] },
+  { img: '/images/home-v3/fct-3-assembly.jpg', zh: ['组立', 'H 型钢与箱形构件在胎架上组立定位，翼缘腹板对齐复核。', 'ASSEMBLY'], en: ['Assembly', 'H-sections and box members fitted on jigs, flange-to-web alignment verified before welding.', 'ASSEMBLY'] },
+  { img: '/images/home-v3/mfg-2-welding.jpg', zh: ['焊接', '按焊接工艺文件施焊，焊工持证，焊缝留存检验记录。', 'WELDING'], en: ['Welding', 'Welding to qualified procedures by certified welders, with inspection records kept for every seam.', 'WELDING'] },
+  { img: '/images/home-v3/mfg-4-painting.jpg', zh: ['表面处理', '抛丸除锈、底漆与面漆涂装，涂层厚度逐件检测。', 'SURFACE'], en: ['Surface Treatment', 'Shot blasting, primer and topcoat, with dry-film thickness checked member by member.', 'SURFACE'] },
+  { img: '/images/home-v3/mfg-3-qc.jpg', zh: ['质量检验', '尺寸、焊缝、涂层与可追溯批次记录，形成出厂证据链。', 'QC'], en: ['Quality Control', 'Dimensional, weld and coating checks with traceable batch records — an evidence chain before dispatch.', 'QC'] },
+  { img: '/images/export/container-loading-310_web.jpg', zh: ['标记与装柜', '构件编号、装箱单、装柜方案与出口单证成套交付。', 'PACKING'], en: ['Marking & Loading', 'Member marks, packing lists, loading plans and export documents delivered as a complete set.', 'PACKING'] },
+];
+
+/* ---- 文案 ---- */
+const T = c ? {
+  skip: '跳到主要内容', brand: '中赛钢构', menu: '打开菜单', close: '关闭菜单',
+  navSolutions: '解决方案', quote: '获取项目报价',
+  heroEyebrow: '广东 · 东莞 / 惠州制造基地 · 深圳出口',
+  heroH1: '从图纸<br>到施工现场。',
+  heroLead: '钢板进厂，集装箱出厂。深化、切割、组立、焊接、涂装、质检、装柜，一条链路在东莞、惠州两个制造基地里走完。',
+  heroAlt: '中赛钢构制造基地堆场与门式起重机全景',
+  pathAria: '选择项目起点',
+  pathAKicker: '没有图纸？', pathATag: '3D 建筑配置', pathATitle: '先在线探索建筑方案', pathANote: '概念方案示意 · 非正式施工图',
+  pathBKicker: '已有图纸？', pathBTag: '直接询价', pathBTitle: '提交项目需求与询价', pathBNote: '图纸 / BOQ / 地块资料均可',
+  heroMore: '查看代表项目',
+  stat1: '年钢结构经验', stat2: '年出口经验', stat3: '制造基地', stat4: '出口国家',
+  scroll: '向下滚动',
+  buildLabel: '建筑方案', buildH2: '把一栋钢结构建筑，<br>拆开给你看。',
+  buildLead: '旋转、缩放、切换完整 / 骨架 / X 光，点选构件查看说明，或按阶段观看组装过程。',
+  buildBadge: '参数化结构演示', buildLoad: '加载交互模型', buildLoading: '正在加载…', buildRetry: '重试加载',
+  buildHint: '拖拽旋转 · 滚轮缩放 · 点选构件',
+  modeFull: '完整', modeFrame: '骨架', modeXray: 'X 光',
+  reset: '复位视角', rotate: '自动旋转',
+  buildInfoH3: '一栋门式刚架的组成', buildInfoP: '从基础到围护，六个系统在同一模型里保持一致。选择组装阶段，或点选任意构件。',
+  asmTitle: '组装阶段',
+  compDefaultT: '点选构件查看说明', compDefaultD: '在左侧模型中点击柱、梁、檩条、支撑或围护，这里会显示该构件的作用。',
+  buildCtaA: '在线配置我的建筑', buildCtaB: '提交图纸询价',
+  assetNote: '当前为参数化结构演示模型，非项目实模。正式建筑 GLB / glTF 与组装动画待智能设计系统交付后替换。',
+  fallbackNote: '交互模型加载失败，已保留静态示意。您仍可在线配置或提交图纸。',
+  solLabel: '建筑用途', solH2: '从建筑类型开始，<br>不从产品清单开始。',
+  solLead: '七类建筑用途对应完整的在线方案列表，每类说明结构范围与交付文件。',
+  solFeatureCap: "工业厂房与生产建筑", solFeatureDesc: solMeta[0].desc, solCta: '查看此类方案详情', wxClose: '关闭二维码浮层', support: '联系我们',
+  caseLabel: '代表工程', caseH2: '六个项目，<br>三个行业，同一标准。',
+  caseLead: '真实工程记录。吨位、高度与范围按制造数据复核后呈现。',
+  caseScopeLabel: '中赛范围', caseAll: '全部项目', casePrev: '上一个', caseNext: '下一个',
+  mfgLabel: '制造与质量', mfgH2: '从钢板，<br>到集装箱。',
+  mfgLead: '切割、组立、焊接、表面处理、检验与装柜，在同一条受控链路内完成。',
+  mfgLink: '查看制造与质量',
+  expLabel: '出口交付', expH2: '为海外项目，<br>把交付做完整。',
+  expLead: '构件标记、装箱单、装柜方案、出口单证与海外安装技术指导，成套交付到目的港。',
+  exp1: 'EN 1090-1 EXC2 焊接体系（第三方持证，范围以证书为准）',
+  exp2: 'CIDB IBS 登记，覆盖马来西亚项目供货',
+  exp3: 'ISO 3834-2 焊接质量要求（第三方持证）',
+  exp4: '装柜方案与出口单证成套，海外安装技术指导',
+  expCta: '了解出口交付',
+  ctaLabel: '开始您的项目', ctaH2: '把已有资料发来，<br>我们来明确其余。',
+  ctaLead: '无论是一块地、一个用途，还是一套图纸与 BOQ，都可以从这里开始。',
+  ctaA: '没有图纸 · 在线规划', ctaB: '有图纸 · 直接询价',
+  ctaMail: '邮件发送资料', ctaWa: 'WhatsApp 沟通',
+  footerDesc: '深圳市中赛钢结构进出口有限公司。钢结构设计支持、深化、制造与出口交付，制造基地位于广东东莞与惠州。',
+  footerNav: '导航', footerContact: '联系', footerLegal: '认证与资质以第三方证书及适用范围为准。',
+  footerTop: '回到顶部', footerRights: '深圳市中赛钢结构进出口有限公司。保留所有权利。',
+  contactUs: '联系我们', railAria: '快捷联系', wa: 'WhatsApp', wx: '微信', mail: '邮箱',
+  wxOpen: '打开微信二维码', wxIris: '业务咨询 · Iris', wxExport: '出口业务', wxHint: '扫码添加，备注项目需求',
+  wxPanelAria: '微信二维码', barAria: '快捷联系栏',
+} : {
+  skip: 'Skip to main content', brand: 'ZhongSai Steel', menu: 'Open menu', close: 'Close menu',
+  navSolutions: 'Solutions', quote: 'Get a quote',
+  heroEyebrow: 'Guangdong · Dongguan / Huizhou bases · Shenzhen export',
+  heroH1: 'From drawings<br>to construction site.',
+  heroLead: 'Steel plate in, containers out. Detailing, cutting, assembly, welding, painting, QC and loading — one chain finished inside our two manufacturing bases.',
+  heroAlt: 'Panorama of ZhongSai manufacturing yard with gantry cranes',
+  pathAria: 'Choose your project starting point',
+  pathAKicker: 'No drawings yet?', pathATag: '3D configurator', pathATitle: 'Explore a building concept online', pathANote: 'Concept only · not construction drawings',
+  pathBKicker: 'Have drawings?', pathBTag: 'Direct quote', pathBTitle: 'Submit your project & request a quote', pathBNote: 'Drawings / BOQ / site info welcome',
+  heroMore: 'See featured projects',
+  stat1: 'Years in steel structure', stat2: 'Years exporting', stat3: 'Manufacturing bases', stat4: 'Export countries',
+  scroll: 'Scroll',
+  buildLabel: 'Building solutions', buildH2: 'A steel building,<br>opened up for you.',
+  buildLead: 'Rotate, zoom, switch complete / frame / X-ray, click members for details, or watch the assembly stage by stage.',
+  buildBadge: 'Parametric demo model', buildLoad: 'Load interactive model', buildLoading: 'Loading…', buildRetry: 'Retry',
+  buildHint: 'Drag to rotate · scroll to zoom · click members',
+  modeFull: 'Complete', modeFrame: 'Frame', modeXray: 'X-ray',
+  reset: 'Reset view', rotate: 'Auto-rotate',
+  buildInfoH3: 'Anatomy of a portal frame', buildInfoP: 'Six systems, one consistent model — from foundation to cladding. Pick an assembly stage, or click any member.',
+  asmTitle: 'Assembly stages',
+  compDefaultT: 'Click a member to inspect', compDefaultD: 'Click a column, rafter, purlin, brace or cladding panel in the model to see what it does.',
+  buildCtaA: 'Configure my building online', buildCtaB: 'Submit drawings for a quote',
+  assetNote: 'This is a parametric demo model, not a project-specific model. Formal building GLB / glTF and assembly animation will replace it once delivered by the design system.',
+  fallbackNote: 'The interactive model failed to load; the static view is kept. You can still configure online or submit drawings.',
+  solLabel: 'Building applications', solH2: 'Start from the building type,<br>not a product list.',
+  solLead: 'Seven building applications map to the full online solutions list, each stating structural scope and deliverables.',
+  solFeatureCap: "Industrial Plants & Production Buildings", solFeatureDesc: solMeta[0].desc, solCta: 'View solutions for this type', wxClose: 'Close QR popover', support: 'Contact Us',
+  caseLabel: 'Featured projects', caseH2: 'Six projects,<br>three sectors, one standard.',
+  caseLead: 'Real project records. Tonnage, height and scope verified against manufacturing data.',
+  caseScopeLabel: 'ZhongSai scope', caseAll: 'All projects', casePrev: 'Previous', caseNext: 'Next',
+  mfgLabel: 'Manufacturing & quality', mfgH2: 'From steel plate<br>to container.',
+  mfgLead: 'Cutting, assembly, welding, surface treatment, inspection and loading — completed in one controlled chain.',
+  mfgLink: 'See manufacturing & quality',
+  expLabel: 'Export delivery', expH2: 'Complete delivery,<br>for overseas projects.',
+  expLead: 'Member marks, packing lists, loading plans, export documents and overseas erection guidance — delivered as a set to the destination port.',
+  exp1: 'EN 1090-1 EXC2 welding system (third-party certified; scope per certificate)',
+  exp2: 'CIDB IBS registration covering Malaysia project supply',
+  exp3: 'ISO 3834-2 welding quality requirements (third-party certified)',
+  exp4: 'Loading plans and export documents as a set, with overseas erection guidance',
+  expCta: 'Explore export delivery',
+  ctaLabel: 'Start your project', ctaH2: 'Send what you have.<br>We clarify the rest.',
+  ctaLead: 'A plot of land, a building use, or a full set of drawings and BOQ — every project can start here.',
+  ctaA: 'No drawings · plan online', ctaB: 'Have drawings · get a quote',
+  ctaMail: 'Email your documents', ctaWa: 'Chat on WhatsApp',
+  footerDesc: 'Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. Design support, detailing, fabrication and export delivery, with manufacturing bases in Dongguan and Huizhou, Guangdong.',
+  footerNav: 'Navigate', footerContact: 'Contact', footerLegal: 'Certifications and qualifications are subject to third-party certificates and their scope.',
+  footerTop: 'Back to top', footerRights: 'Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd. All rights reserved.',
+  contactUs: 'Contact us', railAria: 'Quick contact', wa: 'WhatsApp', wx: 'WeChat', mail: 'Email',
+  wxOpen: 'Open WeChat QR', wxIris: 'Sales · Iris', wxExport: 'Export desk', wxHint: 'Scan to add, note your project',
+  wxPanelAria: 'WeChat QR codes', barAria: 'Quick contact bar',
+};
+const asmLabels = c
+  ? ['基础', '钢柱', '变截面钢梁', '支撑系统', '檩条与墙梁', '围护系统']
+  : ['Foundation', 'Columns', 'Tapered rafters', 'Bracing', 'Purlins & girts', 'Cladding'];
+const buildI18n = c ? {
+  foundation: '基础', foundationD: '独立混凝土基础与锚栓，传递柱底反力。',
+  columns: '钢柱', columnsD: '热轧 H 型钢柱，承受竖向与水平荷载。',
+  rafters: '变截面钢梁', raftersD: '变截面门式刚架斜梁，形成屋面坡度。',
+  bracing: '支撑系统', bracingD: '柱间与屋面支撑，保证整体稳定与抗风。',
+  purlins: '檩条与墙梁', purlinsD: '冷弯薄壁 C/Z 檩条，支承屋面板与墙面板。',
+  cladding: '围护系统', claddingD: '压型钢板屋面与墙面，含门窗洞口。',
+} : {
+  foundation: 'Foundation', foundationD: 'Isolated concrete pads and anchor bolts transferring column base reactions.',
+  columns: 'Columns', columnsD: 'Hot-rolled H-section columns carrying vertical and horizontal loads.',
+  rafters: 'Tapered rafters', raftersD: 'Tapered portal-frame rafters forming the roof pitch.',
+  bracing: 'Bracing', bracingD: 'Column and roof bracing for overall stability and wind resistance.',
+  purlins: 'Purlins & girts', purlinsD: 'Cold-formed C/Z purlins supporting roof and wall sheeting.',
+  cladding: 'Cladding', claddingD: 'Profiled steel roof and wall sheeting, with door and window openings.',
+};
+---
+
+<!DOCTYPE html>
+<html lang={c ? 'zh-CN' : 'en'}>
+<head>
+  <SEOHead title={title} description={description} lang={lang} noindex={isPreview} />
+  <link rel="icon" type="image/svg+xml" href="/images/logo-zs-mark.svg" />
+  <link rel="alternate icon" type="image/png" href="/images/logo-zs-mark-64.png" />
+  <script is:inline>document.documentElement.className += ' js';</script>
+  <style is:inline set:html={tokensCss + '\n' + experienceCss}></style>
+  <link rel="preload" as="image" type="image/webp" href="/images/home-exp/v2/hero-960.webp" imagesrcset="/images/home-exp/v2/hero-640.webp 640w, /images/home-exp/v2/hero-960.webp 960w, /images/home-exp/v2/hero-1366.webp 1366w, /images/home-exp/v2/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high" />
+  <script is:inline set:html={gtmInit}></script>
+  {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
+  {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
+  {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
+</head>
+<body class="zx-body">
+{!isPreview && (<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTPL3HPN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>)}
+<a class="zx-skip" href="#main">{T.skip}</a>
+
+<header class="zx-header" id="zxHeader">
+  <div class="zx-header-inner">
+    <a class="zx-brand" href={base} aria-label={T.brand}>
+      <img src="/images/logo-zs-dark-bg.svg" alt="" width="232" height="50" fetchpriority="high" decoding="async" />
+      <span class="zx-sr">{T.brand}</span>
+    </a>
+    <nav class="zx-nav" aria-label={c ? '主导航' : 'Main navigation'}>
+      <div class="zx-nav-item" id="zxSolutionsItem" data-open="false">
+        <a class="zx-nav-link zx-nav-trigger" href={solutionsItem.href} aria-haspopup="true" aria-expanded="false">
+          <span>{solutionsItem.label}</span>
+          <svg class="zx-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8.5l4-4"></path></svg>
+        </a>
+        <div class="zx-menu">
+          {solutionsItem.columns.map((col) => (
+            <div class="zx-menu-col">
+              {col.label && <div class="zx-menu-label">{col.label}</div>}
+              {col.items.map(leaf => (
+                <a class="zx-menu-item" href={leaf.href}>{leaf.idx && <span class="zx-menu-idx">{leaf.idx}</span>}<span>{leaf.label}</span></a>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+      {plainNav.map(item => (<a class:list={['zx-nav-link', { 'is-disabled': item.external && !item.href }]} href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} data-configurator-link={item.configuratorSource ? 'true' : undefined} data-configurator-source={item.configuratorSource}>{item.label}</a>))}
+    </nav>
+    <div class="zx-header-actions">
+      <a class="zx-btn zx-btn-brass zx-btn-sm" href={quoteHref} data-quote-link><span>{T.quote}</span><span class="zx-arr" aria-hidden="true">↗</span></a>
+      <a class="zx-lang" href={altLangHref} hreflang={c ? 'en' : 'zh'} aria-label={c ? 'Switch to English' : '切换到中文'}>{c ? 'EN' : '中文'}</a>
+      <button class="zx-toggle" type="button" id="zxToggle" aria-expanded="false" aria-controls="zxDrawer" aria-label={T.menu}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- S1 · 电影感首屏 -->
+  <section class="zx-hero" id="top">
+    <div class="zx-hero-media" aria-hidden="true">
+      <img src="/images/home-exp/v2/hero-1366.webp" srcset="/images/home-exp/v2/hero-640.webp 640w, /images/home-exp/v2/hero-960.webp 960w, /images/home-exp/v2/hero-1366.webp 1366w, /images/home-exp/v2/hero-1920.webp 1920w" sizes="100vw" width="1920" height="820" fetchpriority="high" decoding="async" alt={T.heroAlt} />
+    </div>
+    <div class="zx-hero-scrim" aria-hidden="true"></div>
+    <div class="zx-hero-grid" aria-hidden="true"></div>
+    <div class="zx-hero-inner">
+      <p class="zx-hero-eyebrow zx-hero-in"><span class="zx-dot" aria-hidden="true"></span><span class="zx-label" style="color:var(--zs-brass-light)">{T.heroEyebrow}</span></p>
+      <h1 class="zx-hero-in" set:html={T.heroH1}></h1>
+      <p class="zx-hero-lead zx-hero-in">{T.heroLead}</p>
+      <div class="zx-paths zx-hero-in" role="group" aria-label={T.pathAria}>
+        <a class:list={['zx-path', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="hero" data-hero-path="design" aria-disabled={cfgHref ? undefined : 'true'}>
+          <span class="zx-path-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8 20.5 7.4v9.2L12 21.2 3.5 16.6V7.4L12 2.8Z"></path><path d="M3.5 7.4 12 12l8.5-4.6M12 12v9.2"></path></svg></span>
+          <span class="zx-path-copy">
+            <span class="zx-path-kicker"><span>{T.pathAKicker}</span><span class="zx-path-tag">{T.pathATag}</span></span>
+            <span class="zx-path-title">{T.pathATitle}</span>
+            <span class="zx-path-note">{T.pathANote}</span>
+          </span>
+          <span class="zx-path-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="zx-path" href={quoteHref} data-quote-link data-hero-path="quote">
+          <span class="zx-path-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 7 3.5Z"></path><path d="M14 3.5v4h4M9 12h6M9 15.5h6M9 8.8h2.5"></path></svg></span>
+          <span class="zx-path-copy">
+            <span class="zx-path-kicker"><span>{T.pathBKicker}</span><span class="zx-path-tag">{T.pathBTag}</span></span>
+            <span class="zx-path-title">{T.pathBTitle}</span>
+            <span class="zx-path-note">{T.pathBNote}</span>
+          </span>
+          <span class="zx-path-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <a class="zx-hero-more zx-hero-in" href={u('projects/')}><span>{T.heroMore}</span><span aria-hidden="true">→</span></a>
+    </div>
+    <div class="zx-scroll-cue" aria-hidden="true"><span>{T.scroll}</span><span class="zx-line"></span></div>
+    <div class="zx-hero-stats">
+      <div class="zx-stats-grid">
+        <div class="zx-stat"><div class="zx-stat-num zx-num"><span data-count="20">20</span></div><p class="zx-stat-label">{T.stat1}</p></div>
+        <div class="zx-stat"><div class="zx-stat-num zx-num"><span data-count="15">15</span></div><p class="zx-stat-label">{T.stat2}</p></div>
+        <div class="zx-stat"><div class="zx-stat-num zx-num"><span data-count="2">2</span></div><p class="zx-stat-label">{T.stat3}</p></div>
+        <div class="zx-stat"><div class="zx-stat-num zx-num">40<span class="zx-plus">+</span></div><p class="zx-stat-label">{T.stat4}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S2 · 3D 结构浏览器 -->
+  <section class="zx-sec zx-sec-ink" id="building">
+    <div class="zx-container zx-wide">
+      <div class="zx-sec-head zx-reveal">
+        <p class="zx-label">{T.buildLabel}</p>
+        <h2 set:html={T.buildH2}></h2>
+        <p class="zx-lead">{T.buildLead}</p>
+      </div>
+      <div class="zx-build">
+        <div class="zx-stage" id="zxStage">
+          <div class="zx-stage-poster" aria-hidden="true">
+            <picture>
+              <source type="image/avif" srcset="/images/design-tool/v2/exterior-640.avif 640w, /images/design-tool/v2/exterior-1000.avif 1000w" sizes="(max-width: 1023px) 100vw, 58vw" />
+              <source type="image/webp" srcset="/images/design-tool/v2/exterior-640.webp 640w, /images/design-tool/v2/exterior-1000.webp 1000w" sizes="(max-width: 1023px) 100vw, 58vw" />
+              <img src="/images/design-tool/v2/exterior-1000.webp" alt="" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <span class="zx-stage-badge">{T.buildBadge}</span>
+          <div class="zx-modebar" role="group" aria-label={c ? '展示模式' : 'View modes'}>
+            <button class="zx-mode" type="button" data-mode="complete" aria-pressed="true">{T.modeFull}</button>
+            <button class="zx-mode" type="button" data-mode="frame" aria-pressed="false">{T.modeFrame}</button>
+            <button class="zx-mode" type="button" data-mode="xray" aria-pressed="false">{T.modeXray}</button>
+          </div>
+          <div class="zx-stage-load" id="zxStageLoadWrap">
+            <button class="zx-btn zx-btn-brass" type="button" id="zxStageLoad" data-loading={T.buildLoading} data-retry={T.buildRetry}><span>{T.buildLoad}</span><span class="zx-arr" aria-hidden="true">→</span></button>
+            <p>{T.buildHint}</p>
+          </div>
+          <p class="zx-stage-hint" hidden>{T.buildHint}</p>
+          <div class="zx-stage-tools">
+            <button class="zx-tool" type="button" id="zxRotate" aria-pressed="true" aria-label={T.rotate} title={T.rotate}><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7M21 3v5h-5"></path></svg></button>
+            <button class="zx-tool" type="button" id="zxReset" aria-label={T.reset} title={T.reset}><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9 9 0 0 0-6.7 3M3 3v5h5"></path></svg></button>
+          </div>
+          <p class="zx-asset-note" id="zxStageFallback" hidden style="position:absolute;left:16px;right:16px;bottom:54px;z-index:5;background:rgba(11,26,40,.8);padding:10px 12px;">{T.fallbackNote}</p>
+        </div>
+        <div class="zx-build-info">
+          <h3>{T.buildInfoH3}</h3>
+          <p>{T.buildInfoP}</p>
+          <p class="zx-label" style="margin-bottom:10px">{T.asmTitle}</p>
+          <div class="zx-asm" role="group" aria-label={T.asmTitle}>
+            {asmLabels.map((label, i) => (
+              <button class="zx-asm-step" type="button" aria-current={i === asmLabels.length - 1 ? 'true' : 'false'}><span class="zx-asm-idx">{('0' + (i + 1)).slice(-2)}</span><span>{label}</span></button>
+            ))}
+          </div>
+          <div class="zx-comp-panel" aria-live="polite">
+            <h4 id="zxCompName">{T.compDefaultT}</h4>
+            <p id="zxCompDesc">{T.compDefaultD}</p>
+          </div>
+          <div class="zx-build-cta">
+            <a class:list={['zx-btn zx-btn-brass', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="building_explorer" aria-disabled={cfgHref ? undefined : 'true'}><span>{T.buildCtaA}</span><span class="zx-arr" aria-hidden="true">↗</span></a>
+            <a class="zx-btn zx-btn-line" href={quoteHref} data-quote-link><span>{T.buildCtaB}</span></a>
+          </div>
+          <p class="zx-asset-note">{T.assetNote}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 · 建筑用途（编辑式联动） -->
+  <section class="zx-sec zx-sec-paper" id="solutions">
+    <div class="zx-container zx-wide">
+      <div class="zx-sec-head zx-reveal">
+        <p class="zx-label">{T.solLabel}</p>
+        <h2 set:html={T.solH2}></h2>
+        <p class="zx-lead">{T.solLead}</p>
+      </div>
+      <div class="zx-sol">
+        <div class="zx-sol-feature zx-reveal">
+          <div class="zx-sol-feature-img">
+            <img id="zxSolImg" src={solutions[0].img} alt={solutions[0].alt} width="960" height="720" loading="lazy" decoding="async" />
+            <div class="zx-sol-feature-cap">
+              <h3 id="zxSolTitle">{solutions[0].title}</h3>
+              <p id="zxSolDesc">{solutions[0].desc}</p>
+              <a id="zxSolCta" class="zx-sol-cta" href={solutions[0].href}><span>{T.solCta}</span><span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="zx-sol-list zx-reveal" style="--zd:120ms">
+          {solutions.map((s, i) => (
+            <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} aria-current={i === 0 ? 'true' : undefined} data-img={s.img} data-alt={s.alt} data-title={s.title} data-desc={s.desc}>
+              <span class="zx-sol-idx">{('0' + (i + 1)).slice(-2)}</span>
+              <span><span class="zx-sol-name">{s.title}</span><span class="zx-sol-scope">{s.scope}</span></span>
+              <span class="zx-sol-arrow" aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 · 案例动态展厅 -->
+  <section class="zx-sec zx-cases" id="projects">
+    <div class="zx-container zx-wide">
+      <div class="zx-sec-head zx-reveal">
+        <p class="zx-label">{T.caseLabel}</p>
+        <h2 set:html={T.caseH2}></h2>
+        <p class="zx-lead">{T.caseLead}</p>
+      </div>
+      <div class="zx-case-tabs zx-reveal" role="group" aria-label={c ? '项目分类' : 'Project categories'}>
+        {caseTabs.map((tab, i) => (
+          <button class="zx-case-tab" type="button" data-filter={tab.key} aria-pressed={i === 0 ? 'true' : 'false'}>{tab.label}</button>
+        ))}
+      </div>
+      <div class="zx-case-stage zx-reveal">
+        <div class="zx-case-visual">
+          <span class="zx-case-tag" id="zxCaseTag">{cases[0].tag}</span>
+          {cases.map((cs, i) => (<img class:list={{ 'is-active': i === 0 }} data-slug={cs.slug} data-src={thumb(cs.image)} data-full={cs.image} src={i === 0 ? thumb(cs.image) : undefined} alt={cs.name} loading="lazy" decoding="async" width="960" height="600" />))}
+        </div>
+        <div class="zx-case-info">
+          <p class="zx-case-meta" id="zxCaseMeta">{cases[0].meta}</p>
+          <h3 id="zxCaseTitle">{cases[0].name}</h3>
+          <dl class="zx-case-specs" id="zxCaseSpecs">{cases[0].specs.map((sp) => (<div class="zx-case-spec"><dt>{sp.label}</dt><dd>{sp.value}</dd></div>))}</dl>
+          <p class="zx-case-scope"><strong style="color:var(--zs-on-dark)">{T.caseScopeLabel}：</strong><span id="zxCaseScope">{cases[0].scope}</span></p>
+          <div class="zx-case-nav">
+            <button class="zx-case-arrow" type="button" id="zxCasePrev" aria-label={T.casePrev}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg></button>
+            <button class="zx-case-arrow" type="button" id="zxCaseNext" aria-label={T.caseNext}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></svg></button>
+            <span class="zx-case-count" id="zxCaseCount">1 / {cases.length}</span>
+            <a class="zx-case-link" id="zxCaseLink" href={cases[0].href}><span>{T.caseAll}</span><span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="application/json" id="zxCaseData" set:html={JSON.stringify(cases)} />
+  </section>
+
+  <!-- S5 · 制造工序滚动叙事 -->
+  <section class="zx-sec zx-sec-paper-deep" id="manufacturing">
+    <div class="zx-container zx-wide">
+      <div class="zx-sec-head zx-reveal">
+        <p class="zx-label">{T.mfgLabel}</p>
+        <h2 set:html={T.mfgH2}></h2>
+        <p class="zx-lead">{T.mfgLead}</p>
+      </div>
+      <div class="zx-mfg">
+        <div class="zx-mfg-sticky">
+          <div class="zx-mfg-visual">
+            <div class="zx-mfg-progress" aria-hidden="true"><div class="zx-mfg-progress-fill" id="zxMfgFill"></div></div>
+            {mfg.map((m, i) => (<img class:list={{ 'is-active': i === 0 }} data-src={thumb(m.img)} data-full={m.img} src={i === 0 ? thumb(m.img) : undefined} alt={m[lang][0]} loading="lazy" decoding="async" width="900" height="1125" />))}
+            <span class="zx-mfg-stepnum zx-num" id="zxMfgNum" aria-hidden="true">01</span>
+          </div>
+        </div>
+        <div class="zx-mfg-steps">
+          {mfg.map((m, i) => (
+            <div class:list={['zx-mfg-step', { 'is-active': i === 0 }]}>
+              <span class="zx-mfg-step-idx">{('0' + (i + 1)).slice(-2)} / {('0' + mfg.length).slice(-2)}</span>
+              <h3>{m[lang][0]}</h3>
+              <p>{m[lang][1]}</p>
+              <span class="zx-mfg-step-tag">{m[lang][2]}</span>
+            </div>
+          ))}
+          <a class="zx-btn zx-btn-ink" href={u('manufacturing-quality/')} style="align-self:flex-start;margin-top:24px"><span>{T.mfgLink}</span><span class="zx-arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 · 出口交付 -->
+  <section class="zx-sec zx-sec-ink" id="export">
+    <div class="zx-container zx-wide">
+      <div class="zx-export">
+        <div class="zx-export-img zx-reveal">
+          <img src={thumb('/images/export/loading-truck_web.jpg')} alt={c ? '钢构件装柜出口发运' : 'Steel members loaded for export shipment'} loading="lazy" decoding="async" />
+        </div>
+        <div class="zx-reveal" style="--zd:120ms">
+          <p class="zx-label">{T.expLabel}</p>
+          <h2 style="font-size:var(--zx-h2);font-weight:800;line-height:1.05;margin:14px 0 20px;color:var(--zs-on-dark)" set:html={T.expH2}></h2>
+          <p class="zx-lead" style="margin-bottom:8px">{T.expLead}</p>
+          <div class="zx-cert-row">
+            <span class="zx-cert">CE EN 1090-1 EXC2</span>
+            <span class="zx-cert">CIDB IBS</span>
+            <span class="zx-cert">ISO 3834-2</span>
+          </div>
+          <ul class="zx-export-list">
+            {[T.exp1, T.exp2, T.exp3, T.exp4].map(item => (
+              <li><span class="zx-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg></span><span>{item}</span></li>
+            ))}
+          </ul>
+          <a class="zx-btn zx-btn-line" href={u('shipments/')}><span>{T.expCta}</span><span class="zx-arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 · 询盘 CTA -->
+  <section class="zx-sec zx-cta" id="inquiry">
+    <div class="zx-cta-grid-bg" aria-hidden="true"></div>
+    <div class="zx-container">
+      <div class="zx-cta-inner zx-reveal">
+        <p class="zx-label">{T.ctaLabel}</p>
+        <h2 set:html={T.ctaH2}></h2>
+        <p>{T.ctaLead}</p>
+        <div class="zx-cta-paths">
+          <a class:list={['zx-btn zx-btn-brass', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="cta" aria-disabled={cfgHref ? undefined : 'true'}><span>{T.ctaA}</span><span class="zx-arr" aria-hidden="true">↗</span></a>
+          <a class="zx-btn zx-btn-line" href={quoteHref} data-quote-link><span>{T.ctaB}</span><span class="zx-arr" aria-hidden="true">→</span></a>
+        </div>
+        <div class="zx-cta-channels">
+          <a href="mailto:iris@zhongsai-steelstructure.com">{T.ctaMail} · iris@zhongsai-steelstructure.com</a>
+          <a href={waHref} target="_blank" rel="noopener">{T.ctaWa}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="zx-footer">
+  <div class="zx-container zx-wide">
+    <div class="zx-footer-grid">
+      <div>
+        <p class="zx-footer-logo"><a href={base} aria-label={T.brand}><img src="/images/logo-zs-dark-bg.svg" alt={T.brand} width="232" height="50" loading="lazy" decoding="async" /></a></p>
+        <p class="zx-footer-desc">{T.footerDesc}</p>
+      </div>
+      <nav class="zx-footer-nav" aria-label={T.footerNav}>
+        <a href={u('solutions/')}>{T.navSolutions}</a>
+        <a href={u('manufacturing-quality/')}>{T.mfgLabel}</a>
+        <a href={u('projects/')}>{T.caseLabel}</a>
+        <a class:list={[{ 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="footer" aria-disabled={cfgHref ? undefined : 'true'}>{cfg.nav}</a>
+        <a href={u('about/')}>{c ? '关于' : 'About'}</a>
+        <a href={u('contact/')}>{T.contactUs}</a>
+        <a href={u('steel-structure-quote/')}>{T.quote}</a>
+      </nav>
+      <div class="zx-footer-tools">
+        <div class="zx-footer-chips">
+          <span class="zx-footer-chip">CE EN 1090-1 EXC2</span>
+          <span class="zx-footer-chip">CIDB IBS</span>
+          <span class="zx-footer-chip">ISO 3834-2</span>
+        </div>
+        <a class="zx-lang" href={altLangHref} hreflang={c ? 'en' : 'zh'} aria-label={c ? 'Switch to English' : '切换到中文'}>{c ? 'EN' : '中文'}</a>
+        <button class="zx-btn zx-btn-line zx-btn-sm" type="button" id="zxBackTop"><span>{T.footerTop}</span><span aria-hidden="true">↑</span></button>
+      </div>
+    </div>
+    <div class="zx-footer-legal">
+      <p>{T.footerLegal}</p>
+      <p>© {year} {T.footerRights}</p>
+    </div>
+  </div>
+</footer>
+
+<aside class="zx-rail" aria-label={T.railAria}>
+  <a class="zx-rail-btn" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="#25D366" aria-hidden="true"><path d={WA_BRAND}/></svg>
+    <span class="zx-rail-label">{T.wa}</span>
+  </a>
+  <div class="zx-rail-wx" id="zxRailWx">
+    <button class="zx-rail-btn" type="button" id="zxWxBtn" aria-haspopup="dialog" aria-controls="zxWxPanel" aria-expanded="false" aria-label={T.wxOpen}>
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="#07C160" aria-hidden="true"><path d={WX_BRAND}/></svg>
+      <span class="zx-rail-label">{T.wx}</span>
+    </button>
+    <div class="zx-rail-panel" id="zxWxPanel" role="dialog" aria-label={T.wxPanelAria} hidden>
+      <button class="zx-rail-panel-close" type="button" id="zxWxClose" aria-label={T.wxClose}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-iris.png" width="180" height="180" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption></figure>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-export.png" width="180" height="180" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption></figure>
+      <p class="zx-rail-qr-hint">{T.wxHint}</p>
+    </div>
+  </div>
+  <a class="zx-rail-btn" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="zx-rail-label">{T.mail}</span>
+  </a>
+  <a class="zx-rail-btn" href={u('contact/')} aria-label={T.support} title={T.support}>
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="#1F4A70" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span class="zx-rail-label">{T.support}</span>
+  </a>
+</aside>
+
+<!-- 底部移动联系栏（≤1023） -->
+<div class="zx-mobilebar" role="group" aria-label={T.barAria}>
+  <a class="zx-mb-cell" href={waHref} target="_blank" rel="noopener" aria-label={T.wa}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#25D366" aria-hidden="true"><path d={WA_BRAND}/></svg><span>{T.wa}</span>
+  </a>
+  <button class="zx-mb-cell" type="button" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={T.wxOpen}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#07C160" aria-hidden="true"><path d={WX_BRAND}/></svg><span>{T.wx}</span>
+  </button>
+  <a class="zx-mb-cell" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{T.mail}</span>
+  </a>
+  <a class="zx-mb-cell" href={u('contact/')} aria-label={T.support} title={T.support}>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#1F4A70" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span>{T.support}</span>
+  </a>
+</div>
+
+<WeChatQrOverlay lang={lang} />
+
+<!-- 移动抽屉 -->
+<div class="zx-drawer" id="zxDrawer" data-open="false" aria-hidden="true">
+  <button class="zx-drawer-scrim" type="button" data-drawer-close tabindex="-1" aria-label={T.close}></button>
+  <div class="zx-drawer-panel" role="dialog" aria-modal="true" aria-label={T.menu}>
+    <div class="zx-drawer-head">
+      <span class="zx-drawer-brand"><img src="/images/logo-zs-dark-bg.svg" alt={T.brand} width="232" height="50" decoding="async" /></span>
+      <button class="zx-drawer-close" type="button" data-drawer-close aria-label={T.close}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg></button>
+    </div>
+    <nav class="zx-drawer-nav" aria-label={c ? '移动导航' : 'Mobile navigation'}>
+      <a class="zx-drawer-link" href={solutionsItem.href}>{solutionsItem.label}</a>
+      {plainNav.map(item => (<a class="zx-drawer-link" href={item.href || undefined} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} data-configurator-link={item.configuratorSource ? 'true' : undefined} data-configurator-source={item.configuratorSource}>{item.label}{item.external && item.href ? <span aria-hidden="true">↗</span> : null}</a>))}
+    </nav>
+    <div class="zx-drawer-foot">
+      <a class="zx-lang" href={altLangHref} hreflang={c ? 'en' : 'zh'} style="align-self:flex-start">{c ? 'EN' : '中文'}</a>
+      <a class="zx-btn zx-btn-brass" href={quoteHref} data-quote-link><span>{T.quote}</span><span class="zx-arr" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</div>
+
+<script is:inline set:html={`window.__ZX_BUILD_I18N = ${JSON.stringify(buildI18n)};`} />
+<script src="../scripts/home-experience.js"></script>
+<script>
+  import '../scripts/configurator-track.js';
+</script>
+</body>
+</html>

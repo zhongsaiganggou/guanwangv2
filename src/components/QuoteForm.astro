@@ -967,12 +967,30 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
         const turnstileWidget = form.querySelector('.cf-turnstile');
         let turnstileToken = '';
         if (turnstileWidget) {
+          // Turnstile is lazy-loaded; wait (bounded) for the widget to boot before reading it.
+          if (!turnstileWidget.dataset.widgetId && window.__turnstileReady) {
+            await Promise.race([window.__turnstileReady, new Promise((r) => setTimeout(r, 8000))]);
+          }
           turnstileToken = turnstileWidget.dataset.token || '';
           // Also try window.turnstile.getResponse
           if (!turnstileToken && window.turnstile && turnstileWidget.dataset.widgetId) {
             try {
-              turnstileToken = window.turnstile.getResponse(turnstileWidget.dataset.widgetId);
+              turnstileToken = window.turnstile.getResponse(turnstileWidget.dataset.widgetId) || '';
             } catch { /* ignore */ }
+            if (!turnstileToken) {
+              turnstileToken = await new Promise((resolve, reject) => {
+                let settled = false;
+                const done = (v) => { if (!settled) { settled = true; resolve(v); } };
+                setTimeout(() => done(''), 8000);
+                try {
+                  window.turnstile.execute(turnstileWidget.dataset.widgetId, {
+                    callback: (t) => done(t),
+                    'error-callback': () => done(''),
+                    'expired-callback': () => done(''),
+                  });
+                } catch { done(''); }
+              });
+            }
           }
         }
         if (!turnstileToken) {

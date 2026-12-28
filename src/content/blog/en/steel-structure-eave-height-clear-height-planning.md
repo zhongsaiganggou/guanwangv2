@@ -167,6 +167,8 @@ You define the process and equipment heights, and a local registered structural 
 
 ## Planning the right height?
 
+If you want to test an initial footprint, eave height and bay layout, you can sketch the concept in the [online 3D building configurator](/en/configurator/) before a formal engineering review.
+
 Send your equipment list, crane or mezzanine plans and process layout; ZhongSai can coordinate the frame and members before quotation.
 
 [Send Project Drawings](/en/contact/#quote-form)

@@ -1,6 +1,7 @@
 ---
 // ZhongSai V2 - English About Us Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import '../../../styles/hub.css';
@@ -52,25 +53,31 @@ const services = [
 
 const certifications = [
   {
-    title: 'EU CE Marking (EN 1090)',
-    desc: 'CE certification for structural steel components, execution class up to EXC2, compliant with EU Construction Product Regulation.',
+    title: 'CE Marking / EN 1090-1 (EXC2)',
+    holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)',
+    scope: 'Structural steel components, EN 1090-1:2009+A1:2011, execution class up to EXC2',
+    desc: 'Factory production control certificate issued by SGS Italia S.p.A. (Notified Body 1381) for structural steel components up to EXC2.',
     image: '/images/certifications/en-1090-ce.jpg',
     certNo: '1381-CPR-902',
-    valid: '2024 - Ongoing'
+    valid: 'Conditional — valid while the harmonised standard and manufacturing/FPC conditions remain unchanged, subject to surveillance audits'
   },
   {
     title: 'ISO 3834-2 Welding Quality',
-    desc: 'Comprehensive quality requirements for fusion welding of metallic materials, certified by SGS.',
+    holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD. (Dongguan Xiegang)',
+    scope: 'Fusion welding of steel structures, EN ISO 3834-2:2021',
+    desc: 'Welding quality management system certificate issued by SGS Italia S.p.A. for fusion welding of steel structures.',
     image: '/images/certifications/iso-3834-welding.jpg',
     certNo: '24/1028-3834',
-    valid: '2024 - 2027'
+    valid: '2024-01-10 to 2027-01-09'
   },
   {
     title: 'Malaysia CIDB IBS',
-    desc: 'Industrialised Building System assessment and certification for the Malaysian market, covering metal framing and structural steel components.',
+    holder: 'CFS TRADING & CONSTRUCTION SDN. BHD. (1582006-U); registered factory: HUIZHOU HUIJING STEEL STRUCTURE CO., LTD. (Boluo, Huizhou)',
+    scope: 'Metal Framing System – Bridge and Structural Steel Components (Distributor)',
+    desc: 'Industrialised Building System certificate for metal framing and structural steel components for the Malaysian market.',
     image: '/images/certifications/malaysia-cidb-ibs.jpg',
     certNo: 'IBS231/039',
-    valid: '2026 - 2027'
+    valid: '2026-01-23 to 2027-01-23'
   }
 ];
 ---
@@ -78,7 +85,7 @@ const certifications = [
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg')"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="hub-breadcrumb">
@@ -254,7 +261,7 @@ const certifications = [
       <div class="section-heading">
         <div class="section-index">05 · QUALITY & CERTIFICATIONS</div>
         <h2>Quality & Certifications</h2>
-        <p>Certificate numbers and validity periods are listed below. Please refer to each certificate for the certificate holder relationship.</p>
+        <p>Certificate numbers, holders, scope and validity are listed below. These certificates are held by the named certificate holders and are not certificates issued to Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd.; applicability to a specific project is confirmed against the original documents before quotation.</p>
       </div>
       <div class="cert-grid">
         {certifications.map(cert => (
@@ -267,13 +274,15 @@ const certifications = [
               <p>{cert.desc}</p>
               <div class="cert-card-meta">
                 <span>Certificate No.: {cert.certNo}</span>
+                <span>Holder: {cert.holder}</span>
+                <span>Scope: {cert.scope}</span>
                 <span>Validity: {cert.valid}</span>
               </div>
             </div>
           </div>
         ))}
       </div>
-      <p class="cert-note">Full verification documents can be provided during qualified project discussions.</p>
+      <p class="cert-note">Certificate originals, holder relationship and project applicability are checked before quotation. Where a project specifies EN 1090, ISO 3834-2 or CIDB IBS, the applicable holder, scope and validity are confirmed against the original certificate for that project.</p>
     </div>
   </section>
 
@@ -367,7 +376,7 @@ const certifications = [
         </details>
         <details class="faq-item">
           <summary>Which certification documents can ZhongSai provide?</summary>
-          <p>ZhongSai's manufacturing bases are covered by EU CE (EN 1090 EXC1–EXC3), ISO 3834-2 welding quality and Malaysia CIDB IBS certification documentation. Certificate holders, scope and project applicability are confirmed against the certificate documents before quotation.</p>
+          <p>Certification documents are held by the named certificate holders, not by Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd.: CE EN 1090-1 up to EXC2 (certificate 1381-CPR-902, holder PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD.), ISO 3834-2 (certificate 24/1028-3834, same holder) and Malaysia CIDB IBS (certificate IBS231/039, holder CFS TRADING &amp; CONSTRUCTION SDN. BHD.; registered factory HUIZHOU HUIJING STEEL STRUCTURE CO., LTD.). Holders, scope and validity are confirmed against the original certificates before quotation.</p>
         </details>
         <details class="faq-item">
           <summary>Does ZhongSai provide local construction and installation?</summary>

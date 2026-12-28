@@ -1,0 +1,325 @@
+{
+  "totalPages": 382,
+  "promoCounts": {
+    "A": 8,
+    "B": 80,
+    "C": 21,
+    "D": 168,
+    "none": 105
+  },
+  "promoViolations": [],
+  "staticOk": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D_none": true
+  },
+  "banned": {
+    "EXC1": 6,
+    "EXC3": 0,
+    "CSA CWB": 0,
+    "Donghong": 0,
+    "东弘": 0
+  },
+  "certFacts": [
+    {
+      "page": "en/about/index.html",
+      "hasPeakkong": true,
+      "hasCfsTrading": true,
+      "hasEn1090No": true,
+      "hasIsoNo": true,
+      "hasCidbNo": true,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "zh/about/index.html",
+      "hasPeakkong": true,
+      "hasCfsTrading": true,
+      "hasEn1090No": true,
+      "hasIsoNo": true,
+      "hasCidbNo": true,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "en/manufacturing-quality/index.html",
+      "hasPeakkong": true,
+      "hasCfsTrading": true,
+      "hasEn1090No": true,
+      "hasIsoNo": true,
+      "hasCidbNo": true,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "zh/manufacturing-quality/index.html",
+      "hasPeakkong": true,
+      "hasCfsTrading": true,
+      "hasEn1090No": true,
+      "hasIsoNo": true,
+      "hasCidbNo": true,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "en/engineering-design/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": true,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": true,
+      "holderDisclaimer": false,
+      "excHits": 0
+    },
+    {
+      "page": "zh/engineering-design/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": true,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": true,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "en/project-planning/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "zh/project-planning/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": true,
+      "excHits": 0
+    },
+    {
+      "page": "en/steel-structure-quote/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": false,
+      "excHits": 0
+    },
+    {
+      "page": "zh/steel-structure-quote/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": false,
+      "excHits": 0
+    },
+    {
+      "page": "en/markets/uae/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": false,
+      "excHits": 0
+    },
+    {
+      "page": "zh/markets/uae/index.html",
+      "hasPeakkong": false,
+      "hasCfsTrading": false,
+      "hasEn1090No": false,
+      "hasIsoNo": false,
+      "hasCidbNo": false,
+      "holderDisclaimer": false,
+      "excHits": 0
+    }
+  ],
+  "hreflang": [
+    {
+      "page": "en/blog/how-to-choose-steel-structure-supplier/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/",
+      "langSwitch": "/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+    },
+    {
+      "page": "zh/blog/gangjiegou-gongchang-xuanze-zhinan/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/how-to-choose-steel-structure-supplier/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-gongchang-xuanze-zhinan/",
+      "langSwitch": "/en/blog/how-to-choose-steel-structure-supplier/"
+    },
+    {
+      "page": "en/blog/steel-workshop-cost-factory-building-price/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/",
+      "langSwitch": "/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+    },
+    {
+      "page": "zh/blog/gangjiegou-changfang-zaojia-zhinan/index.html",
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        },
+        {
+          "lang": "zh-CN",
+          "href": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://zhongsai-steelstructure.com/en/blog/steel-workshop-cost-factory-building-price/"
+        }
+      ],
+      "canonical": "https://zhongsai-steelstructure.com/zh/blog/gangjiegou-changfang-zaojia-zhinan/",
+      "langSwitch": "/en/blog/steel-workshop-cost-factory-building-price/"
+    }
+  ],
+  "fixedLinks": [
+    {
+      "page": "en/blog/steel-structure-installation-process-guide/index.html",
+      "href": "/en/blog/how-steel-structures-packed-loaded-export/",
+      "present": true
+    },
+    {
+      "page": "zh/blog/steel-structure-installation-process-guide/index.html",
+      "href": "/zh/blog/how-steel-structures-packed-loaded-export/",
+      "present": true
+    },
+    {
+      "page": "en/blog/steel-structure-installation-process-guide/index.html",
+      "href": "/en/export-delivery/shipments/",
+      "present": true
+    },
+    {
+      "page": "zh/blog/steel-structure-installation-process-guide/index.html",
+      "href": "/zh/export-delivery/shipments/",
+      "present": true
+    },
+    {
+      "page": "en/blog/steel-structure-eave-height-clear-height-planning/index.html",
+      "href": "/en/configurator/",
+      "present": true
+    },
+    {
+      "page": "zh/blog/steel-structure-eave-height-clear-height-planning/index.html",
+      "href": "/zh/configurator/",
+      "present": true
+    }
+  ],
+  "internalAnchorCount": 26820,
+  "missingCount": 1,
+  "missingSample": [
+    {
+      "href": "/design/d/en/",
+      "samplePages": [
+        "design/d/zh/index.html",
+        "design/d/zh/index.html"
+      ]
+    }
+  ],
+  "home": {
+    "en": {
+      "hasHeroPicture": true,
+      "heroAvifSources": 8,
+      "preloadAvif": true,
+      "imagesrcset": 1,
+      "showcaseDataSrcset": 4,
+      "showcaseDataSrc": 2,
+      "transparentPlaceholder": 2,
+      "firstFrameLoaded": 1
+    },
+    "zh": {
+      "hasHeroPicture": true,
+      "heroAvifSources": 8,
+      "preloadAvif": true,
+      "imagesrcset": 1,
+      "showcaseDataSrcset": 4,
+      "showcaseDataSrc": 2,
+      "transparentPlaceholder": 2,
+      "firstFrameLoaded": 1
+    }
+  },
+  "schema": {
+    "/en/about/": {
+      "present": true,
+      "count": 9,
+      "mentionsPeakkong": true,
+      "mentionsNotOwn": false,
+      "excHits": 0
+    },
+    "/zh/about/": {
+      "present": true,
+      "count": 9,
+      "mentionsPeakkong": true,
+      "mentionsNotOwn": true,
+      "excHits": 0
+    }
+  },
+  "preview": {
+    "en": {
+      "gtmPresent": false,
+      "ga4MeasurementPresent": false,
+      "noindex": true
+    },
+    "zh": {
+      "gtmPresent": false,
+      "ga4MeasurementPresent": false,
+      "noindex": true
+    }
+  },
+  "exc1Whitelist": [
+    "en/blog/steel-structure-fabrication-tolerances-guide/index.html",
+    "en/blog/steel-structure-ndt-testing/index.html",
+    "en/blog/steel-structure-welding-quality-control-guide/index.html",
+    "zh/blog/steel-structure-fabrication-tolerances-guide/index.html",
+    "zh/blog/steel-structure-ndt-testing/index.html",
+    "zh/blog/steel-structure-welding-quality-control-guide/index.html"
+  ]
+}

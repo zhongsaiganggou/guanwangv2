@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
@@ -12,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - Complex Industrial Capability -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/app-mining-energy-hero.jpg');"></div>
+    <HeroBg src="/images/products/app-mining-energy-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Mining · Energy · Heavy Industrial Steel Fabrication</span>
@@ -353,7 +355,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
           </div>
         </div>
         <div class="feature-card reveal reveal-delay-2">
-          <div class="feature-img" style="background-image: url('/images/manufacturing/real/assembly-welding-9821.jpg');"></div>
+          <div class="feature-img" style="background-image: url('/images/manufacturing/real/assembly-welding-9821.webp');"></div>
           <div class="feature-body">
             <h3>Trial Assembly & Packing</h3>
             <p>Trial assembly performed if required by project specification. Components marked, packed and prepared for container loading with packing lists.</p>
@@ -418,7 +420,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
       </div>
       <div class="project-grid">
         <a href="/en/projects/cnooc-pr6-pipe-rack/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/cnooc-pr6-pipe-rack-frame-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnooc-pr6-pipe-rack-frame-aerial-rendering-clean.jpg" alt="CNOOC PR6 Pipe Rack Structure" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Energy · Pipe Rack</span>
             <h3>CNOOC PR6 Pipe Rack Structure</h3>
@@ -429,7 +431,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
           </div>
         </a>
         <a href="/en/projects/cnpc-cracking-furnace/" class="project-card reveal reveal-delay-2">
-          <div class="project-img" style="background-image: url('/images/projects/cnpc-sixth-construction-cracking-furnace-aerial-view.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnpc-sixth-construction-cracking-furnace-aerial-view-clean.jpg" alt="CNPC Cracking Furnace Steel Structure" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Petrochemical · Furnace</span>
             <h3>CNPC Cracking Furnace Steel Structure</h3>
@@ -440,7 +442,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
           </div>
         </a>
         <a href="/en/projects/cnpc-liquid-furnace/" class="project-card reveal reveal-delay-3">
-          <div class="project-img" style="background-image: url('/images/projects/cnpc-sixth-construction-liquid-furnace-aerial-view.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnpc-sixth-construction-liquid-furnace-aerial-view-clean.jpg" alt="CNPC Liquid Furnace Steel Structure" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Petrochemical · Furnace</span>
             <h3>CNPC Liquid Furnace Steel Structure</h3>
@@ -451,7 +453,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
           </div>
         </a>
         <a href="/en/projects/guangzhou-high-end-equipment-base/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg" alt="Guangzhou High-End Equipment Base" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial · Heavy Equipment</span>
             <h3>Guangzhou High-End Equipment Base</h3>
@@ -595,6 +597,8 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-mining-factory/'
       </div>
     </div>
   </section>
+
+  <DesignToolPromo lang="en" context="industrial" source="product" variant="compact" tier="B" />
 
   <!-- 11 Quote CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

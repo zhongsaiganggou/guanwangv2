@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
+import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 
@@ -12,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - 复杂工业能力 -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/app-mining-energy-hero.jpg');"></div>
+    <HeroBg src="/images/products/app-mining-energy-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">矿业 · 能源 · 重工业钢结构制造</span>
@@ -353,7 +355,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
           </div>
         </div>
         <div class="feature-card reveal reveal-delay-2">
-          <div class="feature-img" style="background-image: url('/images/manufacturing/real/assembly-welding-9821.jpg');"></div>
+          <div class="feature-img" style="background-image: url('/images/manufacturing/real/assembly-welding-9821.webp');"></div>
           <div class="feature-body">
             <h3>预拼装与包装</h3>
             <p>如项目规格要求则进行预拼装。构件标识、包装并准备装柜，附装箱清单。</p>
@@ -418,7 +420,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
       </div>
       <div class="project-grid">
         <a href="/zh/projects/cnooc-pr6-pipe-rack/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/cnooc-pr6-pipe-rack-frame-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnooc-pr6-pipe-rack-frame-aerial-rendering-clean.jpg" alt="中海油PR6管廊钢结构" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">能源 · 管廊</span>
             <h3>中海油PR6管廊钢结构</h3>
@@ -429,7 +431,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
           </div>
         </a>
         <a href="/zh/projects/cnpc-cracking-furnace/" class="project-card reveal reveal-delay-2">
-          <div class="project-img" style="background-image: url('/images/projects/cnpc-sixth-construction-cracking-furnace-aerial-view.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnpc-sixth-construction-cracking-furnace-aerial-view-clean.jpg" alt="中石油裂解炉钢结构" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">石化 · 炉体</span>
             <h3>中石油裂解炉钢结构</h3>
@@ -440,7 +442,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
           </div>
         </a>
         <a href="/zh/projects/cnpc-liquid-furnace/" class="project-card reveal reveal-delay-3">
-          <div class="project-img" style="background-image: url('/images/projects/cnpc-sixth-construction-liquid-furnace-aerial-view.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/cnpc-sixth-construction-liquid-furnace-aerial-view-clean.jpg" alt="中石油液体炉钢结构" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">石化 · 炉体</span>
             <h3>中石油液体炉钢结构</h3>
@@ -451,7 +453,7 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
           </div>
         </a>
         <a href="/zh/projects/guangzhou-high-end-equipment-base/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg" alt="广州高端装备研发生产基地" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">工业 · 重型装备</span>
             <h3>广州高端装备研发生产基地</h3>
@@ -595,6 +597,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
       </div>
     </div>
   </section>
+
+  <DesignToolPromo lang="zh" context="industrial" source="product" variant="compact" tier="B" />
 
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

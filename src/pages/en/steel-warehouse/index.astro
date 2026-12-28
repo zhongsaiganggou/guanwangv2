@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero - Customer Needs Oriented -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/products/app-warehouse-logistics-hero.jpg');"></div>
+    <HeroBg src="/images/products/app-warehouse-logistics-hero.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Steel Warehouse · Logistics & Storage</span>
@@ -255,11 +256,11 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
             <figcaption>Double-girder overhead crane on corbel runways inside a warehouse</figcaption>
           </figure>
           <figure class="media-tile">
-            <img src="/images/blog/overhead-crane-workshop-design/crane-runway-girder.jpg" alt="Bolted connection detail of crane runway rail, girder and column corbel" loading="lazy">
+            <img src="/images/blog/overhead-crane-workshop-design/crane-runway-girder.webp" alt="Bolted connection detail of crane runway rail, girder and column corbel" loading="lazy">
             <figcaption>Crane runway rail and corbel connection detail</figcaption>
           </figure>
           <figure class="media-tile">
-            <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg" alt="Reinforced steel column, corbel bracket and base plate fabricated for crane loads" loading="lazy">
+            <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="Reinforced steel column, corbel bracket and base plate fabricated for crane loads" loading="lazy">
             <figcaption>Reinforced column and base plate under crane loads</figcaption>
           </figure>
         </div>
@@ -455,7 +456,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
       </div>
       <div class="project-grid">
         <a href="/en/projects/zhanjiang-logistics-port/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shenzhen-international-zhanjiang-logistics-port-aerial-rendering-clean.jpg" alt="Zhanjiang Comprehensive Logistics Port" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Logistics & Warehousing</span>
             <h3>Zhanjiang Comprehensive Logistics Port</h3>
@@ -466,7 +467,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
           </div>
         </a>
         <a href="/en/projects/guangzhou-high-end-equipment-base/" class="project-card reveal reveal-delay-2">
-          <div class="project-img" style="background-image: url('/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg" alt="Guangzhou High-End Equipment Base" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial Park</span>
             <h3>Guangzhou High-End Equipment Base</h3>
@@ -477,7 +478,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
           </div>
         </a>
         <a href="/en/projects/shantou-luxshare-electronics-center/" class="project-card reveal reveal-delay-3">
-          <div class="project-img" style="background-image: url('/images/projects/shantou-luxshare-precision-electronics-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shantou-luxshare-precision-electronics-aerial-rendering-clean.jpg" alt="Luxshare Precision Electronics Center" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial Park</span>
             <h3>Luxshare Precision Electronics Center</h3>
@@ -488,7 +489,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/steel-warehouse/';
           </div>
         </a>
         <a href="/en/projects/xiegang-aviation-manufacturing/" class="project-card reveal reveal-delay-1">
-          <div class="project-img" style="background-image: url('/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering.jpg');"></div>
+          <div class="project-img"><img src="/images/projects/shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering-clean.jpg" alt="Xiegang Aviation Manufacturing" loading="lazy" decoding="async" width="800" height="540"></div>
           <div class="project-body">
             <span class="project-type">Industrial Manufacturing</span>
             <h3>Xiegang Aviation Manufacturing</h3>

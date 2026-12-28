@@ -2,7 +2,6 @@
 // ZhongSai V2 - Chinese Contact / Project Inquiry Page
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
-import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/hub.css';
 
 const lang = 'zh';
@@ -37,7 +36,7 @@ const supportItems = [
         </div>
       </div>
       <div class="contact-hero-visual">
-        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="中赛钢构钢结构制造工厂" width="600" height="450" loading="eager">
+        <img src="/images/manufacturing/real/factory-overview-9819.jpg" alt="中赛钢构钢结构制造工厂" width="600" height="450" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -50,7 +49,8 @@ const supportItems = [
   </section>
 
   <!-- 3D 在线设计：询盘表单之后、支持范围之前，用低权重横条承接尚无图纸的访客 -->
-  <DesignToolPromo lang="zh" context="contact" source="contact" variant="compact" />
+
+
 
   <!-- Section 03: What ZhongSai Supports + Boundary + Contact Cards -->
   <section class="hub-section">
@@ -103,6 +103,7 @@ const supportItems = [
         </a>
       </div>
       <p class="email-hint">点击邮箱可直接发邮件，或点“复制”后在你的邮箱粘贴地址。</p>
+      <p class="email-hint">项目前期资料：可先用<a href="/zh/configurator/">在线建筑配置工具</a>探索初步概念方案，或阅读<a href="/zh/blog/how-steel-structures-packed-loaded-export/">钢结构打包与装柜指南</a>。</p>
     </div>
   </section>
 

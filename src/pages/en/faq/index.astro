@@ -1,5 +1,6 @@
 ﻿---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../components/HeroBg.astro';
 
 const title = 'FAQ | ZhongSai Steel Structure';
 const description = 'Each topic links to the detailed technical page. Select the stage of your project to open the relevant technical guide, scope boundary and project evidence.';
@@ -53,7 +54,7 @@ const topics = [
 
 <BaseLayout title={title} description={description} lang={lang}>
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg')"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <div class="hub-breadcrumb">

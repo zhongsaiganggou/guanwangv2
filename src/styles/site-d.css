@@ -385,6 +385,9 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
 .site-d .projects-hero-bg {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   z-index: 0;
   background-size: cover;
   background-position: center;
@@ -1169,8 +1172,11 @@ html[lang="en"] .site-d .site-header.scrolled .header-inner {
 .site-d .project-card-image,
 .site-d .rpc-image {
   border-radius: 0 !important;
-  background: var(--d-paper-2) !important;
+  /* 仅设背景色，严禁用 background 简写覆盖页面内联 background-image 与 cover */
+  background-color: var(--d-paper-2);
 }
+.site-d .project-img { overflow: hidden; }
+.site-d .project-img > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 
 .site-d .product-card-img,
 .site-d .feature-img {

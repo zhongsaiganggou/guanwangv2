@@ -123,7 +123,7 @@ An open dock door is an edge with a drop, a vehicle movement and pedestrian traf
 
 Safety hardware is specified to local regulation and to the site's risk assessment, so the correct answer is local. What the steel package must do is leave the geometry and the fixing points for it.
 
-![Engineer reviewing fabrication drawings and a 3D model at a desk in a steel workshop](/images/manufacturing/process/01-drawing-review.jpg)
+![Engineer reviewing fabrication drawings and a 3D model at a desk in a steel workshop](/images/manufacturing/process/01-drawing-review.webp)
 
 ## What to fix before the steel is ordered
 

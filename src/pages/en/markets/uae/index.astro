@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import '../../../../styles/detail.css';
 
 const title = 'Steel Structure Supplier for UAE Projects | ZhongSai';
@@ -11,7 +12,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=Hello,%20I%20have%20a%20steel
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- 1. Hero / Direct Answer -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/manufacturing/real/factory-aerial-panorama.jpg');"></div>
+    <HeroBg src="/images/manufacturing/real/factory-aerial-panorama.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">UAE Market</span>
@@ -147,7 +148,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=Hello,%20I%20have%20a%20steel
       </div>
       <div class="image-text-block">
         <div class="itb-image">
-          <img src="/images/engineering/tekla-model.jpg" alt="ZhongSai Tekla 3D structural steel modelling and detailing at its engineering office" loading="lazy" width="720" height="360" />
+          <img src="/images/engineering/tekla-model.webp" alt="ZhongSai Tekla 3D structural steel modelling and detailing at its engineering office" loading="lazy" width="720" height="360" />
         </div>
         <div class="itb-content">
           <h3>Project-specific inputs, confirmed before fabrication</h3>
@@ -175,7 +176,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=Hello,%20I%20have%20a%20steel
       </div>
       <div class="uae-evidence-grid">
         <figure class="uae-ev">
-          <img src="/images/manufacturing/real/assembly-welding-9821.jpg" alt="Structural steel assembly and welding at a ZhongSai manufacturing base in China" loading="lazy" width="480" height="220" />
+          <img src="/images/manufacturing/real/assembly-welding-9821.webp" alt="Structural steel assembly and welding at a ZhongSai manufacturing base in China" loading="lazy" width="480" height="220" />
           <figcaption>Structural steel assembly and welding — ZhongSai manufacturing capability</figcaption>
         </figure>
         <figure class="uae-ev">
@@ -187,7 +188,7 @@ const whatsapp = 'https://wa.me/8613192007378?text=Hello,%20I%20have%20a%20steel
           <figcaption>Dry-film thickness check after surface treatment and painting</figcaption>
         </figure>
       </div>
-      <p class="uae-cert-line">Quality is managed under documented procedures, welding quality under ISO 3834 principles, and CE-marked structural steel fabrication to EN 1090 where the project requires. Mill certificates, welding records and inspection reports can be provided in the project document pack for your consultant.</p>
+      <p class="uae-cert-line">Quality is managed under documented procedures; welding quality follows ISO 3834 principles, and EN 1090-1 (up to EXC2) fabrication is coordinated through the named certificate holder where the project requires. The holder, scope and validity are confirmed against the original certificate per project. Mill certificates, welding records and inspection reports can be provided in the project document pack for your consultant.</p>
     </div>
   </section>
 

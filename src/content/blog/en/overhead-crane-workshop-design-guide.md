@@ -59,7 +59,7 @@ Key column decisions:
 
 A small crane (1–5 t) usually fits a normal H-section column with a simple welded bracket. A 20 t or 32 t crane on a long runway is a different engineering problem.
 
-![Crane runway girder and rail supported on a column bracket](/images/blog/overhead-crane-workshop-design/crane-runway-girder.jpg)
+![Crane runway girder and rail supported on a column bracket](/images/blog/overhead-crane-workshop-design/crane-runway-girder.webp)
 
 ## Runway Beams and Rails
 
@@ -83,7 +83,7 @@ A crane building needs more lateral rigidity than a non-crane building:
 
 If the frame is too flexible, the crane may "bump" along the rail, the rail welds crack, and maintenance costs rise. This is why local deflection limits are stricter than for a light storage shed.
 
-![Heavy crane column with bracket, bracing and base plate](/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg)
+![Heavy crane column with bracket, bracing and base plate](/images/blog/overhead-crane-workshop-design/crane-column-detail.webp)
 
 ## Foundations and the Local Side
 

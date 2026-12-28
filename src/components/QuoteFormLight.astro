@@ -1,6 +1,7 @@
 ---
-// QuoteFormLight.astro - 精简版询价表单（Google Ads 落地页专用）
-// 只保留最核心字段：微信必填 + 项目类型必填，其他全选填
+// QuoteFormLight.astro - 精简版询价表单（报价落地页 / 腾讯广告落地页）
+// 项目类型必填 + 至少一种联系方式（WhatsApp/电话、微信、邮箱三选一），其他选填
+// simplified 模式（腾讯广告 tx-quote）隐藏电话/邮箱，仍以微信为唯一联系方式
 import TurnstileWidget from './TurnstileWidget.astro';
 
 interface Props {
@@ -34,9 +35,10 @@ const stageOptions = lang === 'zh'
 
 const texts = lang === 'zh' ? {
   title: '获取项目报价',
-  subtitle: '请留下微信号，我们24小时内联系您出报价。其他信息可选填。',
-  wechat: '微信号 *',
+  subtitle: '请留下 WhatsApp/电话、邮箱或微信号，我们24小时内联系您出报价。其他信息可选填。',
+  wechat: '微信号（可选）',
   wechatPlaceholder: '请输入您的微信号',
+  wechatHint: '有微信号可更快沟通；WhatsApp 或邮箱同样可以。',
   buildingType: '项目类型 *',
   buildingTypeOptions: ['请选择', '工业厂房与车间', '仓库与物流', '矿业与能源设施', '商业与公共建筑', '农业与特种设施', '其他'],
   name: '您的称呼（可选）',
@@ -55,6 +57,7 @@ const texts = lang === 'zh' ? {
   successMsg: '感谢您的提交！我们的工程师会在24小时内通过微信、WhatsApp、或邮件联系您。',
   errorTurnstile: '验证失败，请重新提交。',
   errorValidation: '请填写必填项。',
+  errorEmail: '请输入有效的邮箱地址。',
   errorNetwork: '网络错误，请稍后重试。',
   errorServer: '提交失败，请稍后重试。',
   requiredWeChat: '请输入微信号',
@@ -63,9 +66,10 @@ const texts = lang === 'zh' ? {
   privacyNote: '提交即表示您同意我们的隐私政策，我们不会分享您的信息。',
 } : {
   title: 'Get Your Project Quote',
-  subtitle: 'Please leave your WeChat ID — we will contact you within 24 hours with a quote. Other fields are optional.',
-  wechat: 'WeChat ID *',
-  wechatPlaceholder: 'Enter your WeChat ID',
+  subtitle: 'Leave your WhatsApp/phone, email or WeChat ID — we will contact you within 24 hours with a quote. Other fields are optional.',
+  wechat: 'WeChat ID (optional)',
+  wechatPlaceholder: 'Enter your WeChat ID (if you have one)',
+  wechatHint: 'Optional — WhatsApp, phone or email works just as well.',
   buildingType: 'Project Type *',
   buildingTypeOptions: ['Please select', 'Industrial Factory & Workshop', 'Warehouse & Logistics', 'Mining & Energy', 'Commercial & Public', 'Agriculture & Special', 'Other'],
   name: 'Your Name (optional)',
@@ -84,6 +88,7 @@ const texts = lang === 'zh' ? {
   successMsg: 'Thank you! Our engineers will contact you via WeChat, WhatsApp or email within 24 hours.',
   errorTurnstile: 'Verification failed. Please try again.',
   errorValidation: 'Please fill in required fields.',
+  errorEmail: 'Please enter a valid email address.',
   errorNetwork: 'Network error. Please try again later.',
   errorServer: 'Submission failed. Please try again later.',
   requiredWeChat: 'Please enter your WeChat ID',
@@ -223,10 +228,9 @@ const COUNTRIES_ZH = [
         type="text"
         id={`${id}-wechat`}
         name="wechat"
-        required
         placeholder={texts.wechatPlaceholder}
       />
-      <p class="field-hint">{lang === 'zh' ? '重要的沟通方式' : 'Our primary communication channel'}</p>
+      <p class="field-hint">{texts.wechatHint}</p>
     </div>
 
     {showCountry && (
@@ -286,7 +290,7 @@ const COUNTRIES_ZH = [
   <p>{simplified ? '感谢您的提交！我们的工程师会在24小时内通过微信、WhatsApp、或邮件联系您。' : texts.successMsg}</p>
 </div>
 
-<script is:inline define:vars={{ id, texts, lang }}>
+<script is:inline define:vars={{ id, texts, lang, simplified }}>
   const form = document.getElementById(id);
   const successDiv = document.getElementById(id + '-success');
   const errorDiv = document.getElementById(id + '-error');
@@ -333,7 +337,11 @@ const COUNTRIES_ZH = [
     })();
 
     // Helper: get Turnstile token, executing the challenge if needed (with 10s hard timeout)
-    function getTurnstileToken() {
+    async function getTurnstileToken() {
+      // Turnstile is lazy-loaded (see TurnstileWidget). If the visitor submits before the
+      // widget has booted, wait briefly for it instead of reporting a verification failure.
+      const ready = window.__turnstileReady;
+      if (ready) await Promise.race([ready, new Promise((r) => setTimeout(r, 8000))]);
       return new Promise((resolve) => {
         const existing = form.querySelector('[name="cf-turnstile-response"]');
         if (existing && existing.value) return resolve(existing.value);
@@ -360,16 +368,52 @@ const COUNTRIES_ZH = [
       });
     }
 
+    // After a failed submit, the Turnstile token has been consumed/rejected server-side.
+    // Clear cached token + reset the widget so the next attempt gets a fresh token instead
+    // of re-sending the stale one (which fails with TURNSTILE_FAILED until page refresh).
+    function resetTurnstile() {
+      const widgetEl = form.querySelector('.cf-turnstile[data-widget-id]');
+      const hidden = form.querySelector('[name="cf-turnstile-response"]');
+      if (hidden) hidden.value = '';
+      if (widgetEl) {
+        widgetEl.dataset.token = '';
+        widgetEl.removeAttribute('data-token');
+      }
+      if (widgetEl && window.turnstile) {
+        try { window.turnstile.reset(widgetEl.getAttribute('data-widget-id')); } catch { /* ignore */ }
+      }
+    }
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       errorDiv.style.display = 'none';
 
-      // WeChat is the required contact channel (project communication runs on WeChat).
-      const wechatVal = form.querySelector('[name="wechat"]').value.trim();
-      if (!wechatVal) {
-        errorDiv.textContent = texts.requiredWeChat;
+      // Contact rule: at least one reachable channel (WhatsApp/phone, WeChat, or email).
+      // WeChat must NOT be mandatory on overseas-facing pages — most buyers use WhatsApp/email.
+      // The simplified variant (Tencent Ads tx-quote) hides phone/email, so WeChat stays required there.
+      const wechatVal = (form.querySelector('[name="wechat"]')?.value || '').trim();
+      const phoneEl = form.querySelector('[name="phone"]');
+      const emailEl = form.querySelector('[name="email"]');
+      const phoneVal = phoneEl ? phoneEl.value.trim() : '';
+      const emailVal = emailEl ? emailEl.value.trim() : '';
+      const buildingTypeVal = (form.querySelector('[name="building_type"]')?.value || '').trim();
+      const showError = (msg) => {
+        errorDiv.textContent = msg;
         errorDiv.style.display = 'block';
         errorDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      };
+      if (!buildingTypeVal) {
+        showError(texts.requiredBuildingType);
+        return;
+      }
+      if (simplified) {
+        if (!wechatVal) { showError(texts.requiredWeChat); return; }
+      } else if (!wechatVal && !phoneVal && !emailVal) {
+        showError(texts.requiredContact);
+        return;
+      }
+      if (emailVal && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+        showError(texts.errorEmail);
         return;
       }
 
@@ -437,6 +481,7 @@ const COUNTRIES_ZH = [
           errorDiv.style.display = 'block';
           submitBtn.disabled = false;
           submitBtn.textContent = texts.submit;
+          resetTurnstile();
         }
       } catch (err) {
         errorDiv.textContent = (err && err.name === 'AbortError')
@@ -445,6 +490,7 @@ const COUNTRIES_ZH = [
         errorDiv.style.display = 'block';
         submitBtn.disabled = false;
         submitBtn.textContent = texts.submit;
+        resetTurnstile();
       }
     });
   }

@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import HeroBg from '../../../../components/HeroBg.astro';
 import QuoteForm from '../../../../components/QuoteForm.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
 
-const title = 'Structural Steel Detailing Services | ZhongSai';
-const description = 'ZhongSai Steel Structure provides structural steel detailing services for fabrication, including shop drawings, fabrication drawings and drawing review.';
+const title = 'Structural Steel Detailing & Shop Drawing Services | ZhongSai';
+const description = 'Steel detailing services for fabrication: shop drawings, fabrication drawings, connection and member details, drawing review and marking coordination.';
 const lang = 'en';
 const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-steel-detailing/';
 ---
@@ -13,7 +14,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-st
 <BaseLayout title={title} description={description} lang={lang}>
   <!-- Hero -->
   <section class="detail-hero">
-    <div class="detail-hero-bg" style="background-image: url('/images/company/factory-steel-beam-fabrication.jpg');"></div>
+    <HeroBg src="/images/company/factory-steel-beam-fabrication.jpg" variant="detail" />
     <div class="detail-hero-overlay"></div>
     <div class="detail-hero-content">
       <span class="eyebrow">Detailing · Shop Drawings · Fabrication</span>
@@ -94,7 +95,7 @@ const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-st
       </div>
       <div class="image-text-block" style="margin-top: 48px;">
         <div class="itb-image">
-          <img src="/images/manufacturing/real/steel-welding-assembly-9822.jpg" alt="Shop drawings support CNC cutting and welding fabrication" loading="lazy">
+          <img src="/images/manufacturing/real/steel-welding-assembly-9822.webp" alt="Shop drawings support CNC cutting and welding fabrication" loading="lazy">
         </div>
         <div class="itb-content">
           <h3>How Shop Drawings Support Manufacturing</h3>
@@ -360,6 +361,28 @@ const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-st
           <div class="faq-answer" id="faq-detailing-en-04" hidden>
             <div class="faq-answer-inner">
               <p>Fabrication drawings are finalized based on confirmed structural drawings, project specifications, connection requirements, material requirements and agreed project scope. If some information is not yet available, ZhongSai can review the existing documents and identify what additional information may be required before fabrication drawings are completed.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-detailing-en-05">
+            <span>What deliverables are included in a detailing package?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-detailing-en-05" hidden>
+            <div class="faq-answer-inner">
+              <p>A detailing package typically includes shop drawings, fabrication drawings, member and connection details, a member schedule or marking list, and drawing revisions coordinated with the project team. The exact deliverable list, drawing format and review stages are agreed in the project scope before work starts.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-detailing-en-06">
+            <span>Can ZhongSai provide structural design or stamped drawings?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-detailing-en-06" hidden>
+            <div class="faq-answer-inner">
+              <p>ZhongSai provides steel detailing and fabrication coordination, not structural design certification or stamped engineering drawings. Structural design, design calculations and local professional sign-off remain with the project's qualified structural engineer. Detailing is developed from the approved design and project specifications.</p>
             </div>
           </div>
         </div>
