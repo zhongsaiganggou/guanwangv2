@@ -3,9 +3,10 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
+import BuyerGuide from '../../../components/BuyerGuide.astro';
 
 const title = '农业与养殖钢结构｜家禽、牛舍及农场建筑｜中赛钢构';
-const description = '面向家禽养殖场、牛舍、养猪场、畜牧设施及农业仓储的钢结构建筑，按项目条件配置钢结构框架、通风、保温与防腐方案，并按项目图纸制造与出口交付。';
+const description = '面向家禽养殖场、牛舍、养猪场及农业仓储的钢结构建筑，按项目条件配置框架、通风、保温与防腐方案。发送场地尺寸与用途获取方案建议和报价。';
 const lang = 'zh';
 const canonical = 'https://zhongsai-steelstructure.com/zh/agricultural-steel-buildings/';
 ---
@@ -668,6 +669,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/agricultural-steel-bui
     </div>
   </section>
 
+  <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <BuyerGuide lang="zh" guide="agricultural-steel-buildings" />
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">
     <div class="container">

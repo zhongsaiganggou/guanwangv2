@@ -52,16 +52,24 @@ test('中英文 steel-workshop 相关案例 section 有稳定锚点 id=related-p
     const html = read(`src/pages/${lang}/steel-workshop/index.astro`);
     assert.match(html, /<section[^>]*id="related-projects"/);
   }
-  const map = JSON.parse(read('docs/WEB-EXPERIENCE-02B/evidence/project-card-map.json'));
-  const zhCards = map.filter((m) => m.file.replace(/\\/g, '/').endsWith('zh/steel-workshop/index.astro'));
+  const zhHtml = read('src/pages/zh/steel-workshop/index.astro');
+  const section = zhHtml.match(/<section[^>]*id="related-projects"[\s\S]*?<\/section>/)?.[0] || '';
+  const cards = [...section.matchAll(/<a\b[^>]*class="project-card[^"]*"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => {
+    const inner = m[1];
+    return {
+      title: inner.match(/<h3>(.*?)<\/h3>/)?.[1]?.trim() || '',
+      img: inner.match(/<img\b[^>]*\bsrc="([^"]+)"/)?.[1] || '',
+    };
+  });
   const expect = [
     ['谢岗通用航空制造项目', 'shanghai-baoye-xiegang-aviation-manufacturing-aerial-rendering-clean.jpg'],
     ['广州高端装备研发生产基地', 'guangzhou-gongkong-high-end-equipment-base-aerial-rendering-clean.jpg'],
     ['逸仙生物科技高端制造厂房', 'guangdong-yixian-biotech-manufacturing-aerial-rendering-clean.jpg'],
     ['立讯精密电子信息产业中心', 'shantou-luxshare-precision-electronics-aerial-rendering-clean.jpg'],
   ];
+  assert.equal(cards.length, expect.length, '相关案例卡数量应为 4 张');
   for (const [title, file] of expect) {
-    const hit = zhCards.find((c) => c.title === title);
+    const hit = cards.find((c) => c.title === title);
     assert.ok(hit, `缺少卡片 ${title}`);
     assert.ok(hit.img.endsWith(file), `${title} 必须配对应真实素材 ${file}，实际 ${hit.img}`);
   }

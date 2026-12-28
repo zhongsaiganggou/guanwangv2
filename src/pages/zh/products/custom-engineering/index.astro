@@ -5,9 +5,10 @@ import QuoteForm from '../../../../components/QuoteForm.astro';
 import ExportDeliveryCTA from '../../../../components/ExportDeliveryCTA.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
+import BuyerGuide from '../../../../components/BuyerGuide.astro';
 
 const title = '海外项目钢结构按图加工与定制制造 | 中赛钢构';
-const description = '中赛钢构为海外项目提供钢结构按图加工与定制制造服务，根据项目图纸、深化图和BOQ进行钢梁、钢柱、桁架及定制构件加工，支持包装装柜与出口交付。';
+const description = '中赛钢构为海外项目提供钢结构按图加工与定制制造，按项目图纸、深化图和BOQ加工钢梁、钢柱、桁架及定制构件，支持包装装柜与出口交付。发送图纸或BOQ获取评估。';
 const lang = 'zh';
 const canonical = 'https://zhongsai-steelstructure.com/zh/products/custom-engineering/';
 ---
@@ -382,6 +383,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/products/custom-engine
   <!-- 09 Quote CTA + QuoteForm -->
 
   <ExportDeliveryCTA lang="zh" />
+  <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <BuyerGuide lang="zh" guide="custom-engineering" />
   <section class="detail-section dark" id="quote">
     <div class="container">
       <div class="section-heading reveal" style="text-align: center;">

@@ -6,10 +6,11 @@ import QuoteForm from '../../../components/QuoteForm.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
+import BuyerGuide from '../../../components/BuyerGuide.astro';
 
 const lang = 'en';
 const title = 'Steel Structure Manufacturing & Quality Control | ZhongSai';
-const description = 'Overseas steel structure fabrication and quality control: drawing review, cutting, fit-up and welding, dimensional checks, coating, marking and export packing.';
+const description = 'Overseas steel structure fabrication & QC: drawing review, cutting, welding, dimensional checks, coating, marking and export packing. Send drawings to start.';
 const canonical = 'https://zhongsai-steelstructure.com/en/manufacturing-quality/';
 
 const heroStrip = ['Drawing Review', 'Material Preparation', 'Fabrication & Welding', 'Quality Control', 'Export Delivery Preparation'];
@@ -600,6 +601,8 @@ const relatedLinks = [
     </div>
   </section>
 
+  <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <BuyerGuide lang="en" guide="manufacturing-quality" />
   <!-- 13 / Quote Form -->
   <section id="quote" class="detail-section alt">
     <div class="container">
