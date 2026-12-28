@@ -364,6 +364,22 @@ const COUNTRIES_ZH = [
       });
     }
 
+    // After a failed submit, the Turnstile token has been consumed/rejected server-side.
+    // Clear cached token + reset the widget so the next attempt gets a fresh token instead
+    // of re-sending the stale one (which fails with TURNSTILE_FAILED until page refresh).
+    function resetTurnstile() {
+      const widgetEl = form.querySelector('.cf-turnstile[data-widget-id]');
+      const hidden = form.querySelector('[name="cf-turnstile-response"]');
+      if (hidden) hidden.value = '';
+      if (widgetEl) {
+        widgetEl.dataset.token = '';
+        widgetEl.removeAttribute('data-token');
+      }
+      if (widgetEl && window.turnstile) {
+        try { window.turnstile.reset(widgetEl.getAttribute('data-widget-id')); } catch { /* ignore */ }
+      }
+    }
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       errorDiv.style.display = 'none';
@@ -461,6 +477,7 @@ const COUNTRIES_ZH = [
           errorDiv.style.display = 'block';
           submitBtn.disabled = false;
           submitBtn.textContent = texts.submit;
+          resetTurnstile();
         }
       } catch (err) {
         errorDiv.textContent = (err && err.name === 'AbortError')
@@ -469,6 +486,7 @@ const COUNTRIES_ZH = [
         errorDiv.style.display = 'block';
         submitBtn.disabled = false;
         submitBtn.textContent = texts.submit;
+        resetTurnstile();
       }
     });
   }
