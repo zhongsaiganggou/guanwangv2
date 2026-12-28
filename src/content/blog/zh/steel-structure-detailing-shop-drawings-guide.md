@@ -15,7 +15,11 @@ ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-detailing-shop-drawings-guide"
----钢结构深化设计（steel detailing）是把已获批的结构设计转化为可直接生产的加工图：每一个构件和节点先在三维模型里建好，再出带尺寸、材料、焊缝和螺栓信息的加工图，并附带安装（吊装）信息。深化设计不是结构设计——结构设计仍由项目注册结构工程师负责并符合当地规范；深化设计方与工程师协调，产出制造文件。下面讲深化设计包含什么、你需要提供什么、以及开工前要核对什么。
+---
+
+> **核心结论：** 钢结构深化设计把已批准的结构设计转化为可加工的 Tekla/CAD 三维模型、单构件加工图、螺栓与材料清单及安装编号图，但不替代项目注册结构工程师的荷载计算与审批职责。开工前应确认设计荷载、当地规范、节点规则与受控图纸版本。
+
+钢结构深化设计（steel detailing）是把已获批的结构设计转化为可直接生产的加工图：每一个构件和节点先在三维模型里建好，再出带尺寸、材料、焊缝和螺栓信息的加工图，并附带安装（吊装）信息。深化设计不是结构设计——结构设计仍由项目注册结构工程师负责并符合当地规范；深化设计方与工程师协调，产出制造文件。下面讲深化设计包含什么、你需要提供什么、以及开工前要核对什么。
 
 
 ## 钢结构深化设计是什么——以及不是什么
@@ -172,5 +176,7 @@ translationKey: "steel-structure-detailing-shop-drawings-guide"
 ## 准备开始你的钢结构深化设计？
 
 提交项目图纸与需求，获取深化设计与报价范围：我们审查文件、确认缺口，并提出工程协调、深化设计与制造范围。
+
+提交图纸前，您也可了解我们的[钢结构深化设计服务](/zh/services/structural-steel-detailing/)与[制造与质量控制能力](/zh/manufacturing-quality/)。
 
 [提交项目图纸](/zh/contact/#quote-form)

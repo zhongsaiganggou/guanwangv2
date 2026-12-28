@@ -17,6 +17,8 @@ author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-packing-list-container-loading-plan-guide"
 ---
 
+> **Quick Answer:** A steel structure packing list records every package's mark, quantity, gross/net weight, dimensions, and container number, while the loading plan maps container placement and unloading sequence. Both are issued before shipment so customs, haulage, and site cranes can verify deliveries before opening or signing.
+
 A steel structure packing list is the single document that ties your order, the containers and the site crane together: every package, its mark, quantity, gross and net weight, dimensions and container number. The container loading plan shows which packages go in which container and in what order they come out. The fabricator issues both before shipment; the buyer verifies them against the order and the actual delivery at site. Nothing on site should be opened, lifted or paid against before the packing list matches the containers.
 
 ## Why the packing list is the most-read import document
@@ -165,5 +167,7 @@ Photograph the discrepancy, note it on the delivery note before signing, and rai
 ## Conclusion
 
 The packing list and container loading plan are the paperwork that decides whether your shipment clears quickly, unloads in order and erects without hunting for pieces. Verify them before the vessel sails, check the containers against them at site, and photograph any discrepancy before signing. For your project, ask for the packing documents in the enquiry and we will issue them from the actual load — marked, listed and planned to the last package.
+
+Review our [export delivery and container loading workflow](/en/export-delivery/) for full documentation scope.
 
 [Send Project Drawings](/en/contact/#quote-form)

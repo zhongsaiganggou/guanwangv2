@@ -12,6 +12,7 @@ interface Props {
 }
 
 const { lang = 'zh', id = 'quote-form-light', showCountry = true, simplified = false } = Astro.props;
+const isWechatRequired = simplified === true;
 
 const areaOptions = lang === 'zh'
   ? ['1000㎡以下', '1000-3000㎡', '3000-8000㎡', '8000-15000㎡', '15000-20000㎡', '20000㎡以上']
@@ -97,6 +98,14 @@ const texts = lang === 'zh' ? {
   privacyNote: 'By submitting, you agree to our privacy policy. We will not share your information.',
 };
 
+const subtitleText = (simplified && lang === 'zh')
+  ? '请留下微信号并选择项目类型，我们24小时内联系您出报价。其他信息可选填。'
+  : texts.subtitle;
+const wechatLabelText = (simplified && lang === 'zh') ? '微信号 *' : texts.wechat;
+const wechatHintText = (simplified && lang === 'zh')
+  ? '必填：工程师将直接通过微信联系您沟通图纸与报价。'
+  : texts.wechatHint;
+
 // Global countries list (sorted alphabetically)
 const COUNTRIES = [
   "Afghanistan","Albania","Algeria","Andorra","Angola","Antigua and Barbuda","Argentina","Armenia","Australia","Austria",
@@ -147,7 +156,7 @@ const COUNTRIES_ZH = [
 
 <form id={id} class="quote-form-light" novalidate>
   <h2 class="form-title">{texts.title}</h2>
-  <p class="form-subtitle">{texts.subtitle}</p>
+  <p class="form-subtitle">{subtitleText}</p>
 
   {!simplified && (
     <div class="form-group">
@@ -223,14 +232,15 @@ const COUNTRIES_ZH = [
 
   <div class="form-row">
     <div class="form-group">
-      <label for={`${id}-wechat`}>{texts.wechat}</label>
+      <label for={`${id}-wechat`}>{wechatLabelText}</label>
       <input
         type="text"
         id={`${id}-wechat`}
         name="wechat"
         placeholder={texts.wechatPlaceholder}
+        required={isWechatRequired}
       />
-      <p class="field-hint">{texts.wechatHint}</p>
+      <p class="field-hint">{wechatHintText}</p>
     </div>
 
     {showCountry && (

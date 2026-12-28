@@ -919,3 +919,58 @@ main {
    DesktopNav/MobileNav 的同名规则是组件作用域，够不到落地页页面文件里的按钮；
    home-v3.css:395 那条只作用于首页。故补一条全站规则。 */
 [aria-disabled="true"] { pointer-events: none; opacity: .6; }
+
+/* Lightweight collapsible reference blocks on long commercial pages */
+.zs-fold {
+  border: 1px solid #d7e1ec;
+  border-radius: 10px;
+  background: #ffffff;
+  margin-top: 20px;
+  overflow: hidden;
+}
+.zs-fold > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 14px 18px;
+  font-weight: 600;
+  color: #0f2942;
+  cursor: pointer;
+  user-select: none;
+}
+.zs-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.zs-fold > summary::after {
+  content: '+';
+  flex-shrink: 0;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 500;
+  color: inherit;
+}
+.zs-fold[open] > summary::after {
+  content: '\2212';
+}
+.zs-fold-body {
+  padding: 0 18px 18px;
+}
+.zs-fold--dark {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+.zs-fold--dark > summary {
+  color: #ffffff;
+}
+@media (max-width: 640px) {
+  .zs-fold > summary {
+    padding: 12px 14px;
+    font-size: 0.95rem;
+  }
+  .zs-fold-body {
+    padding: 0 12px 14px;
+  }
+}

@@ -16,6 +16,8 @@ author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-corrosion-protection-coating-guide"
 ---
 
+> **核心结论：** 钢结构防腐保护效果首先取决于 Sa 2.5 抛丸除锈等表面处理质量，其次取决于按 ISO 12944 C2–C5M 腐蚀环境匹配涂层体系。常规厂房与仓库多采用环氧/聚氨酯复合涂装；沿海、高湿或矿业化工环境宜评估热浸镀锌或镀锌加涂装复合体系。
+
 钢材是最强、最多用途的建筑材料之一，但它有一个天敌：**腐蚀**。如果没有适当的保护，锈蚀会损害结构完整性、缩短使用寿命，并导致昂贵的维护或更换。
 
 本指南涵盖买家需要了解的钢结构防腐保护的所有内容——从表面处理到涂层系统、标准，以及如何为您的项目指定合适的保护方案。
@@ -413,6 +415,9 @@ translationKey: "steel-structure-corrosion-protection-coating-guide"
 - [钢结构无损检测](/zh/blog/steel-structure-ndt-testing/)
 - [屋面墙面围护系统指南](/zh/blog/steel-building-roof-wall-cladding-systems-guide/)
 - [制造与质量能力](/zh/manufacturing-quality/)
+- [矿业与重工业钢结构解决方案](/zh/steel-mining-factory/)
+- [钢结构仓库与物流建筑](/zh/steel-warehouse/)
+- [提交图纸获取防腐与制造建议](/zh/contact/#quote-form)
 
 ---
 

@@ -15,7 +15,11 @@ ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-detailing-shop-drawings-guide"
----Steel structural detailing (also called steel detailing) turns the approved structural design into fabrication-ready shop drawings: every member and connection is modelled in 3D, then detailed shop drawings are produced with dimensions, materials, weld and bolt details, and erection information. Detailing is not structural design — the registered structural engineer stays responsible for the design and the applicable local code; the detailer coordinates with that engineer and produces the manufacturing documents. Below is what detailing includes, what you must provide, and what to check before fabrication starts.
+---
+
+> **Quick Answer:** Structural steel detailing converts approved engineering designs into fabrication-ready 3D Tekla/CAD models, shop drawings, bolt and material schedules, and erection marking plans. It does not replace structural engineering approval by the project's registered engineer. Before fabrication, confirm loads, local design codes, connection rules, and revision status together with your detailing team.
+
+Steel structural detailing (also called steel detailing) turns the approved structural design into fabrication-ready shop drawings: every member and connection is modelled in 3D, then detailed shop drawings are produced with dimensions, materials, weld and bolt details, and erection information. Detailing is not structural design — the registered structural engineer stays responsible for the design and the applicable local code; the detailer coordinates with that engineer and produces the manufacturing documents. Below is what detailing includes, what you must provide, and what to check before fabrication starts.
 
 
 ## What steel structural detailing is — and what it is not
@@ -170,5 +174,7 @@ A conflict must be resolved before fabrication: the detailer raises the issue to
 ## Ready to start detailing your steel project?
 
 Send your project drawings and requirements for a detailing and quotation scope: we review the documents, confirm what is missing, and propose the engineering coordination, detailing and fabrication scope.
+
+Explore our dedicated [structural steel detailing service](/en/services/structural-steel-detailing/) and [manufacturing and quality control capability](/en/manufacturing-quality/) before submitting drawings.
 
 [Send Project Drawings](/en/contact/#quote-form)

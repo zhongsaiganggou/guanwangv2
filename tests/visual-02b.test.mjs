@@ -44,7 +44,7 @@ test('全站普通案例卡 .project-img 使用原生 lazy img（有真实 src�
       count++;
     }
   }
-  assert.equal(count, 50, '50 个普通案例卡应全部完成原生 img 转换');
+  assert.equal(count, 54, '54 个普通案例卡应全部完成原生 img 转换');
 });
 
 test('中英文 steel-workshop 相关案例 section 有稳定锚点 id=related-projects 且四张项目图一一对应', () => {
