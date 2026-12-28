@@ -77,12 +77,28 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
     });
   }
 
+  // Lazy loading: Turnstile's api.js boot pulls a heavy challenge runtime from
+  // challenges.cloudflare.com. Loading it at DOMContentLoaded competes with the
+  // hero image (LCP) on every page that embeds a quote form far below the fold.
+  // Instead, load it when a widget nears the viewport or the user touches its form.
+  // A bounded readiness promise lets submit handlers await the widget safely.
+  let readyResolve: (() => void) | null = null;
+  const readyPromise = new Promise<void>((resolve) => { readyResolve = resolve; });
+  (window as any).__turnstileReady = readyPromise;
+  function markReady() {
+    if (readyResolve) { readyResolve(); readyResolve = null; }
+  }
+
   function loadTurnstile() {
     const targets = document.querySelectorAll('.cf-turnstile[data-turnstile-target]:not([data-rendered])');
-    if (targets.length === 0) return;
+    if (targets.length === 0) {
+      markReady();
+      return;
+    }
 
     if (window.turnstile) {
       renderAll();
+      markReady();
       return;
     }
 
@@ -91,6 +107,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
         if (window.turnstile) {
           clearInterval(check);
           renderAll();
+          markReady();
         }
       }, 100);
       return;
@@ -100,14 +117,53 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAEqsUE0gIc
     script.src = turnstileSrc();
     script.async = true;
     script.defer = true;
-    script.onload = renderAll;
+    script.onload = function() {
+      renderAll();
+      markReady();
+    };
+    script.onerror = markReady;
     document.head.appendChild(script);
   }
 
+  function setupTurnstile() {
+    const targets = document.querySelectorAll('.cf-turnstile[data-turnstile-target]:not([data-rendered])');
+    if (targets.length === 0) {
+      markReady();
+      return;
+    }
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      loadTurnstile();
+    };
+    // Start as soon as the visitor engages with the enclosing form.
+    const forms = new Set<Element>();
+    targets.forEach((t) => {
+      const f = t.closest('form');
+      if (f) forms.add(f);
+    });
+    forms.forEach((f) => {
+      f.addEventListener('focusin', start, { once: true });
+      f.addEventListener('pointerdown', start, { once: true, passive: true });
+    });
+    if (!('IntersectionObserver' in window)) {
+      start();
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        io.disconnect();
+        start();
+      }
+    }, { rootMargin: '600px 0px' });
+    targets.forEach((t) => io.observe(t));
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', loadTurnstile);
+    document.addEventListener('DOMContentLoaded', setupTurnstile);
   } else {
-    loadTurnstile();
+    setupTurnstile();
   }
 </script>
 

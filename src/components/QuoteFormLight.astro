@@ -337,7 +337,11 @@ const COUNTRIES_ZH = [
     })();
 
     // Helper: get Turnstile token, executing the challenge if needed (with 10s hard timeout)
-    function getTurnstileToken() {
+    async function getTurnstileToken() {
+      // Turnstile is lazy-loaded (see TurnstileWidget). If the visitor submits before the
+      // widget has booted, wait briefly for it instead of reporting a verification failure.
+      const ready = (window as any).__turnstileReady;
+      if (ready) await Promise.race([ready, new Promise((r) => setTimeout(r, 8000))]);
       return new Promise((resolve) => {
         const existing = form.querySelector('[name="cf-turnstile-response"]');
         if (existing && existing.value) return resolve(existing.value);
