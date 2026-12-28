@@ -106,6 +106,23 @@ export const COUNTRY_BRIEFS: Record<CountryKey, Partial<Record<CountryLang, Coun
         { label: 'Manufacturing & QC', href: '/en/manufacturing-quality/' },
       ],
     },
+    zh: {
+      eyebrow: '沙特阿拉伯采购速览',
+      title: '沙特项目出口、高温防沙与审批边界要点',
+      intro: '结构设计参数、保温隔热、防腐处理与合规要求均取决于项目位置、图纸、荷载及沙特当地适用规范。',
+      rows: [
+        { label: '常见目的港', value: '达曼港（King Abdulaziz Port）、吉达伊斯兰港（Jeddah Islamic Port）或项目指定港口。' },
+        { label: '高温防沙与防腐考量', value: '高温、风沙与沿海高盐雾环境，需按现场暴露条件在规格书中明确涂装、保温及密封方案。' },
+        { label: '规范与审批边界', value: 'SBC 当地规范核验、政府审批、清关、土建基础及现场安装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、WPS/NDT/涂装检验记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+        { label: '制造与质量控制', href: '/zh/manufacturing-quality/' },
+      ],
+    },
   },
   thailand: {
     en: {

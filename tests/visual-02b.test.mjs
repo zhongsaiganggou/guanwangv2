@@ -44,7 +44,7 @@ test('全站普通案例卡 .project-img 使用原生 lazy img（有真实 src�
       count++;
     }
   }
-  assert.equal(count, 45, '45 个普通案例卡应全部完成原生 img 转换');
+  assert.equal(count, 50, '50 个普通案例卡应全部完成原生 img 转换');
 });
 
 test('中英文 steel-workshop 相关案例 section 有稳定锚点 id=related-projects 且四张项目图一一对应', () => {
@@ -122,7 +122,7 @@ test('二维码 180×180 浮层与按需加载、手机大图弹窗、联系方�
   assert.match(css, /\.zx-rail-qr img\s*\{[^}]*width:180px;\s*height:180px/);
   assert.match(home, /data-src="\/images\/contact\/wechat-qr-iris\.png"/);
   assert.match(home, /data-src="\/images\/contact\/wechat-qr-export\.png"/);
-  assert.match(home, /href="mailto:iris@zhongsai-steelstructure\.com"/);
+  assert.match(home, /href="mailto:zb@zhongsai-steelstructure\.com"/);
   assert.match(home, /wa\.me\/8613113270408/);
   assert.ok(inner.includes('wechat-qr-iris.png') && inner.includes('wechat-qr-export.png'));
 });

@@ -21,12 +21,21 @@ const description = 'Your steel structure project inquiry has been received. Zho
         <p class="thank-you-desc">Thank you for submitting your steel structure project requirements. ZhongSai's in-house engineering and delivery team will review your project information and contact you shortly.</p>
         
         <div class="thank-you-next-steps">
-          <h3>What Happens Next</h3>
+          <h3>What Happens Next (Initial Review Within 24 Hours)</h3>
           <ol>
-            <li><strong>Initial Review</strong> — Our engineering team reviews your drawings, dimensions and project requirements.</li>
-            <li><strong>Information Clarification</strong> — If additional details are needed, we will contact you via WeChat or email.</li>
-            <li><strong>Project Proposal</strong> — Based on confirmed scope, we provide a technical and commercial proposal.</li>
+            <li><strong>Initial Review (Within 24h)</strong> — Our engineering team reviews your drawings, dimensions and project requirements.</li>
+            <li><strong>Information Clarification</strong> — If additional details are needed, we will contact you via WhatsApp or email.</li>
+            <li><strong>Project Proposal</strong> — Based on confirmed scope, we provide a technical and itemized commercial proposal.</li>
           </ol>
+        </div>
+
+        <div class="thank-you-prep">
+          <h3>Helpful Items to Prepare for Faster Quoting</h3>
+          <ul>
+            <li>Drawings (PDF / CAD / BOQ) or approximate length × width × eaves height</li>
+            <li>Intended use, crane capacity (if any) and known load requirements</li>
+            <li>Destination port, country and target delivery schedule</li>
+          </ul>
         </div>
 
         <div class="thank-you-contact">
@@ -56,7 +65,7 @@ const description = 'Your steel structure project inquiry has been received. Zho
               </button>
             </div>
           </div>
-          <p class="wechat-note">WeChat is our primary contact channel. Add us and send your project drawings and requirements directly.</p>
+          <p class="wa-fast-note">Need a faster follow-up? Send your project summary or drawings directly via <a href="https://wa.me/8613113270408?text=Hi%20ZhongSai%2C%20I%20just%20submitted%20a%20project%20inquiry%20on%20your%20website%20and%20would%20like%20to%20share%20my%20drawings%20%2F%20requirements." target="_blank" rel="noopener">WhatsApp (+86 131 1327 0408)</a>.</p>
         </div>
 
         <div class="thank-you-actions">
@@ -221,11 +230,41 @@ const description = 'Your steel structure project inquiry has been received. Zho
   font-size: 0.9rem;
   color: var(--text-primary, #222);
 }
-.wechat-note {
-  font-size: 0.88rem;
-  color: var(--text-secondary, #666);
-  font-style: italic;
+.thank-you-prep {
+  text-align: left;
+  background: #f5f2ea;
+  border-left: 3px solid #b8863b;
+  padding: 20px 24px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+}
+.thank-you-prep h3 {
+  font-size: 1.05rem;
+  color: var(--primary, #0a3d62);
+  margin: 0 0 12px;
+}
+.thank-you-prep ul {
   margin: 0;
+  padding-left: 20px;
+}
+.thank-you-prep li {
+  margin-bottom: 8px;
+  color: var(--text-secondary, #475569);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+.thank-you-prep li:last-child {
+  margin-bottom: 0;
+}
+.wa-fast-note {
+  font-size: 0.92rem;
+  color: var(--text-secondary, #475569);
+  margin: 0;
+}
+.wa-fast-note a {
+  color: var(--primary, #0a3d62);
+  font-weight: 600;
+  text-decoration: underline;
 }
 .thank-you-actions {
   display: flex;

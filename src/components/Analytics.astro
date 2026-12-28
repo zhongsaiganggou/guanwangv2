@@ -41,33 +41,42 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
   window.__GA4_ALLOWED__ = allow;
   window.__IS_PREVIEW__ = !allow;
 
-  if (allow && build.measurementId) {
-    // 仅在确认生产环境后才初始化 gtag；非生产环境永远不会加载 gtag.js
+  // 内部/自动化测试流量识别（无 PII）：支持 ?zs_internal=1 标记、?zs_internal=0 取消，或自动识别 webdriver
+  let storedInternal = '';
+  try {
+    const qs = new URLSearchParams(location.search);
+    if (qs.get('zs_internal') === '1') {
+      localStorage.setItem('zs_internal_traffic', '1');
+    } else if (qs.get('zs_internal') === '0') {
+      localStorage.removeItem('zs_internal_traffic');
+    }
+    storedInternal = localStorage.getItem('zs_internal_traffic') || '';
+  } catch (err) {
+    /* localStorage 不可用时仅依赖 webdriver 判定 */
+  }
+  const isInternalTraffic = Boolean(navigator.webdriver) || storedInternal === '1';
+  window.__ZS_INTERNAL_TRAFFIC__ = isInternalTraffic;
+
+  if (allow) {
+    // 统一由 GTM-KTPL3HPN 内的 __googtag 加载 G-KHMJM1QRCT 并发送 page_view，
+    // 本组件不再直连加载 gtag/js 或重复初始化 GA4 config，消除双加载风险。
     window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-
-    const s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + build.measurementId;
-    document.head.appendChild(s);
-
-    gtag('js', new Date());
-    gtag('config', build.measurementId, {
-      anonymize_ip: true,
-      send_page_view: true,
-    });
+    if (typeof window.gtag !== 'function') {
+      window.gtag = function () { window.dataLayer.push(arguments); };
+    }
   }
 
   // Unified GA4 event helper — no PII. 非生产或 gtag 不存在时安全 no-op，不抛错。
   window.trackEvent = function (name, params) {
     if (!window.__GA4_ALLOWED__) return;
     if (typeof window.gtag !== 'function') return;
-    const p = params || {};
+    const p = Object.assign({}, params || {});
     p.page_path = p.page_path || location.pathname;
+    if (isInternalTraffic) p.traffic_type = 'internal';
     window.gtag('event', name, p);
   };
 
-  // GA4 generate_lead conversion helper. 非生产安全 no-op。
+  // GA4 generate_lead conversion helper. 非生产安全 no-op；内部/自动化流量只发 qa_form_submit。
   window.trackLeadConversion = function (params) {
     if (!window.__GA4_ALLOWED__) return;
     if (typeof window.gtag !== 'function') return;
@@ -83,6 +92,13 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
       page_path: params.source_page || location.pathname,
       has_drawing: params.has_file === true,
     };
+
+    if (isInternalTraffic) {
+      window.gtag('event', 'qa_form_submit', Object.assign({
+        traffic_type: 'internal',
+      }, baseParams));
+      return;
+    }
 
     // Standard GA4 recommended event (maps to Lead conversion)
     window.gtag('event', 'generate_lead', Object.assign({

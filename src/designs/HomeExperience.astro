@@ -6,6 +6,7 @@
 import tokensCss from '../styles/home-v3-tokens.css?inline';
 import experienceCss from '../styles/home-experience.css?inline';
 import SEOHead from '../components/SEOHead.astro';
+import Analytics from '../components/Analytics.astro';
 import WeChatQrOverlay from '../components/WeChatQrOverlay.astro';
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '../data/seo-structure';
 import { mainNav, CATEGORY_PATHS, CATEGORY_LABELS, type NavItem } from '../data/nav-items';
@@ -260,6 +261,7 @@ const buildI18n = c ? {
   <link rel="preload" as="image" type="image/webp" href="/images/home-exp/v2/hero-960.webp" imagesrcset="/images/home-exp/v2/hero-640.webp 640w, /images/home-exp/v2/hero-960.webp 960w, /images/home-exp/v2/hero-1366.webp 1366w, /images/home-exp/v2/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high" />
   <script is:inline set:html={gtmInit}></script>
   {!isPreview && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KTPL3HPN"></script>}
+  <Analytics />
   {orgLd && <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />}
   {websiteLd && <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />}
 </head>
@@ -543,7 +545,7 @@ const buildI18n = c ? {
           <a class="zx-btn zx-btn-line" href={quoteHref} data-quote-link><span>{T.ctaB}</span><span class="zx-arr" aria-hidden="true">→</span></a>
         </div>
         <div class="zx-cta-channels">
-          <a href="mailto:iris@zhongsai-steelstructure.com">{T.ctaMail} · iris@zhongsai-steelstructure.com</a>
+          <a href="mailto:zb@zhongsai-steelstructure.com">{T.ctaMail} · zb@zhongsai-steelstructure.com</a>
           <a href={waHref} target="_blank" rel="noopener">{T.ctaWa}</a>
         </div>
       </div>
@@ -602,7 +604,7 @@ const buildI18n = c ? {
       <p class="zx-rail-qr-hint">{T.wxHint}</p>
     </div>
   </div>
-  <a class="zx-rail-btn" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
+  <a class="zx-rail-btn" href="mailto:zb@zhongsai-steelstructure.com" aria-label={T.mail}>
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <span class="zx-rail-label">{T.mail}</span>
   </a>
@@ -620,7 +622,7 @@ const buildI18n = c ? {
   <button class="zx-mb-cell" type="button" data-wx-open aria-haspopup="dialog" aria-controls="wx-overlay" aria-label={T.wxOpen}>
     <svg viewBox="0 0 24 24" width="22" height="22" fill="#07C160" aria-hidden="true"><path d={WX_BRAND}/></svg><span>{T.wx}</span>
   </button>
-  <a class="zx-mb-cell" href="mailto:iris@zhongsai-steelstructure.com" aria-label={T.mail}>
+  <a class="zx-mb-cell" href="mailto:zb@zhongsai-steelstructure.com" aria-label={T.mail}>
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2" fill="#2563EB"/><path d="m5 7.8 7 5.2 7-5.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{T.mail}</span>
   </a>
   <a class="zx-mb-cell" href={u('contact/')} aria-label={T.support} title={T.support}>

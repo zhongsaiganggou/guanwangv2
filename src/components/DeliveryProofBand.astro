@@ -192,13 +192,29 @@ const addon = pageKey !== 'default' ? data.addons[pageKey] : undefined;
     }
   }
   @media (max-width: 640px) {
+    .dpb-addon {
+      margin-bottom: 28px;
+      padding-bottom: 24px;
+    }
     .dpb-steps,
     .dpb-grid {
       grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .dpb-grid {
+      margin-bottom: 24px;
+    }
+    .dpb-step,
+    .dpb-card {
+      padding: 14px 16px;
     }
     .dpb-table {
       min-width: 520px;
       font-size: 0.85rem;
+    }
+    .dpb-table th,
+    .dpb-table td {
+      padding: 9px 10px;
     }
   }
 </style>
