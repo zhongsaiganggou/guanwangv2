@@ -58,6 +58,7 @@
 | 45 | 2026-12-24 | MSI（拟，马来西亚钢铁学会） | A | EN | 会员资格与名录问询邮件（Associate Membership，无官网补发 slug） | https://zhongsai-steelstructure.com/en/manufacturing-quality/ | Zhongsai Steel Structure（邮件正文品牌名） | 草稿 `drafts/outreach-msi-membership-inquiry-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 邮件草稿未发送（待本人确认） | 人工（本人确认后发送） | 未发布，无观测 | 2026-12-24 回读会员页 200（34,721 字节）：会员分 Term Life / Ordinary / Associate 三类；Associate RM5,000 含前 2 年、后续 RM1,500/年；制造商须 MITI Manufacturing Licence（ML）；申请 = Application Form → Statutory Declaration → Board of Directors 审批 → Membership Payment；会员无投票权；会员咨询 shalini@malaysiasteelinstitute.com / +60 03-6208 4656；公开 Member Directory（40,389 字节）列 Term Life 15 / Ordinary 3 / Associate 17 家，含公司名、网站链接、产品、地址、入会日期；落地页以 /en/manufacturing-quality/ 为主（V2 报告建议页，2026-12-24 复核 200，/en/about/ 亦 200）；不自动提交表单/邮件 |
 | 46 | 2026-12-25 | LinkedIn（拟，库存队列下一稿） | B | EN + ZH | 马来西亚 CIDB 承包商注册与钢构安装（cidb-contractor-registration-steel-building-malaysia） | EN: https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-cidb-contractor-registration-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布；当前 blocked: login，待本人恢复登录） | 未发布，无观测 | 2,780 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-25 内置浏览器复核均 200；排期候选 2027-01-11（在报价单、出口单据、验厂三稿之后）；无新增事实数字 |
 | 47 | 2026-12-26 | LinkedIn（拟）/ 简书（拟）/ 通用 PDF 排版源（备用，非 Scribd 投递稿） | B | EN + ZH | 钢结构无损检测 NDT 采购指南（steel-structure-ndt-testing） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-ndt-testing/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-ndt-testing/ | LinkedIn 裸 URL；简书文末参考资料锚文本与裸 URL（共 2 条）；PDF 仅 About 区放官网链接 | 草稿 `drafts/linkedin-ndt-testing-bilingual.md`、`drafts/jianshu-ndt-testing-zh.txt`、`drafts/pdf-layout-ndt-testing-en.html` 及同名 `.pdf`；条目 ID 无 | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，0 新链接） | LinkedIn 自动（当前 blocked: login）/ 简书人工 / PDF 备用（Scribd 暂停不上传） | 未发布，无观测 | LinkedIn 2,680 字符（含换行）/ 3 链接 / 14 标签，排期候选 2027-01-18（接 #46 后顺延）；简书纯段落 3,377 字符 / 50 段 / 2 官网链接（文章+/zh/）；PDF 5 页 A4、2 张配图；EN/ZH 落地页 2026-12-26 GET 复核均 200；GSC 缓存该主题 NDT 两查询 28 天展示合计 282、位置约 56–59、0 点击 |
+| 48 | 2026-12-28 | HomeSquareCraft（跟进） | A | EN | 原 pitch 跟进（远程项目业主钢结构质量管控/ITP 指南，为对方原创，无官网补发 slug） | https://zhongsai-steelstructure.com/en/ | 作者简介 1 链接（品牌 + Learn more） | 草稿 `drafts/followup-homesquarecraft-en.md`；原 pitch 2026-12-02 11:14 发送至 homesquarecraft@gmail.com（已投递成功） | 未发布，无形态 | 未发布，无 rel | 📝 跟进邮件草稿未发送（待本人确认） | 人工（本人确认后在原线程回复） | 未发布，无观测 | 周一 Tier B 门禁无可用会话后转 Tier A；2026-12-28 回读 `https://www.homesquarecraft.com/write-to-us/` 200（189,334 字节，标题 `Write to Us – Real Estate \| Home Decor \| Construction`），规则仍为免费 guest post；原 pitch 已 26 天无回复，礼貌跟进、不施压；发送前复核落地页 `/en/` 200 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -69,7 +70,7 @@
 | EC21 / TradeFord / DIYTrade / Exporthub | reCAPTCHA / 点击验证码 / 手机 OTP | 不绕过；长期暂停 | 2026-11-18 ~ 23 |
 | 其余死路站点 | 403 / 429 / 超时 / 域名查封 / 付费 / 买家侧 SaaS | 明细见 `directory-targets.md`，禁止重复探测 | 2026-11-23 |
 | Scribd | 本地网络可达且已登录，但上传页硬性邮箱身份核验（Check your email，验证邮件发往 Gmail，弹窗无关闭入口、仅 send again，另含 reCAPTCHA）；早前记录的"网络不可达"在本地国际网络下不成立 | 本人访问该 Gmail 点击邮件内验证链接解除；解除后先把适配稿链接由 www 改为根域名（www 子域 NXDOMAIN）再重新生成 PDF 投递 | 2026-12-03 |
-| 简书 | 会话已恢复：2026-12-10 实测首页出现“写文章”与头像，写作后台可打开，note `147291810` 已服务端落库；人工授权渠道的“发布文章”按钮仍属本人检查点 | 无登录卡点；本人在编辑器复核 #36 草稿后点发布，发布后回读 `links.jianshu.com/go?to=` 与 rel | 2026-11-26 / 更新 2026-12-10 |
+| 简书 | 会话失效（2026-12-28 本机 Chrome 打开 `https://www.jianshu.com/writer` → 302 到 `https://www.jianshu.com/sign_in` 登录/注册页；2026-12-10 曾恢复登录并落库 note `147291810`）；人工授权渠道的“发布文章”按钮仍属本人检查点 | 本人在本机 Chrome 重新登录简书（手机号/验证码属本人操作）；恢复后复核 #36 草稿并点发布，发布后回读 `links.jianshu.com/go?to=` 与 rel | 2026-11-26 / 更新 2026-12-28 |
 | WorthToTry | 平台校验与多语言重定向冲突：根域 301 到 /en/，平台跟随重定向后判定为"子页面"返回 422（Submit the site itself, not a page inside it），改 URL 形式无效 | 平台修改校验逻辑，或官网根域不再 301 到子路径（影响 SEO 不建议为此改）；长期暂停 | 2026-11-26 |
 | Spot Startups | 注册/登录均接 reCAPTCHA：注册页为隐形 reCAPTCHA，自动化环境提交后 token 生成失败，页面回 "Verification failed. Please try again."（未弹可见挑战，亦不绕过）；默认 listing 为 nofollow，dofollow 还需回链 | 本人接管完成验证（或用 Continue with Google 授权登录），且确认是否接受回链换 dofollow；当前暂停 | 2026-11-26 |
 | StartupBase | 提交 /submit 强制登录，新账号无邮箱+密码注册，仅支持 Continue with Google / LinkedIn / X（OAuth 授权自动建号），不擅自授权第三方应用访问社交账号 | 本人在线时点 Continue with Google（浏览器已登录 Gmail，最快）完成授权，再继续提交；当前挂起 | 2026-11-26 |
@@ -496,4 +497,28 @@
 - 渠道分级：**调整 1 项**——#25 Telegraph 由「✅ dofollow 已上线」调整为「⚠️ nofollow 曝光、仅保留现有条目、不再新增」（与 SOP §9 一致）；其余不调整（LinkedIn 维持 blocked: login；简书维持人工；Scribd 维持暂停）。
 - 连续无可投递：自 12-15 起至 12-27 已连续 **13 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39；本轮为观测回检轮，按规则不发新链接）。按 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**，是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
 - 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作），恢复后按队列补发库存稿（报价单、出口单据、验厂、CIDB 承包商注册、NDT）；② 简书 #36（note `147291810`）草稿本人复核后点发布；③ MSI / SSSS / MSSA / BMAAK 外联邮件是否发送及署名/会费确认；④ TheConstructor 投稿包是否提交；⑤ Scribd 账号后台确认 #1 文档 410 删除原因 + Gmail 核验；⑥ BuildMost 是否注册（验证码属本人操作）。
+- Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
+
+## 二十一、2026-12-28 周一 Tier B 门禁 → Tier A 外联准备（HomeSquareCraft 跟进）
+
+- 单位类型：周一 **Tier B 内容补发**。门禁检查后无可用会话/授权渠道，按 SOP §8.1「没有合格渠道时转为资料准备或外联跟进」改做 Tier A 外联准备。本轮新增外链 **0 条**，未发布内容、未提交表单、未发送邮件、未触碰密码/OTP/扫码/人机验证。
+- 日期：2026-12-28 周一。
+- Tier B 门禁（本轮实测）：
+
+| 渠道 | 本轮状态 | 依据 |
+|---|---|---|
+| LinkedIn 个人号 | **blocked: login**（维持并本轮实测） | 本地 Chrome（`Chrome.UserData.Profile`，用户1）新标签打开 `https://www.linkedin.com/feed/` → 302 到 `https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2F`，页面为「领英登录，登录 \| LinkedIn」；未触碰密码/OTP。今日原排 #41 出口单据帖顺延，本周额度未占用 |
+| 简书 | **blocked: login**（本轮新发现：会话失效） | 本地 Chrome 打开 `https://www.jianshu.com/writer` → 302 到 `https://www.jianshu.com/sign_in`，页面为「登录 · 简书」；未登录、未触碰验证码。2026-12-10 曾恢复的会话已失效 |
+| CSDN | 卡点未解 | 博客等级不足三级、不能建自定义标签，预设全编程类目；封面缺图（见第二节） |
+| 知乎 | 暂停第二篇 | 观测解除前不再投 |
+| Scribd | 暂停 | #1 文档 410 删除，未获本人确认前不重传 |
+| Telegraph | 仅保留 | SOP §9：仅保留现有条目，不再新增 |
+
+- 落地页复核（本轮实测，Production，非 Preview）：`https://zhongsai-steelstructure.com/en/` → **200**（91,533 字节，无 `noindex`，canonical 指向自身）；`https://zhongsai-steelstructure.com/en/about/` → **200**（148,578 字节，无 `noindex`，canonical 指向自身）。
+- 选定渠道：**HomeSquareCraft（Guest Post 跟进）**。理由：原 pitch 于 2026-12-02 11:14 投递成功（`homesquarecraft@gmail.com`），截至本轮已 26 天无回复；其投稿页本轮回读 200（189,334 字节，标题 `Write to Us – Real Estate | Home Decor | Construction`），仍可见 Guest Post 规则；按商务跟进常规发一封礼貌 follow-up 是零成本、可执行的 Tier A 动作。
+- 本轮产出：`drafts/followup-homesquarecraft-en.md` —— 在原线程回复的礼貌跟进邮件草稿（EN，未发送，待本人确认）。内容仅重述原 pitch 主选题与两个备选角度，询问是否进入当前编辑排期或改期再投；不新增客户/项目/参数/价格/认证范围等事实数字，不含禁用词、微信或个人 Gmail。
+- 链接形态 / rel：未发布，无形态与 rel；未来若被采纳，按对方规则仅在作者简介保留 1 个上下文链接，发布后回读条目 URL 与 rel。
+- 渠道分级：**调整 1 项**——简书由「人工（会话曾恢复）」调整为 **blocked: login（会话失效，待本人重新登录）**；LinkedIn 维持 blocked: login；其余不调整。
+- 连续无可投递：自 12-15 起至 12-28 已连续 **14 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39 LinkedIn 帖；12-27 为观测轮）。按任务书 §8 与 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**（本机 Chrome 恢复 LinkedIn 与简书登录、本人点发简书积压草稿、本人确认 HomeSquareCraft 跟进邮件及协会外联邮件），是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
+- 待本人接管：① 本机 Chrome 重新登录 LinkedIn（账号密码 + OTP，本人操作）；② 本机 Chrome 重新登录简书（手机号/验证码，本人操作），恢复后复核并发布 #36 草稿；③ 确认是否发送 HomeSquareCraft 跟进草稿（在原线程回复，补全署名）；④ MSI / SSSS / MSSA / BMAAK 外联邮件是否发送及署名/会费确认；⑤ TheConstructor 投稿包是否提交；⑥ Scribd 账号后台确认 #1 文档 410 删除原因与 Gmail 核验；⑦ BuildMost 是否注册（验证码属本人操作）。
 - Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。

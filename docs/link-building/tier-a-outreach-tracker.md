@@ -11,7 +11,7 @@
 
 | 媒体 | 投稿入口 | 主题范围 | 字数/链接规则 | 提交方式 | 链接政策 | 状态 | 风险/备注 |
 |---|---|---|---|---|---|---|---|
-| HomeSquareCraft | https://www.homesquarecraft.com/write-to-us/ | Construction、Structural/Civil Engineering、Building Construction、Construction Materials、Architecture、Roofing | 最低 1500 词（推荐 2500）；**每篇仅 1 个上下文链接**；英文、原创首发、不得 spin | 页面联系表单或邮件 homesquarecraft@gmail.com（.doc + 封面图单独附） | 未注明 rel，发布后回读；约 24h 审核 | 📨 Pitch 已发送（2026-12-02 11:14 投递成功，等待编辑回复；本人已确认接受版权条款；见 `drafts/pitch-homesquarecraft-en.md`） | 内容/SEO 聚合型博客，权重中等；**对方条款要求发布后文章版权归其所有**，投稿前需本人确认接受；禁 spammy 链接，编辑可改稿/删链 |
+| HomeSquareCraft | https://www.homesquarecraft.com/write-to-us/ | Construction、Structural/Civil Engineering、Building Construction、Construction Materials、Architecture、Roofing | 最低 1500 词（推荐 2500）；**每篇仅 1 个上下文链接**；英文、原创首发、不得 spin | 页面联系表单或邮件 homesquarecraft@gmail.com（.doc + 封面图单独附） | 未注明 rel，发布后回读；约 24h 审核 | 📨 Pitch 已发送（2026-12-02 11:14 投递成功，等待编辑回复；本人已确认接受版权条款；见 `drafts/pitch-homesquarecraft-en.md`）；📝 跟进邮件草稿已备（2026-12-28，待本人确认后在原线程回复；见 `drafts/followup-homesquarecraft-en.md`） | 内容/SEO 聚合型博客，权重中等；**对方条款要求发布后文章版权归其所有**，投稿前需本人确认接受；禁 spammy 链接，编辑可改稿/删链；截至 2026-12-28 已 26 天无回复 |
 | SEO Sandwitch | https://seosandwitch.com/write-for-us-architecture-guest-post/ | Architecture / Architect SEO | 最低 1200 词；作者简介可带链接；邮件投稿（收件邮箱页面未完整显示） | 邮件 | 待确认 | 🔍 待核实 | SEO 代理商站点，需确认是否收费、链接 rel 与完整投稿邮箱，未确认前不投 |
 
 ## 二、付费 Guest Post 中介（零成本模式默认不采用，仅登记防误投）
@@ -119,3 +119,13 @@
 - 落地页复核（2026-12-24，均 200，`index, follow`，canonical 自身）：`https://zhongsai-steelstructure.com/en/about/`（144,062 字节，`About ZhongSai | Steel Structure Manufacturing & Export`）、`/en/manufacturing-quality/`（189,046 字节，`Steel Fabrication & Quality Control | ZhongSai`，V2 报告为 MSI 建议落地页）、`/en/`（63,533 字节）、`/zh/`（62,378 字节）、`/zh/about/`（141,732 字节）。
 - 状态：📝 邮件草稿待本人确认发送。发送前需本人拍板：是否接受 Associate 会费 RM5,000（含前 2 年）+ 后续 RM1,500/年；发件人署名/职务；是否愿意按对方要求办理 Statutory Declaration；是否附公司简介/证书扫描件。
 - 队列其余：BMAAK（12-17 草稿已备，待本人确认会费与发送）；MSSA（12-21 草稿已备，待本人确认发送）；SSSS（12-23 草稿已备，待本人确认发送）；TheConstructor（投稿包已备，待本人确认提交）；HomeSquareCraft pitch（12-02 发出）仍待编辑回复。
+
+## 十一、2026-12-28 周一 外联准备记录（HomeSquareCraft 跟进；Tier B 门禁后转）
+
+- 背景：周一按轮换做 Tier B 内容补发，门禁实测无可用渠道：LinkedIn 本地 Chrome 打开 `/feed/` → 302 到 `/uas/login`（blocked: login）；简书本地 Chrome 打开 `/writer` → 302 到 `/sign_in`（blocked: login，12-10 会话已失效）；CSDN 等级/标签/封面卡点未解；知乎暂停第二篇；Scribd 暂停；Telegraph 仅保留。按 SOP §8.1「没有合格渠道时转为资料准备或外联跟进」改做 Tier A 外联准备。本轮新增外链 **0 条**，未发送任何邮件、未提交表单、未注册账号、未付款、未触碰密码/OTP/验证码。
+- 选定动作：**HomeSquareCraft 原 pitch 的礼貌跟进**。原 pitch（`drafts/pitch-homesquarecraft-en.md`）于 2026-12-02 11:14 投递至 homesquarecraft@gmail.com，已 26 天无回复。
+- 本轮产出：`drafts/followup-homesquarecraft-en.md` —— 在原材料线程回复的 short follow-up（EN，未发送，待本人确认）。重述主选题（远程项目业主如何管控钢结构质量）与两个备选选题，询问是否进入当前排期或何时再投；未新增事实数字、无禁用词、无微信/个人 Gmail、仅保留作者简介 1 个官网链接口径。
+- 2026-12-28 回读核实：投稿页 `https://www.homesquarecraft.com/write-to-us/` **200**（189,334 字节，标题 `Write to Us – Real Estate | Home Decor | Construction`），仍展示 Guest Post 投稿说明；官网落地页 `https://zhongsai-steelstructure.com/en/` **200**（91,533 字节，canonical 自身，无 noindex）、`/en/about/` **200**（148,578 字节，canonical 自身，无 noindex）。
+- 状态：📝 跟进邮件草稿待本人确认发送。发送前需本人：补全署名/职务、用企业邮箱 zb@zhongsai-steelstructure.com 在原邮件线程回复、确认仍接受对方「发布后版权归其所有」条款。
+- 队列其余：TOP5 协会/媒体问询或投稿包均已备草稿待本人拍板（BMAAK、MSSA、SSSS、MSI、TheConstructor）；HomeSquareCraft 主 pitch 待回复，跟进草稿已备。
+- 台账：`backlink-register.md` 主表新增 #48；观察结论与连续无可投递说明见该文件第二十一节。
