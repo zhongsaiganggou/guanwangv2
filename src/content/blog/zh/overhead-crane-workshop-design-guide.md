@@ -59,7 +59,7 @@ translationKey: "overhead-crane-workshop-design-guide"
 
 小吨位吊车（1–5 吨）一般用普通 H 型钢柱加简单焊接牛腿即可；20 吨或 32 吨、且吊车梁较长时，则是另一类工程问题。
 
-![支承在钢柱牛腿上的吊车梁和轨道](/images/blog/overhead-crane-workshop-design/crane-runway-girder.jpg)
+![支承在钢柱牛腿上的吊车梁和轨道](/images/blog/overhead-crane-workshop-design/crane-runway-girder.webp)
 
 ## 吊车梁与轨道
 
@@ -83,7 +83,7 @@ translationKey: "overhead-crane-workshop-design-guide"
 
 如果框架过柔，吊车运行时会沿轨道"窜动"，轨道焊缝开裂，维护成本上升。这就是为什么吊车厂房的局部挠度限值比普通轻型仓库更严。
 
-![带牛腿、支撑和底板的重型吊车柱](/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg)
+![带牛腿、支撑和底板的重型吊车柱](/images/blog/overhead-crane-workshop-design/crane-column-detail.webp)
 
 ## 基础与当地配合
 

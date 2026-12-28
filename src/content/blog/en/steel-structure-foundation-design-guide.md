@@ -43,7 +43,7 @@ A steel structure is only as stable as the concrete it bolts to. The column base
 
 If the foundation is too small, the soil pressure exceeds allowable limits and the building settles unevenly. If anchor bolts are misplaced, the column base plate holes will not align. If the foundation top elevation is wrong, the steel column length will not match.
 
-![Steel column base plate with anchor bolts in a factory](/images/blog/overhead-crane-workshop-design/crane-column-detail.jpg)
+![Steel column base plate with anchor bolts in a factory](/images/blog/overhead-crane-workshop-design/crane-column-detail.webp)
 
 *A steel column base plate with stiffeners and anchor bolt holes, fabricated in the workshop. The base plate is the interface between the steel frame and the concrete foundation.*
 

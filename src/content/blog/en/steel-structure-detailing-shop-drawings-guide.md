@@ -58,7 +58,7 @@ What 3D modelling gives the buyer:
 - **Exportable data** — models can be exported to IFC for coordination and to NC/DSTV formats for workshop machines.
 - **Faster revisions** — a design change is updated in the model once and propagates to drawings and schedules.
 
-![Real Tekla steel model view used for member and connection detailing](/images/engineering/tekla-model.jpg)
+![Real Tekla steel model view used for member and connection detailing](/images/engineering/tekla-model.webp)
 
 ## The detailing process — step by step
 
@@ -77,7 +77,7 @@ A typical detailing scope runs in controlled stages so that buyer, engineer and 
 
 ![Shop detailing stage — producing fabrication drawings](/images/engineering/workflow/step-05-shop-detailing.jpg)
 
-![Drawing approval stage — review and revision control](/images/engineering/workflow/step-06-drawing-approval.jpg)
+![Drawing approval stage — review and revision control](/images/engineering/workflow/step-06-drawing-approval.webp)
 
 The photos above show real stages of the engineering workflow ZhongSai uses for export projects: connection development, shop detailing and drawing approval.
 

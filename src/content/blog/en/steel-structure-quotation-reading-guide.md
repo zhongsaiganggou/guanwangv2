@@ -133,7 +133,7 @@ Strip both offers to the same scope, recompute the tonnage on one weight basis, 
 | Packing and export | Marking, packing, loading and export documentation for the agreed term | Import clearance, duty, destination charges |
 | Site | Installation technical guidance | Foundations, erection labour, crane, site safety, permits |
 
-![Shop drawing approval before fabrication and delivery scheduling](/images/engineering/workflow/step-06-drawing-approval.jpg)
+![Shop drawing approval before fabrication and delivery scheduling](/images/engineering/workflow/step-06-drawing-approval.webp)
 
 *Drawing approval freezes the scope. A quotation compared before drawings are approved is a comparison of assumptions.*
 

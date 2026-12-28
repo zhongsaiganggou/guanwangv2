@@ -86,7 +86,7 @@ EN 1993, part of the Eurocode suite, is the steel structure design standard used
 
 Eurocode 3 is more modular than GB or AISC, with separate parts for general rules, fire design, fatigue, and connections. Projects in the UAE, Saudi Arabia, Nigeria, Kenya, and many other countries commonly reference Eurocodes, sometimes with national annexes that modify partial factors.
 
-![Tekla structural model showing steel connection detailing](/images/engineering/tekla-model.jpg)
+![Tekla structural model showing steel connection detailing](/images/engineering/tekla-model.webp)
 
 ## Steel Grade Equivalents
 

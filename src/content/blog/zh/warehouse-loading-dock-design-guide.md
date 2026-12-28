@@ -123,7 +123,7 @@ translationKey: "warehouse-loading-dock-design-guide"
 
 安全件的具体形式按当地法规和现场风险评估定，正确答案在本地。钢构包要做的是把几何空间和固定点位留出来。
 
-![工程师在钢构车间桌前核对加工图纸与三维模型](/images/manufacturing/process/01-drawing-review.jpg)
+![工程师在钢构车间桌前核对加工图纸与三维模型](/images/manufacturing/process/01-drawing-review.webp)
 
 ## 钢构下单前必须定下来的清单
 
