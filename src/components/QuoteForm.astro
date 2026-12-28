@@ -968,8 +968,8 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
         let turnstileToken = '';
         if (turnstileWidget) {
           // Turnstile is lazy-loaded; wait (bounded) for the widget to boot before reading it.
-          if (!turnstileWidget.dataset.widgetId && (window as any).__turnstileReady) {
-            await Promise.race([(window as any).__turnstileReady, new Promise((r) => setTimeout(r, 8000))]);
+          if (!turnstileWidget.dataset.widgetId && window.__turnstileReady) {
+            await Promise.race([window.__turnstileReady, new Promise((r) => setTimeout(r, 8000))]);
           }
           turnstileToken = turnstileWidget.dataset.token || '';
           // Also try window.turnstile.getResponse
@@ -978,13 +978,13 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
               turnstileToken = window.turnstile.getResponse(turnstileWidget.dataset.widgetId) || '';
             } catch { /* ignore */ }
             if (!turnstileToken) {
-              turnstileToken = await new Promise<string>((resolve) => {
+              turnstileToken = await new Promise((resolve, reject) => {
                 let settled = false;
-                const done = (v: string) => { if (!settled) { settled = true; resolve(v); } };
+                const done = (v) => { if (!settled) { settled = true; resolve(v); } };
                 setTimeout(() => done(''), 8000);
                 try {
                   window.turnstile.execute(turnstileWidget.dataset.widgetId, {
-                    callback: (t: string) => done(t),
+                    callback: (t) => done(t),
                     'error-callback': () => done(''),
                     'expired-callback': () => done(''),
                   });
