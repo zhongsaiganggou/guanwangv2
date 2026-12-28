@@ -115,7 +115,7 @@ test('二维码 180×180 浮层与按需加载、手机大图弹窗、联系方�
   assert.match(home, /data-src="\/images\/contact\/wechat-qr-iris\.png"/);
   assert.match(home, /data-src="\/images\/contact\/wechat-qr-export\.png"/);
   assert.match(home, /href="mailto:iris@zhongsai-steelstructure\.com"/);
-  assert.match(home, /wa\.me\/8613192007378/);
+  assert.match(home, /wa\.me\/8613113270408/);
   assert.ok(inner.includes('wechat-qr-iris.png') && inner.includes('wechat-qr-export.png'));
 });
 
