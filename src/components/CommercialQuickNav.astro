@@ -1,0 +1,172 @@
+---
+interface Props {
+  lang: 'en' | 'zh';
+}
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const navLabel = zh ? '页面快捷导航' : 'On this page';
+const guideLabel = zh ? '采购指南' : 'Buyer Guide';
+const quoteLabel = zh ? '获取报价' : 'Get a Quote';
+---
+
+<nav class="cqn-bar" aria-label={navLabel} data-cqn-bar>
+  <div class="container cqn-inner">
+    <div class="cqn-links" data-cqn-links>
+      <a class="cqn-link" href="#buyer-guide" data-cqn-static>{guideLabel}</a>
+      <a class="cqn-link cqn-link-cta" href="#quote" data-cqn-static>{quoteLabel}</a>
+    </div>
+  </div>
+</nav>
+
+<style is:global>
+  .cqn-bar {
+    position: sticky;
+    top: 62px;
+    z-index: 90;
+    background: rgba(245, 242, 234, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid #d8d4c9;
+  }
+  .cqn-bar .cqn-inner {
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+  }
+  .cqn-bar .cqn-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    max-width: 100%;
+    width: 100%;
+    padding: 6px 0;
+  }
+  .cqn-bar .cqn-links::-webkit-scrollbar {
+    display: none;
+  }
+  .cqn-bar .cqn-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #35434f !important;
+    text-decoration: none !important;
+    border-radius: 999px;
+    transition: background-color 0.18s ease, color 0.18s ease;
+  }
+  .cqn-bar .cqn-link:hover,
+  .cqn-bar .cqn-link.is-active {
+    background: rgba(11, 26, 40, 0.08);
+    color: #0b1a28 !important;
+  }
+  .cqn-bar .cqn-link-cta {
+    margin-left: auto;
+    background: #b8863b;
+    color: #0b1a28 !important;
+    padding: 6px 14px;
+  }
+  .cqn-bar .cqn-link-cta:hover,
+  .cqn-bar .cqn-link-cta.is-active {
+    background: #d2a55f;
+    color: #0b1a28 !important;
+  }
+  main > section[id] {
+    scroll-margin-top: 120px;
+  }
+  @media (max-width: 768px) {
+    .cqn-bar .cqn-link {
+      font-size: 12px;
+      padding: 6px 10px;
+    }
+    .cqn-bar .cqn-link-cta {
+      margin-left: 4px;
+      padding: 6px 12px;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    function init() {
+      var bar = document.querySelector('[data-cqn-bar]');
+      if (!bar || bar._cqnInit) return;
+      bar._cqnInit = true;
+      var linksWrap = bar.querySelector('[data-cqn-links]');
+      if (!linksWrap) return;
+      var firstStatic = linksWrap.querySelector('[data-cqn-static]');
+      var sections = Array.prototype.slice.call(document.querySelectorAll('main > section'));
+      var skipIds = { 'buyer-guide': 1, 'quote': 1, 'quote-form': 1 };
+
+      function shortenLabel(text) {
+        var clean = (text || '').replace(/\s+/g, ' ').trim();
+        var parts = clean.split(/[:：|｜—–]/);
+        if (parts[0] && parts[0].trim().length >= 3) clean = parts[0].trim();
+        var isCjk = /[\u4e00-\u9fff]/.test(clean);
+        if (isCjk) return clean.length > 8 ? clean.slice(0, 8) : clean;
+        clean = clean.replace(/\s+(for|with|and|of|to|in|the|about)$/i, '');
+        var words = clean.split(' ').slice(0, 3);
+        while (words.length > 1 && /^(for|with|and|of|to|in|the|about|around)$/i.test(words[words.length - 1])) {
+          words.pop();
+        }
+        return words.join(' ');
+      }
+
+      var targets = [];
+      for (var i = 0; i < sections.length; i++) {
+        var sec = sections[i];
+        if (sec.classList.contains('detail-hero') || sec.classList.contains('hub-hero')) continue;
+        if (sec.id && skipIds[sec.id]) continue;
+        var h2 = sec.querySelector('h2');
+        if (!h2) continue;
+        var raw = (h2.textContent || '').trim();
+        if (!raw) continue;
+        if (!sec.id) sec.id = 'sec-nav-' + (targets.length + 1);
+        targets.push({ id: sec.id, label: shortenLabel(raw), el: sec });
+        if (targets.length >= 4) break;
+      }
+
+      targets.forEach(function (t) {
+        var a = document.createElement('a');
+        a.className = 'cqn-link';
+        a.href = '#' + t.id;
+        a.textContent = t.label;
+        if (firstStatic) linksWrap.insertBefore(a, firstStatic);
+        else linksWrap.appendChild(a);
+      });
+
+      var allLinks = Array.prototype.slice.call(linksWrap.querySelectorAll('a[href^="#"]'));
+      var observed = [];
+      allLinks.forEach(function (a) {
+        var id = a.getAttribute('href').slice(1);
+        var el = document.getElementById(id);
+        if (el) observed.push({ id: id, el: el, link: a });
+      });
+
+      if ('IntersectionObserver' in window && observed.length > 0) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.id;
+              allLinks.forEach(function (lnk) {
+                lnk.classList.toggle('is-active', lnk.getAttribute('href') === '#' + id);
+              });
+            }
+          });
+        }, { rootMargin: '-125px 0px -65% 0px', threshold: 0 });
+        observed.forEach(function (item) { io.observe(item.el); });
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>

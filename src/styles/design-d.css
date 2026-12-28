@@ -910,19 +910,22 @@
 .dD .d-mobile-cta.is-keyboard { transform: translateY(calc(100% + 8px)); }
 .dD .d-mobile-cta a,
 .dD .d-mobile-cta .mobile-cta-btn {
-  display: flex; align-items: center; justify-content: center; gap: 6px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
   height: 100%;
+  padding: 8px 4px;
   color: #1a2f42;
-  font-size: 12px;
+  font-size: 11px;
+  line-height: 1.15;
   font-weight: 600;
   letter-spacing: .01em;
   border-right: 1px solid rgba(11,26,40,.08);
   opacity: 1;
   transition: background-color 180ms ease;
 }
+.dD .d-mobile-cta svg { width: 20px; height: 20px; flex-shrink: 0; }
 .dD .d-mobile-cta .mobile-cta-btn {
   width: 100%;
-  padding: 0;
+  padding: 8px 4px;
   border-top: 0;
   border-bottom: 0;
   border-left: 0;
@@ -1100,7 +1103,7 @@
   .dD .d-hero h1 { font-size: 1.78rem; line-height: .97; }
   .dD .d-mobile-cta a,
   .dD .d-mobile-cta .mobile-cta-btn { font-size: 11px; gap: 4px; letter-spacing: .01em; }
-  .dD .d-mobile-cta svg { width: 19px; height: 19px; }
+  .dD .d-mobile-cta svg { width: 20px; height: 20px; }
   .dD .d-mobile-cta { grid-template-columns: repeat(4, 1fr); }
 }
 

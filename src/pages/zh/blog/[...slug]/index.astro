@@ -5,6 +5,7 @@ import { getBlogCover } from '../../../../data/blogCovers';
 import DesignToolPromo from '../../../../components/DesignToolPromo.astro';
 import DesignToolInline from '../../../../components/DesignToolInline.astro';
 import { articleDesignToolTier } from '../../../../data/configurator-link';
+import BlogServiceCta from '../../../../components/BlogServiceCta.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => {
@@ -181,9 +182,13 @@ const articleJsonLd = {
           </div>
         )}
 
+        <BlogServiceCta lang="zh" slug={slug} category={post.data.category} variant="strip" />
+
         <div class="article-body">
           <Content />
         </div>
+
+        <BlogServiceCta lang="zh" slug={slug} category={post.data.category} variant="card" />
 
         <footer class="article-footer">
           <div class="article-cta">

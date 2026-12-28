@@ -7,6 +7,7 @@ import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const lang = 'en';
 const title = 'Steel Structure Manufacturing & Quality Control | ZhongSai';
@@ -155,6 +156,8 @@ const relatedLinks = [
       </div>
     </div>
   </section>
+
+  <CommercialQuickNav lang={lang} />
 
   <!-- Hero Evidence Strip -->
   <section class="detail-section" style="padding-top: 0;">

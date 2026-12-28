@@ -6,6 +6,7 @@ import DesignToolPromo from '../components/DesignToolPromo.astro';
 import DesignToolInline from '../components/DesignToolInline.astro';
 import { articleDesignToolTier } from '../data/configurator-link';
 import QuoteForm from '../components/QuoteForm.astro';
+import BlogServiceCta from '../components/BlogServiceCta.astro';
 
 interface Props {
   title: string;
@@ -93,6 +94,10 @@ const promoArticleTier = articleDesignToolTier(legacySlug);
       <div class="container container-narrow">
         <slot />
       </div>
+    </div>
+
+    <div class="container container-narrow">
+      <BlogServiceCta lang={lang} slug={legacySlug} category={category} variant="card" />
     </div>
 
     <!-- Related Capabilities -->

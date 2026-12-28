@@ -113,8 +113,8 @@
   --zs-container: 1280px;
   --zs-container-wide: 1600px;
   --zs-container-narrow: 960px;
-  --zs-header-h: 84px;
-  --zs-header-h-scrolled: 68px;
+  --zs-header-h: 76px;
+  --zs-header-h-scrolled: 62px;
   --zs-hero-min-h: 100svh;
   --zs-z-header: 100;
   --zs-z-overlay: 200;

@@ -36,7 +36,7 @@ html {
   scroll-behavior: smooth;
   /* sticky header offset for in-page / cross-page anchors */
   scroll-padding-top: calc(var(--header-height-scrolled) + 36px);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Ensure anchor targets clear the fixed header */
@@ -49,7 +49,7 @@ body {
   color: var(--color-gray-900);
   line-height: 1.6;
   background: var(--color-white);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {

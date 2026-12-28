@@ -1,0 +1,182 @@
+---
+import { getBlogServiceCta } from '../data/blog-service-cta';
+
+interface Props {
+  lang: 'en' | 'zh';
+  slug: string;
+  category?: string;
+  variant?: 'strip' | 'card';
+}
+
+const { lang, slug, category, variant = 'card' } = Astro.props;
+const cta = getBlogServiceCta(lang, slug, category);
+---
+
+{variant === 'strip' ? (
+  <aside class="bsc-strip" aria-label={cta.eyebrow}>
+    <div class="bsc-strip-text">
+      <span class="bsc-strip-eyebrow">{cta.eyebrow}</span>
+      <strong>{cta.title}</strong>
+    </div>
+    <a class="bsc-strip-link" href={cta.primaryHref}>
+      <span>{cta.primaryLabel}</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </aside>
+) : (
+  <aside class="bsc-card" aria-label={cta.eyebrow}>
+    <span class="bsc-card-eyebrow">{cta.eyebrow}</span>
+    <h2 class="bsc-card-title">{cta.title}</h2>
+    <p class="bsc-card-desc">{cta.desc}</p>
+    <div class="bsc-card-actions">
+      <a class="bsc-btn-primary" href={cta.primaryHref}>{cta.primaryLabel}</a>
+      <a class="bsc-btn-secondary" href={cta.secondaryHref}>{cta.secondaryLabel}</a>
+    </div>
+  </aside>
+)}
+
+<style>
+  .bsc-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 28px;
+    padding: 14px 18px;
+    background: #f5f2ea;
+    border: 1px solid #d8d4c9;
+    border-left: 3px solid #b8863b;
+    border-radius: 6px;
+  }
+  .bsc-strip-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .bsc-strip-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8a6526;
+  }
+  .bsc-strip-text strong {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0b1a28;
+    line-height: 1.35;
+  }
+  .bsc-strip-link {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: #0b1a28;
+    color: #f5f2ea !important;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+  }
+  .bsc-strip-link:hover {
+    background: #1f4a70;
+    color: #ffffff !important;
+  }
+
+  .bsc-card {
+    margin: 40px 0 0;
+    padding: 28px 30px;
+    background: #0b1a28;
+    color: #f5f2ea;
+    border-top: 3px solid #b8863b;
+    border-radius: 6px;
+  }
+  .bsc-card-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #d2a55f;
+    margin-bottom: 8px;
+  }
+  .bsc-card-title {
+    margin: 0 0 10px !important;
+    font-size: 1.35rem !important;
+    line-height: 1.3 !important;
+    color: #f5f2ea !important;
+  }
+  .bsc-card-desc {
+    margin: 0 0 20px !important;
+    font-size: 0.96rem !important;
+    line-height: 1.65 !important;
+    color: #cbd5e1 !important;
+    max-width: 62ch;
+  }
+  .bsc-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .bsc-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    background: #b8863b;
+    color: #0b1a28 !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+  }
+  .bsc-btn-primary:hover {
+    background: #d2a55f;
+    color: #0b1a28 !important;
+  }
+  .bsc-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    background: transparent;
+    color: #f5f2ea !important;
+    border: 1px solid rgba(245, 242, 234, 0.35);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .bsc-btn-secondary:hover {
+    border-color: #d2a55f;
+    color: #e6c087 !important;
+  }
+
+  @media (max-width: 640px) {
+    .bsc-strip {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 14px 16px;
+    }
+    .bsc-strip-link {
+      width: 100%;
+      justify-content: center;
+    }
+    .bsc-card {
+      padding: 22px 18px;
+    }
+    .bsc-card-actions {
+      flex-direction: column;
+    }
+    .bsc-btn-primary,
+    .bsc-btn-secondary {
+      width: 100%;
+    }
+  }
+</style>

@@ -59,7 +59,7 @@ html[data-rm="1"] .zx-reveal { opacity:1; transform:none; transition:none; }
 .zx-header.is-solid { background: rgba(11,26,40,.92); backdrop-filter: blur(16px) saturate(1.1); height: var(--zs-header-h-scrolled); box-shadow: 0 1px 0 var(--zs-on-dark-line); }
 .zx-header-inner { display:flex; align-items:center; gap: 28px; width:100%; max-width: var(--zx-maxw-wide); margin-inline:auto; padding-inline: var(--zx-gutter); }
 .zx-brand { display:flex; align-items:center; flex-shrink:0; }
-.zx-brand img { height: 34px; width:auto; }
+.zx-brand img { height: 30px; width:auto; }
 .zx-nav { display:flex; align-items:center; gap: 4px; margin-left: 8px; }
 .zx-header .zx-nav-link { position:relative; color: var(--zs-on-dark); text-decoration:none; font-size: var(--zs-fs-15); font-weight:500; padding: 10px 14px; letter-spacing:.01em; opacity:.95; transition: opacity .2s, color .2s; }
 .zx-header .zx-nav-link:hover, .zx-header .zx-nav-link:focus-visible { opacity:1; color: var(--zs-brass-hi); }
@@ -333,11 +333,11 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
   .zx-rail-qr { width:172px; }
   .zx-rail-qr img { width:168px; height:168px; }
 }
-.zx-mobilebar { position:fixed; left:0; right:0; bottom:0; z-index:150; display:none; grid-template-columns:repeat(4,1fr); background:#ffffff; border-top:1px solid rgba(15,34,51,.12); box-shadow:0 -6px 22px rgba(4,13,22,.1); padding-bottom:env(safe-area-inset-bottom); }
-.zx-mobilebar .zx-mb-cell { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; padding:10px 4px; color:#1a2f42; text-decoration:none; font-size:var(--zs-fs-12); font-weight:600; background:#ffffff; border:0; cursor:pointer; border-left:1px solid rgba(15,34,51,.09); }
+.zx-mobilebar { position:fixed; left:0; right:0; bottom:0; z-index:150; display:none; grid-template-columns:repeat(4,1fr); height:64px; background:#ffffff; border-top:1px solid rgba(15,34,51,.12); box-shadow:0 -6px 22px rgba(4,13,22,.1); padding-bottom:env(safe-area-inset-bottom); }
+.zx-mobilebar .zx-mb-cell { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; padding:8px 4px; color:#1a2f42; text-decoration:none; font-size:11px; line-height:1.15; font-weight:600; background:#ffffff; border:0; cursor:pointer; border-left:1px solid rgba(15,34,51,.09); }
 .zx-mobilebar .zx-mb-cell:first-child { border-left:0; }
 .zx-mobilebar .zx-mb-cell:hover, .zx-mobilebar .zx-mb-cell:active, .zx-mobilebar .zx-mb-cell:focus-visible { background:#f8fafc; color:#1a2f42; }
-.zx-mb-cell svg { width:22px; height:22px; filter:none; }
+.zx-mb-cell svg { width:20px; height:20px; filter:none; }
 
 .zx-drawer { position:fixed; inset:0; z-index:200; visibility:hidden; }
 .zx-drawer[data-open="true"] { visibility:visible; }
