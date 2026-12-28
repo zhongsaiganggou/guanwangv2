@@ -6,6 +6,7 @@ import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const lang = 'zh';
@@ -531,6 +532,8 @@ const relatedLinks = [
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="default" />
+
   <BuyerGuide lang="zh" guide="engineering-design" />
   <!-- 11 / 询盘表单 -->
   <section id="quote" class="detail-section alt">

@@ -5,6 +5,7 @@ import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const title = '钢结构厂房厂家｜工业厂房设计、制造与出口｜中赛钢构';
@@ -621,6 +622,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-workshop/';
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="workshop" />
+
   <BuyerGuide lang="zh" guide="steel-workshop" />
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

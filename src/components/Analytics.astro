@@ -102,7 +102,26 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
   // Global outbound click tracking — 仅生产环境注册，no PII。
   if (window.__GA4_ALLOWED__) {
     document.addEventListener('click', function (e) {
-      const link = e.target.closest('a');
+      const target = e.target;
+      if (!target || typeof target.closest !== 'function') return;
+
+      const wxTrigger = target.closest('[data-wx-open], [data-wx-btn]');
+      if (wxTrigger) {
+        let wxLocation = 'other';
+        if (wxTrigger.closest('.floating-social, .zx-rail, [class*="floating"]')) wxLocation = 'floating';
+        else if (wxTrigger.closest('.mobile-cta-bar, .zx-mobilebar, .d-mobile-cta')) wxLocation = 'mobile_cta';
+        else if (wxTrigger.closest('footer')) wxLocation = 'footer';
+        window.trackEvent('contact_wechat_click', {
+          cta_location: wxLocation,
+          page_language: document.documentElement.lang || 'en',
+          page_location: location.href,
+          cta_text: (wxTrigger.getAttribute('aria-label') || wxTrigger.textContent || 'WeChat').trim().replace(/\s+/g, ' ').slice(0, 80),
+          destination: 'wechat_qr',
+        });
+        return;
+      }
+
+      const link = target.closest('a');
       if (!link || !link.href) return;
       const href = link.href;
 
@@ -112,8 +131,8 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
       // Resolve where the click happened from actual DOM context.
       let ctaLocation = 'other';
       if (link.closest('footer')) ctaLocation = 'footer';
-      else if (link.closest('.floating-social') || link.closest('.floating-buttons') || link.closest('[class*="floating"]')) ctaLocation = 'floating';
-      else if (link.closest('.mobile-cta-bar')) ctaLocation = 'mobile_cta';
+      else if (link.closest('.floating-social') || link.closest('.floating-buttons') || link.closest('.zx-rail') || link.closest('[class*="floating"]')) ctaLocation = 'floating';
+      else if (link.closest('.mobile-cta-bar') || link.closest('.zx-mobilebar') || link.closest('.d-mobile-cta')) ctaLocation = 'mobile_cta';
       else if (link.closest('.contact-card')) ctaLocation = 'contact_card';
       else if (link.closest('.hero') || link.closest('.hub-hero') || link.closest('.page-hero')) ctaLocation = 'hero';
       else if (link.closest('.related-card') || link.closest('.related-grid') || link.closest('.legacy-related')) ctaLocation = 'related';

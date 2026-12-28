@@ -5,6 +5,7 @@ import QuoteForm from '../../../../components/QuoteForm.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
 import BuyerGuide from '../../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../../components/CommercialQuickNav.astro';
 
 const title = 'Structural Steel Detailing & Shop Drawings | ZhongSai';
@@ -395,6 +396,8 @@ const canonical = 'https://zhongsai-steelstructure.com/en/services/structural-st
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="default" />
+
   <BuyerGuide lang="en" guide="structural-steel-detailing" />
   <!-- 10 Quote CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

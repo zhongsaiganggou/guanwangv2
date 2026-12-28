@@ -6,6 +6,7 @@ import ExportDeliveryCTA from '../../../../components/ExportDeliveryCTA.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
 import BuyerGuide from '../../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../../components/CommercialQuickNav.astro';
 
 const title = 'Custom Structural Steel Fabrication in China | ZhongSai';
@@ -387,6 +388,8 @@ const canonical = 'https://zhongsai-steelstructure.com/en/products/custom-engine
 
   <ExportDeliveryCTA lang="en" />
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="default" />
+
   <BuyerGuide lang="en" guide="custom-engineering" />
   <section class="detail-section dark" id="quote">
     <div class="container">

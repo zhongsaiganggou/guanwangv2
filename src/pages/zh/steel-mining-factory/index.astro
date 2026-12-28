@@ -5,6 +5,7 @@ import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const title = '矿业与重工业钢结构｜设计深化、制造与出口｜中赛钢构';
@@ -605,6 +606,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-mining-factory/'
   <DesignToolPromo lang="zh" context="industrial" source="product" variant="compact" tier="B" />
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="mining" />
+
   <BuyerGuide lang="zh" guide="steel-mining-factory" />
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

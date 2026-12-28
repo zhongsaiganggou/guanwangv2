@@ -20,6 +20,8 @@ Steel structure marking identifies every member so the site team can find it on 
 
 Marking runs from detailing through fabrication, surface treatment and container loading — the chain described under [steel workshop buildings](/en/steel-workshop/).
 
+> **Scope note:** This article focuses on **project numbering rules, POP locating marks and site erection marking**. Looking for paired match marks and shop trial assembly guidance? See our [steel match marks & trial assembly guide](/en/blog/steel-assembly-marking-match-marks/).
+
 ## What marks a steel structure needs
 
 A steel structure carries several marks at once, each answering a different question:

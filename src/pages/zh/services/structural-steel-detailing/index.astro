@@ -5,6 +5,7 @@ import QuoteForm from '../../../../components/QuoteForm.astro';
 import EngineeringServiceGuide from '../../../../components/EngineeringServiceGuide.astro';
 import '../../../../styles/detail.css';
 import BuyerGuide from '../../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../../components/CommercialQuickNav.astro';
 
 const title = '钢结构深化设计｜加工图、节点详图与图纸审核｜中赛钢构';
@@ -395,6 +396,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/services/structural-st
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="default" />
+
   <BuyerGuide lang="zh" guide="structural-steel-detailing" />
   <!-- 10 Quote CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

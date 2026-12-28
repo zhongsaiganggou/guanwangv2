@@ -4,6 +4,7 @@ import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const title = '农业与养殖钢结构｜家禽、牛舍及农场建筑｜中赛钢构';
@@ -673,6 +674,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/agricultural-steel-bui
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="default" />
+
   <BuyerGuide lang="zh" guide="agricultural-steel-buildings" />
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

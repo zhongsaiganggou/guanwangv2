@@ -1,0 +1,204 @@
+---
+import { DELIVERY_PACK, type DeliveryLang, type DeliveryPageKey } from '../data/delivery-proof';
+
+interface Props {
+  lang: DeliveryLang;
+  pageKey?: DeliveryPageKey;
+}
+
+const { lang, pageKey = 'default' } = Astro.props;
+const data = DELIVERY_PACK[lang];
+const addon = pageKey !== 'default' ? data.addons[pageKey] : undefined;
+---
+
+<section class="detail-section dpb-section" id="deliverables">
+  <div class="container">
+    {addon && (
+      <div class="dpb-addon">
+        <div class="section-heading">
+          <p class="section-index">{addon.eyebrow}</p>
+          <h2>{addon.title}</h2>
+          <p>{addon.intro}</p>
+        </div>
+        <div class="dpb-steps">
+          {addon.steps.map((s) => (
+            <div class="dpb-step">
+              <span class="dpb-step-num">{s.num}</span>
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <div class="section-heading dpb-head">
+      <p class="section-index">{data.eyebrow}</p>
+      <h2>{data.title}</h2>
+      <p>{data.intro}</p>
+    </div>
+
+    <div class="dpb-grid">
+      {data.items.map((item) => (
+        <article class="dpb-card">
+          <span class="dpb-code">{item.code}</span>
+          <h3>{item.title}</h3>
+          <p>{item.desc}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="dpb-table-wrap">
+      <h3 class="dpb-table-title">{data.boundaryTitle}</h3>
+      <div class="dpb-table-scroll">
+        <table class="dpb-table">
+          <thead>
+            <tr>
+              <th>{data.colItem}</th>
+              <th>{data.colZhongSai}</th>
+              <th>{data.colClient}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {data.rows.map((row) => (
+              <tr>
+                <td class="dpb-stage">{row.item}</td>
+                <td>{row.zhongsai}</td>
+                <td>{row.client}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dpb-section {
+    background: #ffffff;
+    border-top: 1px solid #e4dfd3;
+  }
+  .dpb-addon {
+    margin-bottom: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e4dfd3;
+  }
+  .dpb-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .dpb-step {
+    padding: 18px 20px;
+    background: #f5f2ea;
+    border-left: 3px solid #b8863b;
+    border-radius: 4px;
+  }
+  .dpb-step-num {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8a6526;
+    margin-bottom: 6px;
+  }
+  .dpb-step h3 {
+    margin: 0 0 8px;
+    font-size: 1rem;
+    color: #0b1a28;
+  }
+  .dpb-step p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: #475569;
+  }
+  .dpb-head {
+    margin-bottom: 24px;
+  }
+  .dpb-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  .dpb-card {
+    padding: 20px;
+    background: #0b1a28;
+    color: #f5f2ea;
+    border-top: 2px solid #b8863b;
+    border-radius: 4px;
+  }
+  .dpb-code {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #d2a55f;
+    margin-bottom: 8px;
+  }
+  .dpb-card h3 {
+    margin: 0 0 8px;
+    font-size: 1.02rem;
+    color: #f5f2ea;
+  }
+  .dpb-card p {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+  }
+  .dpb-table-title {
+    margin: 0 0 14px;
+    font-size: 1.15rem;
+    color: #0b1a28;
+  }
+  .dpb-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+  }
+  .dpb-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .dpb-table th,
+  .dpb-table td {
+    padding: 12px 14px;
+    border: 1px solid #d8d4c9;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  .dpb-table th {
+    background: #f5f2ea;
+    color: #0b1a28;
+    font-weight: 700;
+  }
+  .dpb-stage {
+    font-weight: 600;
+    color: #0b1a28;
+    width: 24%;
+    background: #faf9f5;
+  }
+  @media (max-width: 1024px) {
+    .dpb-steps,
+    .dpb-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 640px) {
+    .dpb-steps,
+    .dpb-grid {
+      grid-template-columns: 1fr;
+    }
+    .dpb-table {
+      min-width: 520px;
+      font-size: 0.85rem;
+    }
+  }
+</style>

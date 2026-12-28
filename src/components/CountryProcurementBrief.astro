@@ -1,0 +1,131 @@
+---
+import { COUNTRY_BRIEFS, type CountryKey, type CountryLang } from '../data/country-procurement';
+
+interface Props {
+  lang: CountryLang;
+  country: CountryKey;
+}
+
+const { lang, country } = Astro.props;
+const brief = COUNTRY_BRIEFS[country]?.[lang];
+---
+
+{brief && (
+  <section class="detail-section cpb-section" id="procurement-brief">
+    <div class="container">
+      <div class="section-heading cpb-head">
+        <p class="section-index">{brief.eyebrow}</p>
+        <h2>{brief.title}</h2>
+        <p>{brief.intro}</p>
+      </div>
+      <div class="cpb-table-wrap">
+        <table class="cpb-table">
+          <tbody>
+            {brief.rows.map((r) => (
+              <tr>
+                <th>{r.label}</th>
+                <td>{r.value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="cpb-links">
+        <span class="cpb-links-label">{brief.linksTitle}</span>
+        <div class="cpb-links-list">
+          {brief.links.map((lnk) => (
+            <a href={lnk.href}>{lnk.label} →</a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .cpb-section {
+    background: #f5f2ea;
+    border-top: 1px solid #e4dfd3;
+    border-bottom: 1px solid #e4dfd3;
+  }
+  .cpb-head {
+    margin-bottom: 20px;
+  }
+  .cpb-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #d8d4c9;
+    border-radius: 6px;
+  }
+  .cpb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.94rem;
+  }
+  .cpb-table th,
+  .cpb-table td {
+    padding: 13px 16px;
+    border-bottom: 1px solid #e4dfd3;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+  }
+  .cpb-table tr:last-child th,
+  .cpb-table tr:last-child td {
+    border-bottom: 0;
+  }
+  .cpb-table th {
+    width: 28%;
+    min-width: 160px;
+    background: #faf9f5;
+    color: #0b1a28;
+    font-weight: 700;
+  }
+  .cpb-table td {
+    color: #35434f;
+  }
+  .cpb-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    margin-top: 18px;
+  }
+  .cpb-links-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8a6526;
+  }
+  .cpb-links-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+  .cpb-links-list a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0b1a28;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .cpb-links-list a:hover {
+    color: #8a6526;
+  }
+  @media (max-width: 640px) {
+    .cpb-table th,
+    .cpb-table td {
+      display: block;
+      width: 100%;
+    }
+    .cpb-table th {
+      border-bottom: 0;
+      padding-bottom: 4px;
+    }
+    .cpb-table td {
+      padding-top: 4px;
+    }
+  }
+</style>

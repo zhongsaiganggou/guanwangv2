@@ -5,6 +5,7 @@ import QuoteForm from '../../../components/QuoteForm.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
+import DeliveryProofBand from '../../../components/DeliveryProofBand.astro';
 import CommercialQuickNav from '../../../components/CommercialQuickNav.astro';
 
 const title = '钢结构仓库厂家｜物流仓储建筑设计、制造与出口｜中赛钢构';
@@ -647,6 +648,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-warehouse/';
   </section>
 
   <!-- WEB-GROWTH-02: commercial next-step guide -->
+  <DeliveryProofBand lang={lang} pageKey="warehouse" />
+
   <BuyerGuide lang="zh" guide="steel-warehouse" />
   <!-- 12 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">

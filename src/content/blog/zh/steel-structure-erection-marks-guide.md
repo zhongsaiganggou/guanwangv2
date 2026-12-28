@@ -20,6 +20,8 @@ translationKey: "steel-structure-erection-marks-guide"
 
 标记贯穿详图、加工、表面处理与装柜——与[钢结构车间建筑](/zh/steel-workshop/)页面所述的链条一致。
 
+> **分工说明：** 本文聚焦**项目编号规则、POP 定位打点与现场安装标记**。如需了解成对构件配对标记与车间试装要求，请阅读[钢结构组装标记与配对标记指南](/zh/blog/steel-assembly-marking-match-marks/)。
+
 ## 一、钢结构需要哪些标记
 
 一根钢构件通常同时携带多个标记，各自回答不同的问题：

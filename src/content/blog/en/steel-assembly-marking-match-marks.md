@@ -3,7 +3,7 @@ title: "Steel Assembly Marking & Match Marks: How Members Find Their Pair"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Assembly Marking & Match Marks Explained | ZhongSai"
+seoTitle: "Steel Match Marks & Shop Trial Assembly Guide | ZhongSai"
 metaDescription: "Assembly marking links each member to its drawing position; match marks link members erected together. Do not put the only mark where it will be hidden."
 h1: "Steel Assembly Marking and Match Marks: How Members Find Their Pair"
 excerpt: "A practical guide to steel assembly marking and match marks: what the codes mean, how paired members are marked, when trial assembly is needed, how marks survive coating and packing, and what to check before shipment."
@@ -20,6 +20,8 @@ translationKey: "steel-assembly-marking-match-marks"
 Assembly marking is the shop-applied code that tells a site team which drawing position a steel member belongs to, and which other member it was fitted to. A match mark is the part of that system which pairs members that must be assembled together: a column and its bracket, a beam end and its mating plate, or two halves of a spliced member. Assembly marks make a structure findable; match marks make a connection repeatable. Without them, a correctly fabricated frame still costs time on site, because every joint becomes a search and every pair becomes a guess.
 
 This guide explains how assembly marks are structured, what match marks add, when trial assembly is worth the cost, how marks survive blasting, coating and packing, and what a buyer should check before the containers leave.
+
+> **Scope note:** This article focuses on **paired match marks and shop trial assembly**. Looking for full project numbering logic, CNC POP locating marks and site erection mark lists? See our [steel structure marking & POP marks guide](/en/blog/steel-structure-erection-marks-guide/).
 
 ## Part 1: Assembly mark, erection mark, piece mark and shipping mark
 
