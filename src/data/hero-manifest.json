@@ -133,25 +133,15 @@
    }
   ]
  },
- "/images/manufacturing/real/assembly-welding-9821.jpg": {
-  "width": 1920,
-  "height": 1440,
+ "/images/manufacturing/real/assembly-welding-9821.webp": {
+  "width": 800,
+  "height": 600,
   "dir": "/images/optimized/hero",
   "variants": [
    {
     "width": 800,
-    "avif": "assembly-welding-9821-1098d1a1-800.avif",
-    "webp": "assembly-welding-9821-1098d1a1-800.webp"
-   },
-   {
-    "width": 1200,
-    "avif": "assembly-welding-9821-1098d1a1-1200.avif",
-    "webp": "assembly-welding-9821-1098d1a1-1200.webp"
-   },
-   {
-    "width": 1920,
-    "avif": "assembly-welding-9821-1098d1a1-1920.avif",
-    "webp": "assembly-welding-9821-1098d1a1-1920.webp"
+    "avif": "assembly-welding-9821-0386c4ad-800.avif",
+    "webp": "assembly-welding-9821-0386c4ad-800.webp"
    }
   ]
  },
