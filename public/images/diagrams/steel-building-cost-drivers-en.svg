@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 435" width="960" height="435" role="img" aria-label="Steel Workshop Budget: 5 Primary Cost Drivers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a756"/>
+      <stop offset="100%" stop-color="#b8842d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="435" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="433" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">BUDGET ARCHITECTURE · COST DRIVER MAP</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Steel Workshop Budget: 5 Primary Cost Drivers</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <text x="40" y="140" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">1. Span, Eave Height &amp; Bay</text>
+  <text x="40" y="160" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Wide clear spans and high eaves increase primary frame weight</text>
+  <rect x="600" y="130" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="130" width="282" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">2. Crane Load &amp; Local Code</text>
+  <text x="40" y="216" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Overhead cranes (5t–50t+), typhoon wind, snow &amp; seismic zones</text>
+  <rect x="600" y="186" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="186" width="262" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="252" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">3. Cladding &amp; Insulation</text>
+  <text x="40" y="272" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Single-skin sheeting vs. rockwool/PU sandwich panels &amp; louvers</text>
+  <rect x="600" y="242" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="242" width="205" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="308" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">4. Corrosion &amp; Fire Rating</text>
+  <text x="40" y="328" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Standard indoor coating vs. coastal C4/C5 or hot-dip galvanizing</text>
+  <rect x="600" y="298" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="298" width="186" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="364" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">5. Detailing &amp; Sea Freight</text>
+  <text x="40" y="384" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Complex connection man-hours + 40'HC/OT container optimization</text>
+  <rect x="600" y="354" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="354" width="166" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="415" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Concept schematic — no fixed per-sqm price applies; accurate pricing depends on drawings, design loads and destination freight.</text>
+</svg>

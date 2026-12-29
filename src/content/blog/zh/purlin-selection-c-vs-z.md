@@ -10,7 +10,7 @@ excerpt: "C 型与 Z 型檩条承担同样的屋面荷载，但不能互换。Z 
 coverImage: "/images/blog/purlin-selection-c-vs-z/cover.jpg"
 coverImageAlt: "屋面檩条成排固定在屋面梁上（概念示意图）"
 publishedAt: "2026-10-14"
-updatedAt: "2026-12-11"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "purlin-selection-c-vs-z"
 C 型檩条与 Z 型檩条做的是同一件事——把屋面板和风荷载传到刚架上——但两者不能互换。Z 型檩条在每个支座处搭接，一条檩条线因此成为连续梁，而不是一串简支梁；C 型檩条一般按简支使用，荷载较重时两根背靠背组合。就是"是否连续"这一点，决定了大多数项目：跨三个以上柱距的长向檩条线多用搭接 Z 型，短跨与墙梁多用 C 型。截面高度和厚度不能凭经验拍，要从对应实际跨度、间距、钢号和荷载工况的荷载表里读。
 
 本文说明选型怎么定、荷载表怎么看、哪里最容易出错，以及询价要写清什么。
+
+## 截面与受力对比示意：为什么屋面大柱距优先用 Z 型檩条
+
+本文专门解决 **C 型与 Z 型檩条的选型决策**。如果你需要查阅**具体型号尺寸与壁厚规格**，请跳转[钢檩条类型、尺寸与用途指南](/zh/blog/steel-purlin-types-sizes-uses-guide/)；如果已确定规格准备采购，可直接查看[镀锌钢檩条产品页](/zh/components/steel-purlins/)。
+
+![C型檩条与Z型檩条截面形式及连续搭接受力对比示意图](/images/diagrams/cz-purlin-section-comparison-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际檩条截面高度、壁厚、搭接长度及拉条布置需依据当地风吸力与结构计算确定。*
+
+### 与主刚架及围护系统同步深化，避免现场二次打孔
+
+檩条冲孔位置、檩托板角度与镀锌层重量（如沿海项目常用的高镀锌量要求）若在主刚架深化阶段一次性锁死，可大幅减少海外工地现场返工。可结合查看[钢结构厂房方案](/zh/steel-workshop/)与[工程深化设计](/zh/engineering-design/)。
+
+![中赛制造基地钢结构主次构件组立加工实拍](/images/home-exp/fct-3-assembly-900.webp)
+
+> **需要连同主刚架一起复核檩条规格或单独采购镀锌檩条？** 前往[钢结构在线报价页](/zh/steel-structure-quote/)上传屋面布置图或清单即可核价。
 
 ## 一、C 型与 Z 型：影响规格的关键差别
 

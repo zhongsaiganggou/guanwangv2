@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="C 型檩条与 Z 型檩条截面形式与搭接对比">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a756"/>
+      <stop offset="100%" stop-color="#b8842d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="430" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="428" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">SECONDARY FRAMING · 截面与受力示意</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">C 型檩条与 Z 型檩条截面形式与搭接对比</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <!-- Left Card: C Purlin -->
+  <rect x="40" y="118" width="425" height="260" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(96,165,250,0.4)"/>
+  <text x="64" y="152" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">C 型檩条（简支 / 墙梁优先）</text>
+  <!-- C cross section -->
+  <path d="M295 190 L295 174 L210 174 L210 274 L295 274 L295 258" fill="none" stroke="#60a5fa" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+  <text x="64" y="314" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 截面呈对称 C 形，端部平齐便于安装门窗框</text>
+  <text x="64" y="338" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 无法嵌套搭接，多按单跨简支体系受力</text>
+  <text x="64" y="362" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 常见于中小跨度屋面、山墙及围护墙梁</text>
+
+  <!-- Right Card: Z Purlin -->
+  <rect x="495" y="118" width="425" height="260" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(227,186,116,0.45)"/>
+  <text x="519" y="152" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Z 型檩条（连续搭接 / 大坡度屋面优先）</text>
+  <!-- Z cross section + nested lap ghost -->
+  <path d="M640 190 L640 174 L710 174 L710 274 L780 274 L780 258" fill="none" stroke="#e3ba74" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M652 198 L652 184 L720 184 L720 264 L790 264 L790 250" fill="none" stroke="rgba(227,186,116,0.42)" stroke-width="4" stroke-dasharray="5 3"/>
+  <text x="519" y="314" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 翼缘反向错开，可在主刚架支座处嵌套搭接</text>
+  <text x="519" y="338" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 形成连续梁受力，降低跨中弯矩与挠度</text>
+  <text x="519" y="362" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• 适合大柱距工业厂房与连续多跨屋面系统</text>
+  
+  <text x="40" y="410" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">工程示意，非正式施工图；具体截面高度、壁厚、拉条排布及搭接长度由结构计算确定。</text>
+</svg>

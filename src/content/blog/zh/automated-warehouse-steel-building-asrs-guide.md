@@ -10,7 +10,7 @@ excerpt: "上了堆垛机和穿梭车之后，建筑要满足普通仓库根本�
 coverImage: "/images/blog/automated-warehouse-steel-building-asrs-guide/cover.jpg"
 coverImageAlt: "高净空钢结构仓库室内，钢柱与屋面结构位于高处（示意图）"
 publishedAt: "2026-11-06"
-updatedAt: "2026-11-06"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "中赛钢构编辑部"
@@ -19,6 +19,22 @@ translationKey: "automated-warehouse-steel-building-asrs-guide"
 
 这篇文章讲清三件事：AS/RS 到底改变了什么、这些决定分别归谁、下单前买方必须凑齐哪些资料。
 
+
+## 界面协调示意：货架巷道、钢柱排布与净高余量
+
+自动化立体库最容易返工的环节，是钢结构柱网与货架巷道未提前对齐。下面这张示意图展示了钢柱避让巷道、屋面净高预留（货架顶 + 消防喷淋 + 钢梁挠度余量）以及高平整度地坪锚栓复核的核心界面关系。
+
+![自动化立体库（AS/RS）货架巷道、钢柱排布与屋面净高界面示意图](/images/diagrams/asrs-rack-column-clearance-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际柱距、地坪平整度与柱顶位移限值需由结构工程师与货架集成商联合复核。*
+
+### 从仓库方案到深化与制造衔接
+
+如果你正在评估高位货架库或自动化物流中心，可结合查看中赛的[钢结构仓库解决方案](/zh/steel-warehouse/)与[工程深化设计能力](/zh/engineering-design/)，提前锁定结构接口。
+
+![大跨度钢结构物流仓库建筑外景实拍](/images/home-exp/v2/sol-warehouse.avif)
+
+> **按项目阶段选择下一步：** 仅有地块尺寸、尚未出图时，可先用[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)探索初步跨度与檐高方案；已有货架接口图或 BOQ 时，请直接到[在线报价与图纸上传页](/zh/steel-structure-quote/)提交初审。
 
 ## 第一个决定：货架承重，还是建筑承重
 

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 446" width="960" height="446" role="img" aria-label="钢结构报价单六大核心供货范围拆解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a756"/>
+      <stop offset="100%" stop-color="#b8842d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="446" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="444" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">QUOTATION SCOPE AUDIT · 报价核对示意</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">钢结构报价单六大核心供货范围拆解</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="118" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="144" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">01 主刚架系统</text>
+  <text x="58" y="166" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">H 型钢柱/梁、吊车梁、端墙柱</text>
+  <text x="58" y="186" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">核对材质等级（Q355B / ASTM A572）与计算重量口径</text>
+  <rect x="490" y="118" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="144" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">02 次结构与支撑</text>
+  <text x="508" y="166" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">C/Z 型檩条、系杆、拉条、隅撑</text>
+  <text x="508" y="186" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">核对镀锌量（Z275 等）与节点板是否含在报价内</text>
+  <rect x="40" y="212" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="238" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">03 围护与采光</text>
+  <text x="58" y="260" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">屋面/墙面板、保温棉、采光带、天沟</text>
+  <text x="58" y="280" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">核对板厚（含涂层还是基板）、峰高与收边泛水</text>
+  <rect x="490" y="212" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="238" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">04 防腐与防火</text>
+  <text x="508" y="260" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">抛丸除锈 Sa2.5、底/中/面漆膜厚</text>
+  <text x="508" y="280" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">核对 DFT 干膜厚度微米数与海运防锈补漆</text>
+  <rect x="40" y="306" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="332" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">05 连接与附件</text>
+  <text x="58" y="354" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">地脚螺栓、高强螺栓、自攻钉、密封胶</text>
+  <text x="58" y="374" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">核对地脚螺栓是否提前发运及含税/港口条款</text>
+  <rect x="490" y="306" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="332" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">06 出口包装与海运</text>
+  <text x="508" y="354" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">钢托架打捆、装箱单、40'HC/OT 装柜</text>
+  <text x="508" y="374" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">明确 EXW / FOB / CIF 与目的港清关责任边界</text>
+  <text x="40" y="426" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">工程示意，非施工图或固定报价比例；具体供货边界以合同技术附件与 BOQ 为准。</text>
+</svg>

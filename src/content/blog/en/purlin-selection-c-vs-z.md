@@ -10,7 +10,7 @@ excerpt: "C and Z purlins carry the same roof sheeting but are not interchangeab
 coverImage: "/images/blog/purlin-selection-c-vs-z/cover.jpg"
 coverImageAlt: "Rows of steel purlins fixed across roof rafters (illustrative concept image)"
 publishedAt: "2026-10-14"
-updatedAt: "2026-12-11"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "purlin-selection-c-vs-z"
 A C purlin and a Z purlin do the same job — they carry roof sheeting and wind load between the frames — but they are not interchangeable. A Z purlin is lapped over each support, so a run of purlins behaves as a continuous beam instead of a series of simple spans. A C purlin is normally used as a simple span, or paired back-to-back where the load is heavier. That single difference, continuity, decides most projects: long runs over several bays usually go to lapped Z, short runs and wall girts usually go to C. Section depth and thickness are never chosen by rule of thumb — they come from a load table for your actual span, spacing, grade and load case.
 
 This guide covers how the decision is made, how to read a load table, where selection goes wrong, and what to put in the enquiry.
+
+## Section Geometry Schematic: Why Z-Purlins Lap and C-Purlins Butt
+
+This article focuses specifically on **structural selection between C and Z purlins** (simple-span vs. continuous nested lapping). If you need a full **size/thickness lookup table**, see [Steel Purlin Types, Sizes & Uses](/en/blog/steel-purlin-types-sizes-uses-guide/); if you are ready to **source galvanized purlins directly**, visit our [Steel Purlins Product Page](/en/components/steel-purlins/).
+
+![C-purlin versus Z-purlin cross-section geometry and continuous lapping comparison schematic](/images/diagrams/cz-purlin-section-comparison-en.svg)
+
+*Schematic note: Concept geometry only—not for construction. Exact purlin depth, gauge, lap length, and sag-rod spacing depend on local wind uplift and structural calculations.*
+
+### Integrated Supply with Primary Framing & Cladding
+
+Coordinating purlin punching, cleat locations, and galvanizing coating mass (e.g., Z275 for coastal sites) alongside primary frame detailing prevents field drilling delays. Explore our [Steel Workshop Solutions](/en/steel-workshop/) and [Engineering Design](/en/engineering-design/) scope.
+
+![Steel structure secondary and primary framing fabrication inside ZhongSai manufacturing base](/images/home-exp/fct-3-assembly-900.webp)
+
+> **Ready to verify purlin sizing or bundle purlins with your main steel frame?** Upload your roof layout or BOQ at [Steel Structure Quote](/en/steel-structure-quote/) for an engineering check.
 
 ## C-section vs Z-section: the differences that change your specification
 

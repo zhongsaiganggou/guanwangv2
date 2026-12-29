@@ -10,7 +10,7 @@ excerpt: "AS/RS changes the building before the steel is ordered: racking either
 coverImage: "/images/blog/automated-warehouse-steel-building-asrs-guide/cover.jpg"
 coverImageAlt: "High-clear-height steel warehouse interior with tall columns and roof structure above (illustrative concept image)"
 publishedAt: "2026-11-06"
-updatedAt: "2026-11-06"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "automated-warehouse-steel-building-asrs-guide"
 
 This guide sets out what actually changes, which decisions belong to whom, and the inputs a buyer must assemble before an AS/RS building can be engineered and priced.
 
+
+## Structural Interface Schematic: Rack Aisles vs. Steel Column Grid
+
+In an AS/RS facility, the steel frame cannot be sized independently of the racking and stacker-crane supplier. Column grids must align out of automated aisles, while roof clear height must reserve margin for sprinklers, MEP, and rafter deflection under live/wind loads.
+
+![Automated warehouse (AS/RS) rack aisle versus steel column grid and roof clear height schematic](/images/diagrams/asrs-rack-column-clearance-en.svg)
+
+*Schematic note: Concept layout only—not for construction. Final bay spacing, slab flatness, and lateral drift limits require joint sign-off between the structural engineer and automation integrator.*
+
+### Connecting Warehouse Geometry to Detailing & Fabrication
+
+For logistics owners comparing conventional portal frames against high-bay automated storage, see our dedicated [Steel Warehouse Solutions](/en/steel-warehouse/) and [Engineering & Tekla Detailing](/en/engineering-design/) scope.
+
+![Large-span steel warehouse exterior built for industrial storage and logistics operations](/images/home-exp/v2/sol-warehouse.avif)
+
+> **Planning stage vs. tender stage:** If you have land dimensions but no rack-coordinated drawings yet, explore preliminary bay layouts in our [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en). If you already have rack interface drawings or a BOQ, upload them directly via [Request a Steel Structure Quote](/en/steel-structure-quote/).
 
 ## First decision: does the racking carry the building, or does the building carry the racking?
 
@@ -169,7 +185,7 @@ It depends on the local code, the sprinkler concept and the authority's requirem
 **What is the most common cause of delay on AS/RS projects?**
 Late interface data: rack reactions, crane deflection limits and the tolerance specification. Each arrives after pricing and can change member sizes, bracing or the floor specification.
 
-**Standalone answers for citation**
+**Key Engineering Takeaways**
 
 An automated warehouse steel building is designed around the racking and crane interface, not around floor area: the column grid follows the rack bay, deflection at the stacker crane rail governs the lateral system, and a written tolerance budget links the frame, the floor and the rack.
 

@@ -10,7 +10,7 @@ excerpt: "A steel structure quotation is only comparable when scope, weight basi
 coverImage: "/images/blog/steel-structure-quotation-reading-guide/cover.jpg"
 coverImageAlt: "Engineer comparing a printed steel structure quotation with drawings and steel section samples on a desk (illustrative concept image)"
 publishedAt: "2026-11-05"
-updatedAt: "2026-11-05"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "steel-structure-quotation-reading-guide"
 
 This guide is about the document you already received. It walks through the ten lines a quotation should contain, the items most often left out, and a method for putting two suppliers on the same basis.
 
+
+## Visual Scope Audit: 6 Layers Every Comparable Quotation Must Separate
+
+Before comparing totals across two suppliers, map each offer onto the six scope layers below. Any missing layer is not a saving—it is a hidden site cost you will pay later.
+
+![Six-layer steel structure quotation scope breakdown schematic (primary frame, secondary framing, cladding, surface protection, fasteners, export packing)](/images/diagrams/quotation-scope-breakdown-en.svg)
+
+*Schematic note: Concept reference for commercial bid-leveling; confirm exact inclusions against your project BOQ and contract technical appendix.*
+
+### Real Fabrication & QA Verification Behind the Line Items
+
+When a quotation specifies Sa2.5 shot blasting, multi-coat dry film thickness (DFT), or piece-mark traceability, ask whether those checks are executed in-house before containerization. You can review our standard fabrication checkpoints on the [Manufacturing & Quality](/en/manufacturing-quality/) page and export packing boundaries on [Export Delivery](/en/export-delivery/).
+
+![Real steel fabrication quality inspection inside ZhongSai manufacturing base before export packing](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Already holding drawings, a BOQ, or two competing quotes?** Upload your files directly on our [Steel Structure Quote & Scope Review](/en/steel-structure-quote/) page for an apples-to-apples scope clarification, or browse verified [Completed Steel Projects](/en/projects/) for reference.
 
 ## Why the same building gets different totals
 

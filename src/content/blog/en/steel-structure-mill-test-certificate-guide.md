@@ -10,7 +10,7 @@ excerpt: "A mill test certificate (MTC) records what a specific heat of steel ac
 coverImage: "/images/blog/steel-structure-mill-test-certificate-guide/cover.jpg"
 coverImageAlt: "Quality inspector checking member labels against documents in a steel fabrication yard (illustrative concept image)"
 publishedAt: "2026-10-22"
-updatedAt: "2026-11-22"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "steel-structure-mill-test-certificate-guide"
 
 This guide covers the fields to read, 3.1 versus 3.2, what each document does and does not prove, when certificates should arrive in an export shipment, and which checks belong to the buyer.
 
+
+## End-to-End EN 10204 3.1 MTC Traceability Chain
+
+An MTC PDF alone does not prove traceability unless the steel mill heat number is transferred through incoming inspection, CNC nesting, welding records, and final piece-marks on the packing list.
+
+![EN 10204 3.1 steel Mill Test Certificate (MTC) traceability chain from steel mill heat number to export packing](/images/diagrams/mtc-traceability-flow-en.svg)
+
+*Schematic note: Illustrative QA traceability workflow; chemical composition, Charpy impact testing, and third-party witness requirements follow your contract ITP.*
+
+### Shop-Floor Execution: Heat Number Transfer at Cutting
+
+During CNC cutting and drilling, plate heat numbers are mapped to part marks so that every primary flange, web, and connection plate remains auditable during third-party inspection. Learn more about our [Manufacturing & Quality Control](/en/manufacturing-quality/) and [Export Delivery Documentation](/en/export-delivery/).
+
+![CNC steel plate cutting in ZhongSai manufacturing base with plate-to-part heat number traceability](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need project-specific ITP or EN 10204 3.1 documentation before awarding?** Share your technical specification on our [Contact & Engineering Review](/en/contact/) page or upload drawings via [Steel Structure Quote](/en/steel-structure-quote/).
 
 ## What is a mill test certificate?
 

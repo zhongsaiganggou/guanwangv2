@@ -10,7 +10,7 @@ excerpt: "材质证明书（MTC，通常按 EN 10204 出具）记录的是某一
 coverImage: "/images/blog/steel-structure-mill-test-certificate-guide/cover.jpg"
 coverImageAlt: "质检员在钢结构成品堆场核对构件标签与文件（概念示意图）"
 publishedAt: "2026-10-22"
-updatedAt: "2026-11-22"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -19,6 +19,22 @@ translationKey: "steel-structure-mill-test-certificate-guide"
 
 本文说明要读哪些字段、3.1 与 3.2 的区别、每种文件能证明什么，以及证书该在什么阶段到手。
 
+
+## EN 10204 3.1 材质证明（MTC）全链路追溯闭环
+
+仅有一份钢厂 MTC 扫描件并不等于实现了可追溯——关键在于钢板炉批号能否从进厂复核、数控下料移植、焊接记录一直贯通到最终装箱单的构件编号。
+
+![EN 10204 3.1 钢材材质证明（MTC）从钢厂炉批号到出口装箱单的全链路追溯流程图](/images/diagrams/mtc-traceability-flow-zh.svg)
+
+*图示说明：质量追溯流程示意；具体化学成分复检、冲击功试验及第三方见证节点按合同检验试验计划（ITP）执行。*
+
+### 车间落地：从数控下料开始锁定炉批号
+
+在主刚架翼缘、腹板与节点板数控切割阶段，排料图与构件编号同步绑定钢板炉批号，便于海外业主或第三方监理随时抽查。详见[制造与质量控制](/zh/manufacturing-quality/)与[出口交付单证体系](/zh/export-delivery/)。
+
+![中赛制造基地数控钢板下料与炉批号移植实拍](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **项目招标或监理验收有特定 ITP / EN 10204 3.1 要求？** 可直接通过[联系我们](/zh/contact/)或[钢结构报价与图纸上传页](/zh/steel-structure-quote/)发送技术规范书，由工程师提前核对文件清单。
 
 ## 什么是材质证明书
 

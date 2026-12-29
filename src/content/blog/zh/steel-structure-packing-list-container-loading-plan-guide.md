@@ -10,7 +10,7 @@ excerpt: "钢结构装箱清单是把订单、集装箱和现场吊装串在一�
 coverImage: "/images/blog/steel-structure-packing-list-container-loading-plan-guide/cover.jpg"
 coverImageAlt: "港口堆场中打包好的钢结构构件与正在装柜的集装箱（示意图）"
 publishedAt: "2026-11-03"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -20,6 +20,22 @@ translationKey: "steel-structure-packing-list-container-loading-plan-guide"
 > **核心结论：** 钢结构装箱清单逐件记录包装号、唛头、数量、毛净重、尺寸与箱号，装柜计划明确各箱配载与现场卸货顺序。厂家须在发运前出具这两份单据，供海关、货代与现场吊装团队在开箱和签收前交叉核对，避免错件或压港。
 
 钢结构装箱清单是把订单、集装箱和现场吊装串在一起的单据：每一件货物、唛头、数量、毛重、净重、尺寸和箱号都列在上面。装柜计划则标明哪些包装件装在哪个柜、按什么顺序卸出。厂家在发货前出具这两份单据，采购方在发货前和到货时对照订单与实际货物核对。现场任何货物在被打开、吊起或签收之前，都应先确认装箱清单与集装箱一致。
+
+## 出口装柜标准链路：从构件编码分组到目的港清关交付
+
+海外工地能不能顺利吊装，一半取决于出厂前的配载逻辑。按安装轴线分组、钢托架分托垫木保护涂层、每柜留存装柜实拍并匹配箱单单证，能有效避免目的港压港和现场翻找构件。
+
+![钢结构出口构件编码、钢托架打捆、集装箱配载与清关交付全流程图](/images/diagrams/export-container-loading-flow-zh.svg)
+
+*图示说明：标准出口装柜流程示意；实际柜型（40'HC / 40'OT / 框架柜或散货）以构件最大外形尺寸、单件重量与目的港吊卸条件为准。*
+
+### 车间装柜实拍与交付边界
+
+中赛出口订单均按预先审核的装箱单与装柜方案执行，并逐柜留存现场装柜照片。可进一步查看[出口交付与海运服务](/zh/export-delivery/)、[制造与质量控制](/zh/manufacturing-quality/)及[海外代表工程案例](/zh/projects/)。
+
+![中赛制造基地钢结构构件钢托架打捆及集装箱装柜实拍](/images/home-exp/container-loading-310_web-900.webp)
+
+> **正在核算海外项目的柜量与海运交付方式？** 前往[钢结构在线报价页](/zh/steel-structure-quote/)上传图纸或构件清单，我们在报价时同步评估配载柜型与 FOB/CIF 方案。
 
 ## 为什么装箱清单是进口项目最常被读的单据
 
