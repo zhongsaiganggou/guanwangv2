@@ -208,6 +208,50 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
 .zx-footer-logo img { display:block; height:36px; width:auto; }
 .zx-drawer-brand img { display:block; height:30px; width:auto; }
 .zx-sol-item:last-child { border-bottom:1px solid var(--zs-line); }
+.zx-body img.zx-sol-mbg { display:none; }
+
+@media (max-width: 900px) {
+  .zx-sol { grid-template-columns: 1fr; }
+  .zx-sol-feature { display:none; }
+  .zx-sol-list { gap: 14px; }
+  .zx-sol-item,
+  .zx-sol-item:last-child,
+  .zx-sol-item.is-active {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(11,26,40,.14);
+    min-height: 228px;
+    padding: 122px 18px 18px;
+    align-items: end;
+    grid-template-columns: auto 1fr auto;
+    gap: 12px;
+    background: #0b1a28;
+    box-shadow: 0 10px 28px rgba(11,26,40,.16);
+  }
+  .zx-body img.zx-sol-mbg {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .zx-sol-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(8,18,28,.05) 0%, rgba(8,18,28,.20) 38%, rgba(8,18,28,.78) 72%, rgba(8,18,28,.94) 100%);
+  }
+  .zx-sol-idx, .zx-sol-copy, .zx-sol-arrow { position: relative; z-index: 2; }
+  .zx-sol-idx { color: #f0ca7d !important; font-weight: 700; align-self: end; padding-bottom: 2px; }
+  .zx-sol-name { color: #ffffff !important; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+  .zx-sol-scope { color: rgba(241,245,249,.9) !important; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+  .zx-sol-arrow { color: #f0ca7d !important; align-self: end; }
+}
 .zx-sol-item:hover, .zx-sol-item.is-active { background:var(--zs-surface); padding-inline:16px; }
 .zx-sol-idx { font-size:var(--zs-fs-13); font-variant-numeric:tabular-nums; color:var(--zs-brass-ink); font-weight:600; }
 .zx-sol-name { font-size:var(--zs-fs-18); font-weight:600; color:var(--zs-ink); }
@@ -262,6 +306,54 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
 .zx-mfg-step h3 { font-size:var(--zx-h3); font-weight:700; margin:10px 0 12px; color:var(--zs-ink); }
 .zx-mfg-step p { margin:0; color:var(--zs-text-muted); font-size:var(--zs-fs-17); max-width:46ch; }
 .zx-mfg-step-tag { display:inline-block; margin-top:16px; font-size:var(--zs-fs-12); letter-spacing:.06em; text-transform:uppercase; color:var(--zs-brass-ink); border:1px solid var(--zs-line); padding:5px 11px; }
+.zx-body img.zx-mfg-mbg { display:none; }
+
+@media (max-width: 900px) {
+  .zx-mfg { grid-template-columns: 1fr; }
+  .zx-mfg-sticky { display:none; }
+  .zx-mfg-steps { gap: 14px; }
+  .zx-mfg-step,
+  .zx-mfg-step:first-child {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(11,26,40,.14);
+    min-height: 252px;
+    padding: 132px 18px 20px;
+    opacity: 1 !important;
+    background: #0b1a28;
+    box-shadow: 0 10px 28px rgba(11,26,40,.16);
+  }
+  .zx-body img.zx-mfg-mbg {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .zx-mfg-step::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(8,18,28,.05) 0%, rgba(8,18,28,.22) 38%, rgba(8,18,28,.80) 70%, rgba(8,18,28,.95) 100%);
+  }
+  .zx-mfg-step-body { position: relative; z-index: 2; }
+  .zx-mfg-step-idx { color: #f0ca7d !important; }
+  .zx-mfg-step h3 { color: #ffffff !important; margin: 6px 0 8px; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
+  .zx-mfg-step p { color: rgba(241,245,249,.9) !important; font-size: 14px; line-height: 1.6; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+  .zx-mfg-step-tag {
+    margin-top: 12px;
+    color: #f0ca7d !important;
+    border-color: rgba(240,202,125,.38);
+    background: rgba(11,26,40,.45);
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+}
 
 /* ============================================================
    S6 · EXPORT / TRUST BAND
@@ -383,7 +475,6 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
   .zx-hero-lead { font-size:.96rem; margin-bottom:18px; }
   .zx-case-specs { grid-template-columns:1fr 1fr; }
   .zx-sol-feature-cap { position:relative; background:var(--zs-ink); padding:18px 18px 20px; }
-  .zx-sol-item { padding:15px 6px; }
   .zx-sol-name { font-size:var(--zs-fs-16, 16px); }
   .zx-footer-grid { grid-template-columns:1fr; gap:28px; }
   .zx-cta-paths .zx-btn { width:100%; justify-content:center; }
@@ -394,4 +485,32 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
 @media (max-width: 380px) {
   .zx-hero h1 { font-size: 2.3rem; }
   .zx-stat-num { font-size:1.6rem; }
+}
+
+/* ============================================================
+   APPLE-INDUSTRIAL POLISH FOR S4 CASE GALLERY & MOBILE READABILITY
+   ============================================================ */
+.zx-sec-ink .zx-label, .zx-cases .zx-label { color: #e3ba74; }
+.zx-sec-ink .zx-sec-head p, .zx-cases .zx-sec-head p { color: rgba(245, 242, 234, 0.78); }
+.zx-case-tab { border-radius: 999px; }
+.zx-case-visual { border-radius: 18px; box-shadow: 0 18px 44px rgba(0,0,0,.35); }
+.zx-case-tag { border-radius: 999px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.zx-case-specs { background: transparent; border: 0; gap: 10px; }
+.zx-case-spec { background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 14px 16px; }
+.zx-case-arrow { border-radius: 999px; }
+
+@media (max-width: 900px) {
+  .zx-sec-head { margin-bottom: 28px; }
+  .zx-sec-head h2 { font-size: clamp(1.65rem, 6.6vw, 2.15rem); line-height: 1.24; letter-spacing: -0.015em; }
+  .zx-case-tabs { gap: 8px; margin-bottom: 22px; }
+  .zx-case-tab { padding: 7px 14px; font-size: 13px; }
+  .zx-case-info { min-height: 0; }
+  .zx-case-info h3 { font-size: 1.35rem; line-height: 1.28; margin-bottom: 14px; }
+  .zx-case-spec dd { font-size: 1.05rem; }
+  .zx-case-arrow { width: 42px; height: 42px; }
+  .zx-sol-item,
+  .zx-sol-item:last-child,
+  .zx-sol-item.is-active { padding: 126px 18px 18px; }
+  .zx-mfg-step,
+  .zx-mfg-step:first-child { padding: 132px 18px 20px; }
 }

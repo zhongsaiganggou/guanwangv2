@@ -268,7 +268,7 @@ const buildI18n = c ? {
 <header class="zx-header" id="zxHeader">
   <div class="zx-header-inner">
     <a class="zx-brand" href={base} aria-label={T.brand}>
-      <img src="/images/logo-zs-dark-bg.svg" alt="" width="232" height="50" fetchpriority="high" decoding="async" />
+      <img src="/images/logo-zs-dark-bg.svg?v=20261229" alt="" width="232" height="50" fetchpriority="high" decoding="async" />
       <span class="zx-sr">{T.brand}</span>
     </a>
     <nav class="zx-nav" aria-label={c ? '主导航' : 'Main navigation'}>
@@ -425,8 +425,9 @@ const buildI18n = c ? {
         <div class="zx-sol-list zx-reveal" style="--zd:120ms">
           {solutions.map((s, i) => (
             <a class:list={['zx-sol-item', { 'is-active': i === 0 }]} href={s.href} aria-current={i === 0 ? 'true' : undefined} data-img={s.img} data-alt={s.alt} data-title={s.title} data-desc={s.desc}>
+              <img class="zx-sol-mbg" src={s.img} alt="" aria-hidden="true" width="640" height="420" loading="lazy" decoding="async" />
               <span class="zx-sol-idx">{('0' + (i + 1)).slice(-2)}</span>
-              <span><span class="zx-sol-name">{s.title}</span><span class="zx-sol-scope">{s.scope}</span></span>
+              <span class="zx-sol-copy"><span class="zx-sol-name">{s.title}</span><span class="zx-sol-scope">{s.scope}</span></span>
               <span class="zx-sol-arrow" aria-hidden="true">→</span>
             </a>
           ))}
@@ -489,10 +490,13 @@ const buildI18n = c ? {
         <div class="zx-mfg-steps">
           {mfg.map((m, i) => (
             <div class:list={['zx-mfg-step', { 'is-active': i === 0 }]}>
-              <span class="zx-mfg-step-idx">{('0' + (i + 1)).slice(-2)} / {('0' + mfg.length).slice(-2)}</span>
-              <h3>{m[lang][0]}</h3>
-              <p>{m[lang][1]}</p>
-              <span class="zx-mfg-step-tag">{m[lang][2]}</span>
+              <img class="zx-mfg-mbg" src={thumb(m.img)} alt="" aria-hidden="true" width="900" height="600" loading="lazy" decoding="async" />
+              <div class="zx-mfg-step-body">
+                <span class="zx-mfg-step-idx">{('0' + (i + 1)).slice(-2)} / {('0' + mfg.length).slice(-2)}</span>
+                <h3>{m[lang][0]}</h3>
+                <p>{m[lang][1]}</p>
+                <span class="zx-mfg-step-tag">{m[lang][2]}</span>
+              </div>
             </div>
           ))}
           <a class="zx-btn zx-btn-ink" href={u('manufacturing-quality/')} style="align-self:flex-start;margin-top:24px"><span>{T.mfgLink}</span><span class="zx-arr" aria-hidden="true">→</span></a>
