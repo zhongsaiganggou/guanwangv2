@@ -10,7 +10,7 @@ excerpt: "A practical guide to selecting roof and wall cladding systems for stee
 coverImage: "/images/blog/steel-building-roof-wall-cladding-systems-guide/cover.jpg"
 coverImageAlt: "Completed steel building with vertical metal wall cladding, glazing and stone base"
 publishedAt: "2026-10-05"
-updatedAt: "2026-10-05"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -144,6 +144,19 @@ To obtain an accurate frame and enclosure package, prepare:
 - [ ] Local team responsible for permits, foundation and installation
 
 With this information, the frame, purlins, girts, cladding, flashings and drainage can be designed and priced as one coordinated package rather than as disconnected parts.
+
+
+## Engineering Scope & Project Inquiry Path
+
+![Two inquiry paths for steel structure projects: ready drawings versus early concept stage](/images/diagrams/inquiry-path-drawing-vs-concept-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Manufacturing & Quality](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![CNC steel plate cutting inside ZhongSai manufacturing base](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## FAQ
 

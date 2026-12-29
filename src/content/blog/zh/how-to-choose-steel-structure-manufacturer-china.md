@@ -9,7 +9,7 @@ h1: 如何选择中国钢结构制造商
 excerpt: "评估中国钢结构制造商的实用标准：工程能力、焊接质检、出口经验、交付可靠性、报价透明度，以及需要警惕的红旗信号。"
 coverImage: /images/blog/choose-steel-manufacturer-china/cover.jpg
 publishedAt: "2026-09-16"
-updatedAt: "2026-09-16"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛工程团队
@@ -133,6 +133,19 @@ translationKey: "how-to-choose-steel-structure-manufacturer-china"
 ## 10. 为什么选中赛？
 
 中赛专注钢结构 20 年，出口 15 年。流程包括工程审核、加工图确认、持证焊接、材料与焊缝检验、表面处理、出口包装和安装技术指导。我们不承诺最低价，而是按你的项目范围、工期和目的国要求交付。
+
+
+## 项目对接与工程交付参考
+
+![钢结构项目双路径询盘指引：已有图纸与尚未出图对接流程](/images/diagrams/inquiry-path-drawing-vs-concept-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[钢结构厂房方案](/zh/steel-workshop/)、[制造与质量控制](/zh/manufacturing-quality/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地数控切割加工实拍](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## FAQ
 

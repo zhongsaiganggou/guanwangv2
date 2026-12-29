@@ -9,7 +9,7 @@ h1: "Steel Structure Installation Guide for Overseas Projects"
 excerpt: "A practical guide for overseas buyers on steel structure installation, covering site preparation, lifting plans, bolting, welding, quality control, and coordination with local installation teams."
 coverImage: "/images/blog/steel-structure-installation-guide/cover.jpg"
 publishedAt: "2026-09-08"
-updatedAt: "2026-09-08"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -244,3 +244,15 @@ By following these guidelines and working with an experienced steel supplier tha
 ---
 
 *Planning a steel structure project? Send your drawings or project requirements for review. ZhongSai can support fabrication supply, export coordination, and overseas installation technical guidance according to project scope.*
+
+## Engineering Scope & Project Inquiry Path
+
+![Two inquiry paths for steel structure projects: ready drawings versus early concept stage](/images/diagrams/inquiry-path-drawing-vs-concept-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Manufacturing & Quality](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![CNC steel plate cutting inside ZhongSai manufacturing base](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

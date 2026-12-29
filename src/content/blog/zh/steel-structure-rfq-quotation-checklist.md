@@ -9,7 +9,7 @@ h1: 钢结构报价需要哪些资料？海外项目完整RFQ清单
 excerpt: 申请钢结构报价需要提供什么资料？本文列出海外钢结构项目报价所需的完整信息清单，帮助您获得更准确、更快速的报价。
 coverImage: /images/blog/steel-structure-rfq-checklist/cover.jpg
 publishedAt: "2026-09-14"
-updatedAt: "2026-09-14"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构工程团队
@@ -139,3 +139,15 @@ translationKey: "steel-structure-rfq-quotation-checklist"
 - [ ] 当地规范要求（如已知）
 
 **CTA**：准备好项目资料了吗？提交项目图纸或基本信息，中赛钢构工程团队将进行技术评审并提供报价。
+
+## 工程造价与供货边界速览
+
+![钢结构厂房造价五大核心影响变量示意图](/images/diagrams/steel-building-cost-drivers-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[钢结构厂房方案](/zh/steel-workshop/)、[钢结构报价单阅读指南](/zh/blog/steel-structure-quotation-reading-guide/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![工业钢结构厂房与桥式行车梁实拍](/images/home-exp/v2/sol-workshop.avif)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

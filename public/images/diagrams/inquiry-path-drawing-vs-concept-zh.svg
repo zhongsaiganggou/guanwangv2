@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 415" width="960" height="415" role="img" aria-label="钢结构项目双路径询盘指引：已有图纸 vs. 尚未出图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="415" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="413" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">RFQ ROUTING · 高效对接工程团队</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">钢结构项目双路径询盘指引：已有图纸 vs. 尚未出图</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="122" width="425" height="236" rx="16" fill="rgba(227,186,116,0.08)" stroke="rgba(227,186,116,0.5)"/>
+  <text x="64" y="160" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">路径 A｜已有图纸、BOQ 或标书</text>
+  <text x="64" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">1. 上传 PDF / DWG / Excel BOQ 清单</text>
+  <text x="64" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. 工程师核对材质、涂装与供货范围边界</text>
+  <text x="64" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. 输出分项制造报价 + 集装箱海运估算</text>
+  <rect x="64" y="286" width="230" height="40" rx="20" fill="#d4a756"/>
+  <text x="179" y="311" text-anchor="middle" fill="#0b1a28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800">入口：在线报价与图纸上传页 →</text>
+
+  <rect x="495" y="122" width="425" height="236" rx="16" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.45)"/>
+  <text x="519" y="160" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">路径 B｜仅有地块尺寸、尚未出图</text>
+  <text x="519" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">1. 提供长 × 宽 × 檐高、用途与是否带行车</text>
+  <text x="519" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. 先用 3D 建筑配置器可视化试算体量</text>
+  <text x="519" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. 获取初步结构选型建议与预算区间参考</text>
+  <rect x="519" y="286" width="240" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
+  <text x="639" y="311" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">入口：3D 建筑配置器 / 联系咨询 →</text>
+  
+  <text x="40" y="395" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">提示：无论处于哪个阶段，提供项目所在国家/城市、建筑尺寸与用途即可在 24 小时内获得工程师初审反馈。</text>
+</svg>

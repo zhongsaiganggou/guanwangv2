@@ -9,7 +9,7 @@ h1: "Steel Structure Corrosion Protection & Coating Complete Guide"
 excerpt: "Everything you need to know about steel structure corrosion protection: surface preparation standards, coating systems, paint types, DFT requirements, and environment-specific recommendations."
 coverImage: "/images/blog/steel-structure-corrosion-protection-coating-guide/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -438,3 +438,15 @@ A well-protected steel structure can serve for decades with planned maintenance;
 ---
 
 **Have drawings or project requirements?** Send your project location, building use, and available drawings. ZhongSai can recommend the appropriate corrosion protection system based on your environment and provide detailed coating specifications with DFT reports.
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

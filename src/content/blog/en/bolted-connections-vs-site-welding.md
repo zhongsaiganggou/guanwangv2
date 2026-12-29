@@ -9,7 +9,7 @@ h1: "Bolted Connections vs Site Welding: How to Choose"
 excerpt: "Bolted vs welded steel connections on site 鈥?compare erection speed, quality, cost, site conditions and export project considerations."
 coverImage: /images/blog/bolted-vs-welded-connections/cover.jpg
 publishedAt: "2026-09-18"
-updatedAt: "2026-09-18"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
@@ -152,6 +152,19 @@ This approach protects quality by doing the difficult welding in the factory and
 - Is high-strength bolt torque specified?
 - Are field welds required, and who inspects them?
 
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
+
 ## FAQ
 
 **Are bolted connections weaker than welded?**
@@ -170,4 +183,3 @@ If the design minimizes site welding, usually not. The contractor needs bolt tig
 
 **Have a project and want to understand connection details?**
 Send your drawings or project requirements. We can explain how the frame will be bolted and what site work your local crew needs to prepare.
-

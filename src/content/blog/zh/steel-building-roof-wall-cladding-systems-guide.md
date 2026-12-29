@@ -10,7 +10,7 @@ excerpt: "面向钢结构建筑屋面与墙面围护系统选型的实用指南�
 coverImage: "/images/blog/steel-building-roof-wall-cladding-systems-guide/cover.jpg"
 coverImageAlt: "完工的钢结构建筑，竖向金属墙板、玻璃幕墙与石材基座"
 publishedAt: "2026-10-05"
-updatedAt: "2026-10-05"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "中赛钢构编辑团队"
@@ -144,6 +144,19 @@ translationKey: "steel-building-roof-wall-cladding-systems-guide"
 - [ ] 负责许可、基础与安装的当地团队
 
 有了这些资料，框架、檩条、墙梁、围护、泛水与排水才能作为一套协调的整体来设计和报价，而不是彼此脱节的散件。
+
+
+## 项目对接与工程交付参考
+
+![钢结构项目双路径询盘指引：已有图纸与尚未出图对接流程](/images/diagrams/inquiry-path-drawing-vs-concept-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[钢结构厂房方案](/zh/steel-workshop/)、[制造与质量控制](/zh/manufacturing-quality/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地数控切割加工实拍](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## 常见问题
 

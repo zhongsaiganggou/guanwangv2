@@ -9,7 +9,7 @@ h1: 如何审核中国钢结构工厂？海外买家实用验厂清单
 excerpt: "考察或远程审核中国钢结构工厂看什么？这份验厂清单覆盖产能、设备、焊接质控、检测记录、包装编号与出口经验，并列出常见危险信号。"
 coverImage: /images/blog/steel-structure-factory-audit-checklist/cover.jpg
 publishedAt: "2026-09-20"
-updatedAt: "2026-09-20"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构工程团队
@@ -96,3 +96,15 @@ translationKey: "steel-structure-factory-audit-checklist"
 把你的图纸包和上面这份清单带去任何一次厂家洽谈。能用文件而不是空话回答问题的厂家，通常才值得建立长期出口合作。
 
 正在筹备钢结构项目、不确定怎么比较供应商？把图纸或项目要求发来，我们先做一轮工程与报价审核。
+
+## 项目对接与工程交付参考
+
+![钢结构项目双路径询盘指引：已有图纸与尚未出图对接流程](/images/diagrams/inquiry-path-drawing-vs-concept-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[钢结构厂房方案](/zh/steel-workshop/)、[制造与质量控制](/zh/manufacturing-quality/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地数控切割加工实拍](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

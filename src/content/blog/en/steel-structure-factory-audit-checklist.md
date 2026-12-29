@@ -9,7 +9,7 @@ h1: How to Audit a Steel Structure Factory in China? Practical Checklist
 excerpt: "Visiting or remotely auditing a Chinese steel structure factory? This practical checklist covers capacity, equipment, welding quality control, testing, packing, export experience and red flags to watch for."
 coverImage: /images/blog/steel-structure-factory-audit-checklist/cover.jpg
 publishedAt: "2026-09-20"
-updatedAt: "2026-09-20"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
@@ -96,3 +96,15 @@ If you cannot travel, a live video walkthrough can substitute for much of a phys
 Bring your drawing package and a list of the above items to any factory meeting. A manufacturer that answers with documents rather than promises is usually one you can build a long-term export relationship with.
 
 Planning a steel structure project and not sure how to compare suppliers? Send your drawings or project requirements for an engineering review.
+
+## Engineering Scope & Project Inquiry Path
+
+![Two inquiry paths for steel structure projects: ready drawings versus early concept stage](/images/diagrams/inquiry-path-drawing-vs-concept-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Manufacturing & Quality](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![CNC steel plate cutting inside ZhongSai manufacturing base](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

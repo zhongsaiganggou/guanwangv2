@@ -9,7 +9,7 @@ h1: "What Drawings & Documents Are Required for Steel Structure Fabrication?"
 excerpt: "Complete guide to all drawings and documents needed for steel structure fabrication, including structural drawings, shop drawings, BOQ, design data, and project preparation checklist."
 coverImage: "/images/blog/steel-structure-fabrication-drawings-documents-required/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -380,3 +380,15 @@ Remember: the more complete and accurate your documentation, the more accurate y
 ---
 
 **Have drawings or project requirements?** Send what you currently have — even basic dimensions and building use are enough to start. ZhongSai will review your information, tell you what's needed, and guide you from concept to fabrication-ready drawings. Missing information can be clarified during follow-up communication.
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

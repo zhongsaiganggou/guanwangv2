@@ -9,7 +9,7 @@ h1: What Information Is Needed for a Steel Structure Quotation? Complete RFQ Che
 excerpt: What do you need to provide to get an accurate steel structure quotation? This complete RFQ checklist covers project location, dimensions, drawings, loads, crane, cladding, shipping and more.
 coverImage: /images/blog/steel-structure-rfq-checklist/cover.jpg
 publishedAt: "2026-09-14"
-updatedAt: "2026-09-14"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
@@ -139,3 +139,15 @@ Before submitting your inquiry, confirm you've provided:
 - [ ] Local code requirements (if known)
 
 **CTA**: Ready to share your project information? Send your drawings or basic project details for engineering review and a project-specific quotation.
+
+## Budget Drivers & Commercial Scope Alignment
+
+![Five primary cost drivers affecting steel building budgets](/images/diagrams/steel-building-cost-drivers-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Steel Structure Quotation Reading Guide](/en/blog/steel-structure-quotation-reading-guide/), and verified [Completed Steel Projects](/en/projects/).
+
+![Industrial steel workshop interior with overhead crane beams](/images/home-exp/v2/sol-workshop.avif)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

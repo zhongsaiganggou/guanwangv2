@@ -9,7 +9,7 @@ h1: 海外项目钢结构安装完整指南
 excerpt: 面向海外采购商的钢结构安装实用指南，涵盖现场准备、吊装方案、螺栓连接、现场焊接、质量控制以及与当地安装团队的协调配合。
 coverImage: /images/blog/steel-structure-installation-guide/cover.jpg
 publishedAt: "2026-09-08"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛钢构编辑团队
@@ -246,3 +246,15 @@ translationKey: "steel-structure-installation-guide"
 ---
 
 *有钢结构项目？发送您的图纸或项目需求进行评估。中赛可根据项目范围提供加工制造供应、出口协调以及海外安装技术指导。*
+
+## 项目对接与工程交付参考
+
+![钢结构项目双路径询盘指引：已有图纸与尚未出图对接流程](/images/diagrams/inquiry-path-drawing-vs-concept-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[钢结构厂房方案](/zh/steel-workshop/)、[制造与质量控制](/zh/manufacturing-quality/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地数控切割加工实拍](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

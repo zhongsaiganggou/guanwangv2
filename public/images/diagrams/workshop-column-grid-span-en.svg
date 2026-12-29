@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Industrial Workshop Plan: Span, Bay Spacing &amp; Bracing Bays">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="418" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">LAYOUT PLANNING · COLUMN GRID SCHEMATIC</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Industrial Workshop Plan: Span, Bay Spacing &amp; Bracing Bays</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="120" width="880" height="248" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)"/>
+  <!-- Outer frame plan -->
+  <rect x="110" y="160" width="740" height="150" fill="rgba(96,165,250,0.06)" stroke="#60a5fa" stroke-width="2"/>
+  <!-- Grid lines -->
+  <line x1="258" y1="160" x2="258" y2="310" stroke="rgba(255,255,255,0.18)" stroke-dasharray="5 4"/>
+  <line x1="406" y1="160" x2="406" y2="310" stroke="rgba(255,255,255,0.18)" stroke-dasharray="5 4"/>
+  <line x1="554" y1="160" x2="554" y2="310" stroke="rgba(255,255,255,0.18)" stroke-dasharray="5 4"/>
+  <line x1="702" y1="160" x2="702" y2="310" stroke="rgba(255,255,255,0.18)" stroke-dasharray="5 4"/>
+  <!-- Bracing X in bay 2 and bay 5 -->
+  <path d="M258 160 L406 310 M406 160 L258 310" stroke="#e3ba74" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M702 160 L850 310 M850 160 L702 310" stroke="#e3ba74" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Crane runway line -->
+  <line x1="110" y1="235" x2="850" y2="235" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <!-- Column dots -->
+  <rect x="105" y="155" width="10" height="10" fill="#e3ba74"/><rect x="105" y="305" width="10" height="10" fill="#e3ba74"/><rect x="253" y="155" width="10" height="10" fill="#e3ba74"/><rect x="253" y="305" width="10" height="10" fill="#e3ba74"/><rect x="401" y="155" width="10" height="10" fill="#e3ba74"/><rect x="401" y="305" width="10" height="10" fill="#e3ba74"/><rect x="549" y="155" width="10" height="10" fill="#e3ba74"/><rect x="549" y="305" width="10" height="10" fill="#e3ba74"/><rect x="697" y="155" width="10" height="10" fill="#e3ba74"/><rect x="697" y="305" width="10" height="10" fill="#e3ba74"/><rect x="845" y="155" width="10" height="10" fill="#e3ba74"/><rect x="845" y="305" width="10" height="10" fill="#e3ba74"/>
+  <text x="480" y="146" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Bay Spacing (Longitudinal Grid)</text>
+  <text x="480" y="228" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Overhead Crane Runway Direction</text>
+  <text x="332" y="294" text-anchor="middle" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">Braced Bay (Wind &amp; Stability)</text>
+  <text x="480" y="348" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Clear Span (Column-Free Bay)</text>
+  
+  <text x="40" y="400" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Concept schematic — not for construction; bay spacing, clear span, and braced bays follow process layout &amp; local code.</text>
+</svg>

@@ -9,7 +9,7 @@ h1: "钢结构建筑使用寿命有多长？耐久性、维护与寿命周期完
 excerpt: "全面解析钢结构建筑使用寿命，涵盖耐久性影响因素、防腐涂层系统、维护保养要求以及延长钢结构建筑寿命的实用建议。"
 coverImage: "/images/blog/steel-structure-building-lifespan-guide/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -189,3 +189,15 @@ translationKey: "steel-structure-building-lifespan-guide"
 ---
 
 **正在规划钢结构项目？** 发送您的项目需求、图纸或技术规格。中赛可根据您的项目环境和预期使用寿命要求，审核项目并提供制造建议。
+
+## 结构选型与深化制造衔接
+
+![门式刚架与钢桁架结构形式对比示意图](/images/diagrams/portal-frame-vs-truss-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[工程深化与结构设计](/zh/engineering-design/)、[钢结构厂房方案](/zh/steel-workshop/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地钢结构主构件组立加工实拍](/images/home-exp/fct-3-assembly-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

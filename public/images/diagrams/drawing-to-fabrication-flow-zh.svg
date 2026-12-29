@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="从方案图纸到车间数控加工的五步工程交付链">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="370" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="368" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ENGINEERING WORKFLOW · 深化与制造衔接</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">从方案图纸到车间数控加工的五步工程交付链</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="148" width="160" height="154" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.38)"/>
+  <text x="54" y="182" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">1. 荷载与规范锁定</text>
+  <line x1="54" y1="196" x2="186" y2="196" stroke="rgba(255,255,255,0.12)"/>
+  <text x="54" y="226" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">风/雪/地震/行车</text>
+  <text x="54" y="256" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">明确设计规范与钢号</text>
+  <path d="M204 225 L216 225" stroke="#e3ba74" stroke-width="2.5"/><polygon points="218,225 211,220 211,230" fill="#e3ba74"/>
+  <rect x="220" y="148" width="160" height="154" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.38)"/>
+  <text x="234" y="182" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">2. Tekla 三维深化</text>
+  <line x1="234" y1="196" x2="366" y2="196" stroke="rgba(255,255,255,0.12)"/>
+  <text x="234" y="226" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">节点碰撞校核</text>
+  <text x="234" y="256" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">输出 GA 与构件详图</text>
+  <path d="M384 225 L396 225" stroke="#e3ba74" stroke-width="2.5"/><polygon points="398,225 391,220 391,230" fill="#e3ba74"/>
+  <rect x="400" y="148" width="160" height="154" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.38)"/>
+  <text x="414" y="182" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">3. 业主/总包签批</text>
+  <line x1="414" y1="196" x2="546" y2="196" stroke="rgba(255,255,255,0.12)"/>
+  <text x="414" y="226" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">审批图冻结版本</text>
+  <text x="414" y="256" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">锁定锚栓与预留洞口</text>
+  <path d="M564 225 L576 225" stroke="#e3ba74" stroke-width="2.5"/><polygon points="578,225 571,220 571,230" fill="#e3ba74"/>
+  <rect x="580" y="148" width="160" height="154" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.38)"/>
+  <text x="594" y="182" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">4. CNC 下料与组焊</text>
+  <line x1="594" y1="196" x2="726" y2="196" stroke="rgba(255,255,255,0.12)"/>
+  <text x="594" y="226" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">NC1 数据直连机床</text>
+  <text x="594" y="256" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">WPS 焊接与 UT/MT 检</text>
+  <path d="M744 225 L756 225" stroke="#e3ba74" stroke-width="2.5"/><polygon points="758,225 751,220 751,230" fill="#e3ba74"/>
+  <rect x="760" y="148" width="160" height="154" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.38)"/>
+  <text x="774" y="182" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">5. 抛丸涂装与发运</text>
+  <line x1="774" y1="196" x2="906" y2="196" stroke="rgba(255,255,255,0.12)"/>
+  <text x="774" y="226" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Sa2.5 + DFT 检测</text>
+  <text x="774" y="256" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">按安装顺序打捆装柜</text>
+  
+  <text x="40" y="350" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">工程示意；施工图审批、荷载复核及当地注册工程师盖章责任按项目合同界定。</text>
+</svg>

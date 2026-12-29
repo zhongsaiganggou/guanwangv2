@@ -9,7 +9,7 @@ h1: How to Choose a Steel Structure Manufacturer in China
 excerpt: "Practical criteria for evaluating Chinese steel structure manufacturers: engineering capability, welding and QC, export experience, delivery reliability, pricing transparency, and red flags."
 coverImage: /images/blog/choose-steel-manufacturer-china/cover.jpg
 publishedAt: "2026-09-16"
-updatedAt: "2026-09-16"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
@@ -133,6 +133,19 @@ If you cannot visit, ask for a live video walkthrough of a current project.
 ## 10. Why ZhongSai?
 
 ZhongSai has been manufacturing steel structures for 20 years and exporting for 15 years. Our process includes engineering review, shop drawing approval, certified welding, material and weld inspection, surface treatment, export packing, and installation technical guidance. We do not promise the lowest price; we work to deliver a project that fits your scope, schedule, and destination requirements.
+
+
+## Engineering Scope & Project Inquiry Path
+
+![Two inquiry paths for steel structure projects: ready drawings versus early concept stage](/images/diagrams/inquiry-path-drawing-vs-concept-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Manufacturing & Quality](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![CNC steel plate cutting inside ZhongSai manufacturing base](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## FAQ
 

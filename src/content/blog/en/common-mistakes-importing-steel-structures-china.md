@@ -9,7 +9,7 @@ h1: "7 Common Mistakes When Importing Steel Structures from China (And How to Av
 excerpt: "The 7 most costly and common mistakes when importing prefabricated steel structures from China, with practical solutions and buyer checklists to avoid pitfalls."
 coverImage: "/images/blog/common-mistakes-importing-steel-structures-china/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -391,3 +391,15 @@ Avoiding these 7 common mistakes will save you time, money, and frustration, and
 ---
 
 **Planning to import steel structures from China?** Send your project requirements, drawings, or specifications. ZhongSai can provide a detailed quotation with clear scope, coating specifications, and logistics planning. We support buyers from initial inquiry through installation with technical guidance and responsive communication.
+
+## Export Containerization & Delivery Coordination
+
+![Export steel structure packing list and container loading workflow](/images/diagrams/export-container-loading-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Export Delivery & Sea Freight](/en/export-delivery/), [Manufacturing & Quality Control](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel structure components loaded into export shipping containers](/images/home-exp/container-loading-310_web-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

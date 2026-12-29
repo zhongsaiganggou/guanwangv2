@@ -9,7 +9,7 @@ category: "Manufacturing & Quality"
 coverImage: "/images/manufacturing/real/coating-thickness.jpg"
 author: "ZhongSai Steel Structure Editorial Team"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 status: "published"
 relatedProducts:
   - "/en/steel-workshop/"
@@ -346,3 +346,15 @@ ZhongSai will review the requirements and provide feedback on coating system sel
 ---
 
 *Note: This article provides general guidance on steel structure surface treatment and coating. Specific project coating specifications should be based on applicable codes, project location, environmental conditions, design life, and project-specific engineering requirements. Always consult a qualified coating specialist or corrosion engineer for project-specific coating system design.*
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

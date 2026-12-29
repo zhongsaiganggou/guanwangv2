@@ -10,7 +10,7 @@ excerpt: "Q345 已是旧牌号：GB/T 1591-2018 自 2019 年 2 月 1 日起用 Q
 coverImage: "/images/manufacturing/real/cutting-prep-9809.jpg"
 author: "中赛钢结构编辑团队"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 ctaText: "发送您的结构图纸进行钢材等级评审"
 translationKey: "steel-grades-explained-q235-q345"
@@ -293,6 +293,19 @@ Q355 在厚度不大于 16 mm 时的最小屈服强度为 355 MPa，Q235 为 235
 - [ ] **供货确认**：确认牌号、质量等级和厚度能否按计划供货
 
 **Q355 的材质证明应该看什么？** 应注明标准（GB/T 1591-2018）、钢牌号和质量等级（例如 Q355B）、炉号、产品厚度或型材规格，以及该炉次的化学成分和力学检验结果。合同要求 EN 10204 3.1 时，必须按该形式出具。把炉号与构件编号对应起来，并保留到交付资料中。需要核查的字段见[钢结构材质证明指南](/zh/blog/steel-structure-mill-test-certificate-guide/)。
+
+
+## 车间制造与质量控制链路
+
+![从工程深化图纸到车间制造交付五步流程图](/images/diagrams/drawing-to-fabrication-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)、[工程深化设计能力](/zh/engineering-design/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地出厂前钢结构质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## 常见问题
 

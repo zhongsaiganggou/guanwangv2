@@ -9,7 +9,7 @@ excerpt: "Welding quality directly affects the safety and durability of steel st
 coverImage: "/images/blog/steel-structure-welding-quality-control-guide/cover.jpg"
 coverImageAlt: "Welding shop scene with structural steel members being welded and inspected (illustrative concept image)"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-29"
 author: "ZhongSai Steel Structure Editorial Team"
 ctaType: "send-drawings"
 ctaText: "Send Drawings for Fabrication Review"
@@ -621,6 +621,19 @@ Most defects can be repaired by grinding out the defective area and re-welding u
 - [Steel fabrication tolerances and accuracy](/en/blog/steel-structure-fabrication-tolerances-guide/)
 - [Fabrication process from cutting to shipment](/en/blog/steel-structure-fabrication-process-guide/)
 - [Bolted connections vs site welding](/en/blog/bolted-connections-vs-site-welding/)
+
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## Frequently Asked Questions
 

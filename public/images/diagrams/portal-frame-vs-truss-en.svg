@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Portal Frame vs. Steel Truss: Structural System Comparison">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="430" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="428" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">STRUCTURAL SELECTION · FRAME VS. TRUSS</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Portal Frame vs. Steel Truss: Structural System Comparison</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="118" width="425" height="260" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(96,165,250,0.4)"/>
+  <text x="62" y="150" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Portal Frame (Standard Workshops &amp; Warehouses)</text>
+  <!-- Portal frame graphic -->
+  <path d="M110 278 L110 205 L252 178 L394 205 L394 278" fill="none" stroke="#60a5fa" stroke-width="9" stroke-linejoin="round"/>
+  <line x1="90" y1="278" x2="414" y2="278" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <text x="62" y="314" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• Tapered solid-web H-sections — fast fabrication &amp; erection</text>
+  <text x="62" y="338" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• Clean clear height for cranes and overhead MEP</text>
+  <text x="62" y="362" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• Economical for most single- or multi-bay industrial spans</text>
+
+  <rect x="495" y="118" width="425" height="260" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(227,186,116,0.45)"/>
+  <text x="517" y="150" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Steel Truss (Long Clear Spans &amp; Heavy Roof Loads)</text>
+  <!-- Truss graphic -->
+  <line x1="555" y1="200" x2="860" y2="200" stroke="#e3ba74" stroke-width="5"/>
+  <line x1="555" y1="234" x2="860" y2="234" stroke="#e3ba74" stroke-width="5"/>
+  <path d="M555 200 L595 234 L635 200 L675 234 L715 200 L755 234 L795 200 L835 234 L860 200" fill="none" stroke="#e3ba74" stroke-width="3"/>
+  <line x1="555" y1="200" x2="555" y2="278" stroke="#94a3b8" stroke-width="7"/>
+  <line x1="860" y1="200" x2="860" y2="278" stroke="#94a3b8" stroke-width="7"/>
+  <line x1="535" y1="278" x2="880" y2="278" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <text x="517" y="314" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• Triangulated chords &amp; web members for high stiffness</text>
+  <text x="517" y="338" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• Suited to hangars, arenas, and wide clear-span roofs</text>
+  <text x="517" y="362" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">• More connections; requires splice planning for containers</text>
+  
+  <text x="40" y="410" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Concept schematic — not for construction; final structural system depends on span, crane loads, and local code.</text>
+</svg>

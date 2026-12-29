@@ -9,7 +9,7 @@ h1: "How Long Do Steel Structure Buildings Last? Durability, Maintenance & Lifes
 excerpt: "A comprehensive guide to steel structure building lifespan, covering durability factors, corrosion protection, maintenance requirements, and practical tips to extend your building's life."
 coverImage: "/images/blog/steel-structure-building-lifespan-guide/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -189,3 +189,15 @@ The key is to invest in quality upfront and maintain the building throughout its
 ---
 
 **Planning a steel structure project?** Send your project requirements, drawings, or specifications. ZhongSai can review your project and provide fabrication recommendations based on your environment and expected lifespan requirements.
+
+## Structural Selection & Detailing Handover
+
+![Portal frame versus steel truss structural system comparison schematic](/images/diagrams/portal-frame-vs-truss-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Engineering & Structural Design](/en/engineering-design/), [Steel Workshop Solutions](/en/steel-workshop/), and verified [Completed Steel Projects](/en/projects/).
+
+![Primary structural steel fabrication and assembly inside ZhongSai manufacturing base](/images/home-exp/fct-3-assembly-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).

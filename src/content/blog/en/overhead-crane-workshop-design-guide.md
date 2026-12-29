@@ -9,7 +9,7 @@ h1: "Overhead Crane Workshop Design: What Determines the Structure"
 excerpt: "What you must know before building a steel workshop with an overhead crane: crane capacity, span, lift height, duty class, runway beams, columns and foundations."
 coverImage: /images/blog/overhead-crane-workshop-design/cover.jpg
 publishedAt: "2026-09-19"
-updatedAt: "2026-09-19"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: ZhongSai Engineering Team
@@ -121,6 +121,19 @@ To prepare a project-specific offer, send:
 8. Any existing crane supplier drawings or load diagrams
 
 Without the crane data, any price we give is for a crane-free building and will need to be reworked once the crane is confirmed.
+
+
+## Structural Selection & Detailing Handover
+
+![Portal frame versus steel truss structural system comparison schematic](/images/diagrams/portal-frame-vs-truss-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Engineering & Structural Design](/en/engineering-design/), [Steel Workshop Solutions](/en/steel-workshop/), and verified [Completed Steel Projects](/en/projects/).
+
+![Primary structural steel fabrication and assembly inside ZhongSai manufacturing base](/images/home-exp/fct-3-assembly-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## Frequently Asked Questions
 

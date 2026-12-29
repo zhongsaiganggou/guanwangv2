@@ -9,7 +9,7 @@ h1: "钢结构加工需要哪些图纸和资料？完整指南"
 excerpt: "全面解析钢结构加工各阶段所需的图纸和资料，包括结构图、加工图、BOQ工程量清单、设计资料，以及项目准备检查清单。"
 coverImage: "/images/blog/steel-structure-fabrication-drawings-documents-required/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -380,3 +380,15 @@ translationKey: "steel-structure-fabrication-drawings-documents-required"
 ---
 
 **有图纸或项目需求？** 发送您目前已有的资料——即使是基本尺寸和建筑用途也足以开始。中赛将审核您的信息，告诉您还需要什么，并指导您从概念到加工就绪图纸。缺少的信息可在后续沟通中进一步确认。
+
+## 车间制造与质量控制链路
+
+![从工程深化图纸到车间制造交付五步流程图](/images/diagrams/drawing-to-fabrication-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)、[工程深化设计能力](/zh/engineering-design/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地出厂前钢结构质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

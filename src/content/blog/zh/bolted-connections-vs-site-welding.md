@@ -9,7 +9,7 @@ h1: "螺栓连接 vs 现场焊接：如何选择"
 excerpt: "出口钢结构项目中螺栓连接与现场焊接的对比，从安装速度、质量、成本、现场条件和出口项目考虑。"
 coverImage: /images/blog/bolted-vs-welded-connections/cover.jpg
 publishedAt: "2026-09-18"
-updatedAt: "2026-09-18"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛工程技术团队
@@ -151,6 +151,19 @@ translationKey: "bolted-connections-vs-site-welding"
 - 安装图是否标明螺栓拧紧要求？
 - 高强度螺栓扭矩是否规定？
 - 是否需要现场焊接，由谁检验？
+
+
+## 车间制造与质量控制链路
+
+![从工程深化图纸到车间制造交付五步流程图](/images/diagrams/drawing-to-fabrication-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)、[工程深化设计能力](/zh/engineering-design/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地出厂前钢结构质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## 常见问题
 

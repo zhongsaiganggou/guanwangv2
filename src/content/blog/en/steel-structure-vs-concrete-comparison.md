@@ -10,7 +10,7 @@ excerpt: "Neither steel nor reinforced concrete is universally better. This comp
 coverImage: /images/manufacturing/real/assembly-welding-9821.jpg
 coverImageAlt: "Steel structure components being welded in a fabrication workshop"
 publishedAt: "2026-09-15"
-updatedAt: "2026-09-15"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 ctaText: "Send Project Requirements"
 author: "ZhongSai Engineering Team"
@@ -186,6 +186,19 @@ ZhongSai has been manufacturing steel structures for over 20 years, with 15 year
 - **Installation technical support** — guidance for local erection teams
 
 For an accurate assessment of whether steel is suitable for your project, share your drawings, span requirements, loading criteria and target schedule. Our engineering team can provide an engineering-based comparison rather than a generic sales pitch.
+
+
+## Engineering Scope & Project Inquiry Path
+
+![Two inquiry paths for steel structure projects: ready drawings versus early concept stage](/images/diagrams/inquiry-path-drawing-vs-concept-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Steel Workshop Solutions](/en/steel-workshop/), [Manufacturing & Quality](/en/manufacturing-quality/), and verified [Completed Steel Projects](/en/projects/).
+
+![CNC steel plate cutting inside ZhongSai manufacturing base](/images/home-exp/mfg-1-cnc-cutting-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## FAQ
 

@@ -9,7 +9,7 @@ h1: "带吊车钢结构厂房设计：决定结构的关键因素"
 excerpt: "建带桥式吊车的钢结构厂房前，需要了解吊车吨位、跨度、起升高度、工作制、吊车梁、钢柱和基础荷载等要点。"
 coverImage: /images/blog/overhead-crane-workshop-design/cover.jpg
 publishedAt: "2026-09-19"
-updatedAt: "2026-09-19"
+updatedAt: "2026-12-29"
 ctaType: send-project-requirements
 noindex: false
 author: 中赛工程技术团队
@@ -121,6 +121,19 @@ translationKey: "overhead-crane-workshop-design-guide"
 8. 已有的吊车厂家图纸或荷载图
 
 没有吊车参数时，我们给出的价格只能用于无吊车厂房，吊车确认后必须重新核算。
+
+
+## 结构选型与深化制造衔接
+
+![门式刚架与钢桁架结构形式对比示意图](/images/diagrams/portal-frame-vs-truss-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[工程深化与结构设计](/zh/engineering-design/)、[钢结构厂房方案](/zh/steel-workshop/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地钢结构主构件组立加工实拍](/images/home-exp/fct-3-assembly-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## 常见问题
 

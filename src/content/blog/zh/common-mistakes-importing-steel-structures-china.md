@@ -9,7 +9,7 @@ h1: "从中国进口钢结构的7个常见错误及避坑指南"
 excerpt: "从中国进口预制钢结构时最常见、代价最高的7个错误，附实用解决方案和采购检查清单，帮助您避免采购陷阱。"
 coverImage: "/images/blog/common-mistakes-importing-steel-structures-china/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-09-09"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -391,3 +391,15 @@ translationKey: "common-mistakes-importing-steel-structures-china"
 ---
 
 **正在计划从中国进口钢结构？** 发送您的项目需求、图纸或技术规格。中赛可提供详细报价，包含清晰的范围、涂层规格和物流规划。我们从最初询价到安装全程支持买家，提供技术指导和及时沟通。
+
+## 出口配载与海运交付衔接
+
+![钢结构出口装箱单与集装箱配载交付流程图](/images/diagrams/export-container-loading-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[出口交付与海运服务](/zh/export-delivery/)、[制造与质量控制](/zh/manufacturing-quality/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地钢结构构件装柜实拍](/images/home-exp/container-loading-310_web-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

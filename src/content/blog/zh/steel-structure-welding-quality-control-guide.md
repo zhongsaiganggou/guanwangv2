@@ -9,7 +9,7 @@ excerpt: "焊接质量直接影响钢结构的安全性和耐久性。本指南�
 coverImage: "/images/blog/steel-structure-welding-quality-control-guide/cover.jpg"
 coverImageAlt: "工厂车间内钢构件焊接与检验场景（示意图）"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-29"
 author: "中赛钢构编辑团队"
 ctaType: "send-drawings"
 ctaText: "发送图纸进行加工评估"
@@ -621,6 +621,19 @@ GB 50661是中国钢结构焊接国家标准。它涵盖：
 - [钢结构加工公差与精度](/zh/blog/steel-structure-fabrication-tolerances-guide/)
 - [从切割到发货的加工流程](/zh/blog/steel-structure-fabrication-process-guide/)
 - [螺栓连接与现场焊接对比](/zh/blog/bolted-connections-vs-site-welding/)
+
+
+## 车间制造与质量控制链路
+
+![从工程深化图纸到车间制造交付五步流程图](/images/diagrams/drawing-to-fabrication-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)、[工程深化设计能力](/zh/engineering-design/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地出厂前钢结构质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。
 
 ## 常见问题
 

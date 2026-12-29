@@ -9,7 +9,7 @@ h1: "钢结构防腐涂层与防锈完整指南"
 excerpt: "全面解析钢结构防腐保护：表面处理标准、涂层系统、油漆类型、DFT厚度要求以及按环境选择防腐方案的实用指南。"
 coverImage: "/images/blog/steel-structure-corrosion-protection-coating-guide/cover.jpg"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -438,3 +438,15 @@ translationKey: "steel-structure-corrosion-protection-coating-guide"
 ---
 
 **有图纸或项目需求？** 发送您的项目位置、建筑用途和可用图纸。中赛可根据您的环境推荐适当的防腐涂层系统，并提供详细的涂层规格和DFT报告。
+
+## 车间制造与质量控制链路
+
+![从工程深化图纸到车间制造交付五步流程图](/images/diagrams/drawing-to-fabrication-flow-zh.svg)
+
+*图示说明：工程概念示意，非正式施工图；实际结构选型、用钢量与交付周期需结合项目图纸、当地荷载规范与发运条件确认。*
+
+在项目深化与制造阶段，可结合查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)、[工程深化设计能力](/zh/engineering-design/)与[海外代表工程案例](/zh/projects/)，提前对齐构件标准与交付边界。
+
+![中赛制造基地出厂前钢结构质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **需要工程师协助复核方案或核价？** 已有图纸或 BOQ 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料；仅有地块尺寸与用途也可通过[联系我们](/zh/contact/)或[3D 钢结构建筑配置器](https://design.zhongsai-steelstructure.com/workbench?lang=zh)获取初步参考。

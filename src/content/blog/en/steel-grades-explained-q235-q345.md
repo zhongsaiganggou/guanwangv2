@@ -10,7 +10,7 @@ excerpt: "Q345 is a legacy grade: GB/T 1591-2018 replaced it with Q355 from 1 Fe
 coverImage: "/images/manufacturing/real/cutting-prep-9809.jpg"
 author: "ZhongSai Steel Structure Editorial Team"
 publishedAt: "2026-09-09"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-29"
 ctaType: "send-drawings"
 ctaText: "Send Your Structural Drawings for Grade Review"
 translationKey: "steel-grades-explained-q235-q345"
@@ -293,6 +293,19 @@ When preparing a specification or reviewing quotations, confirm:
 - [ ] **Availability**: confirm the grade, quality grade and thickness can be supplied for the schedule
 
 **What should a Q355 mill certificate show?** It should identify the standard (GB/T 1591-2018), the steel grade and quality grade (for example Q355B), the heat number, the product thickness or section, and the chemical and mechanical test results for that heat. If the contract requires EN 10204 3.1, the certificate must be issued in that form. Match the heat number to the member marking and keep the record for handover. See the [mill test certificate guide](/en/blog/steel-structure-mill-test-certificate-guide/) for the fields to check.
+
+
+## Shop Fabrication & Quality Control Chain
+
+![Five-step workflow from engineering drawings to shop fabrication](/images/diagrams/drawing-to-fabrication-flow-en.svg)
+
+*Schematic note: Concept reference only—not for construction. Final framing, tonnage, and lead time depend on structural drawings, local design codes, and shipping terms.*
+
+To align technical scope before fabrication, review our [Manufacturing & Quality Control](/en/manufacturing-quality/), [Engineering & Detailing Capabilities](/en/engineering-design/), and verified [Completed Steel Projects](/en/projects/).
+
+![Steel fabrication quality inspection inside ZhongSai manufacturing base](/images/home-exp/mfg-3-qc-900.webp)
+
+> **Need an engineering review or itemized export quote?** If you already have drawings or a BOQ, upload them on our [Steel Structure Quote](/en/steel-structure-quote/) page; if you are still sizing your building, reach out via [Contact Us](/en/contact/) or explore dimensions in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en).
 
 ## Frequently asked questions
 
