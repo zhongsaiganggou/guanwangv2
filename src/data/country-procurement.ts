@@ -1,4 +1,4 @@
-export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania';
+export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania' | 'australia' | 'vietnam' | 'philippines';
 export type CountryLang = 'en' | 'zh';
 
 export interface CountryBriefData {
@@ -194,6 +194,123 @@ export const COUNTRY_BRIEFS: Record<CountryKey, Partial<Record<CountryLang, Coun
       links: [
         { label: '工业厂房方案', href: '/zh/steel-workshop/' },
         { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+      ],
+    },
+  },
+  australia: {
+    en: {
+      eyebrow: 'Australia Procurement Snapshot',
+      title: 'Key Export, Biosecurity & Code Considerations for Australia',
+      intro:
+        'Specifications, cyclonic wind loads, corrosion protection and packing requirements depend on project state, approved drawings, loads and applicable Australian Standards.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Brisbane, Sydney (Port Botany), Melbourne, Fremantle (Perth), Darwin (final port confirmed per project).' },
+        { label: 'Wind & Corrosion Focus', value: 'Northern/coastal sites (QLD, WA, NT) require cyclonic wind inputs (AS/NZS 1170.2) and marine/mining coating systems referenced to AS/NZS 2312.' },
+        { label: 'Packing & Biosecurity (DAFF)', value: 'Steel stillages or ISPM 15 certified, bark-free dunnage are planned ahead of loading to avoid Australian biosecurity quarantine holds.' },
+        { label: 'Code & Approval Boundary', value: 'AS 4100 / AS/NZS 4600 compliance checks, RPEQ/CPEng certification, council permits, foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, weld/DFT/MTC records, packing list, biosecurity packing declarations and container loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Mining & Heavy Industry', href: '/en/steel-mining-factory/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Export Delivery', href: '/en/export-delivery/' },
+      ],
+    },
+    zh: {
+      eyebrow: '澳大利亚采购速览',
+      title: '澳大利亚项目出口、生物安全包装与规范边界要点',
+      intro: '具体结构规格、台风/气旋风载、防腐体系与包装方式均取决于项目所在州、确认图纸、荷载及澳大利亚适用标准。',
+      rows: [
+        { label: '常见目的港', value: '布里斯班（Brisbane）、悉尼（Port Botany）、墨尔本、弗里曼特尔（珀斯）、达尔文港（具体以项目合同为准）。' },
+        { label: '风载与防腐考量', value: '昆州/西澳/北领地等沿海及矿区需明确 AS/NZS 1170.2 气旋风载输入，并按 AS/NZS 2312 等级确定防腐涂装或热镀锌方案。' },
+        { label: '包装与检疫要求（DAFF）', value: '优先采用钢托架或符合 ISPM 15 标准且无树皮、无虫害的垫木，提前配合澳洲生物安全检疫要求以降低港口滞留风险。' },
+        { label: '规范与审批边界', value: 'AS 4100 / AS/NZS 4600 验算、RPEQ/CPEng 注册工程师签章、市政许可、土建基础及现场安装由业主或当地承包商负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、焊接/膜厚/材质证明（MTC）、装箱单、检疫包装声明及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '出口交付能力', href: '/zh/export-delivery/' },
+      ],
+    },
+  },
+  vietnam: {
+    en: {
+      eyebrow: 'Vietnam Procurement Snapshot',
+      title: 'Key Export, Monsoon & Industrial Park Delivery Points for Vietnam',
+      intro:
+        'Design parameters, drainage details and container unloading sequences depend on project province, drawings, loads and applicable Vietnamese requirements.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Hai Phong (Northern), Cat Lai / Cai Mep (Ho Chi Minh City / Southern), Da Nang (Central).' },
+        { label: 'Climate & Drainage Focus', value: 'Tropical monsoon rainfall and coastal typhoons require roof drainage, waterproofing and humidity-resistant coating systems specified per site.' },
+        { label: 'Industrial Park Logistics', value: 'Fast-track FDI industrial park sites often have tight laydown space; packing lists and container loading sequences are aligned with local erection order.' },
+        { label: 'Code & Approval Boundary', value: 'TCVN compliance checks, local design appraisal, industrial park permits, foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, bolt lists, QC/coating records, packing list, invoice and container loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Manufacturing & QC', href: '/en/manufacturing-quality/' },
+      ],
+    },
+    zh: {
+      eyebrow: '越南采购速览',
+      title: '越南项目出口、雨季排水与工业园交付要点',
+      intro: '具体结构参数、排水构造与分批装柜顺序取决于项目所在省份、确认图纸、荷载及越南当地适用规范。',
+      rows: [
+        { label: '常见目的港', value: '北部海防港（Hai Phong）、南部凯莱/盖梅港（胡志明市）、中部岘港（Da Nang）。' },
+        { label: '气候与排水考量', value: '热带季风强降雨与沿海台风影响屋面排水、防水收边与高湿防腐，需按场地暴露条件确认规格。' },
+        { label: '工业园交付衔接', value: '外资工业园快节奏项目常受限于堆场空间，装柜顺序与装箱单需配合当地吊装进度分段组织。' },
+        { label: '规范与审批边界', value: 'TCVN 规范符合性核验、当地审图、工业园许可、土建基础与现场安装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、螺栓清单、质检与涂装记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '制造与质量控制', href: '/zh/manufacturing-quality/' },
+      ],
+    },
+  },
+  philippines: {
+    en: {
+      eyebrow: 'Philippines Procurement Snapshot',
+      title: 'Key Export, Typhoon, Seismic & Packing Points for the Philippines',
+      intro:
+        'Wind pressures, seismic detailing, corrosion protection and ocean/inter-island packing depend on island location, drawings, loads and applicable Philippine codes.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Manila, Subic Bay, Batangas, Cebu, Davao (inter-island transshipment confirmed per project).' },
+        { label: 'Typhoon & Seismic Focus', value: 'Pacific typhoon wind zones and seismic detailing under NSCP govern connection design, bracing and steel grade inputs provided by the local engineer.' },
+        { label: 'Coastal & Archipelago Packing', value: 'Salt-spray exposure calls for matched coating or galvanizing systems; reinforced bundling protects edges during port and inter-island handling.' },
+        { label: 'Code & Approval Boundary', value: 'NSCP compliance, licensed structural engineer sign-off, building permits, customs clearance, foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, bolt schedules, QC/coating records, packing list, invoice and container loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Mining & Heavy Industry', href: '/en/steel-mining-factory/' },
+      ],
+    },
+    zh: {
+      eyebrow: '菲律宾采购速览',
+      title: '菲律宾项目出口、台风抗震与群岛包装要点',
+      intro: '抗风压、抗震节点、防腐涂层与海运/岛际转运包装均取决于项目所在岛屿、确认图纸、荷载及菲律宾适用规范。',
+      rows: [
+        { label: '常见目的港', value: '马尼拉（Manila）、苏比克湾、八打雁、宿务（Cebu）、达沃港（岛际中转方案按项目确认）。' },
+        { label: '台风与抗震考量', value: '太平洋台风带强风荷载与 NSCP 抗震延性构造要求需由当地注册工程师明确节点、支撑及钢材牌号输入。' },
+        { label: '防腐与转运包装', value: '沿海高盐雾环境宜按规格书选用重防腐涂装或热镀锌；群岛多次吊装转运需加强构件边缘防护与捆扎。' },
+        { label: '规范与审批边界', value: 'NSCP 符合性核验、当地注册结构工程师签章、报建许可、清关、土建基础及现场吊装由业主或当地施工方负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、螺栓清单、质检与涂装记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
         { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
       ],
     },

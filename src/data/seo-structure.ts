@@ -538,6 +538,42 @@ const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
       { name: '沙特阿拉伯' },
     ],
   },
+  'markets/australia': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Australia' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '澳大利亚' },
+    ],
+  },
+  'markets/vietnam': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Vietnam' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '越南' },
+    ],
+  },
+  'markets/philippines': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Philippines' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '菲律宾' },
+    ],
+  },
   'projects/singapore': {
     en: [
       { name: 'Home', href: '/en/' },
@@ -694,7 +730,6 @@ const SITEMAP_EN_ONLY = [
   // 2026-11-16 全站体检补充
   'blog/steel-structure-installation-mistakes',
   'blog/steel-structure-installation-process-guide',
-  'markets/saudi-arabia',
 ];
 
 // 仅中文的 Blog 页面（无对应英文版本）
@@ -715,6 +750,10 @@ const SITEMAP_MARKETS_BILINGUAL = [
   'markets/singapore',
   'markets/tanzania',
   'markets/thailand',
+  'markets/saudi-arabia',
+  'markets/australia',
+  'markets/vietnam',
+  'markets/philippines',
 ];
 
 export function buildSitemapPaths(): string[] {
