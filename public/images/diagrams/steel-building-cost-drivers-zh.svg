@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 435" width="960" height="435" role="img" aria-label="钢结构厂房造价五大核心影响变量（非固定单价）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a756"/>
+      <stop offset="100%" stop-color="#b8842d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="435" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="433" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">BUDGET ARCHITECTURE · 成本构成逻辑</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">钢结构厂房造价五大核心影响变量（非固定单价）</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <text x="40" y="140" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">1. 跨度、檐高与柱距</text>
+  <text x="40" y="160" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">无柱大跨度或超高檐口会显著增加主刚架用钢量与节点板厚度</text>
+  <rect x="600" y="130" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="130" width="282" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">2. 行车吨位与荷载规范</text>
+  <text x="40" y="216" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">桥式吊车（5t–50t+）、台风风压、雪荷载与抗震设防直接决定截面</text>
+  <rect x="600" y="186" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="186" width="262" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="252" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">3. 围护与保温配置</text>
+  <text x="40" y="272" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">单层彩钢板 vs 岩棉/PU 夹芯板、采光带与通风气楼差异明显</text>
+  <rect x="600" y="242" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="242" width="205" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="308" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">4. 防腐防火等级</text>
+  <text x="40" y="328" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">常规室内涂装 vs 沿海 C4/C5 重防腐、热浸镀锌或防火涂料</text>
+  <rect x="600" y="298" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="298" width="186" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="364" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">5. 深化加工与出口海运</text>
+  <text x="40" y="384" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">异形复杂节点加工工时 + 40'HC/40'OT 柜型配载与目的港运价</text>
+  <rect x="600" y="354" width="320" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <rect x="600" y="354" width="166" height="16" rx="8" fill="url(#brass)"/>
+  <text x="40" y="415" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">工程示意；钢结构无统一每平米固定单价，精确预算需依据图纸、荷载规范与目的地海运条件核算。</text>
+</svg>

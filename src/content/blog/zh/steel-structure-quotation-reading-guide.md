@@ -10,7 +10,7 @@ excerpt: "拿到钢结构报价，先别比总价。只有供货范围、计价�
 coverImage: "/images/blog/steel-structure-quotation-reading-guide/cover.jpg"
 coverImageAlt: "工程师在桌前对照钢结构报价单、图纸与钢构件样品（示意图）"
 publishedAt: "2026-11-05"
-updatedAt: "2026-11-05"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "中赛钢构编辑部"
@@ -19,6 +19,22 @@ translationKey: "steel-structure-quotation-reading-guide"
 
 这篇文章讲的是你手上已经拿到的那份文件。下面逐行拆解报价单应有的十项内容、最容易被排除在外的费用，以及把两家供应商放到同一口径上的方法。
 
+
+## 报价范围可视化核对：先对齐六大供货层，再看总价
+
+对比两家供应商的钢结构报价前，先按下面六个供货层逐项打勾。任何被省略的项都不是“省下来的钱”，而是后期现场或清关环节必须补齐的隐性成本。
+
+![钢结构报价单六大核心供货范围拆解示意图（主刚架、次结构、围护、防腐、连接附件、出口装柜）](/images/diagrams/quotation-scope-breakdown-zh.svg)
+
+*图示说明：用于采购比价时的范围核对示意，具体供货边界以合同技术附件与工程量清单（BOQ）为准。*
+
+### 报价条款背后的真实制造与质检控制
+
+如果报价单中列明了 Sa2.5 抛丸除锈、干膜厚度（DFT）检测及构件编码追溯，采购方应在下单前确认工厂是否具备完整的检验流程。可进一步查看中赛的[制造与质量控制体系](/zh/manufacturing-quality/)以及[出口包装与海运交付范围](/zh/export-delivery/)。
+
+![中赛制造基地出厂前钢结构构件质量检验实拍](/images/home-exp/mfg-3-qc-900.webp)
+
+> **手里已有图纸、BOQ 或多份待对比报价？** 可直接前往[钢结构在线报价与图纸上传页](/zh/steel-structure-quote/)提交资料，获取同口径范围复核；也可先参考[中赛代表工程案例](/zh/projects/)。
 
 ## 同一个厂房，为什么总价不一样
 
@@ -108,8 +124,7 @@ translationKey: "steel-structure-quotation-reading-guide"
 
 这些都不证明对方有恶意，只证明两份报价不在同一口径上——正是上一节要解决的问题。
 
-## 可直接引用的结论
-
+## 采购核对速览
 **一份合格的钢结构报价单应包含什么？**
 应写明供货范围、计价重量口径、钢材牌号与质保书、加工与检验范围、涂装体系与干膜厚度、围护板与配件清单、门窗洞口、包装标识与装柜安排、贸易术语与运费有效期，以及有效期、付款节点、交期等商务条款。
 

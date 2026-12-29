@@ -161,7 +161,7 @@ It rises with height, mainly because drift control requires stiffer lateral memb
 **What most often delays a multi-storey quotation?**
 Missing local design inputs — approving engineer, fire strategy, foundation interface, wind and seismic parameters. Without them the fabricator can only price assumptions.
 
-**Standalone answers for citation**
+**Key Engineering Takeaways**
 
 A multi-storey steel frame differs from a portal frame in four ways: lateral load travels through floor diaphragms into a designed lateral system, columns are continuous with designed base fixity, floors must provide diaphragm action, fire performance and acceptable vibration, and erection follows a level-by-level stability sequence.
 

@@ -10,7 +10,7 @@ excerpt: "A steel structure packing list is the single document that ties your o
 coverImage: "/images/blog/steel-structure-packing-list-container-loading-plan-guide/cover.jpg"
 coverImageAlt: "Steel structure components packed and container being loaded at a port yard (illustrative concept image)"
 publishedAt: "2026-11-03"
-updatedAt: "2026-11-03"
+updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -20,6 +20,22 @@ translationKey: "steel-structure-packing-list-container-loading-plan-guide"
 > **Quick Answer:** A steel structure packing list records every package's mark, quantity, gross/net weight, dimensions, and container number, while the loading plan maps container placement and unloading sequence. Both are issued before shipment so customs, haulage, and site cranes can verify deliveries before opening or signing.
 
 A steel structure packing list is the single document that ties your order, the containers and the site crane together: every package, its mark, quantity, gross and net weight, dimensions and container number. The container loading plan shows which packages go in which container and in what order they come out. The fabricator issues both before shipment; the buyer verifies them against the order and the actual delivery at site. Nothing on site should be opened, lifted or paid against before the packing list matches the containers.
+
+## Export Containerization Flow: From Piece-Marks to Port Handover
+
+Smooth site erection starts at container loading. Grouping members by erection zone, bundling onto steel cradles with timber dunnage, and documenting every container before sealing prevents port demurrage and site hunting.
+
+![Export steel structure packing list, steel cradle bundling and container loading workflow schematic](/images/diagrams/export-container-loading-flow-en.svg)
+
+*Schematic note: Standard export workflow; final container mix (40'HC, 40'OT, Flat Rack, or breakbulk) depends on max member envelope and destination port handling.*
+
+### Real Factory Container Loading Practice
+
+Every export shipment from our manufacturing bases follows a pre-verified loading plan paired with photo records per container. Review our complete [Export Delivery & Sea Freight Scope](/en/export-delivery/) and [Manufacturing & Quality Inspection](/en/manufacturing-quality/), or inspect past deliveries on [Overseas Projects](/en/projects/).
+
+![Real steel structure components bundled on steel cradles being loaded into export shipping containers](/images/home-exp/container-loading-310_web-900.webp)
+
+> **Planning an overseas steel shipment?** Upload your drawings or member list at [Steel Structure Quote](/en/steel-structure-quote/) so our logistics team can estimate container count and FOB/CIF options alongside fabrication pricing.
 
 ## Why the packing list is the most-read import document
 

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 446" width="960" height="446" role="img" aria-label="Steel Structure Quotation: 6 Core Scope Layers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a756"/>
+      <stop offset="100%" stop-color="#b8842d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="446" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="444" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">QUOTATION SCOPE AUDIT · COMMERCIAL SCHEMATIC</text>
+  <text x="40" y="78" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Steel Structure Quotation: 6 Core Scope Layers</text>
+  <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  
+  <rect x="40" y="118" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="144" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">01 Primary Frame</text>
+  <text x="58" y="166" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">H-section columns, rafters, crane beams</text>
+  <text x="58" y="186" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Check steel grade (Q355B / ASTM A572) &amp; weight basis</text>
+  <rect x="490" y="118" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="144" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">02 Secondary &amp; Bracing</text>
+  <text x="508" y="166" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">C/Z purlins, girts, tie rods, fly bracing</text>
+  <text x="508" y="186" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Verify galvanizing coating mass (e.g. Z275) &amp; gussets</text>
+  <rect x="40" y="212" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="238" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">03 Roof &amp; Wall Cladding</text>
+  <text x="58" y="260" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Profiled sheets, insulation, skylights, gutters</text>
+  <text x="58" y="280" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Confirm base-metal thickness (BMT) vs total thickness</text>
+  <rect x="490" y="212" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="238" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">04 Surface Protection</text>
+  <text x="508" y="260" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Sa2.5 shot blasting, primer / mid / topcoat</text>
+  <text x="508" y="280" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Verify dry film thickness (DFT µm) &amp; touch-up paint</text>
+  <rect x="40" y="306" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="58" y="332" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">05 Fasteners &amp; Anchor Bolts</text>
+  <text x="58" y="354" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Anchor bolts, 10.9S bolts, screws, sealants</text>
+  <text x="58" y="374" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Confirm early anchor-bolt shipment &amp; spare ratio</text>
+  <rect x="490" y="306" width="430" height="80" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.32)"/>
+  <text x="508" y="332" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">06 Export Packing &amp; Freight</text>
+  <text x="508" y="354" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Steel cradles, packing list, 40'HC / 40'OT</text>
+  <text x="508" y="374" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Clarify EXW / FOB / CIF &amp; destination unloading scope</text>
+  <text x="40" y="426" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Concept schematic — not a fixed cost split; verify exact scope boundaries against contract BOQ.</text>
+</svg>
