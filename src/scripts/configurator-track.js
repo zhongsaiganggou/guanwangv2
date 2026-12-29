@@ -57,6 +57,15 @@ if (!window.__configuratorTrackBound) {
       });
       try {
         (window.dataLayer = window.dataLayer || []).push(payload);
+        if (typeof window.trackEvent === 'function') {
+          window.trackEvent(payload.event, {
+            source_page: payload.source_page,
+            entry_position: payload.entry_position,
+            language: payload.language,
+            destination: payload.destination,
+            transport_type: 'beacon',
+          });
+        }
       } catch (err) {
         /* 埋点失败不影响外链打开 */
       }

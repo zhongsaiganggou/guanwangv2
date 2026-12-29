@@ -57,13 +57,19 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
   const isInternalTraffic = Boolean(navigator.webdriver) || storedInternal === '1';
   window.__ZS_INTERNAL_TRAFFIC__ = isInternalTraffic;
 
-  if (allow) {
-    // 统一由 GTM-KTPL3HPN 内的 __googtag 加载 G-KHMJM1QRCT 并发送 page_view，
-    // 本组件不再直连加载 gtag/js 或重复初始化 GA4 config，消除双加载风险。
+  if (allow && build.measurementId) {
+    // 单源直连加载 gtag/js（不再经 GTM-KTPL3HPN 的 cx=c 独占模式，避免自定义事件被吞掉），
+    // 且仅在生产域名精确放行后才初始化；非生产环境永远不会加载 gtag.js。
     window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag !== 'function') {
-      window.gtag = function () { window.dataLayer.push(arguments); };
-    }
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + build.measurementId;
+    document.head.appendChild(s);
+    window.gtag('js', new Date());
+    const cfg = { anonymize_ip: true, send_page_view: true };
+    if (isInternalTraffic) cfg.traffic_type = 'internal';
+    window.gtag('config', build.measurementId, cfg);
   }
 
   // Unified GA4 event helper — no PII. 非生产或 gtag 不存在时安全 no-op，不抛错。
@@ -133,6 +139,7 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
           page_location: location.href,
           cta_text: (wxTrigger.getAttribute('aria-label') || wxTrigger.textContent || 'WeChat').trim().replace(/\s+/g, ' ').slice(0, 80),
           destination: 'wechat_qr',
+          transport_type: 'beacon',
         });
         return;
       }
@@ -170,6 +177,7 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
         window.trackEvent(explicitEvent, Object.assign({}, base, {
           cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80) || link.hostname,
           destination: link.hostname,
+          transport_type: 'beacon',
         }));
         return;
       }
@@ -178,21 +186,25 @@ const cfBranch = process.env.CF_PAGES_BRANCH || '';
         window.trackEvent('contact_whatsapp_click', Object.assign({}, base, {
           cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80) || 'WhatsApp',
           destination: href.indexOf('api.whatsapp.com') !== -1 ? 'api.whatsapp.com' : 'wa.me',
+          transport_type: 'beacon',
         }));
       } else if (isWX) {
         window.trackEvent('contact_wechat_click', Object.assign({}, base, {
           cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80) || 'WeChat',
           destination: 'weixin',
+          transport_type: 'beacon',
         }));
       } else if (href.indexOf('mailto:') === 0) {
         window.trackEvent('contact_email_click', Object.assign({}, base, {
           cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80) || 'Email',
           destination: 'mailto',
+          transport_type: 'beacon',
         }));
       } else if (href.indexOf('tel:') === 0) {
         window.trackEvent('phone_click', Object.assign({}, base, {
           cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 80) || 'Phone',
           destination: 'tel',
+          transport_type: 'beacon',
         }));
       }
     }, true);
