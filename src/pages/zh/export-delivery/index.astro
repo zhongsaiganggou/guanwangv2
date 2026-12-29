@@ -249,18 +249,23 @@ const relatedLinks = [
         <h2>集装箱装载规划</h2>
         <p>装柜规划优化空间利用、重量分布和卸货便利性。通过合理的构件分段、排柜和科学装载，在适合的项目中可以降低运输成本。</p>
       </div>
-      <div class="params-table-wrapper">
-        <table class="params-table">
-          <thead>
-            <tr><th>装柜考虑因素</th><th>说明</th></tr>
-          </thead>
-          <tbody>
-            {loadingFactors.map((f) => (
-              <tr><td>{f.title}</td><td>{f.desc}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <details class="zs-fold">
+        <summary>展开集装箱装载规划考虑因素表</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper">
+            <table class="params-table">
+              <thead>
+                <tr><th>装柜考虑因素</th><th>说明</th></tr>
+              </thead>
+              <tbody>
+                {loadingFactors.map((f) => (
+                  <tr><td>{f.title}</td><td>{f.desc}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
       <div class="blue-note">
         <strong>运费成本优化：</strong>
         通过合理的构件分段、排柜规划和科学装载，在适合的项目中可以明显降低运费成本。实际节省幅度取决于项目构件尺寸、重量、运输路线和装柜条件，因项目而异，并非固定承诺。
@@ -310,18 +315,23 @@ const relatedLinks = [
         <h2>出口文件与协调</h2>
         <p>中赛根据项目要求支持准备和协调出口文件。当地进口许可、税费和目的地清关责任按 Incoterms、合同与项目约定执行，中赛不替代客户或其指定的报关行进行目的地国家清关。</p>
       </div>
-      <div class="params-table-wrapper">
-        <table class="params-table">
-          <thead>
-            <tr><th>文件</th><th>说明</th></tr>
-          </thead>
-          <tbody>
-            {exportDocs.map((d) => (
-              <tr><td>{d.title}</td><td>{d.desc}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <details class="zs-fold">
+        <summary>展开出口单证清单说明表</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper">
+            <table class="params-table">
+              <thead>
+                <tr><th>文件</th><th>说明</th></tr>
+              </thead>
+              <tbody>
+                {exportDocs.map((d) => (
+                  <tr><td>{d.title}</td><td>{d.desc}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
     </div>
   </section>
 

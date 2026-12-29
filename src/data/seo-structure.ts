@@ -233,6 +233,18 @@ const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
       { name: '技术资源' },
     ],
   },
+  'resources/rfq-checklist': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Resources', href: '/en/resources/' },
+      { name: 'RFQ Checklist' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '技术资源', href: '/zh/resources/' },
+      { name: '询价核对清单' },
+    ],
+  },
   blog: {
     en:
     [
@@ -702,6 +714,7 @@ const SITEMAP_SECTIONS = [
   'about',
   'contact',
   'resources',
+  'resources/rfq-checklist',
   // 不再列 'blog'：/en/blog/ 与 /zh/blog/ 没有实际页面，线上 301 到 resources，旧 sitemap 因此含 2 条跳转 URL
   'privacy',
   'terms',

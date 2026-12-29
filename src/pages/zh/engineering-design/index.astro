@@ -254,25 +254,30 @@ const relatedLinks = [
         <h2>工程输入与设计条件</h2>
         <p>结构设计和深化基于项目特定的设计条件。这些输入在项目开始时确认，指导所有工程决策；具体数值由项目图纸、设计荷载和适用的当地设计规范确定。</p>
       </div>
-      <div class="params-table-wrapper reveal">
-        <table class="params-table">
-          <thead>
-            <tr>
-              <th>项目条件</th>
-              <th>需要确认</th>
-            </tr>
-          </thead>
-          <tbody>
-            {designInputs.map(row => (
-              <tr>
-                <td>{row.name}</td>
-                <td>{row.desc}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p class="params-note reveal">以上为通用确认项。风荷载、雪荷载、抗震要求和其他条件因项目位置和适用规范而异，所有设计输入根据客户提供的信息和当地法规要求按项目确认。</p>
+      <details class="zs-fold">
+        <summary>展开工程输入与设计条件确认表</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper reveal">
+            <table class="params-table">
+              <thead>
+                <tr>
+                  <th>项目条件</th>
+                  <th>需要确认</th>
+                </tr>
+              </thead>
+              <tbody>
+                {designInputs.map(row => (
+                  <tr>
+                    <td>{row.name}</td>
+                    <td>{row.desc}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="params-note reveal">以上为通用确认项。风荷载、雪荷载、抗震要求和其他条件因项目位置和适用规范而异，所有设计输入根据客户提供的信息和当地法规要求按项目确认。</p>
+        </div>
+      </details>
     </div>
   </section>
 

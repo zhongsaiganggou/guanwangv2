@@ -7,7 +7,7 @@ seoTitle: "从中国进口钢结构总成本与报价拆解指南 | 中赛钢构
 metaDescription: "拆解从中国进口钢结构的到岸总成本构成：工厂制造、涂装、包装装柜、EXW/FOB/CIF 贸易条款、海运保险、目的港费用及关税清关核对要点。"
 h1: "从中国进口钢结构总成本构成与到岸报价拆解指南"
 excerpt: "按 EXW、FOB、CIF 贸易条款逐项拆解中国钢结构出口项目的到岸总成本，涵盖深化制造、装柜率、海运保险、目的港杂费、关税与内陆拖运。"
-coverImage: "/images/blog/import-steel-from-china-cost/cover.jpg"
+coverImage: "/images/blog/import-steel-from-china-cost/cover-real.jpg"
 publishedAt: "2026-09-09"
 updatedAt: "2026-12-29"
 ctaType: "send-project-requirements"

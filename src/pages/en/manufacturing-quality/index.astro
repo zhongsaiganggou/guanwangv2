@@ -282,25 +282,30 @@ const relatedLinks = [
         <h2>Quality Control by Manufacturing Stage</h2>
         <p>Quality control is integrated at every manufacturing stage, with specific inspection activities organized per project technical specifications and contract terms.</p>
       </div>
-      <div class="params-table-wrapper reveal">
-        <table class="params-table">
-          <thead>
-            <tr>
-              <th>Manufacturing Stage</th>
-              <th>Typical Quality Control Activities</th>
-            </tr>
-          </thead>
-          <tbody>
-            {qcStages.map(row => (
-              <tr>
-                <td>{row.stage}</td>
-                <td>{row.control}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p class="params-note reveal">Specific inspection methods, acceptance criteria and testing requirements are determined per project technical specifications and contract terms. Not all listed inspection activities are required for every project.</p>
+      <details class="zs-fold">
+        <summary>Expand Quality Control Table by Manufacturing Stage</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper reveal">
+            <table class="params-table">
+              <thead>
+                <tr>
+                  <th>Manufacturing Stage</th>
+                  <th>Typical Quality Control Activities</th>
+                </tr>
+              </thead>
+              <tbody>
+                {qcStages.map(row => (
+                  <tr>
+                    <td>{row.stage}</td>
+                    <td>{row.control}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="params-note reveal">Specific inspection methods, acceptance criteria and testing requirements are determined per project technical specifications and contract terms. Not all listed inspection activities are required for every project.</p>
+        </div>
+      </details>
     </div>
   </section>
 

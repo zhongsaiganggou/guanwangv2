@@ -249,18 +249,23 @@ const relatedLinks = [
         <h2>Container Loading Planning</h2>
         <p>Loading plans optimize space utilization, weight distribution and unloading convenience. Through rational member segmentation, container planning and careful loading, suitable projects can reduce freight costs.</p>
       </div>
-      <div class="params-table-wrapper">
-        <table class="params-table">
-          <thead>
-            <tr><th>Loading Factor</th><th>Consideration</th></tr>
-          </thead>
-          <tbody>
-            {loadingFactors.map((f) => (
-              <tr><td>{f.title}</td><td>{f.desc}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <details class="zs-fold">
+        <summary>Expand Container Loading Factors Table</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper">
+            <table class="params-table">
+              <thead>
+                <tr><th>Loading Factor</th><th>Consideration</th></tr>
+              </thead>
+              <tbody>
+                {loadingFactors.map((f) => (
+                  <tr><td>{f.title}</td><td>{f.desc}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
       <div class="blue-note">
         <strong>Freight cost optimization:</strong>
         Through rational member segmentation, container planning and careful loading, suitable projects can meaningfully reduce freight costs. The actual amount saved depends on component dimensions, weight, shipping route and loading conditions, and varies from project to project rather than being a fixed guarantee.
@@ -310,18 +315,23 @@ const relatedLinks = [
         <h2>Export Documentation & Coordination</h2>
         <p>ZhongSai supports preparation and coordination of export documents according to project requirements. Destination import permits, taxes and customs clearance responsibilities follow the Incoterms, contract and project agreement. ZhongSai does not replace the customer or their appointed customs broker for destination country customs clearance.</p>
       </div>
-      <div class="params-table-wrapper">
-        <table class="params-table">
-          <thead>
-            <tr><th>Document</th><th>Description</th></tr>
-          </thead>
-          <tbody>
-            {exportDocs.map((d) => (
-              <tr><td>{d.title}</td><td>{d.desc}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <details class="zs-fold">
+        <summary>Expand Export Documentation Checklist Table</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper">
+            <table class="params-table">
+              <thead>
+                <tr><th>Document</th><th>Description</th></tr>
+              </thead>
+              <tbody>
+                {exportDocs.map((d) => (
+                  <tr><td>{d.title}</td><td>{d.desc}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
     </div>
   </section>
 

@@ -254,25 +254,30 @@ const relatedLinks = [
         <h2>Engineering Inputs and Design Criteria</h2>
         <p>Structural design and detailing are based on project-specific design conditions confirmed at project start. Actual values, load combinations and safety factors are determined by project drawings, approved technical specifications and applicable local design codes.</p>
       </div>
-      <div class="params-table-wrapper reveal">
-        <table class="params-table">
-          <thead>
-            <tr>
-              <th>Project Condition</th>
-              <th>What We Need to Confirm</th>
-            </tr>
-          </thead>
-          <tbody>
-            {designInputs.map(row => (
-              <tr>
-                <td>{row.name}</td>
-                <td>{row.desc}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p class="params-note reveal">These are general confirmation items. Wind, snow, seismic and other conditions vary by project location and applicable code; all design inputs are confirmed per project based on client-provided information and local regulatory requirements.</p>
+      <details class="zs-fold">
+        <summary>Expand Engineering Inputs &amp; Design Criteria Table</summary>
+        <div class="zs-fold-body">
+          <div class="params-table-wrapper reveal">
+            <table class="params-table">
+              <thead>
+                <tr>
+                  <th>Project Condition</th>
+                  <th>What We Need to Confirm</th>
+                </tr>
+              </thead>
+              <tbody>
+                {designInputs.map(row => (
+                  <tr>
+                    <td>{row.name}</td>
+                    <td>{row.desc}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="params-note reveal">These are general confirmation items. Wind, snow, seismic and other conditions vary by project location and applicable code; all design inputs are confirmed per project based on client-provided information and local regulatory requirements.</p>
+        </div>
+      </details>
     </div>
   </section>
 

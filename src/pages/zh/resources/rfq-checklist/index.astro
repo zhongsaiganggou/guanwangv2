@@ -1,0 +1,319 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+const lang = 'zh';
+const title = '钢结构出口询价与图纸准备核对清单（可打印 / 存 PDF）｜中赛钢构';
+const description = '面向海外与工程买方的 A4 可打印钢结构询价核对清单，覆盖适用规范与荷载、尺寸与行车、钢材与防腐、围护板材及出口包装责任边界。';
+const sections = [
+  {
+    num: '01',
+    title: '项目位置、适用规范与设计荷载',
+    items: [
+      '项目所在国家、城市，以及沿海 / 内陆 / 工业区腐蚀环境说明',
+      '目的港名称，以及当地内陆运输限宽、限高、限重条件',
+      '适用设计规范（如 GB、AISC、EN、BS、AS/NZS、NSCP、TCVN 等）',
+      '基本风速/气旋或台风风区、雪荷载（如有）、抗震设防区与重要度等级',
+      '当地注册工程师（PE/RPEQ/CPEng）审图签章与政府报建责任边界',
+    ],
+  },
+  {
+    num: '02',
+    title: '建筑尺寸、跨度与行车参数',
+    items: [
+      '建筑用途（工业厂房、仓库物流、矿业设施、农业建筑、商业公共建筑）',
+      '总长 × 总宽 × 檐高、屋面坡度及柱距布置',
+      '所需无柱跨度与净高/堆垛高度（如有货架请附货架布局图）',
+      '桥式行车：吨位（t）、台数、工作级别、跨度及轨顶高度',
+      '夹层/设备荷载、活荷载及未来扩建预留需求',
+    ],
+  },
+  {
+    num: '03',
+    title: '钢材牌号、表面处理与防腐防火',
+    items: [
+      '指定钢材牌号（如 Q355B、S355、A572 Gr.50）及是否允许等效代换',
+      '连接方式偏好（高强螺栓现场拼接 / 车间焊接）',
+      '除锈等级（如 Sa 2.5 抛丸除锈）与表面粗糙度要求',
+      '防腐体系（ISO 12944 C2–C5M 环氧/聚氨酯各层 DFT）或热浸镀锌',
+      '防火涂料要求（如耐火极限及认证范围，如适用）',
+    ],
+  },
+  {
+    num: '04',
+    title: '屋面/墙面围护系统与洞口配件',
+    items: [
+      '供货范围：仅主钢构，还是主构 + 次构件 + 围护全套',
+      '围护板材：单层金属压型板或保温夹芯板（芯材类型与厚度）',
+      '保温规格（玻璃棉/岩棉/聚氨酯）、防潮隔汽层及铝箔贴面',
+      '采光带、屋脊通风器、百叶窗、天沟、落水管与泛水收边件',
+      '门窗洞口尺寸、卷帘门、雨棚及装卸货平台净空要求',
+    ],
+  },
+  {
+    num: '05',
+    title: '出口包装、质量检验与责任边界',
+    items: [
+      '预期柜型（20GP / 40HQ / 开顶柜）及是否按安装顺序配载',
+      '包装标准：钢制托架或符合 ISPM 15 的无树皮垫木（如澳大利亚检疫要求）',
+      '所需质检文件：材质证明（MTC）、无损检测比例、DFT 膜厚记录、试拼装/第三方见证',
+      '贸易条款与指定港口名称（如 FOB 深圳 / CIF 巴生港 / CIF 吉达港）',
+      '责任边界锁定：中赛制造出口供货 vs 当地土建基础、清关、许可与现场吊装',
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <section class="rfq-wrap">
+    <div class="container rfq-sheet">
+      <div class="rfq-topbar no-print">
+        <a href="/zh/resources/" class="rfq-back">&larr; 返回技术资料中心</a>
+        <div class="rfq-actions">
+          <button type="button" class="btn btn-primary" onclick="window.print()">打印 / 另存为 PDF</button>
+          <a href="/zh/contact/#quote-form" class="btn btn-outline">发送图纸获取报价</a>
+        </div>
+      </div>
+
+      <header class="rfq-head">
+        <p class="rfq-eyebrow">ZHONGSAI STEEL STRUCTURE &middot; 工程询价核对清单</p>
+        <h1>钢结构出口项目询价与图纸准备清单</h1>
+        <p class="rfq-intro">发起钢结构加工与出口询价前，可将本清单直接转发给结构工程师或采购同事逐项核对。锁定口径后再比价，可避免多家报价范围不一致及后期返工增项。</p>
+        <div class="rfq-meta-grid">
+          <div><span>项目名称：</span><i class="rfq-line"></i></div>
+          <div><span>国家 / 目的港：</span><i class="rfq-line"></i></div>
+          <div><span>期望交期：</span><i class="rfq-line"></i></div>
+          <div><span>填表人：</span><i class="rfq-line"></i></div>
+        </div>
+      </header>
+
+      <div class="rfq-sections">
+        {sections.map((sec) => (
+          <section class="rfq-section">
+            <h2><span class="rfq-num">{sec.num}</span>{sec.title}</h2>
+            <ul class="rfq-list">
+              {sec.items.map((item) => (
+                <li>
+                  <span class="rfq-box" aria-hidden="true"></span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+
+      <section class="rfq-notes">
+        <h2>补充说明 / 已附图纸清单</h2>
+        <div class="rfq-note-lines">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </section>
+
+      <footer class="rfq-foot">
+        <div>
+          <strong>中赛钢构 ZhongSai Steel Structure</strong> &mdash; 深化设计、制造加工与出口交付<br />
+          东莞与惠州制造基地 &middot; 最终设计与报价以确认图纸、荷载、当地规范与现场条件为准。
+        </div>
+        <div class="rfq-contact">
+          电话 / WhatsApp：<strong>+86 131 1327 0408</strong><br />
+          邮箱：<strong>zb@zhongsai-steelstructure.com</strong><br />
+          官网：<strong>zhongsai-steelstructure.com</strong>
+        </div>
+      </footer>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .rfq-wrap {
+    padding: 40px 0 64px;
+    background: #f3f1ea;
+  }
+  .rfq-sheet {
+    max-width: 920px;
+    background: #ffffff;
+    border: 1px solid #d7e1ec;
+    border-radius: 12px;
+    padding: 36px 40px;
+    box-shadow: 0 8px 28px rgba(15, 41, 66, 0.06);
+  }
+  .rfq-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .rfq-back {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #0f2942;
+    text-decoration: none;
+  }
+  .rfq-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .rfq-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #b45309;
+    margin-bottom: 8px;
+  }
+  .rfq-head h1 {
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    line-height: 1.25;
+    color: #0f2942;
+    margin-bottom: 12px;
+  }
+  .rfq-intro {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: #334155;
+    margin-bottom: 20px;
+  }
+  .rfq-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 24px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 26px;
+    font-size: 0.88rem;
+    color: #0f2942;
+    font-weight: 600;
+  }
+  .rfq-meta-grid > div {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .rfq-line {
+    flex: 1;
+    border-bottom: 1px solid #94a3b8;
+    height: 14px;
+    display: inline-block;
+  }
+  .rfq-section {
+    margin-bottom: 22px;
+    break-inside: avoid;
+  }
+  .rfq-section h2,
+  .rfq-notes h2 {
+    font-size: 1.05rem;
+    color: #0f2942;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #0f2942;
+  }
+  .rfq-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 22px;
+    background: #0f2942;
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border-radius: 4px;
+  }
+  .rfq-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .rfq-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.93rem;
+    line-height: 1.5;
+    color: #1e293b;
+  }
+  .rfq-box {
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    margin-top: 3px;
+    border: 1.5px solid #475569;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .rfq-notes {
+    margin-top: 20px;
+    break-inside: avoid;
+  }
+  .rfq-note-lines div {
+    height: 26px;
+    border-bottom: 1px dashed #cbd5e1;
+  }
+  .rfq-foot {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1.5px solid #0f2942;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.84rem;
+    line-height: 1.6;
+    color: #334155;
+  }
+  .rfq-contact {
+    text-align: right;
+  }
+  @media (max-width: 640px) {
+    .rfq-wrap {
+      padding: 20px 12px 48px;
+    }
+    .rfq-sheet {
+      padding: 22px 18px;
+    }
+    .rfq-meta-grid {
+      grid-template-columns: 1fr;
+    }
+    .rfq-contact {
+      text-align: left;
+    }
+  }
+  @media print {
+    :global(header),
+    :global(footer.site-footer),
+    :global(.floating-social),
+    :global(.zx-rail),
+    :global(.d-mobile-cta),
+    :global(.mobile-cta-bar),
+    :global(.back-to-top),
+    :global(.no-print),
+    .no-print {
+      display: none !important;
+    }
+    :global(main) {
+      padding-top: 0 !important;
+    }
+    .rfq-wrap {
+      padding: 0 !important;
+      background: #fff !important;
+    }
+    .rfq-sheet {
+      max-width: 100% !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+    }
+  }
+</style>
