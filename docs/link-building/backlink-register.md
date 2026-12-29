@@ -522,3 +522,33 @@
 - 连续无可投递：自 12-15 起至 12-28 已连续 **14 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39 LinkedIn 帖；12-27 为观测轮）。按任务书 §8 与 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**（本机 Chrome 恢复 LinkedIn 与简书登录、本人点发简书积压草稿、本人确认 HomeSquareCraft 跟进邮件及协会外联邮件），是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
 - 待本人接管：① 本机 Chrome 重新登录 LinkedIn（账号密码 + OTP，本人操作）；② 本机 Chrome 重新登录简书（手机号/验证码，本人操作），恢复后复核并发布 #36 草稿；③ 确认是否发送 HomeSquareCraft 跟进草稿（在原线程回复，补全署名）；④ MSI / SSSS / MSSA / BMAAK 外联邮件是否发送及署名/会费确认；⑤ TheConstructor 投稿包是否提交；⑥ Scribd 账号后台确认 #1 文档 410 删除原因与 Gmail 核验；⑦ BuildMost 是否注册（验证码属本人操作）。
 - Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
+
+## 二十二、2026-12-29 周二 Tier C 目录回查与新候选探测
+
+- 单位类型：周二 **Tier C 目录回查 + 1 个台账未记录过的免费自助目录探测**。本轮新增外链 **0 条**；未登录任何平台、未注册账号、未提交任何表单、未触碰密码/OTP/短信码/扫码/人机验证/验证码。
+- 日期：2026-12-29 周二。
+- 落地页复核（本轮实测，Production，非 Preview，桌面 Chrome UA HTTP GET）：
+  - `https://zhongsai-steelstructure.com/en/` → **200**（91,608 字节），标题 `ZhongSai Steel Structure | Design, Fabrication & Export`，`robots=index, follow`，canonical 指向自身。
+  - `https://zhongsai-steelstructure.com/zh/` → **200**（90,761 字节），标题 `中赛钢构｜钢结构设计、深化、制造与出口交付`，`robots=index, follow`，canonical 指向自身。
+- 目录回查结果：
+
+| # | 渠道 | 本轮状态 | 事实 | 结论 / 处置 |
+|---|---|---|---|---|
+| 6 | Hotfrog | **404** | 公开公司页第 **10** 次 404（11-27、12-01、12-04、12-06、12-08、12-15、12-20、12-22、12-27、12-29），标题 `404 \| Not Found - Hotfrog US Business Directory`；后台仍 Pending | 维持低频观察；60 天窗口约至 2027-01-19，不重复提交 |
+| 7 | Yellow Pages UAE | 200，无我方条目 | `/uae/zhongsai` 200（145,835 字节），`index, follow`，canonical 自身；正文 `1 results for Zhongsai Suppliers In UAE`，唯一结果 Timpex Global General Trading；无指向 `zhongsai-steelstructure.com` 的链接 | 维持待审核；不把路由页当已上线 |
+| 8 | go4WorldBusiness | 首页 200 | 首页 200（548,476 字节），canonical 自身；未登录、未触碰人机验证；无公开条目 URL | 状态不变（人机验证卡点） |
+| 28 | Link Centre | 200 / dofollow | profile 200（78,861 字节），`index, follow`，canonical 自身；2 条官网链接指向 `https://zhongsai-steelstructure.com`，均无 `rel`（dofollow） | 保留；仍是当前唯一可索引的 dofollow 目录资产 |
+| 13 | WhatLaunched | **平台内容异常** | 首页 200（112,186 字节）但标题仅 `whatlaunched.com`，正文已变为中文「AI 领域技术新闻时间线」（更新 04/03 08:44 UTC+8，条目日期 2026 年 4 月），`zhongsai` 0 次；`/sitemap.xml` 返回 `text/html`（111,819 字节），非 XML | 原 Pending 改为「**平台内容异常 / 待复核**」；不再按原 Launch 目录等待上线，不重复提交 |
+| 23 | NextGenTools | 200，无公开条目 | Python urllib 报 SSL 握手异常；`curl.exe` 复核：200（32,250 字节），标题 `NextGenTools — Find the right AI tool for your next task`，canonical 为首页，`zhongsai` 0 次 | 仍 Airtable 人工审核，无公开页 |
+| 候选 | IndustryStock | 403 | `/en/register` 仍为 403，标题 `Just a moment...`（Cloudflare 挑战） | 免费 Basic 资格与官网字段仍未核实；未绕过、未注册 |
+
+- 新候选探测：**Exporters.SG（exporters.sg）**（台账此前无记录）。首页 `https://www.exporters.sg/` → **200**（130,707 字节，标题 `Exporters.SG: Global B2B Marketplace. Source & Sell Globally`，canonical 自身）；猜测的 `/register.asp` → **404**；实际注册页 `/join/join_step1.asp` → **200**（49,943 字节，`Trial Membership Application - Exporters.SG`，30 天免费试用，字段含邮箱/密码/公司名/联系人/地址/电话/行业/国家）。卖家指南 200（108,306 字节，Updated 25 December 2026）：免费 Basic 10 条产品、50 个联系人，**产品描述与图片禁止写电话、邮箱、网址**，新 listing 需审核。会员页 200（122,117 字节）显示 `Drive Quality Traffic to Your Website` 仅在 Exporters Plus（US$69/月）与 Premium（US$195/月）权益中，不在 Basic；公开公司页抽样 `member_profile.asp?co_id=123300` 返回 `Are You Human Verification`（`noindex`），未绕过。未注册、未提交、未填写表单。结论：**不是免费官网外链渠道，仅登记为低优先级/付费门槛候选，不提交**。
+- 发布结果：本轮为目录回查轮，**无新发布条目、无草稿、无卡点解除**；0 新增外链、0 目录提交、0 账号注册。
+- 链接形态 / rel：无本轮新增链接；现存 #28 Link Centre 为 profile 直链（2 条均无 `rel`，dofollow，页面 `index, follow`）；#7 Yellow Pages UAE 无我方条目，无链接形态可记。
+- 观测回填结论：本轮非观测轮，无 24h / 7–14d 新观测；目录状态按上表更新，Link Centre 存活结论维持。
+- 渠道分级：**调整 2 项**——#13 WhatLaunched 由「Pending（Launch 2027-04-25）」改为「**平台内容异常 / 待复核**」；Exporters.SG 新增为「**低优先级/付费门槛候选（免费 Basic 无官网导流外链权益，不提交）**」。其余不调整（LinkedIn 维持 blocked: login；简书维持 blocked: login；Scribd 维持暂停；CSDN 卡点未解；知乎暂停第二篇；Telegraph 仅保留）。
+- 口径同步：仅更新固定填写信息模板中的旧 WhatsApp 号 `+86 131 9200 7378` / `wa.me/8613192007378` 为官网当前口径 **`+86 131 1327 0408` / `wa.me/8613113270408`**（`company-profile-pack.md`、`directory-targets.md` §六、`zh-overseas-targets.md` §六）；历史提交/历史记录不回改。
+- 连续无可投递：自 12-15 至 12-29 已连续 **15 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39 LinkedIn 帖）。按任务书 §8 与 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**，是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
+- 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② 本机 Chrome 登录简书（手机号/验证码，本人操作）并复核发布 #36 草稿；③ 确认是否发送 HomeSquareCraft 跟进草稿及 MSI / SSSS / MSSA / BMAAK 外联邮件；④ TheConstructor 投稿包是否提交；⑤ Scribd 账号后台确认 #1 文档 410 删除原因 + Gmail 核验；⑥ BuildMost / Exporters.SG / IndustryStock 是否投入人工复核或付费会员。
+- 证据：`observations/2026-12-29/directory-recheck.md`、`observations/2026-12-29/http-check.json`。
+- Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。

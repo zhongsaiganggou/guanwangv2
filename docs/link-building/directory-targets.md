@@ -115,7 +115,7 @@
 - 公司名：`Zhongsai Steel Structure Co., Ltd.`
 - 地址：`Yuanzhou Town, Boluo County, Huizhou, Guangdong, China`
 - 官网：`https://zhongsai-steelstructure.com`
-- 电话/WhatsApp：`+86 131 9200 7378`（https://wa.me/8613192007378）
+- 电话/WhatsApp：`+86 131 1327 0408`（https://wa.me/8613113270408）
 - 邮箱：`zb@zhongsai-steelstructure.com`
 - 简介：`company-profile-pack.md` 里的 EN 长描述
 - 分类：Fabricated Structural Metal Manufacturing；备选 Construction → Structural Steel Contractors
@@ -166,3 +166,16 @@
 - **NextGenTools**：`?s=zhongsai` 为通用目录首页（标题 NextGenTools），HTML 中 `zhongsai` 0 次；仍 Airtable 人工审核。
 - **Telegraph（非目录，附记）**：本轮恢复可达（200、`index, follow`、canonical 自身），但官网链接为 `rel="nofollow"`，结论由 dofollow 降为 nofollow 曝光；按 SOP §9 仅保留、不再新增。
 - 证据：`observations/2026-12-27/http-check.json`、`audit-report.md`。
+
+## 十一、2026-12-29 周二 Tier C 回查与候选探测
+
+- **Hotfrog**：公开页第 **10** 次 404（11-27、12-01、12-04、12-06、12-08、12-15、12-20、12-22、12-27、12-29），标题 `404 | Not Found - Hotfrog US Business Directory`；后台仍 Pending。60 天窗口约至 2027-01-19，继续低频观察、不重复提交。
+- **Yellow Pages UAE**：`/uae/zhongsai` 200（145,835 字节，`index, follow`，canonical 自身），正文 `1 results for Zhongsai Suppliers In UAE`，唯一结果仍是 Timpex Global General Trading，无我方条目；不把路由页当已上线。
+- **go4WorldBusiness**：首页 200（548,476 字节）；未登录、未触碰人机验证，无公开条目 URL，状态不变。
+- **Link Centre**：profile 200（78,861 字节）、`index, follow`、canonical 自身；2 条官网链接仍无 `rel`（dofollow）。仍是当前唯一可索引的 dofollow 目录资产。
+- **WhatLaunched**：首页 200（112,186 字节）但标题仅为 `whatlaunched.com`，内容已变为中文 AI 领域技术新闻时间线（更新 04/03 08:44 UTC+8，条目日期 2026 年 4 月），`zhongsai` 0 次；`/sitemap.xml` 返回 `text/html` 而非 XML。原 Pending（Launch 2027-04-25）改为 **平台内容异常 / 待复核**，不重复提交。
+- **NextGenTools**：Python urllib 报 SSL 握手异常，`curl.exe` 复核 `?s=zhongsai` 200（32,250 字节，标题 `NextGenTools — Find the right AI tool for your next task`，canonical 指向首页），HTML 中 `zhongsai` 0 次；仍 Airtable 人工审核，无公开页。
+- **IndustryStock**：`/en/register` 仍 403（Cloudflare 挑战），免费 Basic 资格仍未核实，未绕过。
+- **新候选探测：Exporters.SG（exporters.sg）**：首页 200（130,707 字节，`Exporters.SG: Global B2B Marketplace. Source & Sell Globally`）；`/register.asp` 404，实际注册页 `/join/join_step1.asp` 200（`Trial Membership Application - Exporters.SG`，30 天免费试用，字段含邮箱/密码/公司名/联系人/地址/电话/行业/国家）；卖家指南 200（Updated 25 December 2026）：免费 Basic 10 条产品、50 个联系人，**产品描述与图片禁止写电话/邮箱/网址**，新 listing 需审核；会员页显示 `Drive Quality Traffic to Your Website` 仅在 Plus（US$69/月）与 Premium（US$195/月）权益中，不在 Basic；公开公司页抽样触发 `Are You Human Verification`（noindex），未绕过。未注册、未提交表单。结论：**不是免费官网外链渠道，登记为低优先级/付费门槛候选，不提交**。
+- **证据**：`observations/2026-12-29/directory-recheck.md`、`observations/2026-12-29/http-check.json`。
+- **附注**：已同步固定填写信息中的 WhatsApp 为官网当前口径 `+86 131 1327 0408` / `https://wa.me/8613113270408`；历史提交记录不回改。

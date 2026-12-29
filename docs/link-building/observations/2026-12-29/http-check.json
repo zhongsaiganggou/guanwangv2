@@ -1,0 +1,178 @@
+{
+  "checked_at": "2026-12-29T10:34:01+08:00",
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "unit_type": "Tier C directory recheck + 1 unrecorded free self-serve directory probe",
+  "environment": "client:1044603:1395744648732007 (local Windows, international network via 127.0.0.1:10808)",
+  "method": "Python 3 urllib (desktop Chrome UA, HTTPS proxy 127.0.0.1:10808, HTTP GET follow redirects) for directory pages and landing pages; curl.exe for NextGenTools SSL fallback and WhatLaunched sitemap; HTML parsed for title / meta robots / link canonical / body text / outbound links and rel. No login, registration, form submission, OTP or CAPTCHA bypass.",
+  "production_landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "status": 200,
+      "bytes": 91608,
+      "title": "ZhongSai Steel Structure | Design, Fabrication & Export",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/en/",
+      "conclusion": "Production 200, indexable, canonical self"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "status": 200,
+      "bytes": 90761,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "robots": "index, follow",
+      "canonical": "https://zhongsai-steelstructure.com/zh/",
+      "conclusion": "Production 200, indexable, canonical self"
+    }
+  ],
+  "directory_entries": [
+    {
+      "num": "6",
+      "channel": "Hotfrog",
+      "url": "https://www.hotfrog.com/company/AaH23WvocA-rTJhVCwPfkg",
+      "status": 404,
+      "title": "404 | Not Found - Hotfrog US Business Directory",
+      "occurrence": "10th consecutive 404, 2026-12-29 (prior: 11-27, 12-01, 12-04, 12-06, 12-08, 12-15, 12-20, 12-22, 12-27)",
+      "conclusion": "Still Pending, no public page; 60-day window to about 2027-01-19; low-frequency watch only, do not resubmit"
+    },
+    {
+      "num": "7",
+      "channel": "Yellow Pages UAE",
+      "url": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "status": 200,
+      "bytes": 145835,
+      "title": "Zhongsai Suppliers in UAE",
+      "robots": "index, follow",
+      "canonical": "https://www.yellowpages-uae.com/uae/zhongsai",
+      "body_fact": "1 results for Zhongsai Suppliers In UAE; the only result is Timpex Global General Trading; no ZhongSai entry",
+      "own_links": [],
+      "conclusion": "Route/query page only, not a live ZhongSai listing; keep pending review"
+    },
+    {
+      "num": "8",
+      "channel": "go4WorldBusiness",
+      "url": "https://www.go4worldbusiness.com/",
+      "status": 200,
+      "bytes": 548476,
+      "title": "go4WorldBusiness | Global B2B Marketplace for Buyers & Suppliers",
+      "canonical": "https://www.go4worldbusiness.com/",
+      "own_links": [],
+      "conclusion": "Homepage reachable; no login attempt, no CAPTCHA touched, no public entry URL; status unchanged"
+    },
+    {
+      "num": "28",
+      "channel": "Link Centre",
+      "url": "https://www.linkcentre.com/profile/zhongsai/",
+      "status": 200,
+      "bytes": 78861,
+      "title": "Zhongsai Steel Structure | Steel Structure Manufacturing Profile | LinkCentre",
+      "robots": "index, follow",
+      "canonical": "https://www.linkcentre.com/profile/zhongsai/",
+      "own_links": [
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        },
+        {
+          "href": "https://zhongsai-steelstructure.com",
+          "rel": null
+        }
+      ],
+      "conclusion": "Profile live and indexable; two plain dofollow links to the official site; remains the only indexable dofollow directory asset"
+    },
+    {
+      "num": "13",
+      "channel": "WhatLaunched",
+      "url": "https://whatlaunched.com/",
+      "status": 200,
+      "bytes": 112186,
+      "title": "whatlaunched.com",
+      "canonical": null,
+      "robots": null,
+      "body_fact": "Domain now renders a Chinese AI technology news timeline headed 'whatlaunched.com AI 领域技术新闻时间线 更新于 04/03 08:44 (UTC+8)' with items dated April 2026; no ZhongSai mention",
+      "sitemap_check": {
+        "url": "https://whatlaunched.com/sitemap.xml",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 111819,
+        "fact": "Sitemap URL now returns HTML, not XML"
+      },
+      "conclusion": "Domain content has changed and no longer matches the recorded Launch directory; original Pending status flagged as platform abnormal / needs re-verification; do not resubmit"
+    },
+    {
+      "num": "23",
+      "channel": "NextGenTools",
+      "url": "https://nextgentools.me/?s=zhongsai",
+      "status": 200,
+      "bytes": 32250,
+      "title": "NextGenTools — Find the right AI tool for your next task",
+      "canonical": "https://nextgentools.me/",
+      "zhongsai_occurrences": 0,
+      "method": "curl.exe fallback after Python urllib SSL UNEXPECTED_EOF_WHILE_READING",
+      "conclusion": "No public ZhongSai entry; query returns directory homepage; remains pending Airtable manual review"
+    },
+    {
+      "num": "n/a",
+      "channel": "IndustryStock (candidate)",
+      "url": "https://www.industrystock.com/en/register",
+      "status": 403,
+      "title": "Just a moment...",
+      "conclusion": "Cloudflare challenge still present; free Basic eligibility and website field unverified; not bypassed, not registered"
+    }
+  ],
+  "new_candidate_probe": {
+    "channel": "Exporters.SG",
+    "recorded_before": false,
+    "home": {
+      "url": "https://www.exporters.sg/",
+      "status": 200,
+      "bytes": 130707,
+      "title": "Exporters.SG: Global B2B Marketplace. Source & Sell Globally",
+      "canonical": "https://www.exporters.sg/",
+      "zhongsai_occurrences": 0
+    },
+    "guessed_register_url": {
+      "url": "https://www.exporters.sg/register.asp",
+      "status": 404,
+      "title": "404 Error - Page Not Found"
+    },
+    "actual_join_page": {
+      "url": "https://www.exporters.sg/join/join_step1.asp",
+      "status": 200,
+      "bytes": 49943,
+      "title": "Trial Membership Application - Exporters.SG",
+      "facts": "30 day free trial application; fields include email, password, company name, contact name, address, telephone, industry, country; no CAPTCHA visible on the HTTP form; not registered or submitted"
+    },
+    "seller_guide": {
+      "url": "https://www.exporters.sg/resources/30/article-Seller-Guide-How-to-Sell-Products-on-Exporters-SG.html",
+      "status": 200,
+      "bytes": 108306,
+      "title": "Seller Guide - How to Sell Products on Exporters.SG",
+      "updated": "25 December 2026",
+      "facts": "Free Basic plan exists (10 product listings, 50 contacts); website addresses are not allowed in product descriptions or pictures; listings are reviewed before publishing; active seller marketplace"
+    },
+    "membership_page": {
+      "url": "https://www.exporters.sg/info/memberships/index.asp",
+      "status": 200,
+      "bytes": 122117,
+      "title": "Memberships - Exporters.SG",
+      "facts": "Basic is 30-day free trial with 10 product listings; 'Drive Quality Traffic to Your Website' is listed under Plus (US$69/month) and Premium (US$195/month), not under Basic"
+    },
+    "sample_public_profile": {
+      "url": "https://www.exporters.sg/member_profile.asp?co_id=123300",
+      "status": 200,
+      "bytes": 8582,
+      "title": "Exporters.SG - Are You Human Verification",
+      "robots": "noindex",
+      "facts": "Public member profile request triggered a human-verification page; not bypassed"
+    },
+    "conclusion": "Reachable, active B2B marketplace with a free Basic account, but the free plan does not advertise website-traffic links and the paid Plus/Premium tiers are where 'Drive Quality Traffic to Your Website' appears; seller rules forbid website URLs in product descriptions. Not a confirmed free backlink channel, so log only as a low-priority / paid-link-gated candidate and do not register or submit."
+  },
+  "summary": {
+    "new_backlinks": 0,
+    "new_directory_submissions": 0,
+    "new_registrations": 0,
+    "consecutive_zero_new_rounds": 15,
+    "last_actual_new_backlink": "2026-12-14 #39 LinkedIn post"
+  }
+}
