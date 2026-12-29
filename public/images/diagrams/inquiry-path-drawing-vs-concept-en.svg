@@ -13,20 +13,20 @@
   <line x1="40" y1="96" x2="920" y2="96" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
   
   <rect x="40" y="122" width="425" height="236" rx="16" fill="rgba(227,186,116,0.08)" stroke="rgba(227,186,116,0.5)"/>
-  <text x="64" y="160" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Path A | Have Drawings, BOQ or Tender</text>
+  <text x="64" y="160" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Path A | Existing Drawings, BOQ or Tender</text>
   <text x="64" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">1. Upload PDF / DWG drawings or Excel BOQ</text>
-  <text x="64" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. Engineers verify grade, coating &amp; scope</text>
-  <text x="64" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. Receive itemized fabrication + freight quote</text>
-  <rect x="64" y="286" width="250" height="40" rx="20" fill="#d4a756"/>
-  <text x="189" y="311" text-anchor="middle" fill="#0b1a28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800">Go to Steel Structure Quote →</text>
+  <text x="64" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. Engineers perform Tekla detailing &amp; review</text>
+  <text x="64" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. Receive itemized fabrication &amp; export quote</text>
+  <rect x="64" y="286" width="258" height="40" rx="20" fill="#d4a756"/>
+  <text x="193" y="311" text-anchor="middle" fill="#0b1a28" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800">Upload for Detailing &amp; Quote →</text>
 
   <rect x="495" y="122" width="425" height="236" rx="16" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.45)"/>
-  <text x="519" y="160" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Path B | Land Size Only, No Drawings Yet</text>
-  <text x="519" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">1. Share L × W × Eave Height, use &amp; crane need</text>
-  <text x="519" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. Explore layout in the 3D Configurator</text>
-  <text x="519" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. Get preliminary framing &amp; budget guidance</text>
-  <rect x="519" y="286" width="260" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
-  <text x="649" y="311" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Try 3D Configurator / Contact →</text>
+  <text x="519" y="160" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Path B | No Drawings (Custom Design Ready)</text>
+  <text x="519" y="196" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">1. Share land size, building use &amp; crane specs</text>
+  <text x="519" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">2. Optional 3D visual preview (not drawings)</text>
+  <text x="519" y="256" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14">3. Engineers custom-design drawings &amp; budget</text>
+  <rect x="519" y="286" width="268" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
+  <text x="653" y="311" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Request Custom Design / 3D Preview →</text>
   
   <text x="40" y="395" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Tip: Sharing your project city/country, target dimensions, and building use enables an engineer review within 24 hours.</text>
 </svg>

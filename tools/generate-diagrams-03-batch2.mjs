@@ -151,37 +151,37 @@ function makeInquiryPath(zh) {
   const inner = zh
     ? `
   <rect x="40" y="122" width="425" height="236" rx="16" fill="rgba(227,186,116,0.08)" stroke="rgba(227,186,116,0.5)"/>
-  <text x="64" y="160" fill="#e3ba74" font-family="${FONT}" font-size="17" font-weight="800">路径 A｜已有图纸、BOQ 或标书</text>
-  <text x="64" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. 上传 PDF / DWG / Excel BOQ 清单</text>
-  <text x="64" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. 工程师核对材质、涂装与供货范围边界</text>
-  <text x="64" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. 输出分项制造报价 + 集装箱海运估算</text>
-  <rect x="64" y="286" width="230" height="40" rx="20" fill="#d4a756"/>
-  <text x="179" y="311" text-anchor="middle" fill="#0b1a28" font-family="${FONT}" font-size="14" font-weight="800">入口：在线报价与图纸上传页 →</text>
+  <text x="64" y="160" fill="#e3ba74" font-family="${FONT}" font-size="17" font-weight="800">路径 A｜已有设计图、BOQ 或标书</text>
+  <text x="64" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. 上传 PDF / DWG 设计图或 Excel 清单</text>
+  <text x="64" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. 工程师为您做 Tekla 深化与节点复核</text>
+  <text x="64" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. 输出分项制造报价 + 出口装柜海运方案</text>
+  <rect x="64" y="286" width="248" height="40" rx="20" fill="#d4a756"/>
+  <text x="188" y="311" text-anchor="middle" fill="#0b1a28" font-family="${FONT}" font-size="14" font-weight="800">入口：传图深化与精准报价页 →</text>
 
   <rect x="495" y="122" width="425" height="236" rx="16" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.45)"/>
-  <text x="519" y="160" fill="#7dd3fc" font-family="${FONT}" font-size="17" font-weight="800">路径 B｜仅有地块尺寸、尚未出图</text>
-  <text x="519" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. 提供长 × 宽 × 檐高、用途与是否带行车</text>
-  <text x="519" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. 先用 3D 建筑配置器可视化试算体量</text>
-  <text x="519" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. 获取初步结构选型建议与预算区间参考</text>
-  <rect x="519" y="286" width="240" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
-  <text x="639" y="311" text-anchor="middle" fill="#f8fafc" font-family="${FONT}" font-size="14" font-weight="700">入口：3D 建筑配置器 / 联系咨询 →</text>
+  <text x="519" y="160" fill="#7dd3fc" font-family="${FONT}" font-size="17" font-weight="800">路径 B｜尚未出图（支持按需定制设计）</text>
+  <text x="519" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. 提供地块尺寸、建筑用途与行车需求</text>
+  <text x="519" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. 可先用 3D 概念预览直观沟通（非施工图）</text>
+  <text x="519" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. 由中赛工程师专门为您定制设计图纸与报价</text>
+  <rect x="519" y="286" width="254" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
+  <text x="646" y="311" text-anchor="middle" fill="#f8fafc" font-family="${FONT}" font-size="14" font-weight="700">入口：提交需求定制设计 / 3D 预览 →</text>
   `
     : `
   <rect x="40" y="122" width="425" height="236" rx="16" fill="rgba(227,186,116,0.08)" stroke="rgba(227,186,116,0.5)"/>
-  <text x="64" y="160" fill="#e3ba74" font-family="${FONT}" font-size="17" font-weight="800">Path A | Have Drawings, BOQ or Tender</text>
+  <text x="64" y="160" fill="#e3ba74" font-family="${FONT}" font-size="17" font-weight="800">Path A | Existing Drawings, BOQ or Tender</text>
   <text x="64" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. Upload PDF / DWG drawings or Excel BOQ</text>
-  <text x="64" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. Engineers verify grade, coating &amp; scope</text>
-  <text x="64" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. Receive itemized fabrication + freight quote</text>
-  <rect x="64" y="286" width="250" height="40" rx="20" fill="#d4a756"/>
-  <text x="189" y="311" text-anchor="middle" fill="#0b1a28" font-family="${FONT}" font-size="14" font-weight="800">Go to Steel Structure Quote →</text>
+  <text x="64" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. Engineers perform Tekla detailing &amp; review</text>
+  <text x="64" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. Receive itemized fabrication &amp; export quote</text>
+  <rect x="64" y="286" width="258" height="40" rx="20" fill="#d4a756"/>
+  <text x="193" y="311" text-anchor="middle" fill="#0b1a28" font-family="${FONT}" font-size="14" font-weight="800">Upload for Detailing &amp; Quote →</text>
 
   <rect x="495" y="122" width="425" height="236" rx="16" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.45)"/>
-  <text x="519" y="160" fill="#7dd3fc" font-family="${FONT}" font-size="17" font-weight="800">Path B | Land Size Only, No Drawings Yet</text>
-  <text x="519" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. Share L × W × Eave Height, use &amp; crane need</text>
-  <text x="519" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. Explore layout in the 3D Configurator</text>
-  <text x="519" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. Get preliminary framing &amp; budget guidance</text>
-  <rect x="519" y="286" width="260" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
-  <text x="649" y="311" text-anchor="middle" fill="#f8fafc" font-family="${FONT}" font-size="14" font-weight="700">Try 3D Configurator / Contact →</text>
+  <text x="519" y="160" fill="#7dd3fc" font-family="${FONT}" font-size="17" font-weight="800">Path B | No Drawings (Custom Design Ready)</text>
+  <text x="519" y="196" fill="#f8fafc" font-family="${FONT}" font-size="14">1. Share land size, building use &amp; crane specs</text>
+  <text x="519" y="226" fill="#cbd5e1" font-family="${FONT}" font-size="14">2. Optional 3D visual preview (not drawings)</text>
+  <text x="519" y="256" fill="#cbd5e1" font-family="${FONT}" font-size="14">3. Engineers custom-design drawings &amp; budget</text>
+  <rect x="519" y="286" width="268" height="40" rx="20" fill="rgba(96,165,250,0.22)" stroke="#7dd3fc"/>
+  <text x="653" y="311" text-anchor="middle" fill="#f8fafc" font-family="${FONT}" font-size="14" font-weight="700">Request Custom Design / 3D Preview →</text>
   `;
   return wrapSvg(title, sub, foot, inner, 415);
 }
