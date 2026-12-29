@@ -30,18 +30,38 @@ function getSlugZh(id) {
   return id.replace('zh/', '').replace('.md', '');
 }
 
+// 分类中文化映射，避免中文页出现英文分类标签
+const CAT_ZH: Record<string, string> = {
+  'Installation & Technical': '安装与技术',
+  'Materials & Components': '材料与构件',
+  'Manufacturing & Quality': '制造与质量',
+  'Cost & Planning': '造价与规划',
+  'Import & Shipping': '出口与海运',
+  'Supplier Selection': '供应商选择',
+};
+
 // 从Content Collections获取CMS发布的中文文章
 const cmsPostsZh = await getCollection('blog', ({ data }) => {
   return data.language === 'zh' && data.status === 'published';
 });
 
-const cmsArticlesZh = cmsPostsZh.map(post => ({
-  title: post.data.title,
-  category: post.data.category,
-  summary: post.data.excerpt || post.data.metaDescription || '',
-  href: '/zh/blog/' + getSlugZh(post.id) + '/',
-  coverImage: post.data.coverImage,
-}));
+const cmsArticlesZh = cmsPostsZh.map(post => {
+  const rawCat = post.data.category || 'Installation & Technical';
+  return {
+    title: post.data.title,
+    categoryKey: rawCat,
+    categoryLabel: CAT_ZH[rawCat] || rawCat,
+    summary: post.data.excerpt || post.data.metaDescription || '',
+    href: '/zh/blog/' + getSlugZh(post.id) + '/',
+    coverImage: post.data.coverImage,
+  };
+});
+
+const categoryCountsZh = cmsArticlesZh.reduce((acc, a) => {
+  acc[a.categoryKey] = (acc[a.categoryKey] || 0) + 1;
+  return acc;
+}, {} as Record<string, number>);
+const categoriesZh = Object.entries(categoryCountsZh).sort((a, b) => b[1] - a[1]);
 ---
 
 <BaseLayout title={title} description={description} lang={lang}>
@@ -133,22 +153,59 @@ const cmsArticlesZh = cmsPostsZh.map(post => ({
         <p>深入了解钢结构项目从设计、制造到出口交付的技术细节与采购知识。</p>
       </div>
       {cmsArticlesZh.length > 0 ? (
-        <div class="feature-grid">
-          {cmsArticlesZh.map((article, i) => (
-            <a href={article.href} class={`feature-card reveal reveal-delay-${(i % 3) + 1}`} style="text-decoration: none; color: inherit;">
-              <div class="feature-body">
-                {article.category && <span class="eyebrow" style="color: #1a56db; font-size: 12px; font-weight: 600;">{article.category}</span>}
-                <h3>{article.title}</h3>
-                {article.summary && <p>{article.summary}</p>}
-              </div>
-            </a>
-          ))}
+        <div data-ap-article-filter>
+          <div class="ap-filter-bar" role="tablist" aria-label="文章分类筛选">
+            <button type="button" class="ap-filter-pill is-active" data-ap-cat="all" aria-pressed="true">全部 ({cmsArticlesZh.length})</button>
+            {categoriesZh.map(([key, cnt]) => (
+              <button type="button" class="ap-filter-pill" data-ap-cat={key} aria-pressed="false">{CAT_ZH[key] || key} ({cnt})</button>
+            ))}
+          </div>
+          <div class="ap-news-grid">
+            {cmsArticlesZh.map((article) => (
+              <a href={article.href} class="ap-news-card" data-ap-item-cat={article.categoryKey}>
+                {article.coverImage && (
+                  <div class="ap-news-media">
+                    <img src={article.coverImage} alt={article.title} loading="lazy" decoding="async" width="640" height="400" />
+                  </div>
+                )}
+                <div class="ap-news-body">
+                  {article.categoryLabel && <span class="ap-news-cat">{article.categoryLabel}</span>}
+                  <h3>{article.title}</h3>
+                  {article.summary && <p>{article.summary}</p>}
+                  <span class="ap-news-more">阅读全文 →</span>
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
       ) : (
         <p style="text-align: center; color: #888; padding: 40px 0;">暂无技术文章</p>
       )}
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var wrap = document.querySelector('[data-ap-article-filter]');
+      if (!wrap) return;
+      var btns = wrap.querySelectorAll('[data-ap-cat]');
+      var cards = wrap.querySelectorAll('[data-ap-item-cat]');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cat = btn.getAttribute('data-ap-cat');
+          btns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          cards.forEach(function (card) {
+            var match = cat === 'all' || card.getAttribute('data-ap-item-cat') === cat;
+            card.hidden = !match;
+          });
+        });
+      });
+    })();
+  </script>
 
   <!-- Quote -->
   <section class="detail-section" id="quote">

@@ -12,45 +12,52 @@ const canonical = 'https://zhongsai-steelstructure.com/en/resources/';
 const articles = [
   {
     title: 'How to Import Steel Structure from China — Complete Guide',
-    category: 'Import & Procurement',
+    category: 'Import & Shipping',
     summary: 'Step-by-step guide to importing prefabricated steel structures from China — from project requirements and drawings coordination to fabrication, packing, container loading, export documentation and overseas technical guidance.',
     href: '/en/blog/how-to-import-steel-structure-from-china-complete-guide/',
+    coverImage: '/images/export/container-loading-310_web.jpg',
   },
   {
     title: 'How to Import Steel Structure from China to Africa',
-    category: 'Import & Procurement',
+    category: 'Import & Shipping',
     summary: 'Key considerations for African projects importing steel structures from China — project specification, port logistics, container planning, documentation coordination and local erection team preparation.',
     href: '/en/blog/how-to-import-steel-structure-from-china-to-africa/',
+    coverImage: '/images/blog/import-steel-from-china-cost/cover-real.jpg',
   },
   {
     title: 'Steel Structure Shipping Cost from China',
-    category: 'Logistics & Cost',
+    category: 'Cost & Planning',
     summary: 'Understanding the factors that affect steel structure shipping costs from China — volume, weight, container type, destination port, packing method, seasonality and total landed cost planning.',
     href: '/en/blog/shipping-cost-steel-structure-from-china/',
+    coverImage: '/images/export/container-loading-256_web.jpg',
   },
   {
     title: 'Steel Structure Container Loading Guide',
-    category: 'Logistics & Delivery',
+    category: 'Import & Shipping',
     summary: 'How fabricated steel members are packed and loaded into containers — member marking, packing sequence, container space planning, loading coordination and documentation for smooth destination receiving.',
     href: '/en/blog/steel-structure-container-loading-guide/',
+    coverImage: '/images/blog/packing-loading-steel-export/loading.jpg',
   },
   {
     title: 'Steel Warehouse Cost: Factors Affecting Price from China',
-    category: 'Cost & Pricing',
+    category: 'Cost & Planning',
     summary: 'What determines steel warehouse pricing — building dimensions, span, height, steel quantity, crane requirements, cladding, coating, project specifications, destination and shipping arrangement.',
     href: '/en/blog/steel-warehouse-cost-complete-guide/',
+    coverImage: '/images/products/app-warehouse-logistics.jpg',
   },
   {
     title: 'Steel Workshop Cost: What Determines Factory Building Price?',
-    category: 'Cost & Pricing',
+    category: 'Cost & Planning',
     summary: 'What drives steel workshop and factory building cost — span, eave height, crane and equipment loads, steel tonnage, local wind and seismic loads, cladding, fire and corrosion protection, foundation interface, transport and erection — and the information needed for an accurate quotation.',
     href: '/en/blog/steel-workshop-cost-factory-building-price/',
+    coverImage: '/images/products/app-industrial-manufacturing.jpg',
   },
   {
     title: 'How to Choose a Steel Structure Manufacturer in China',
     category: 'Supplier Selection',
     summary: 'A practical evaluation framework for overseas buyers — company identity verification, manufacturing capability, quality control, technical communication, export experience, project references and buyer checklist.',
     href: '/en/blog/how-to-choose-steel-structure-supplier/',
+    coverImage: '/images/manufacturing/real/qc-inspection.jpg',
   },
 ];
 
@@ -77,6 +84,13 @@ const cmsArticles = cmsPosts
   }));
 
 const allArticles = [...articles, ...cmsArticles];
+
+const categoryCountsEn = allArticles.reduce((acc, a) => {
+  const k = a.category || 'Installation & Technical';
+  acc[k] = (acc[k] || 0) + 1;
+  return acc;
+}, {} as Record<string, number>);
+const categoriesEn = Object.entries(categoryCountsEn).sort((a, b) => b[1] - a[1]);
 
 const engineeringResources = [
   { title: 'Project Planning (Site Without Drawings)', href: '/en/project-planning/', desc: 'Start from site size and intended use to define a preliminary scheme direction, structural options and the document list' },
@@ -130,20 +144,56 @@ const engineeringResources = [
         <h2>Featured Engineering Guides</h2>
         <p>Technical articles covering the full project lifecycle — from initial planning and import procedures to cost factors, shipping logistics and container delivery.</p>
       </div>
-      <div class="feature-grid feature-grid-lead">
-        {allArticles.map((article, i) => (
-          <a href={article.href} class={`feature-card reveal reveal-delay-${(i % 3) + 1}`} style="text-decoration: none; color: inherit; display: flex; flex-direction: column;">
-            <div class="feature-body" style="flex: 1; display: flex; flex-direction: column;">
-              <span style="font-size: 12px; font-weight: 600; color: #1a56db; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">{article.category}</span>
-              <h3 style="margin-bottom: 10px;">{article.title}</h3>
-              <p style="flex: 1;">{article.summary}</p>
-              <span style="font-weight: 600; color: #1a56db; margin-top: 12px; display: inline-block;">Read Article →</span>
-            </div>
-          </a>
-        ))}
+      <div data-ap-article-filter>
+        <div class="ap-filter-bar" role="tablist" aria-label="Filter articles by category">
+          <button type="button" class="ap-filter-pill is-active" data-ap-cat="all" aria-pressed="true">All ({allArticles.length})</button>
+          {categoriesEn.map(([key, cnt]) => (
+            <button type="button" class="ap-filter-pill" data-ap-cat={key} aria-pressed="false">{key} ({cnt})</button>
+          ))}
+        </div>
+        <div class="ap-news-grid">
+          {allArticles.map((article) => (
+            <a href={article.href} class="ap-news-card" data-ap-item-cat={article.category || 'Installation & Technical'}>
+              {article.coverImage && (
+                <div class="ap-news-media">
+                  <img src={article.coverImage} alt={article.title} loading="lazy" decoding="async" width="640" height="400" />
+                </div>
+              )}
+              <div class="ap-news-body">
+                {article.category && <span class="ap-news-cat">{article.category}</span>}
+                <h3>{article.title}</h3>
+                {article.summary && <p>{article.summary}</p>}
+                <span class="ap-news-more">Read Article →</span>
+              </div>
+            </a>
+          ))}
+        </div>
       </div>
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var wrap = document.querySelector('[data-ap-article-filter]');
+      if (!wrap) return;
+      var btns = wrap.querySelectorAll('[data-ap-cat]');
+      var cards = wrap.querySelectorAll('[data-ap-item-cat]');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cat = btn.getAttribute('data-ap-cat');
+          btns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          cards.forEach(function (card) {
+            var match = cat === 'all' || card.getAttribute('data-ap-item-cat') === cat;
+            card.hidden = !match;
+          });
+        });
+      });
+    })();
+  </script>
 
   <!-- Engineering Resources -->
   <section class="detail-section alt">
