@@ -118,7 +118,7 @@ export const projects = [
       en: 'CHS950×50 and UB914×419×446.4 sections, 110,000 D25×100 shear studs.',
       zh: '采用 CHS950×50、UB914×419×446.4 等材料，11 万颗 D25×100 栓钉。',
     },
-    img: '/images/projects/overseas/singapore-airport-t2-connect.jpg',
+    img: '/images/design/d/project-singapore-t2-kingpost.jpg',
     href: '/en/projects/singapore-airport-t2-connect/',
     hrefZh: '/zh/projects/singapore-airport-t2-connect/',
   },

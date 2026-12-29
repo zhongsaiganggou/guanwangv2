@@ -33,7 +33,7 @@ Steel is the usual material choice for these buildings for practical reasons:
 
 These are general properties of steel-framed aviation buildings. The actual span, height, member sizes and door configuration for a specific project still depend on the aircraft types to be served, the local design loads and the applicable building code.
 
-![Steel structure used for an overseas airport connector project](/images/projects/overseas/singapore-airport-t2-connect.jpg)
+![Heavy tubular steel columns fabricated for an overseas airport connector project](/images/design/d/project-singapore-t2-kingpost.jpg)
 
 ## Hangar types — which configuration fits the operation
 

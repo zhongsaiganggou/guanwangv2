@@ -33,7 +33,7 @@ translationKey: "aircraft-hangar-steel-building-guide"
 
 具体项目的跨度、净高、构件截面和开门配置，仍取决于待服务机型、当地设计荷载和适用规范。
 
-![海外机场连接项目的钢结构应用（真实项目照片）](/images/projects/overseas/singapore-airport-t2-connect.jpg)
+![海外机场连接项目重型钢管柱车间实拍](/images/design/d/project-singapore-t2-kingpost.jpg)
 
 ## 机库类型——按运营需求选配置
 
