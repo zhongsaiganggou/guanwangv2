@@ -122,9 +122,9 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'EN 1090-1 CE（EXC2）', desc: '钢结构构件，EN 1090-1:2009+A1:2011，执行等级最高 EXC2', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD.（东莞谢岗）', no: '1381-CPR-902', valid: '有条件有效——在协调标准及制造/工厂生产控制条件未发生重大变化期间有效，并须接受监督审核' },
-  { name: 'ISO 3834-2', desc: '钢结构件熔焊，EN ISO 3834-2:2021', holder: 'PEAKKONG SPECIAL STEEL TECHNOLOGY (GUANGDONG) CO., LTD.（东莞谢岗）', no: '24/1028-3834', valid: '2024-01-10 至 2027-01-09' },
-  { name: 'CIDB IBS', desc: '金属框架体系——桥梁与钢结构构件（Distributor 类别）', holder: 'CFS TRADING & CONSTRUCTION SDN. BHD.（1582006-U）；登记工厂：HUIZHOU HUIJING STEEL STRUCTURE CO., LTD.（惠州博罗）', no: 'IBS231/039', valid: '2026-01-23 至 2027-01-23' }
+  { name: 'EN 1090-1 CE（EXC2）', desc: '钢结构构件，EN 1090-1，执行等级最高 EXC2', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' },
+  { name: 'ISO 3834-2', desc: '钢结构件熔焊质量管理体系（EN ISO 3834-2）', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' },
+  { name: '马来西亚 CIDB IBS', desc: '金属框架体系——桥梁与钢结构构件', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' }
 ];
 
 
@@ -400,12 +400,12 @@ const relatedLinks = [
           <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
             <h4>{cert.name}</h4>
             <p>{cert.desc}</p>
-            <span class="cert-meta">证书编号：{cert.no} · 持证人：{cert.holder} · 有效期：{cert.valid}</span>
+            <span class="cert-meta">{cert.note}</span>
           </div>
         ))}
       </div>
       <div style="margin-top: 20px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>证书主体、证书编号、有效期和适用范围应以原始证书文件为准。如证书由制造基地或关联制造实体持有而非出口公司本体，将明确说明主体关系。我们不主张不适用于相关主体或范围的认证。</p>
+        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>相关国际与区域认证由合作持证体系提供支持，具体适用范围与项目合规要求在报价前对照证书原件核对为准。</p>
       </div>
     </div>
   </section>

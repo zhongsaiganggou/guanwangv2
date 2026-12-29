@@ -95,7 +95,7 @@ const faqs = [
   },
   {
     q: '中赛能配合马来西亚 CIDB 认证要求吗？',
-    a: '可以。针对马来西亚项目，马来西亚合作方 CFS Trading & Construction Sdn Bhd 持有 CIDB IBS 经销商类别注册（非中赛自身证书，证书号 IBS231/039），登记工厂为惠州市汇景钢结构有限公司，覆盖金属框架和钢结构构件。中赛可按该注册要求协调设计深化、节点开发和制造文件。当地审批、注册工程师签章和法定合规仍按项目由业主或其指定的当地持牌工程师负责。'
+    a: '可以。面向马来西亚项目，中赛具备 CIDB IBS 认证供货支持（覆盖金属框架与钢结构构件），可按项目要求协调设计深化、节点开发、制造交付与资质文件提交；具体适用范围以原件核验为准。当地审批、注册工程师签章和法定合规仍按项目由业主或其指定的当地持牌工程师负责。'
   },
   {
     q: '中赛提供当地注册工程师签章吗？',
@@ -133,15 +133,26 @@ const relatedLinks = [
 
   <CommercialQuickNav lang={lang} />
 
-  <!-- Hero Evidence Strip -->
-  <section class="detail-section" style="padding-top: 0;">
+  <!-- Hero Keynote Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 18px;">
     <div class="container">
-      <div class="hero-strip">
-        <span>图纸审核</span>
-        <span>结构协调</span>
-        <span>加工图深化</span>
-        <span>制造接口</span>
-        <span>出口交付</span>
+      <div class="ap-metric-strip">
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="20">20</span><span class="ap-metric-unit">+</span></div>
+          <div class="ap-metric-label">年钢结构深化与制造经验</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="15">15</span><span class="ap-metric-unit">+</span></div>
+          <div class="ap-metric-label">年海外项目出口交付</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="6">6</span><span class="ap-metric-unit">步</span></div>
+          <div class="ap-metric-label">图纸评审到现场技术闭环</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="5">5</span><span class="ap-metric-unit">套</span></div>
+          <div class="ap-metric-label">可协调国际设计规范体系</div>
+        </div>
       </div>
     </div>
   </section>
@@ -196,68 +207,124 @@ const relatedLinks = [
   <!-- 3D 在线设计：紧接「暂无完整图纸」资料清单，方案初期先用三维明确建筑条件 -->
   <DesignToolPromo lang="zh" context="engineering" source="planning" variant="banner" />
 
-  <!-- 02 / 从项目图纸到可制造构件 — 真实工程证据 -->
-  <section class="detail-section">
+  <!-- 02 / 从项目图纸到可制造构件 — 深色工业 Bento 画廊 -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">工程证据</p>
+        <p class="section-index">02 · 工程证据</p>
         <h2>从项目图纸到可制造构件</h2>
         <p>中赛工程团队基于 Tekla / BIM 模型进行深化，输出加工图、节点详图和制造文档，并直接衔接工厂下料、装配与焊接。以下为真实工程深化与图纸交底样例，客户及项目敏感信息已脱敏处理。</p>
       </div>
-      <div class="evidence-strip">
-        <figure class="evidence-item reveal">
-          <img src="/images/engineering/tekla-model.webp" alt="Tekla BIM三维钢结构模型，展示梁柱桁架节点关系" loading="lazy">
-          <figcaption>Tekla / BIM 三维模型 · 实际模型根据项目建立</figcaption>
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-7">
+          <div class="ap-bento-media ap-bento-media--tall">
+            <img src="/images/engineering/tekla-model.webp" alt="Tekla BIM三维钢结构模型，展示梁柱桁架节点关系" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">TEKLA / BIM 3D</span>
+            <h3>三维结构与节点深化模型</h3>
+            <p>构件尺寸、孔位、焊缝与螺栓在三维模型中提前校核，减少现场错漏与返工。</p>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-1">
-          <img src="/images/manufacturing/process/01-drawing-review.webp" alt="工程师在车间核对项目图纸与加工信息" loading="lazy">
-          <figcaption>图纸评审与加工交底</figcaption>
+        <figure class="ap-bento-card ap-span-5">
+          <div class="ap-bento-media ap-bento-media--tall">
+            <img src="/images/manufacturing/process/01-drawing-review.webp" alt="工程师在车间核对项目图纸与加工信息" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">HANDOVER</span>
+            <h3>图纸评审与车间加工交底</h3>
+            <p>深化图纸直接对接生产工艺、下料切割与焊接班组，确保可制造性。</p>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-2">
-          <img src="/images/engineering/workflow/step-06-drawing-approval.webp" alt="图纸确认与批准流程" loading="lazy">
-          <figcaption>加工前图纸确认与批准</figcaption>
+        <figure class="ap-bento-card ap-span-5">
+          <div class="ap-bento-media">
+            <img src="/images/engineering/workflow/step-06-drawing-approval.webp" alt="图纸确认与批准流程" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">APPROVAL GATE</span>
+            <h3>加工前图纸确认与批准</h3>
+            <p>关键节点与尺寸经客户或工程师书面确认后再放行制造。</p>
+          </figcaption>
+        </figure>
+        <figure class="ap-bento-card ap-span-7">
+          <div class="ap-bento-media">
+            <img src="/images/engineering/design-office/design-office-cad-work.webp" alt="设计部深化工作台：工程师基于项目图纸在 CAD 中进行节点深化与加工图协调" loading="lazy" width="900" height="900">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">DESIGN OFFICE</span>
+            <h3>设计部深化工作台</h3>
+            <p>基于项目图纸在 CAD / Tekla 中完成节点深化、BOM 汇总与加工图协调。</p>
+          </figcaption>
         </figure>
       </div>
-      <figure class="office-evidence reveal">
-        <img src="/images/engineering/design-office/design-office-cad-work.webp" alt="设计部深化工作台：工程师基于项目图纸在 CAD 中进行节点深化与加工图协调" loading="lazy" width="900" height="900">
-        <figcaption>设计部深化工作台 — 基于项目图纸进行节点深化与加工图协调</figcaption>
-      </figure>
-      <p class="params-note reveal"><strong>范围说明：</strong>中赛在约定的项目范围内提供结构工程技术支持、深化和制造文档。结构设计责任由项目合同、批准图纸和适用的专业要求确定；当地审批与注册工程师签章仍按项目由业主或其指定的当地持牌工程师负责。</p>
+      <p class="params-note reveal" style="margin-top: 24px;"><strong>范围说明：</strong>中赛在约定的项目范围内提供结构工程技术支持、深化和制造文档。结构设计责任由项目合同、批准图纸和适用的专业要求确定；当地审批与注册工程师签章仍按项目由业主或其指定的当地持牌工程师负责。</p>
     </div>
   </section>
 
-  <!-- 03 / 工程设计与深化流程 -->
+  <!-- 03–05 / 工程流程、交付物与输入条件（Apple 胶囊分段交互） -->
   <section class="detail-section alt">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">工作流程</p>
-        <h2>工程设计与深化工作流程</h2>
-        <p>从项目资料评审到制造放行和现场技术支持，每个阶段都有质量控制与审核节点，确保图纸准确、可制造并与现场衔接。</p>
+        <p class="section-index">03 · 工程体系</p>
+        <h2>工程深化流程、交付物与设计输入</h2>
+        <p>点击下方胶囊标签快速切换查看 6 步深化流程、图纸与节点交付物，以及项目启动前需确认的设计输入条件。</p>
       </div>
-      <div class="eng-flow">
-        {engSteps.map((step, i) => (
-          <div class={`process-step reveal reveal-delay-${(i % 3) + 1}`}>
-            <div class="step-num">{step.num}</div>
-            <h4>{step.title}</h4>
-            <p>{step.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
+      <div class="ap-tabs-wrap" data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="工程深化体系切换">
+          <button type="button" class="ap-seg-btn is-active" role="tab" aria-selected="true" data-ap-tab="workflow">01 · 6 步深化流程</button>
+          <button type="button" class="ap-seg-btn" role="tab" aria-selected="false" tabindex="-1" data-ap-tab="deliverables">02 · 图纸与节点交付物</button>
+          <button type="button" class="ap-seg-btn" role="tab" aria-selected="false" tabindex="-1" data-ap-tab="inputs">03 · 工程输入确认表</button>
+        </div>
 
-  <!-- 04 / 工程输入与设计条件 -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">设计输入</p>
-        <h2>工程输入与设计条件</h2>
-        <p>结构设计和深化基于项目特定的设计条件。这些输入在项目开始时确认，指导所有工程决策；具体数值由项目图纸、设计荷载和适用的当地设计规范确定。</p>
-      </div>
-      <details class="zs-fold">
-        <summary>展开工程输入与设计条件确认表</summary>
-        <div class="zs-fold-body">
-          <div class="params-table-wrapper reveal">
+        <div class="ap-tab-panel is-active" role="tabpanel" data-ap-panel="workflow">
+          <div class="eng-flow">
+            {engSteps.map((step, i) => (
+              <div class={`process-step reveal reveal-delay-${(i % 3) + 1}`}>
+                <div class="step-num">{step.num}</div>
+                <h4>{step.title}</h4>
+                <p>{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" role="tabpanel" data-ap-panel="deliverables">
+          <div class="media-gallery media-gallery--feature3">
+            <figure class="media-tile">
+              <img src="/images/engineering/workflow/step-05-shop-detailing.jpg" alt="深化设计人员绘制构件加工图" loading="lazy">
+              <figcaption>加工图与构件详图绘制</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img src="/images/engineering/workflow/step-04-connection-development.jpg" alt="连接节点深化设计样例" loading="lazy">
+              <figcaption>连接节点深化</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="吊车梁与柱节点详图" loading="lazy">
+              <figcaption>吊车梁系统详图</figcaption>
+            </figure>
+          </div>
+          <div class="deliverables-two-col">
+            <div>
+              <h3 class="col-title">图纸交付物</h3>
+              <ul class="check-list">
+                {deliverables.map(item => (
+                  <li><strong>{item.name}</strong> — {item.desc}</li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 class="col-title">节点深化类型</h3>
+              <ul class="check-list">
+                {nodeTypes.map(item => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" role="tabpanel" data-ap-panel="inputs">
+          <div class="params-table-wrapper">
             <table class="params-table">
               <thead>
                 <tr>
@@ -275,68 +342,28 @@ const relatedLinks = [
               </tbody>
             </table>
           </div>
-          <p class="params-note reveal">以上为通用确认项。风荷载、雪荷载、抗震要求和其他条件因项目位置和适用规范而异，所有设计输入根据客户提供的信息和当地法规要求按项目确认。</p>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- 05 / 设计与深化交付物 -->
-  <section class="detail-section alt">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">交付物</p>
-        <h2>设计与深化交付物</h2>
-        <p>从结构方案到加工图、节点详图和安装图，中赛工程团队按项目阶段输出完整图纸资料，并直接衔接工厂制造。</p>
-      </div>
-      <div class="media-gallery media-gallery--feature3">
-        <figure class="media-tile reveal">
-          <img src="/images/engineering/workflow/step-05-shop-detailing.jpg" alt="深化设计人员绘制构件加工图" loading="lazy">
-          <figcaption>加工图与构件详图绘制</figcaption>
-        </figure>
-        <figure class="media-tile reveal reveal-delay-1">
-          <img src="/images/engineering/workflow/step-04-connection-development.jpg" alt="连接节点深化设计样例" loading="lazy">
-          <figcaption>连接节点深化</figcaption>
-        </figure>
-        <figure class="media-tile reveal reveal-delay-2">
-          <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="吊车梁与柱节点详图" loading="lazy">
-          <figcaption>吊车梁系统详图</figcaption>
-        </figure>
-      </div>
-      <div class="deliverables-two-col">
-        <div class="reveal">
-          <h3 class="col-title">图纸交付物</h3>
-          <ul class="check-list">
-            {deliverables.map(item => (
-              <li><strong>{item.name}</strong> — {item.desc}</li>
-            ))}
-          </ul>
-        </div>
-        <div class="reveal reveal-delay-1">
-          <h3 class="col-title">节点深化类型</h3>
-          <ul class="check-list">
-            {nodeTypes.map(item => (
-              <li>{item}</li>
-            ))}
-          </ul>
+          <p class="params-note" style="margin-top: 16px;">以上为通用确认项。风荷载、雪荷载、抗震要求和其他条件因项目位置和适用规范而异，所有设计输入根据客户提供的信息和当地法规要求按项目确认。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 06 / 面向制造与出口运输的设计 -->
-  <section class="detail-section">
+  <!-- 06 / 面向制造与出口运输的设计（深色工业焦点段） -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">制造与出口</p>
+        <p class="section-index">04 · 制造与出口</p>
         <h2>面向制造与出口运输的设计</h2>
         <p>工程不脱离制造与运输。中赛将设计深化与制造能力协调，并按集装箱运输和现场安装要求进行构件分段、编号、包装与装柜规划。</p>
       </div>
-      <div class="mf-points">
+      <div class="ap-bento" style="margin-bottom: 24px;">
         {mfPoints.map((point, i) => (
-          <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-            <h4>{point.name}</h4>
-            <p>{point.desc}</p>
+          <div class="ap-bento-card ap-span-3">
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker">0{i + 1}</span>
+              <h4>{point.name}</h4>
+              <p>{point.desc}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -348,21 +375,36 @@ const relatedLinks = [
           </>
         ))}
       </div>
-      <div class="evidence-strip">
-        <figure class="evidence-item reveal">
-          <img src="/images/blog/packing-loading-steel-export/loading.jpg" alt="叉车将成捆构件装入集装箱" loading="lazy">
-          <figcaption>构件装箱与集装箱装载</figcaption>
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/blog/packing-loading-steel-export/loading.jpg" alt="叉车将成捆构件装入集装箱" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">CONTAINER LOADING</span>
+            <h4>构件装箱与集装箱装载</h4>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-1">
-          <img src="/images/blog/packing-loading-steel-export/packing.jpg" alt="带标签的连接件包装箱" loading="lazy">
-          <figcaption>连接件与五金按标签分类包装</figcaption>
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/blog/packing-loading-steel-export/packing.jpg" alt="带标签的连接件包装箱" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">HARDWARE PACKING</span>
+            <h4>连接件与五金按标签分类包装</h4>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-2">
-          <img src="/images/projects/site-erection.jpg" alt="现场汽车吊吊装钢结构构件" loading="lazy">
-          <figcaption>现场吊装与安装配合</figcaption>
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/projects/site-erection.jpg" alt="现场汽车吊吊装钢结构构件" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">SITE ERECTION</span>
+            <h4>现场吊装与安装配合</h4>
+          </figcaption>
         </figure>
       </div>
-      <p class="params-note reveal"><strong>责任边界：</strong>中赛提供安装技术指导与工程配合，包括构件编号、装配说明和必要的远程技术指导；当地实际施工通常由当地施工方完成。</p>
+      <p class="params-note reveal" style="margin-top: 22px;"><strong>责任边界：</strong>中赛提供安装技术指导与工程配合，包括构件编号、装配说明和必要的远程技术指导；当地实际施工通常由当地施工方完成。</p>
     </div>
   </section>
 
@@ -379,11 +421,13 @@ const relatedLinks = [
           <span class="std-tag"><strong>{std.code}</strong>{std.desc}</span>
         ))}
       </div>
-      <div style="margin-top: 28px; padding: 20px 24px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 2px; display: flex; gap: 16px; align-items: flex-start;" class="reveal">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+      <div class="ap-cidb-card reveal">
+        <div class="ap-cidb-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+        </div>
         <div>
-          <strong style="color: #1e40af; font-size: 15px; display: block; margin-bottom: 4px;">马来西亚 CIDB IBS 认证协调</strong>
-          <p style="margin: 0; color: #475569; font-size: 13.5px; line-height: 1.7;">针对马来西亚项目，中赛可配合 CIDB 认证要求协调设计深化与制造文件（证书号 IBS231/039，由 CFS Trading & Construction Sdn Bhd 持有、惠州市汇景钢结构有限公司为登记工厂，非中赛自身证书）。适用规范和当地审批要求仍按项目确认。</p>
+          <strong>马来西亚 CIDB IBS 认证支持</strong>
+          <p>面向马来西亚项目，中赛具备 CIDB IBS 认证供货支持（覆盖金属框架与钢结构构件），可按项目要求配合设计深化、制造交付与资质文件提交；具体适用范围及当地审批以原件与项目确认为准。</p>
         </div>
       </div>
     </div>

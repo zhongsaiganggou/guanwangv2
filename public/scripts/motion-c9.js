@@ -159,6 +159,12 @@
       '.about-fact-card',
       '.factory-tile',
       '.company-fact-item',
+      '.ap-bento-card',
+      '.ap-metric-card',
+      '.ap-cidb-card',
+      '.quote-info-card',
+      '.mf-point',
+      '.std-tag',
       '.article-related-card',
       '.legacy-related .related-card',
       '.article-cover',
@@ -601,7 +607,86 @@
   }
 
   /* ----------------------------------------------------------------------
-     08 — Init
+     08 — Apple-Industrial Interactions (Parallax, Segmented Tabs, Spotlight)
+     ---------------------------------------------------------------------- */
+  function setupAppleParallax() {
+    if (reduceMotion) return;
+    if (window.innerWidth < 900) return;
+    var heroImg = document.querySelector('.detail-hero .detail-hero-bg img');
+    if (!heroImg) return;
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var y = Math.min(window.scrollY, 520);
+      heroImg.style.transform = 'translate3d(0, ' + (y * 0.16).toFixed(1) + 'px, 0) scale(1.06)';
+    }
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }, { passive: true });
+    update();
+  }
+
+  function setupAppleTabs() {
+    document.querySelectorAll('[data-ap-tabs]').forEach(function (root) {
+      var btns = Array.prototype.slice.call(root.querySelectorAll('[data-ap-tab]'));
+      var panels = Array.prototype.slice.call(root.querySelectorAll('[data-ap-panel]'));
+      if (!btns.length || !panels.length) return;
+
+      function activate(key) {
+        btns.forEach(function (b) {
+          var on = b.getAttribute('data-ap-tab') === key;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+          b.setAttribute('tabindex', on ? '0' : '-1');
+        });
+        panels.forEach(function (p) {
+          var on = p.getAttribute('data-ap-panel') === key;
+          p.classList.toggle('is-active', on);
+          if (on) {
+            p.querySelectorAll('.c9-reveal').forEach(function (el) {
+              el.classList.add('is-inview');
+            });
+          }
+        });
+      }
+
+      btns.forEach(function (btn, idx) {
+        btn.addEventListener('click', function () {
+          activate(btn.getAttribute('data-ap-tab'));
+        });
+        btn.addEventListener('keydown', function (ev) {
+          var next = null;
+          if (ev.key === 'ArrowRight') next = (idx + 1) % btns.length;
+          else if (ev.key === 'ArrowLeft') next = (idx - 1 + btns.length) % btns.length;
+          if (next === null) return;
+          ev.preventDefault();
+          btns[next].focus();
+          activate(btns[next].getAttribute('data-ap-tab'));
+        });
+      });
+    });
+  }
+
+  function setupBentoSpotlight() {
+    if (reduceMotion) return;
+    var fine = false;
+    try { fine = window.matchMedia('(pointer: fine)').matches; } catch (e) { fine = false; }
+    if (!fine) return;
+
+    document.querySelectorAll('.ap-dark-band .ap-bento-card').forEach(function (card) {
+      card.addEventListener('pointermove', function (ev) {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (ev.clientX - r.left).toFixed(0) + 'px');
+        card.style.setProperty('--my', (ev.clientY - r.top).toFixed(0) + 'px');
+      }, { passive: true });
+    });
+  }
+
+  /* ----------------------------------------------------------------------
+     09 — Init
      ---------------------------------------------------------------------- */
   onReady(function () {
     setupHero();
@@ -611,5 +696,8 @@
     setupBackToTop();
     setupReadingProgress();
     setupCounters();
+    setupAppleParallax();
+    setupAppleTabs();
+    setupBentoSpotlight();
   });
 })();

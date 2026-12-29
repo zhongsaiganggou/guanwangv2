@@ -1,0 +1,618 @@
+/* ==========================================================================
+   APPLE-INDUSTRIAL POLISH LAYER (Additive over site-d.css & motion-c9.css)
+   Brings Apple Pro industrial craft — frosted glass, sculpted surfaces,
+   spring choreography, dark/light visual rhythm, Bento grids, and pill tabs —
+   to all inner pages while keeping 100% compatibility with existing layouts.
+   ========================================================================== */
+
+body.site-d {
+  --ap-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ap-radius: 18px;
+  --ap-radius-sm: 12px;
+  --ap-radius-pill: 999px;
+  --ap-surface-glass: rgba(255, 255, 255, 0.78);
+  --ap-dark: #0b121c;
+  --ap-dark-card: rgba(255, 255, 255, 0.045);
+  --ap-dark-border: rgba(255, 255, 255, 0.11);
+  --ap-border: rgba(11, 26, 40, 0.08);
+  --ap-shadow-sm: 0 1px 2px rgba(11, 26, 40, 0.04), 0 8px 24px rgba(11, 26, 40, 0.05);
+  --ap-shadow-lg: 0 4px 10px rgba(11, 26, 40, 0.05), 0 22px 48px rgba(11, 26, 40, 0.11);
+  --c9-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --c9-dur-base: 640ms;
+  --c9-dur-hover: 260ms;
+  --c9-shift: 26px;
+}
+
+/* --------------------------------------------------------------------------
+   01 — FROSTED GLASS HEADER, DROPDOWNS & STICKY QUICK NAV
+   -------------------------------------------------------------------------- */
+
+.site-d .site-header {
+  background: rgba(11, 22, 34, 0.78) !important;
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: height 280ms var(--ap-ease), background-color 280ms var(--ap-ease), box-shadow 280ms var(--ap-ease);
+}
+
+.site-d .site-header.scrolled {
+  background: rgba(11, 22, 34, 0.88) !important;
+  box-shadow: 0 10px 34px rgba(4, 10, 18, 0.28) !important;
+}
+
+.site-d .nav-dropdown-menu {
+  background: rgba(11, 22, 34, 0.92) !important;
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  border-radius: 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 24px 64px rgba(2, 8, 16, 0.45) !important;
+}
+
+.site-d .nav-dropdown-menu a {
+  border-radius: 10px !important;
+}
+
+.site-d .commercial-quick-nav,
+.site-d .page-quick-nav,
+.site-d .cqn-bar {
+  background: rgba(248, 246, 241, 0.8) !important;
+  backdrop-filter: saturate(180%) blur(18px);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+  border-bottom: 1px solid rgba(11, 26, 40, 0.08) !important;
+}
+
+.site-d .cqn-link,
+.site-d .cqn-cta,
+.site-d .btn,
+.site-d .btn-primary,
+.site-d .btn-outline,
+.site-d .site-header .btn-primary {
+  border-radius: var(--ap-radius-pill) !important;
+}
+
+.site-d .btn-primary {
+  box-shadow: 0 6px 18px rgba(184, 134, 59, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.site-d .btn-primary:hover {
+  box-shadow: 0 12px 28px rgba(184, 134, 59, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.site-d .btn:active {
+  transform: scale(0.98);
+}
+
+/* --------------------------------------------------------------------------
+   02 — SCULPTED CARDS & SMOOTH MEDIA FRAMES (Eliminate flat PPT boxes)
+   -------------------------------------------------------------------------- */
+
+.site-d .detail-hero-bg img {
+  will-change: transform;
+  transform: scale(1.04);
+}
+
+.site-d .hero-strip {
+  border-radius: var(--ap-radius);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border: 1px solid var(--ap-border);
+  box-shadow: var(--ap-shadow-sm);
+}
+
+.site-d :where(
+  .quote-info-card,
+  .process-step,
+  .evidence-item,
+  .media-tile,
+  .office-evidence,
+  .mf-point,
+  .std-tag,
+  .cert-card,
+  .mfg-card,
+  .capability-item,
+  .feature-card,
+  .related-link-card,
+  .related-project-card,
+  .highlight-card,
+  .industry-card,
+  .requirement-card,
+  .product-card,
+  .contact-card,
+  .about-fact-card,
+  .dual-path-card,
+  .cap-card,
+  .params-table-wrapper,
+  .zs-fold
+) {
+  border-radius: var(--ap-radius) !important;
+  border: 1px solid var(--ap-border) !important;
+  box-shadow: var(--ap-shadow-sm);
+  overflow: hidden;
+  transition:
+    translate 340ms var(--ap-ease),
+    box-shadow 340ms var(--ap-ease),
+    border-color 340ms var(--ap-ease),
+    background-color 340ms var(--ap-ease);
+}
+
+.site-d :where(
+  .quote-info-card,
+  .process-step,
+  .evidence-item,
+  .media-tile,
+  .mf-point,
+  .std-tag,
+  .cert-card,
+  .mfg-card,
+  .capability-item,
+  .feature-card,
+  .related-link-card,
+  .related-project-card,
+  .highlight-card,
+  .industry-card,
+  .requirement-card,
+  .product-card,
+  .contact-card,
+  .about-fact-card,
+  .dual-path-card,
+  .cap-card
+):hover {
+  translate: 0 -4px;
+  box-shadow: var(--ap-shadow-lg);
+  border-color: rgba(184, 134, 59, 0.34) !important;
+}
+
+.site-d .faq-item {
+  border-radius: 14px !important;
+  border: 1px solid var(--ap-border) !important;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(11, 26, 40, 0.03);
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: box-shadow 260ms var(--ap-ease), border-color 260ms var(--ap-ease);
+}
+
+.site-d .faq-item:hover,
+.site-d .faq-item[open] {
+  border-color: rgba(184, 134, 59, 0.32) !important;
+  box-shadow: var(--ap-shadow-sm);
+}
+
+.site-d :where(.evidence-item, .media-tile, .office-evidence, .cert-card, .mfg-card) img {
+  transition: transform 640ms var(--ap-ease);
+}
+
+.site-d :where(.evidence-item, .media-tile, .office-evidence, .cert-card, .mfg-card):hover img {
+  transform: scale(1.04);
+}
+
+.site-d .c9-back-top {
+  border-radius: var(--ap-radius-pill);
+  background: rgba(11, 26, 40, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 26px rgba(4, 12, 22, 0.25);
+}
+
+/* Richer Apple-spring reveal with subtle depth scale */
+body.site-d.c9-motion-ready .c9-reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--c9-shift), 0) scale(0.985);
+}
+
+body.site-d.c9-motion-ready .c9-reveal.is-inview {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* --------------------------------------------------------------------------
+   03 — APPLE-INDUSTRIAL SHOWCASE PRIMITIVES
+   -------------------------------------------------------------------------- */
+
+/* Keynote Metric Strip */
+.site-d .ap-metric-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: -36px;
+  position: relative;
+  z-index: 4;
+}
+
+.site-d .ap-metric-card {
+  padding: 22px 24px;
+  border-radius: var(--ap-radius);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: saturate(180%) blur(18px);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+  border: 1px solid rgba(11, 26, 40, 0.08);
+  box-shadow: 0 12px 34px rgba(11, 26, 40, 0.09);
+  transition: translate 320ms var(--ap-ease), box-shadow 320ms var(--ap-ease);
+}
+
+.site-d .ap-metric-card:hover {
+  translate: 0 -4px;
+  box-shadow: var(--ap-shadow-lg);
+}
+
+.site-d .ap-metric-num {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--d-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.site-d .ap-metric-unit {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--d-brass);
+}
+
+.site-d .ap-metric-label {
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--d-muted);
+}
+
+/* Deep-Space Charcoal Showcase Band */
+.site-d .ap-dark-band {
+  position: relative;
+  overflow: hidden;
+  background: var(--ap-dark) !important;
+  color: #f1f5f9;
+}
+
+.site-d .ap-dark-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(640px 380px at 14% 12%, rgba(31, 74, 112, 0.34), transparent 70%),
+    radial-gradient(560px 360px at 88% 82%, rgba(184, 134, 59, 0.2), transparent 72%);
+}
+
+.site-d .ap-dark-band > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.site-d .detail-section.ap-dark-band .section-heading .section-index,
+.site-d .ap-dark-band .section-index {
+  color: #e3ba74 !important;
+}
+
+.site-d .detail-section.ap-dark-band .section-heading h2,
+.site-d .ap-dark-band h2,
+.site-d .ap-dark-band h3,
+.site-d .ap-dark-band h4 {
+  color: #f8fafc !important;
+}
+
+.site-d .detail-section.ap-dark-band .section-heading p,
+.site-d .detail-section.ap-dark-band .ap-bento-body p,
+.site-d .ap-dark-band p,
+.site-d .ap-dark-band li,
+.site-d .ap-dark-band .params-note {
+  color: rgba(241, 245, 249, 0.86) !important;
+}
+
+.site-d .ap-dark-band .params-note strong {
+  color: #f8fafc !important;
+}
+
+/* 12-Column Apple Bento Grid */
+.site-d .ap-bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.site-d .ap-span-12 { grid-column: span 12; }
+.site-d .ap-span-7 { grid-column: span 7; }
+.site-d .ap-span-6 { grid-column: span 6; }
+.site-d .ap-span-5 { grid-column: span 5; }
+.site-d .ap-span-4 { grid-column: span 4; }
+.site-d .ap-span-3 { grid-column: span 3; }
+
+.site-d .ap-bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--ap-border);
+  box-shadow: var(--ap-shadow-sm);
+  transition:
+    translate 360ms var(--ap-ease),
+    box-shadow 360ms var(--ap-ease),
+    border-color 360ms var(--ap-ease);
+}
+
+.site-d .ap-bento-card:hover {
+  translate: 0 -4px;
+  box-shadow: var(--ap-shadow-lg);
+  border-color: rgba(184, 134, 59, 0.36);
+}
+
+.site-d .ap-dark-band .ap-bento-card {
+  background: var(--ap-dark-card);
+  border: 1px solid var(--ap-dark-border);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.site-d .ap-dark-band .ap-bento-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), rgba(210, 165, 95, 0.14), transparent 65%);
+  transition: opacity 300ms ease;
+}
+
+.site-d .ap-dark-band .ap-bento-card:hover::after {
+  opacity: 1;
+}
+
+.site-d .ap-dark-band .ap-bento-card:hover {
+  border-color: rgba(210, 165, 95, 0.42);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.44);
+}
+
+.site-d .ap-bento-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #0f1a28;
+}
+
+.site-d .ap-bento-media--tall {
+  aspect-ratio: 16 / 11;
+}
+
+.site-d .ap-bento-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 720ms var(--ap-ease);
+}
+
+.site-d .ap-bento-card:hover .ap-bento-media img {
+  transform: scale(1.05);
+}
+
+.site-d .ap-bento-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.site-d .ap-bento-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--d-brass);
+}
+
+.site-d .ap-dark-band .ap-bento-kicker {
+  color: var(--d-brass-light);
+}
+
+.site-d .ap-bento-body h3,
+.site-d .ap-bento-body h4 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.site-d .ap-bento-body p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+/* Apple Segmented Control (Interactive Pill Tabs) */
+.site-d .ap-tabs-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.site-d .ap-segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border-radius: var(--ap-radius-pill);
+  background: rgba(11, 26, 40, 0.065);
+  border: 1px solid rgba(11, 26, 40, 0.08);
+  align-self: flex-start;
+  max-width: 100%;
+}
+
+.site-d .ap-seg-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--d-text);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: var(--ap-radius-pill);
+  cursor: pointer;
+  transition:
+    background-color 260ms var(--ap-ease),
+    color 260ms var(--ap-ease),
+    box-shadow 260ms var(--ap-ease);
+}
+
+.site-d .ap-seg-btn:hover {
+  color: var(--d-ink);
+}
+
+.site-d .ap-seg-btn.is-active {
+  background: #ffffff;
+  color: var(--d-ink);
+  box-shadow: 0 2px 8px rgba(11, 26, 40, 0.12), 0 1px 2px rgba(11, 26, 40, 0.06);
+}
+
+.site-d .ap-tab-panel {
+  display: none;
+}
+
+.site-d .ap-tab-panel.is-active {
+  display: block;
+  animation: ap-panel-in 380ms var(--ap-ease) both;
+}
+
+.site-d .ap-tab-panel .media-gallery--feature3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.site-d .ap-tab-panel .media-gallery--feature3 .media-tile:first-child,
+.site-d .ap-tab-panel .media-gallery--feature3 .media-tile:not(:first-child) {
+  grid-column: auto;
+  aspect-ratio: 4 / 3;
+}
+
+@media (max-width: 760px) {
+  .site-d .ap-tab-panel .media-gallery--feature3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes ap-panel-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Dark Band Export Chain Pills */
+.site-d .ap-dark-band .export-chain {
+  margin: 26px 0 30px;
+}
+
+.site-d .ap-dark-band .chain-step {
+  border-radius: var(--ap-radius-pill);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+}
+
+.site-d .ap-dark-band .chain-num {
+  color: var(--d-brass-light);
+}
+
+.site-d .ap-dark-band .chain-arrow {
+  color: rgba(210, 165, 95, 0.72);
+}
+
+/* Sculpted Certification Support Banner (Replaces flat light-blue PPT box) */
+.site-d .ap-cidb-card {
+  margin-top: 28px;
+  padding: 24px 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0d1d30 0%, #152d47 100%);
+  border: 1px solid rgba(210, 165, 95, 0.34);
+  box-shadow: 0 16px 40px rgba(11, 26, 40, 0.16);
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  color: #f8fafc;
+}
+
+.site-d .ap-cidb-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(210, 165, 95, 0.16);
+  border: 1px solid rgba(210, 165, 95, 0.36);
+  color: var(--d-brass-light);
+}
+
+.site-d .ap-cidb-card strong {
+  color: #ffffff;
+  font-size: 16px;
+  display: block;
+  margin-bottom: 6px;
+  letter-spacing: -0.01em;
+}
+
+.site-d .ap-cidb-card p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.86) !important;
+  font-size: 14px;
+  line-height: 1.72;
+}
+
+/* Responsive safety: zero horizontal overflow on 390px mobile */
+@media (max-width: 960px) {
+  .site-d .ap-metric-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: -20px;
+  }
+
+  .site-d .ap-span-7,
+  .site-d .ap-span-6,
+  .site-d .ap-span-5,
+  .site-d .ap-span-4,
+  .site-d .ap-span-3 {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-d .ap-metric-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .site-d .ap-metric-card {
+    padding: 16px 14px;
+  }
+
+  .site-d .ap-segmented {
+    border-radius: 16px;
+    width: 100%;
+  }
+
+  .site-d .ap-seg-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: 12.5px;
+  }
+
+  .site-d .ap-cidb-card {
+    padding: 18px;
+    gap: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-d .detail-hero-bg img {
+    transform: none !important;
+  }
+  .site-d .ap-tab-panel.is-active {
+    animation: none;
+  }
+}

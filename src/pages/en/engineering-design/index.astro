@@ -95,7 +95,7 @@ const faqs = [
   },
   {
     q: 'Can ZhongSai coordinate with Malaysia CIDB certification requirements?',
-    a: 'Yes. For Malaysia-based projects, the Malaysia partner CFS Trading & Construction Sdn Bhd holds CIDB IBS registration (not a certificate of ZhongSai itself) (Cert. No. IBS231/039) in the Distributor category, with the registered factory being Huizhou Huijing Steel Structure Co., Ltd. The registration covers metal framing and structural steel components. ZhongSai can coordinate design detailing, connection development and fabrication documentation with those certification requirements. Local approvals, professional engineer stamping and statutory compliance remain the responsibility of the project owner or their appointed local licensed engineer per project.'
+    a: 'Yes. For Malaysia projects, ZhongSai supports CIDB IBS-registered supply covering metal framing systems and structural steel components, and coordinates detailing, connection development, fabrication and certification documentation per project requirements. Project-specific scope is confirmed against the official certificate; local approvals, professional engineer stamping and statutory compliance remain with the project owner or their appointed local licensed engineer.'
   },
   {
     q: 'Do you provide local engineer stamping?',
@@ -133,15 +133,26 @@ const relatedLinks = [
 
   <CommercialQuickNav lang={lang} />
 
-  <!-- Hero Evidence Strip -->
-  <section class="detail-section" style="padding-top: 0;">
+  <!-- Hero Keynote Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 18px;">
     <div class="container">
-      <div class="hero-strip">
-        <span>Drawing Review</span>
-        <span>Structural Coordination</span>
-        <span>Shop Detailing</span>
-        <span>Fabrication Interface</span>
-        <span>Export Delivery</span>
+      <div class="ap-metric-strip">
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="20">20</span><span class="ap-metric-unit">+</span></div>
+          <div class="ap-metric-label">Years in Steel Detailing &amp; Fabrication</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="15">15</span><span class="ap-metric-unit">+</span></div>
+          <div class="ap-metric-label">Years Exporting Overseas</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="6">6</span><span class="ap-metric-unit">Stages</span></div>
+          <div class="ap-metric-label">Drawing Review to Site Support</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num"><span data-count="5">5</span><span class="ap-metric-unit">Codes</span></div>
+          <div class="ap-metric-label">International Code Systems Supported</div>
+        </div>
       </div>
     </div>
   </section>
@@ -196,68 +207,124 @@ const relatedLinks = [
   <!-- 3D online design: follows the "Without Complete Drawings" list — clarify the building brief in 3D at concept stage -->
   <DesignToolPromo lang="en" context="engineering" source="planning" variant="banner" />
 
-  <!-- 02 / From Project Drawings to Fabrication-Ready Members — Real Engineering Evidence -->
-  <section class="detail-section">
+  <!-- 02 / From Project Drawings to Fabrication-Ready Members — Dark Industrial Bento Gallery -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Engineering Evidence</p>
+        <p class="section-index">02 · Engineering Evidence</p>
         <h2>From Project Drawings to Fabrication-Ready Members</h2>
-        <p>ZhongSai\u2019s engineering team develops details in Tekla / BIM models, outputs shop drawings, connection details and fabrication documentation, and coordinates directly with shop cutting, assembly and welding. Samples below have client and project-sensitive information redacted.</p>
+        <p>ZhongSai’s engineering team develops details in Tekla / BIM models, outputs shop drawings, connection details and fabrication documentation, and coordinates directly with shop cutting, assembly and welding. Samples below have client and project-sensitive information redacted.</p>
       </div>
-      <div class="evidence-strip">
-        <figure class="evidence-item reveal">
-          <img src="/images/engineering/tekla-model.webp" alt="Tekla 3D structural model showing beam, column and truss joint relationships" loading="lazy">
-          <figcaption>Tekla / BIM 3D model · model built per project</figcaption>
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-7">
+          <div class="ap-bento-media ap-bento-media--tall">
+            <img src="/images/engineering/tekla-model.webp" alt="Tekla 3D structural model showing beam, column and truss joint relationships" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">TEKLA / BIM 3D</span>
+            <h3>3D Structural &amp; Connection Detailing</h3>
+            <p>Member geometry, hole patterns, welds and bolted joints are verified in 3D before release to cut rework on site.</p>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-1">
-          <img src="/images/manufacturing/process/01-drawing-review.webp" alt="Engineers checking project drawings and fabrication information in the workshop" loading="lazy">
-          <figcaption>Drawing review and fabrication handover</figcaption>
+        <figure class="ap-bento-card ap-span-5">
+          <div class="ap-bento-media ap-bento-media--tall">
+            <img src="/images/manufacturing/process/01-drawing-review.webp" alt="Engineers checking project drawings and fabrication information in the workshop" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">HANDOVER</span>
+            <h3>Drawing Review &amp; Shop Handover</h3>
+            <p>Shop drawings align directly with CNC nesting, fit-up jigs and welding teams for buildability.</p>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-2">
-          <img src="/images/engineering/workflow/step-06-drawing-approval.webp" alt="Drawing confirmation and approval process" loading="lazy">
-          <figcaption>Drawing confirmation and approval before fabrication</figcaption>
+        <figure class="ap-bento-card ap-span-5">
+          <div class="ap-bento-media">
+            <img src="/images/engineering/workflow/step-06-drawing-approval.webp" alt="Drawing confirmation and approval process" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">APPROVAL GATE</span>
+            <h3>Pre-Fabrication Approval Gate</h3>
+            <p>Critical joints and dimensions are formally confirmed by the client or engineer before fabrication release.</p>
+          </figcaption>
+        </figure>
+        <figure class="ap-bento-card ap-span-7">
+          <div class="ap-bento-media">
+            <img src="/images/engineering/design-office/design-office-cad-work.webp" alt="Design office workbench: engineer detailing and coordinating shop drawings from project drawings in CAD" loading="lazy" width="900" height="900">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">DESIGN OFFICE</span>
+            <h3>Detailing Office Workbench</h3>
+            <p>Connection detailing, BOM schedules and shop-drawing coordination produced directly from project drawings.</p>
+          </figcaption>
         </figure>
       </div>
-      <figure class="office-evidence reveal">
-        <img src="/images/engineering/design-office/design-office-cad-work.webp" alt="Design office workbench: engineer detailing and coordinating shop drawings from project drawings in CAD" loading="lazy" width="900" height="900">
-        <figcaption>Design office workbench — connection detailing and shop drawing coordination from project drawings</figcaption>
-      </figure>
-      <p class="params-note reveal"><strong>Scope note:</strong> ZhongSai provides structural engineering support, detailing and fabrication documentation within the agreed project scope. Structural design responsibility is determined by the project contract, approved drawings and applicable professional requirements; local approvals and professional engineer stamping remain the responsibility of the project owner or their appointed local licensed engineer.</p>
+      <p class="params-note reveal" style="margin-top: 24px;"><strong>Scope note:</strong> ZhongSai provides structural engineering support, detailing and fabrication documentation within the agreed project scope. Structural design responsibility is determined by the project contract, approved drawings and applicable professional requirements; local approvals and professional engineer stamping remain the responsibility of the project owner or their appointed local licensed engineer.</p>
     </div>
   </section>
 
-  <!-- 03 / Engineering and Detailing Workflow -->
+  <!-- 03–05 / Workflow, Deliverables & Design Inputs (Apple Segmented Control) -->
   <section class="detail-section alt">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Workflow</p>
-        <h2>Engineering and Detailing Workflow</h2>
-        <p>From project information review through fabrication release and site technical support, every stage includes quality control and review gates to ensure accurate, fabricable drawings that coordinate with site conditions.</p>
+        <p class="section-index">03 · Engineering System</p>
+        <h2>Workflow, Deliverables &amp; Design Inputs</h2>
+        <p>Switch between our 6-stage detailing workflow, drawing &amp; connection deliverables, and project design-input checklist.</p>
       </div>
-      <div class="eng-flow">
-        {engSteps.map((step, i) => (
-          <div class={`process-step reveal reveal-delay-${(i % 3) + 1}`}>
-            <div class="step-num">{step.num}</div>
-            <h4>{step.title}</h4>
-            <p>{step.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
+      <div class="ap-tabs-wrap" data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="Engineering system views">
+          <button type="button" class="ap-seg-btn is-active" role="tab" aria-selected="true" data-ap-tab="workflow">01 · 6-Stage Workflow</button>
+          <button type="button" class="ap-seg-btn" role="tab" aria-selected="false" tabindex="-1" data-ap-tab="deliverables">02 · Deliverables &amp; Nodes</button>
+          <button type="button" class="ap-seg-btn" role="tab" aria-selected="false" tabindex="-1" data-ap-tab="inputs">03 · Design Inputs Table</button>
+        </div>
 
-  <!-- 04 / Engineering Inputs and Design Criteria -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Design Inputs</p>
-        <h2>Engineering Inputs and Design Criteria</h2>
-        <p>Structural design and detailing are based on project-specific design conditions confirmed at project start. Actual values, load combinations and safety factors are determined by project drawings, approved technical specifications and applicable local design codes.</p>
-      </div>
-      <details class="zs-fold">
-        <summary>Expand Engineering Inputs &amp; Design Criteria Table</summary>
-        <div class="zs-fold-body">
-          <div class="params-table-wrapper reveal">
+        <div class="ap-tab-panel is-active" role="tabpanel" data-ap-panel="workflow">
+          <div class="eng-flow">
+            {engSteps.map((step, i) => (
+              <div class={`process-step reveal reveal-delay-${(i % 3) + 1}`}>
+                <div class="step-num">{step.num}</div>
+                <h4>{step.title}</h4>
+                <p>{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" role="tabpanel" data-ap-panel="deliverables">
+          <div class="media-gallery media-gallery--feature3">
+            <figure class="media-tile">
+              <img src="/images/engineering/workflow/step-05-shop-detailing.jpg" alt="Detailing engineers developing member shop drawings" loading="lazy">
+              <figcaption>Shop drawing and member detail development</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img src="/images/engineering/workflow/step-04-connection-development.jpg" alt="Connection node detailing sample" loading="lazy">
+              <figcaption>Connection node detailing</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="Crane runway beam and column connection detail" loading="lazy">
+              <figcaption>Crane runway system details</figcaption>
+            </figure>
+          </div>
+          <div class="deliverables-two-col">
+            <div>
+              <h3 class="col-title">Drawing Deliverables</h3>
+              <ul class="check-list">
+                {deliverables.map(item => (
+                  <li><strong>{item.name}</strong> — {item.desc}</li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 class="col-title">Node Detailing Types</h3>
+              <ul class="check-list">
+                {nodeTypes.map(item => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" role="tabpanel" data-ap-panel="inputs">
+          <div class="params-table-wrapper">
             <table class="params-table">
               <thead>
                 <tr>
@@ -275,68 +342,28 @@ const relatedLinks = [
               </tbody>
             </table>
           </div>
-          <p class="params-note reveal">These are general confirmation items. Wind, snow, seismic and other conditions vary by project location and applicable code; all design inputs are confirmed per project based on client-provided information and local regulatory requirements.</p>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- 05 / Design & Detailing Deliverables -->
-  <section class="detail-section alt">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Deliverables</p>
-        <h2>Design & Detailing Deliverables</h2>
-        <p>From structural scheme to shop drawings, connection details and erection drawings, ZhongSai\u2019s engineering team delivers complete documentation at each project stage, coordinated directly with factory fabrication.</p>
-      </div>
-      <div class="media-gallery media-gallery--feature3">
-        <figure class="media-tile reveal">
-          <img src="/images/engineering/workflow/step-05-shop-detailing.jpg" alt="Detailing engineers developing member shop drawings" loading="lazy">
-          <figcaption>Shop drawing and member detail development</figcaption>
-        </figure>
-        <figure class="media-tile reveal reveal-delay-1">
-          <img src="/images/engineering/workflow/step-04-connection-development.jpg" alt="Connection node detailing sample" loading="lazy">
-          <figcaption>Connection node detailing</figcaption>
-        </figure>
-        <figure class="media-tile reveal reveal-delay-2">
-          <img src="/images/blog/overhead-crane-workshop-design/crane-column-detail.webp" alt="Crane runway beam and column connection detail" loading="lazy">
-          <figcaption>Crane runway system details</figcaption>
-        </figure>
-      </div>
-      <div class="deliverables-two-col">
-        <div class="reveal">
-          <h3 class="col-title">Drawing Deliverables</h3>
-          <ul class="check-list">
-            {deliverables.map(item => (
-              <li><strong>{item.name}</strong> — {item.desc}</li>
-            ))}
-          </ul>
-        </div>
-        <div class="reveal reveal-delay-1">
-          <h3 class="col-title">Node Detailing Types</h3>
-          <ul class="check-list">
-            {nodeTypes.map(item => (
-              <li>{item}</li>
-            ))}
-          </ul>
+          <p class="params-note" style="margin-top: 16px;">These are general confirmation items. Wind, snow, seismic and other conditions vary by project location and applicable code; all design inputs are confirmed per project based on client-provided information and local regulatory requirements.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 06 / Design for Manufacturing & Export Shipping -->
-  <section class="detail-section">
+  <!-- 06 / Design for Manufacturing & Export Shipping (Dark Industrial Band) -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Fabrication & Export</p>
+        <p class="section-index">04 · Fabrication &amp; Export</p>
         <h2>Design for Manufacturing and Export Shipping</h2>
         <p>Engineering is not separated from manufacturing or shipping. ZhongSai coordinates design and detailing with fabrication capabilities and plans segmentation, numbering, packing and container loading to support export delivery and site assembly.</p>
       </div>
-      <div class="mf-points">
+      <div class="ap-bento" style="margin-bottom: 24px;">
         {mfPoints.map((point, i) => (
-          <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-            <h4>{point.name}</h4>
-            <p>{point.desc}</p>
+          <div class="ap-bento-card ap-span-3">
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker">0{i + 1}</span>
+              <h4>{point.name}</h4>
+              <p>{point.desc}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -348,21 +375,36 @@ const relatedLinks = [
           </>
         ))}
       </div>
-      <div class="evidence-strip">
-        <figure class="evidence-item reveal">
-          <img src="/images/blog/packing-loading-steel-export/loading.jpg" alt="Forklift loading bundled steel members into a container" loading="lazy">
-          <figcaption>Member packing and container loading</figcaption>
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/blog/packing-loading-steel-export/loading.jpg" alt="Forklift loading bundled steel members into a container" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">CONTAINER LOADING</span>
+            <h4>Member Packing &amp; Container Loading</h4>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-1">
-          <img src="/images/blog/packing-loading-steel-export/packing.jpg" alt="Labelled boxes of bolted connection components" loading="lazy">
-          <figcaption>Connection and hardware packed by label</figcaption>
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/blog/packing-loading-steel-export/packing.jpg" alt="Labelled boxes of bolted connection components" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">HARDWARE PACKING</span>
+            <h4>Labelled Connection &amp; Hardware Packing</h4>
+          </figcaption>
         </figure>
-        <figure class="evidence-item reveal reveal-delay-2">
-          <img src="/images/projects/site-erection.jpg" alt="Mobile crane erecting steel structure members on site" loading="lazy">
-          <figcaption>Site erection and installation coordination</figcaption>
+        <figure class="ap-bento-card ap-span-4">
+          <div class="ap-bento-media">
+            <img src="/images/projects/site-erection.jpg" alt="Mobile crane erecting steel structure members on site" loading="lazy">
+          </div>
+          <figcaption class="ap-bento-body">
+            <span class="ap-bento-kicker">SITE ERECTION</span>
+            <h4>Site Erection &amp; Installation Support</h4>
+          </figcaption>
         </figure>
       </div>
-      <p class="params-note reveal"><strong>Responsibility boundary:</strong> ZhongSai provides installation technical guidance and engineering coordination, including component numbering, assembly instructions and remote technical support where needed; local construction is normally carried out by local contractors.</p>
+      <p class="params-note reveal" style="margin-top: 22px;"><strong>Responsibility boundary:</strong> ZhongSai provides installation technical guidance and engineering coordination, including component numbering, assembly instructions and remote technical support where needed; local construction is normally carried out by local contractors.</p>
     </div>
   </section>
 
@@ -379,11 +421,13 @@ const relatedLinks = [
           <span class="std-tag"><strong>{std.code}</strong>{std.desc}</span>
         ))}
       </div>
-      <div style="margin-top: 28px; padding: 20px 24px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 2px; display: flex; gap: 16px; align-items: flex-start;" class="reveal">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+      <div class="ap-cidb-card reveal">
+        <div class="ap-cidb-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+        </div>
         <div>
-          <strong style="color: #1e40af; font-size: 15px; display: block; margin-bottom: 4px;">Malaysia CIDB IBS Certification Coordination</strong>
-          <p style="margin: 0; color: #475569; font-size: 13.5px; line-height: 1.7;">For Malaysia-based projects, ZhongSai can coordinate design detailing and fabrication documentation with CIDB certification requirements (Cert. No. IBS231/039, held by CFS Trading & Construction Sdn Bhd with Huizhou Huijing Steel Structure Co., Ltd. as registered factory; not a certificate of ZhongSai itself). Applicable codes and local approval requirements are still confirmed per project.</p>
+          <strong>Malaysia CIDB IBS Certification Support</strong>
+          <p>For Malaysia projects, ZhongSai supports CIDB IBS-registered supply covering metal framing systems and structural steel components, with aligned detailing, fabrication and documentation. Project-specific scope and local approvals are confirmed against the official certificate.</p>
         </div>
       </div>
     </div>
