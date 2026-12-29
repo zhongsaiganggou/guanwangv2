@@ -586,6 +586,54 @@ const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
       { name: '菲律宾' },
     ],
   },
+  'markets/brazil': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Brazil' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '巴西' },
+    ],
+  },
+  'markets/mexico': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Mexico' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '墨西哥' },
+    ],
+  },
+  'markets/chile': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Chile' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '智利' },
+    ],
+  },
+  'markets/nigeria': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Nigeria' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '尼日利亚' },
+    ],
+  },
   'projects/singapore': {
     en: [
       { name: 'Home', href: '/en/' },
@@ -767,6 +815,10 @@ const SITEMAP_MARKETS_BILINGUAL = [
   'markets/australia',
   'markets/vietnam',
   'markets/philippines',
+  'markets/brazil',
+  'markets/mexico',
+  'markets/chile',
+  'markets/nigeria',
 ];
 
 export function buildSitemapPaths(): string[] {

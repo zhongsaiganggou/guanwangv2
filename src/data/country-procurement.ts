@@ -1,4 +1,4 @@
-export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania' | 'australia' | 'vietnam' | 'philippines';
+export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania' | 'australia' | 'vietnam' | 'philippines' | 'brazil' | 'mexico' | 'chile' | 'nigeria';
 export type CountryLang = 'en' | 'zh';
 
 export interface CountryBriefData {
@@ -312,6 +312,162 @@ export const COUNTRY_BRIEFS: Record<CountryKey, Partial<Record<CountryLang, Coun
         { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
         { label: '工业厂房方案', href: '/zh/steel-workshop/' },
         { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+      ],
+    },
+  },
+  brazil: {
+    en: {
+      eyebrow: 'Brazil Procurement Snapshot',
+      title: 'Key Export, Customs & Code Considerations for Brazil',
+      intro:
+        'Structural checks, wind loads, coating systems and import documentation depend on project state, approved drawings, loads and applicable Brazilian codes.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Santos (SP), Paranaguá (PR), Itajaí / Navegantes (SC), Suape (PE) (final port confirmed per project).' },
+        { label: 'Code & Climate Focus', value: 'ABNT NBR 8800 / NBR 6123 wind and load inputs are confirmed by the local CREA engineer; coastal and tropical industrial sites require matched coating or galvanizing systems.' },
+        { label: 'Customs & Packing Alignment', value: 'Itemized commercial invoices, net/gross weight schedules, piece marks and ISPM 15 / steel stillage records are checked prior to shipment.' },
+        { label: 'Code & Approval Boundary', value: 'Local CREA sign-off, permits, Brazilian customs clearance, foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, MTC/weld/DFT records, packing list, invoice and container loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Mining & Heavy Industry', href: '/en/steel-mining-factory/' },
+      ],
+    },
+    zh: {
+      eyebrow: '巴西采购速览',
+      title: '巴西项目出口、清关单证与规范边界要点',
+      intro: '具体结构验算、风荷载、防腐体系与进口单证要求均取决于项目所在州、确认图纸、荷载及巴西当地适用规范。',
+      rows: [
+        { label: '常见目的港', value: '桑托斯港（Santos）、帕拉纳瓜港（Paranaguá）、伊塔雅伊港（Itajaí）、苏阿佩港（具体以项目合同为准）。' },
+        { label: '规范与气候考量', value: 'ABNT NBR 8800 / NBR 6123 风载与结构输入由当地 CREA 注册工程师确认；大西洋沿海与热带工业区需匹配对应防腐涂装或热镀锌。' },
+        { label: '清关与装箱明细', value: '装柜前与进口方逐项核对商业发票、分项净毛重、构件编号表及钢托架 / ISPM 15 包装记录，保障目的港清关顺畅。' },
+        { label: '规范与审批边界', value: '当地 CREA 签章、报建许可、巴西进口清关、土建基础与现场吊装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、材质证明（MTC）/焊接/膜厚记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+      ],
+    },
+  },
+  mexico: {
+    en: {
+      eyebrow: 'Mexico Procurement Snapshot',
+      title: 'Key Export, Seismic & Industrial Park Delivery Points for Mexico',
+      intro:
+        'Seismic detailing, crane loads, steel grades and batch delivery schedules depend on project state, approved drawings and applicable Mexican codes.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Manzanillo, Lázaro Cárdenas (Pacific coast), Veracruz, Altamira (Gulf coast).' },
+        { label: 'Seismic & Crane Focus', value: 'AISC / NTC / CFE seismic inputs and heavy overhead crane loads govern connection details, camber and weld inspection scope.' },
+        { label: 'Sequenced Batch Delivery', value: 'Multi-container industrial park shipments are batched by erection zone (anchor bolts, columns, rafters) to minimize site double-handling.' },
+        { label: 'Code & Approval Boundary', value: 'Local DRO sign-off, building permits, Mexican customs clearance, foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, MTC/NDT/DFT records, bolt schedules, packing list and loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Custom Structures', href: '/en/special-custom-steel-structures/' },
+      ],
+    },
+    zh: {
+      eyebrow: '墨西哥采购速览',
+      title: '墨西哥项目出口、抗震与工业园分批交付要点',
+      intro: '具体抗震构造、行车荷载、钢材牌号与分批交付计划取决于项目所在州、确认图纸及墨西哥适用规范。',
+      rows: [
+        { label: '常见目的港', value: '曼萨尼约港（Manzanillo）、拉萨罗卡德纳斯港（太平洋岸）、韦拉克鲁斯港、阿尔塔米拉港（墨西哥湾岸）。' },
+        { label: '抗震与行车考量', value: '按 AISC 及当地 NTC / CFE 抗震输入与重型桥式行车条件协调节点构造、起拱及焊缝检验要求。' },
+        { label: '工业园分批装柜', value: '多柜厂房项目可按地脚螺栓、钢柱、主梁及柱网分区组织分批装柜，贴合工业园现场吊装节奏。' },
+        { label: '规范与审批边界', value: '当地 DRO 签章、施工许可、墨西哥清关、土建基础及现场吊装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、材质证明（MTC）/探伤/膜厚记录、螺栓清单、装箱单及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '特种与定制钢结构', href: '/zh/special-custom-steel-structures/' },
+      ],
+    },
+  },
+  chile: {
+    en: {
+      eyebrow: 'Chile Procurement Snapshot',
+      title: 'Key Export, Seismic & Mining QC Considerations for Chile',
+      intro:
+        'Seismic connection detailing, steel toughness grades, NDT scope and heavy-duty coatings depend on project region, approved drawings and applicable Chilean standards.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'San Antonio, Valparaíso (Central), Antofagasta, Mejillones, Iquique (Northern mining corridor).' },
+        { label: 'High-Seismic & NDT Focus', value: 'NCh 2369 / NCh 433 seismic inputs govern full-penetration welds, steel toughness and UT/MT/PT inspection scope confirmed per project.' },
+        { label: 'Mining & Coastal Protection', value: 'Sa 2.5 blast cleaning with heavy-duty industrial coatings or hot-dip galvanizing matched to high-altitude UV, saline mist or coastal conditions.' },
+        { label: 'Code & Approval Boundary', value: 'Local NCh engineering sign-off, permits, customs clearance, mine-site transport, foundations and erection remain with the owner or local EPC contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, steel-stamped piece marks, MTC/WPS/NDT/DFT dossier, packing list and stillage loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Mining & Heavy Industry', href: '/en/steel-mining-factory/' },
+        { label: 'Steel Components', href: '/en/components/' },
+        { label: 'Manufacturing & QC', href: '/en/manufacturing-quality/' },
+      ],
+    },
+    zh: {
+      eyebrow: '智利采购速览',
+      title: '智利项目出口、高抗震与矿业质检要点',
+      intro: '具体抗震节点、钢材韧性等级、无损检测比例及重防腐涂层取决于项目大区、确认图纸及智利当地适用规范。',
+      rows: [
+        { label: '常见目的港', value: '圣安东尼奥港（San Antonio）、瓦尔帕莱索港（中部）；安托法加斯塔港、梅希约内斯港、伊基克港（北部矿区）。' },
+        { label: '高抗震与探伤考量', value: '按 NCh 2369 / NCh 433 抗震图纸要求控制全熔透焊缝、钢材冲击韧性及 UT/MT/PT 无损检测，并支持第三方见证验货。' },
+        { label: '矿区与沿海重防腐', value: 'Sa 2.5 抛丸除锈配合多层工业重防腐体系或热镀锌，适应阿塔卡马高海拔盐雾与沿海腐蚀工况。' },
+        { label: '规范与审批边界', value: '智利 NCh 规范签认、项目许可、清关、矿区陆运、土建基础及现场吊装由业主或当地 EPC 总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、耐久钢印编号表、MTC/WPS/NDT/膜厚完整质保资料包、装箱单及加固装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+        { label: '钢构件与输送廊道', href: '/zh/components/' },
+        { label: '制造与质量控制', href: '/zh/manufacturing-quality/' },
+      ],
+    },
+  },
+  nigeria: {
+    en: {
+      eyebrow: 'Nigeria Procurement Snapshot',
+      title: 'Key Export, Bolted Assembly & Container Points for Nigeria',
+      intro:
+        'Structural specifications, corrosion protection, container segmentation and inspection documentation depend on project state, drawings, loads and applicable local requirements.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Lagos (Apapa, Tin Can Island, Lekki Deep Sea Port), Onne / Port Harcourt.' },
+        { label: 'Site-Friendly Bolted Assembly', value: 'Shop-welded main frames with graded high-strength bolted field splices reduce reliance on site welding and accelerate erection.' },
+        { label: 'Coastal Climate & 40HQ Packing', value: 'Humid coastal salinity requires matched blast-cleaning and coating specs; members are segmented for efficient 40HQ container loading.' },
+        { label: 'Code & Approval Boundary', value: 'Local structural approval, Form M / PAAR / SONCAP importer procedures, customs clearance, foundations and site erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, bolt box lists, MTC/QC/DFT records, packing list, invoice and loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Export Delivery', href: '/en/export-delivery/' },
+      ],
+    },
+    zh: {
+      eyebrow: '尼日利亚采购速览',
+      title: '尼日利亚项目出口、全螺栓拼装与 40HQ 装柜要点',
+      intro: '具体结构规格、防腐涂装、构件分段与装船前检验资料取决于项目所在州、确认图纸、荷载及尼日利亚适用要求。',
+      rows: [
+        { label: '常见目的港', value: '拉各斯港区（阿帕帕 Apapa、廷坎 Tin Can Island、莱基深水港 Lekki）及奥内港/哈科特港。' },
+        { label: '全螺栓现场拼装', value: '工厂完成主体焊接与预检，现场采用高强螺栓拼接，减少对现场焊接条件与熟练焊工的依赖。' },
+        { label: '热带防腐与 40HQ 装柜', value: '针对沿海高湿盐雾配置匹配防腐涂装；构件按 40HQ 集装箱尺寸分段并紧凑捆扎以控制海运成本。' },
+        { label: '规范与审批边界', value: '当地结构审批、进口商侧 Form M / PAAR / SONCAP 手续、清关、土建基础及现场吊装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、分类螺栓箱清单、MTC/质检/膜厚记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '出口交付能力', href: '/zh/export-delivery/' },
       ],
     },
   },
