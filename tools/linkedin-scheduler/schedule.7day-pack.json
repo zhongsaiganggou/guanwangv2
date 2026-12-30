@@ -1,0 +1,128 @@
+[
+  {
+    "id": "day1-1000-mtc",
+    "scheduledAt": "2026-12-31T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/mfg-1-cnc-cutting-900.webp",
+    "mediaTitle": "CNC Plate Cutting & EN 10204 3.1 Heat Traceability",
+    "text": "A PDF Mill Test Certificate (MTC) alone does not guarantee material traceability.\n\nIn export steel fabrication, every primary plate heat number must be transferred from incoming IQC -> CNC nesting -> hard-stamp marking -> welding logs -> final container packing list.\n\nRead our complete EN 10204 3.1 MTC verification guide: https://zhongsai-steelstructure.com/en/blog/steel-structure-mill-test-certificate-guide/\n\n#SteelStructure #StructuralSteel #QualityControl #EPC #SteelFabrication",
+    "status": "pending"
+  },
+  {
+    "id": "day1-2000-quote",
+    "scheduledAt": "2026-12-31T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/mfg-3-qc-900.webp",
+    "mediaTitle": "How to Compare Two Steel Structure Quotations",
+    "text": "Comparing two steel building quotes by total price alone is the fastest way to get hit by hidden site costs.\n\nBefore looking at the bottom line, align 6 scope layers:\n1. Primary frame steel grade & weight basis\n2. Secondary purlins & galvanizing mass\n3. Cladding base-metal thickness (BMT)\n4. Shot blasting (Sa2.5) & DFT coating microns\n5. Anchor bolts & 10.9S fasteners\n6. Export steel cradles & FOB/CIF terms\n\nFull line-by-line bid-leveling guide: https://zhongsai-steelstructure.com/en/blog/steel-structure-quotation-reading-guide/\n\n#SteelBuilding #Procurement #IndustrialConstruction #CostEstimation",
+    "status": "pending"
+  },
+  {
+    "id": "day2-1000-container",
+    "scheduledAt": "2027-01-01T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/container-loading-310_web-900.webp",
+    "mediaTitle": "Export Steel Structure Container Loading Plan",
+    "text": "Smooth overseas erection starts at container loading—not when the crane arrives on site.\n\nGrouping piece-marks by erection grid, separating coated beams on steel cradles, and photographing every container before sealing cuts port demurrage and site sorting delays.\n\nSee our Packing List & Loading Plan checklist: https://zhongsai-steelstructure.com/en/blog/steel-structure-packing-list-container-loading-plan-guide/\n\n#ExportLogistics #ContainerLoading #SteelWarehouse #GlobalTrade",
+    "status": "pending"
+  },
+  {
+    "id": "day2-2000-asrs",
+    "scheduledAt": "2027-01-01T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/v2/sol-warehouse.avif",
+    "mediaTitle": "AS/RS Automated Warehouse Steel Frame Interfaces",
+    "text": "The costliest mistake in an automated warehouse (AS/RS) project? Ordering the steel frame before the racking integrator, slab engineer, and steel detailer exchange interface tolerances.\n\nColumn grids must follow stacker-crane aisles—never the other way around—and roof clear height must reserve margin for sprinklers and rafter deflection.\n\nEngineering breakdown: https://zhongsai-steelstructure.com/en/blog/automated-warehouse-steel-building-asrs-guide/\n\n#ASRS #LogisticsWarehouse #SteelWarehouse #StructuralEngineering",
+    "status": "pending"
+  },
+  {
+    "id": "day3-1000-purlin",
+    "scheduledAt": "2027-01-02T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/fct-3-assembly-900.webp",
+    "mediaTitle": "C-Purlin vs Z-Purlin Selection for Steel Roofs",
+    "text": "C-Purlin vs. Z-Purlin: when should engineers specify each?\n\n- C-Purlins: symmetric profile, ideal for wall girts, door/window framing, and simple-span short bays.\n- Z-Purlins: opposing flanges nest and lap over rafters, creating continuous-beam action that reduces mid-span deflection on wide-bay industrial roofs.\n\nFull selection guide: https://zhongsai-steelstructure.com/en/blog/purlin-selection-c-vs-z/\n\n#SteelPurlins #PortalFrame #RoofingSystems #StructuralDesign",
+    "status": "pending"
+  },
+  {
+    "id": "day3-2000-cost",
+    "scheduledAt": "2027-01-02T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/v2/sol-workshop.avif",
+    "mediaTitle": "5 Primary Drivers of Steel Workshop Budgets",
+    "text": "Why is there no single 'per-sqm' price for an industrial steel workshop?\n\nTwo 3,000 m2 factories can vary dramatically in steel tonnage based on:\n- Clear span & eave height\n- Overhead bridge crane capacity (5T to 50T+)\n- Local typhoon wind, snow, or seismic code\n- Single-skin vs. rockwool/PU insulated panels\n- Coastal C4/C5 coating or hot-dip galvanizing\n\nBudget breakdown guide: https://zhongsai-steelstructure.com/en/blog/how-to-steel-structure-cost/\n\n#SteelWorkshop #FactoryConstruction #IndustrialRealEstate #PEB",
+    "status": "pending"
+  },
+  {
+    "id": "day4-1000-crane",
+    "scheduledAt": "2027-01-03T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/v2/sol-workshop.avif",
+    "mediaTitle": "Overhead Crane Workshop Structural Design",
+    "text": "Adding a 10T or 20T overhead bridge crane changes far more than just adding crane runway beams.\n\nColumn stiffness, lateral braking bracing, stepped column brackets, and foundation anchor reactions all scale up—and locking crane wheel loads early prevents expensive structural revisions.\n\nRead our crane workshop design guide: https://zhongsai-steelstructure.com/en/blog/overhead-crane-workshop-design-guide/\n\n#OverheadCrane #HeavyIndustry #SteelWorkshop #ManufacturingPlant",
+    "status": "pending"
+  },
+  {
+    "id": "day4-2000-welding",
+    "scheduledAt": "2027-01-03T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/mfg-2-welding-900.webp",
+    "mediaTitle": "Welding Quality Control in Export Steel Fabrication",
+    "text": "Shop welding under controlled conditions is where structural reliability is actually built.\n\nQualified WPS procedures, certified welders, visual + UT/MT non-destructive testing, and clean bolted field splices minimize site welding risk on overseas construction projects.\n\nExplore our welding QC guide: https://zhongsai-steelstructure.com/en/blog/steel-structure-welding-quality-control-guide/\n\n#WeldingQC #NDT #SteelFabrication #ISO3834 #EN1090",
+    "status": "pending"
+  },
+  {
+    "id": "day5-1000-coating",
+    "scheduledAt": "2027-01-04T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/mfg-4-painting-900.webp",
+    "mediaTitle": "Coastal C4/C5 Corrosion Protection for Steel Buildings",
+    "text": "For steel plants near tropical ports in Southeast Asia, the Middle East, Africa, or Latin America, paint thickness is only half the story—surface preparation (Sa2.5 shot blasting) determines whether the coating actually bonds.\n\nReview our corrosion protection & coating specification guide: https://zhongsai-steelstructure.com/en/blog/steel-structure-corrosion-protection-coating-guide/\n\n#CorrosionProtection #IndustrialCoating #CoastalEngineering #SteelStructures",
+    "status": "pending"
+  },
+  {
+    "id": "day5-2000-kenya",
+    "scheduledAt": "2027-01-04T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/v2/sol-warehouse.avif",
+    "mediaTitle": "Export Steel Structures for Kenya & East Africa",
+    "text": "Planning an industrial workshop, SEZ factory, or cold-chain warehouse in Kenya?\n\nDesigning all-bolted splices within 40HQ container limits streamlines sea freight into the Port of Mombasa and avoids out-of-gauge inland haulage fees along the Mombasa-Nairobi corridor.\n\nKenya project delivery overview: https://zhongsai-steelstructure.com/en/markets/kenya/\n\n#KenyaConstruction #EastAfrica #IndustrialParks #SteelWarehouse",
+    "status": "pending"
+  },
+  {
+    "id": "day6-1000-peru",
+    "scheduledAt": "2027-01-05T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/v2/sol-mining.avif",
+    "mediaTitle": "Seismic & Mining Steelwork for Peru",
+    "text": "Mining plants and Pacific port warehouses in Peru face a tough combination: high seismic demands (E.030 / AISC), coastal salt-fog corrosion around Callao & Chancay, and rugged Andean transport.\n\nSee how ZhongSai supports Tekla seismic detailing, NDT QA dossiers, and Pacific shipping: https://zhongsai-steelstructure.com/en/markets/peru/\n\n#PeruMining #LatinAmerica #SeismicDesign #HeavySteel",
+    "status": "pending"
+  },
+  {
+    "id": "day6-2000-t2",
+    "scheduledAt": "2027-01-05T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/t2-kingpost-900.webp",
+    "mediaTitle": "Singapore Changi Airport T2 Connect Kingpost Fabrication",
+    "text": "Project Record: Singapore Changi Airport T2 Connect.\n\n- 209 heavy Kingpost columns fabricated (CHS 950x50mm / UB914x419x446.4)\n- ~4,600 tonnes batch material\n- ~110,000 shear studs welded under strict QA inspection\n\nExplore verified fabrication specs: https://zhongsai-steelstructure.com/en/projects/singapore-airport-t2-connect/\n\n#SingaporeConstruction #Infrastructure #HeavySteelFabrication #CivilEngineering",
+    "status": "pending"
+  },
+  {
+    "id": "day7-1000-3d",
+    "scheduledAt": "2027-01-06T10:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/design-tool/v2/exterior-1000.webp",
+    "mediaTitle": "Interactive 3D Steel Building Layout Preview",
+    "text": "Have land dimensions for a new factory or warehouse, but no structural drawings yet?\n\nTest clear spans, eave heights, and bay layouts visually in our free 3D Steel Building Preview—then let our engineers custom-design your drawings or detail & quote your existing BOQ.\n\nTry the 3D Preview: https://design.zhongsai-steelstructure.com/workbench?lang=en\n\n#3DDesign #SteelBuilding #WarehousePlanning #FactoryDesign",
+    "status": "pending"
+  },
+  {
+    "id": "day7-2000-rfq",
+    "scheduledAt": "2027-01-06T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/mfg-3-qc-900.webp",
+    "mediaTitle": "Steel Structure RFQ Checklist for Faster Quotes",
+    "text": "Want an accurate, apples-to-apples steel structure quote in 1-3 business days?\n\nInclude these 5 essentials in your RFQ:\n1. Project city & country (wind/snow/seismic code)\n2. Clear span, length, and eave height\n3. Overhead crane tonnage or mezzanine loads\n4. Roof/wall cladding & insulation preference\n5. Target destination port & delivery window\n\nFull RFQ checklist: https://zhongsai-steelstructure.com/en/blog/steel-structure-rfq-quotation-checklist/\n\n#RFQ #SteelProcurement #B2BExport #ConstructionManagement",
+    "status": "pending"
+  }
+]

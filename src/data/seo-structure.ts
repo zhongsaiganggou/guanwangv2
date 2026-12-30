@@ -634,6 +634,30 @@ const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
       { name: '尼日利亚' },
     ],
   },
+  'markets/kenya': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Kenya' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '肯尼亚' },
+    ],
+  },
+  'markets/peru': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: 'Markets', href: '/en/markets/' },
+      { name: 'Peru' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '市场', href: '/zh/markets/' },
+      { name: '秘鲁' },
+    ],
+  },
   'projects/singapore': {
     en: [
       { name: 'Home', href: '/en/' },
@@ -819,6 +843,8 @@ const SITEMAP_MARKETS_BILINGUAL = [
   'markets/mexico',
   'markets/chile',
   'markets/nigeria',
+  'markets/kenya',
+  'markets/peru',
 ];
 
 export function buildSitemapPaths(): string[] {

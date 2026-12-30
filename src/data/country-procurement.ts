@@ -1,4 +1,4 @@
-export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania' | 'australia' | 'vietnam' | 'philippines' | 'brazil' | 'mexico' | 'chile' | 'nigeria';
+export type CountryKey = 'malaysia' | 'indonesia' | 'saudi-arabia' | 'thailand' | 'tanzania' | 'australia' | 'vietnam' | 'philippines' | 'brazil' | 'mexico' | 'chile' | 'nigeria' | 'kenya' | 'peru';
 export type CountryLang = 'en' | 'zh';
 
 export interface CountryBriefData {
@@ -468,6 +468,84 @@ export const COUNTRY_BRIEFS: Record<CountryKey, Partial<Record<CountryLang, Coun
         { label: '工业厂房方案', href: '/zh/steel-workshop/' },
         { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
         { label: '出口交付能力', href: '/zh/export-delivery/' },
+      ],
+    },
+  },
+  kenya: {
+    en: {
+      eyebrow: 'Kenya Procurement Snapshot',
+      title: 'Key Export, Mombasa Port & Inland Haulage Points for Kenya',
+      intro:
+        'Structural specifications, corrosion protection, container segmentation and inspection documentation depend on project location, approved drawings, loads and applicable Kenyan requirements.',
+      rows: [
+        { label: 'Common Destination Port', value: 'Port of Mombasa (40HQ containerization aligned with SGR rail and highway haulage to Nairobi, Naivasha and Kisumu).' },
+        { label: 'Coastal vs. Highland Specs', value: 'Mombasa coastal sites require marine corrosion coatings; Nairobi and Rift Valley industrial zones focus on UV-resistant topcoats and roof ventilation.' },
+        { label: 'Pre-Export Inspection (PVoC)', value: 'We coordinate factory inspection access, MTCs and packing lists for buyer-nominated KEBS PVoC / CoC procedures where required.' },
+        { label: 'Code & Approval Boundary', value: 'Local structural sign-off, import clearance, inland haulage, civil foundations and erection remain with the owner or local contractor.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, piece marks, bolt lists, MTC/QC/DFT records, packing list, commercial invoice and loading plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Industrial Workshop', href: '/en/steel-workshop/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Export Delivery', href: '/en/export-delivery/' },
+      ],
+    },
+    zh: {
+      eyebrow: '肯尼亚采购速览',
+      title: '肯尼亚项目出口、蒙巴萨港配载与内陆运输要点',
+      intro: '具体结构规格、防腐涂装、构件分段与检验资料取决于项目所在地、确认图纸、荷载及肯尼亚当地适用要求。',
+      rows: [
+        { label: '常见目的港', value: '蒙巴萨港（Port of Mombasa），采用 40HQ 集装箱配载以衔接蒙内标轨铁路及内陆公路至内罗毕、奈瓦沙与基苏木。' },
+        { label: '沿海与高原差异', value: '蒙巴萨沿海侧重海洋高湿防腐；内罗毕及裂谷高原工业区侧重耐紫外线面漆与大跨屋面通风。' },
+        { label: '装船前检验（PVoC）', value: '如需办理 KEBS PVoC 符合性证书（CoC），可提前配合买方指定检验机构验厂并提供 MTC 与箱单。' },
+        { label: '规范与审批边界', value: '当地结构签章、清关、内陆运输、土建基础与现场吊装由业主或当地总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、构件编号表、螺栓清单、MTC/质检/膜厚记录、装箱单、商业发票及装柜方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '工业厂房方案', href: '/zh/steel-workshop/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '出口交付能力', href: '/zh/export-delivery/' },
+      ],
+    },
+  },
+  peru: {
+    en: {
+      eyebrow: 'Peru Procurement Snapshot',
+      title: 'Key Seismic, Coastal Coating & Mining Logistics Points for Peru',
+      intro:
+        'Structural specifications, seismic detailing, NDT coverage and shipping modes depend on project region, altitude, approved drawings and applicable Peruvian requirements.',
+      rows: [
+        { label: 'Common Destination Ports', value: 'Callao, Chancay (Lima & central corridors), Matarani / Ilo (southern mining regions).' },
+        { label: 'Seismic & NDT Focus', value: 'High Pacific seismic demands (E.030 / AISC inputs) require strict weld WPS control, bolt grade traceability and UT/MT NDT records.' },
+        { label: 'Coastal vs. Andean Climate', value: 'Lima/Callao coastal fog demands Sa2.5 + marine multi-coat or hot-dip galvanizing; Andean mining sites require high-UV durable topcoats.' },
+        { label: 'Code & Approval Boundary', value: 'Peruvian licensed engineer sign-off, customs clearance, mountain haulage, civil foundations and site erection remain with the owner or local EPC.' },
+        { label: 'Standard Export Handover', value: 'Shop/erection drawings, stamped piece marks, MTC/WPS/NDT/DFT dossier, packing list, invoice and container/breakbulk plan.' },
+      ],
+      linksTitle: 'Related Solutions',
+      links: [
+        { label: 'Mining & Heavy Industry', href: '/en/steel-mining-factory/' },
+        { label: 'Steel Warehouse', href: '/en/steel-warehouse/' },
+        { label: 'Manufacturing & QC', href: '/en/manufacturing-quality/' },
+      ],
+    },
+    zh: {
+      eyebrow: '秘鲁采购速览',
+      title: '秘鲁项目抗震深化、沿海防腐与矿业发运要点',
+      intro: '具体结构规格、抗震节点、无损检测比例与海运方式取决于项目所在大区、海拔、确认图纸及秘鲁适用要求。',
+      rows: [
+        { label: '常见目的港', value: '卡亚俄港（Callao）、钱凯港（Chancay，服务利马及中部），以及马塔拉尼港/伊洛港（服务南部矿区）。' },
+        { label: '抗震与无损检测', value: '面向环太平洋高抗震设防（AISC / E.030 输入），严格执行 WPS 焊接工艺、高强螺栓追溯及 UT/MT 无损探伤。' },
+        { label: '沿海与安第斯气候', value: '卡亚俄/钱凯沿海配 Sa2.5 抛丸+重防腐或热镀锌；安第斯高海拔矿区兼顾耐紫外线耐候面漆。' },
+        { label: '规范与审批边界', value: '秘鲁注册工程师签章、当地清关、高原转运、土建基础及现场安装由业主或当地 EPC 总包负责。' },
+        { label: '常规出口交付资料', value: '深化加工图、耐久钢印编号、MTC/WPS/NDT/膜厚质保包、装箱单、商业发票及装柜/散货方案。' },
+      ],
+      linksTitle: '相关方案入口',
+      links: [
+        { label: '矿业与重工业钢结构', href: '/zh/steel-mining-factory/' },
+        { label: '钢结构仓库方案', href: '/zh/steel-warehouse/' },
+        { label: '制造与质量控制', href: '/zh/manufacturing-quality/' },
       ],
     },
   },

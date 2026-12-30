@@ -1,0 +1,20 @@
+[
+  {
+    "id": "day1-10am-video",
+    "scheduledAt": "2026-12-30T10:00:00+08:00",
+    "mediaType": "video",
+    "mediaPath": "./media/cnc-cutting-demo.mp4",
+    "mediaTitle": "CNC Steel Plate Cutting & Heat-Number Traceability | ZhongSai",
+    "text": "Every export steel structure starts with precision CNC nesting and plate-to-part heat number traceability (EN 10204 3.1).\n\nInside our Guangdong manufacturing bases, flange and web plates are marked before assembly so overseas EPCs and third-party inspectors can audit every primary member before container loading.\n\nRead our full MTC traceability guide: https://zhongsai-steelstructure.com/en/blog/steel-structure-mill-test-certificate-guide/\n\n#SteelStructure #StructuralSteel #SteelFabrication #EPC #IndustrialConstruction",
+    "status": "pending"
+  },
+  {
+    "id": "day1-20pm-image",
+    "scheduledAt": "2026-12-30T20:00:00+08:00",
+    "mediaType": "image",
+    "mediaPath": "../../public/images/home-exp/container-loading-310_web-900.webp",
+    "mediaTitle": "Export Steel Structure Container Loading Plan",
+    "text": "Smooth site erection overseas starts at container loading—not at the destination port.\n\nGrouping piece-marks by erection zone, bundling onto steel cradles with timber dunnage, and issuing photo-verified packing lists prevents site hunting and port demurrage.\n\nFull checklist for buyers & EPCs: https://zhongsai-steelstructure.com/en/blog/steel-structure-packing-list-container-loading-plan-guide/\n\n#SteelExport #ContainerLoading #SteelWarehouse #IndustrialPlant #ConstructionLogistics",
+    "status": "pending"
+  }
+]
