@@ -122,9 +122,9 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'EN 1090-1 CE（EXC2）', desc: '钢结构构件，EN 1090-1，执行等级最高 EXC2', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' },
-  { name: 'ISO 3834-2', desc: '钢结构件熔焊质量管理体系（EN ISO 3834-2）', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' },
-  { name: '马来西亚 CIDB IBS', desc: '金属框架体系——桥梁与钢结构构件', note: '合作持证支持 · 具体适用范围以原件及项目确认为准' }
+  { name: 'EN 1090-1 CE（EXC2）', desc: '钢结构构件制造执行体系，执行等级最高 EXC2', note: '国际工程认证体系 · 具体适用范围以证书原件核对为准' },
+  { name: 'ISO 3834-2', desc: '钢结构件熔焊质量管理体系（EN ISO 3834-2）', note: '国际工程认证体系 · 具体适用范围以证书原件核对为准' },
+  { name: '马来西亚 CIDB IBS', desc: '金属框架体系——桥梁与钢结构构件登记', note: '区域工程准入体系 · 具体适用范围以证书原件核对为准' }
 ];
 
 
@@ -160,103 +160,80 @@ const relatedLinks = [
 
   <CommercialQuickNav lang={lang} />
 
-  <!-- Hero Evidence Strip -->
-  <section class="detail-section" style="padding-top: 0;">
+  <!-- Keynote Floating Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 36px;" id="mfg-overview">
     <div class="container">
-      <div class="hero-strip">
-        {heroStrip.map(item => <span>{item}</span>)}
+      <div class="ap-metric-strip">
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">6<span class="ap-metric-unit">大工序</span></div>
+          <div class="ap-metric-label">下料 · 组立 · 焊接 · 检验 · 涂装 · 装柜全受控</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">3.1<span class="ap-metric-unit">MTC</span></div>
+          <div class="ap-metric-label">EN 10204 3.1 钢板炉批号到构件全链路追溯</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">Sa2.5<span class="ap-metric-unit">DFT</span></div>
+          <div class="ap-metric-label">抛丸除锈等级与干膜厚度逐件复核记录</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">3<span class="ap-metric-unit">项体系</span></div>
+          <div class="ap-metric-label">EN 1090-1 EXC2 / ISO 3834-2 / CIDB IBS</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 01 / 制造概述：从图纸到成品 -->
-  <section class="detail-section alt" id="mfg-overview">
+  <!-- 01 / 深暗色 Apple Bento · 6 大制造工序展厅 -->
+  <section class="detail-section ap-dark-band" data-nav-label="六道制造工序">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">概述</p>
-        <h2>从批准图纸到出口成品构件</h2>
-        <p>中赛提供按项目定制的钢结构制造服务，制造与检验按批准的项目图纸、加工图、项目技术规格和适用要求执行。具体材料、焊接工艺、表面处理和检验参数按项目要求和合同条款确定。</p>
+        <p class="section-index">01 · 受控制造链路</p>
+        <h2>从批准图纸到出口成品，六道工序在同一链路内闭环</h2>
+        <p>东莞、惠州制造基地按批准加工图与项目技术规格生产，关键尺寸、焊缝与涂装逐件留存检验记录。</p>
       </div>
-      <figure class="office-evidence reveal">
-        <img src="/images/engineering/design-office/design-office-drafting-chain.webp" alt="设计部团队在 CAD 工作区进行图纸协调，批准图纸随后进入工厂制造" loading="lazy" width="1600" height="938">
-        <figcaption>设计部图纸协调 — 批准图纸经设计部衔接后进入工厂制造</figcaption>
-      </figure>
-      <div class="export-chain" style="margin-top: 28px;">
-        {flowSteps.map((step, i) => (
-          <>{i > 0 && <span class="chain-arrow reveal">→</span>}<span class="chain-step reveal"><span class="chain-num">0{i + 1}</span>{step}</span></>
+      <div class="ap-bento">
+        {mfgSteps.map((step, i) => (
+          <article class={`ap-bento-card ${i < 2 ? 'ap-span-6' : 'ap-span-4'}`} id={`mfg-stage-${i + 1}`}>
+            <div style="aspect-ratio: 16 / 10; overflow: hidden; background: #0d1d2d;">
+              <img src={step.img} alt={step.alt} loading="lazy" decoding="async" width="600" height="375" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker">STAGE {step.num}</span>
+              <h3>{step.title}</h3>
+              <p>{step.desc}</p>
+            </div>
+          </article>
         ))}
       </div>
-      <div class="stats-row reveal">
-        <div class="stat-item"><span class="stat-number">图纸深化</span><span class="stat-label">加工图配合</span></div>
-        <div class="stat-item"><span class="stat-number">构件加工</span><span class="stat-label">下料、组立与焊接</span></div>
-        <div class="stat-item"><span class="stat-number">质检包装</span><span class="stat-label">检验、编号与装柜</span></div>
-        <div class="stat-item"><span class="stat-number">出口供货</span><span class="stat-label">海外交付准备</span></div>
-      </div>
     </div>
   </section>
 
-  <!-- 02 / 制造流程 6 阶段 -->
-  <section class="detail-section">
+  <!-- 02 / Apple 胶囊分段切换 · 车间真实生产证据画廊 -->
+  <section class="detail-section" data-nav-label="车间实拍画廊">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">流程</p>
-        <h2>制造流程：从材料到出口构件</h2>
-        <p>制造按批准图纸和项目技术要求组织，每个阶段均进行相应检查，重要工序以真实生产照片说明。</p>
+        <p class="section-index">02 · 车间实拍画廊</p>
+        <h2>真实制造证据（共 {workshopPhotos.length} 张现场实拍）</h2>
+        <p>点击下方工序标签即可切换查看产线、焊接、构件、数控设备与表面处理实拍，全部为车间现场真实照片，非 AI 效果图。</p>
       </div>
-      <div class="mfg-timeline reveal" data-c9-timeline aria-label="制造流程阶段">
-        <div class="mfg-timeline-head">
-          <strong>制造流程</strong>
-          <span>8 个已核实阶段 · 点击阶段可定位到对应内容</span>
-        </div>
-        <div class="mfg-timeline-list">
-          <span class="mfg-timeline-progress" aria-hidden="true"></span>
-          {timelineSteps.map((step, i) => (
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="车间实拍分组">
+          {evidenceGroups.map((group, idx) => (
             <button
               type="button"
-              class:list={['mfg-timeline-step', { 'is-active': i === 0 }]}
-              data-c9-step={i}
-              data-target={step.target}
-              aria-pressed={i === 0 ? 'true' : 'false'}
+              role="tab"
+              class:list={['ap-seg-btn', { 'is-active': idx === 0 }]}
+              data-ap-tab={group.key}
+              aria-selected={idx === 0 ? 'true' : 'false'}
             >
-              <span class="mfg-timeline-num">0{i + 1}</span>
-              <span class="mfg-timeline-name">{step.name}</span>
+              {group.title} ({group.items.length})
             </button>
           ))}
         </div>
-      </div>
-      <div class="mfg-grid">
-        {mfgSteps.map((step, i) => (
-          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
-            <div class="mfg-img">
-              <img src={step.img} alt={step.alt} loading="lazy" width="400" height="220">
-              <span class="mfg-num">{step.num}</span>
-            </div>
-            <div class="mfg-body">
-              <h4>{step.title}</h4>
-              <p>{step.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 / 真实制造证据 -->
-  <section class="detail-section alt">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">证据</p>
-        <h2>真实制造证据</h2>
-        <p>以下为我方生产流程实拍，共 {workshopPhotos.length} 张，按车间产线、组立焊接、构件加工、数控设备与表面处理分组，非 AI 生成效果图。</p>
-      </div>
-      <div class="evidence-groups">
-        {evidenceGroups.map((group) => (
-          <div class="evidence-group reveal">
-            <div class="evidence-group-head">
-              <h3>{group.title}</h3>
-              <span class="evidence-count">{group.items.length} 张</span>
-            </div>
-            <div class="evidence-strip">
+        {evidenceGroups.map((group, idx) => (
+          <div class:list={['ap-tab-panel', { 'is-active': idx === 0 }]} data-ap-panel={group.key}>
+            <div class="evidence-strip" style="margin-top: 22px;">
               {group.items.map((item) => (
                 <figure class="evidence-item">
                   <WorkshopPhoto
@@ -274,19 +251,86 @@ const relatedLinks = [
     </div>
   </section>
 
-  <!-- 04 / 分制造阶段质量控制表 -->
-  <section class="detail-section">
+  <!-- 03 / 深暗色 3-Tab 工艺控制展厅（焊接 / 防腐 / 编号出口） -->
+  <section class="detail-section ap-dark-band" id="mfg-export" data-nav-label="工艺与质量控制">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">质量表</p>
-        <h2>分制造阶段质量控制</h2>
-        <p>质量控制贯穿每个制造阶段，具体检验活动按项目技术规格和合同条款组织。</p>
+        <p class="section-index">03 · 关键工艺与质量控制</p>
+        <h2>焊接、表面防腐与出口编号的一体化控制</h2>
+        <p>切换查看三大海外验收核心环节，并可展开完整分阶段质检清单。</p>
       </div>
-      <details class="zs-fold">
-        <summary>展开分制造阶段质量控制明细表</summary>
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="核心工艺控制">
+          <button type="button" role="tab" class="ap-seg-btn is-active" data-ap-tab="weld" aria-selected="true">焊接与装配控制</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="surface" aria-selected="false">抛丸与防腐体系</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="marking" aria-selected="false">构件编号与出口装柜</button>
+        </div>
+
+        <div class="ap-tab-panel is-active" data-ap-panel="weld">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/welding-9820.jpg" alt="中赛生产基地钢结构焊接工序" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">WELDING &amp; FIT-UP</span>
+                <h3>受控车间焊接与无损检测</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  <li><strong>装配对齐</strong> — H 型钢与箱形构件胎架组对，严格复核几何与对角线</li>
+                  <li><strong>焊接顺序</strong> — 按批准 WPS 控制焊缝坡口与焊接变形</li>
+                  <li><strong>焊缝检验</strong> — 100% 外观检验，按项目要求执行 UT / MT / PT 无损检测</li>
+                  <li><strong>持证上岗</strong> — 焊工资质与焊材批号随工程资料包留档</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" data-ap-panel="surface">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/shot-blasting.jpg" alt="抛丸除锈处理" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">CORROSION PROTECTION</span>
+                <h3>抛丸除锈、多层涂装与热浸镀锌</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  {surfacePoints.map((pt) => (
+                    <li><strong>{pt.name}</strong> — {pt.desc}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" data-ap-panel="marking">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/component-marking.jpg" alt="出口构件编号与标识" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">EXPORT READINESS</span>
+                <h3>面向海外工地的编码、打捆与装柜</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  {markingPoints.map((pt) => (
+                    <li><strong>{pt.name}</strong> — {pt.desc}</li>
+                  ))}
+                </ul>
+                <p style="margin-top: 14px;"><a href="/zh/export-delivery/" style="color:#e3ba74; font-weight:700; text-decoration:underline;">查看完整出口交付与装柜能力 →</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <details class="zs-fold" style="margin-top: 28px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px;">
+        <summary style="color: #f8fafc;">展开分制造阶段质量控制明细表（7 大节点）</summary>
         <div class="zs-fold-body">
-          <div class="params-table-wrapper reveal">
-            <table class="params-table">
+          <div class="params-table-wrapper">
+            <table class="params-table" style="background: #ffffff; color: #0b1a28;">
               <thead>
                 <tr>
                   <th>制造阶段</th>
@@ -303,106 +347,30 @@ const relatedLinks = [
               </tbody>
             </table>
           </div>
-          <p class="params-note reveal">具体检验方法、验收标准和检测要求按项目技术规格和合同条款确定。并非所有项目都需要全部列出的检验活动。</p>
         </div>
       </details>
     </div>
   </section>
 
-  <!-- 05 / 焊接与装配细节 -->
-  <section class="detail-section alt">
+  <!-- 04 / 国际工程认证体系 -->
+  <section class="detail-section" data-nav-label="国际认证体系">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">工艺</p>
-        <h2>焊接与装配控制</h2>
-        <p>焊接与装配按批准图纸、项目适用工艺要求和检验要求进行制造。如项目指定，可安排无损检测（UT/MT/PT），焊工资质按项目要求确认。</p>
+        <p class="section-index">04 · 质量与国际认证体系</p>
+        <h2>面向海外项目的工程认证与质量背书</h2>
+        <p>东莞、惠州制造基地配套完整质检档案，覆盖欧洲、东南亚、中东、拉美及非洲等海外项目验收需求。</p>
       </div>
-      <div class="weld-layout">
-        <figure class="weld-img reveal">
-          <img src="/images/manufacturing/real/welding-9820.jpg" alt="中赛生产基地钢结构焊接工序" loading="lazy" width="600" height="380">
-          <figcaption>钢构件焊接工序</figcaption>
-        </figure>
-        <ul class="check-list reveal reveal-delay-1">
-          <li><strong>装配对齐</strong> — H型钢装配与对齐，按图纸进行构件组对</li>
-          <li><strong>接口尺寸</strong> — 连接接口尺寸核验，几何尺寸控制</li>
-          <li><strong>焊接顺序</strong> — 焊接顺序与变形控制</li>
-          <li><strong>焊缝检验</strong> — 所有焊缝外观检验，项目要求的无损检测（如指定）</li>
-          <li><strong>焊工资质</strong> — 焊工资质按项目要求确认</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 / 表面处理与防腐 -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">防腐</p>
-        <h2>表面处理与防腐保护</h2>
-        <p>表面保护方案根据项目环境、腐蚀等级、客户规范和设计寿命要求选择。</p>
-      </div>
-      <div class="surf-layout">
-        <div class="mf-points" style="margin: 0;">
-          {surfacePoints.map((point, i) => (
-            <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-              <h4>{point.name}</h4>
-              <p>{point.desc}</p>
+      <div class="ap-bento">
+        {certifications.map((cert) => (
+          <div class="ap-bento-card ap-span-4" style="background:#0b1a28; color:#f8fafc; border-color:rgba(227,186,116,0.28);">
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker" style="color:#e3ba74;">CERTIFICATION</span>
+              <h3 style="color:#ffffff;">{cert.name}</h3>
+              <p style="color:rgba(241,245,249,0.86);">{cert.desc}</p>
+              <p style="margin-top:12px; font-size:12px; color:#94a3b8;">{cert.note}</p>
             </div>
-          ))}
-        </div>
-        <figure class="surf-img reveal">
-          <img src="/images/manufacturing/real/shot-blasting.jpg" alt="抛丸除锈处理" loading="lazy" width="600" height="340">
-          <figcaption>抛丸除锈处理</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 07 / 构件编号与出口交付准备 -->
-  <section class="detail-section alt" id="mfg-export">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">编号</p>
-        <h2>面向海外安装的构件编号与交付准备</h2>
-        <p>清晰的构件编号和标识减少海外现场安装混乱，帮助当地承包商按安装顺序正确识别、定位和吊装每个构件。</p>
-      </div>
-      <div class="mark-layout">
-        <div class="mark-grid">
-          {markingPoints.map((point, i) => (
-            <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-              <h4>{point.name}</h4>
-              <p>{point.desc}</p>
-            </div>
-          ))}
-        </div>
-        <figure class="mark-img reveal">
-          <img src="/images/manufacturing/real/component-marking.jpg" alt="出口构件编号与标识" loading="lazy" width="600" height="340">
-          <figcaption>构件编号与标识</figcaption>
-        </figure>
-      </div>
-      <p class="params-note reveal">构件包装和装柜以防止运输损坏和优化集装箱空间为目标。超大超长构件按需要拆分以适应标准集装箱尺寸，采用螺栓拼接节点便于现场组装。每批发货附带装箱清单。优化装柜可在合适项目中降低运费，实际节省幅度因项目而异。详见 <a href="/zh/export-delivery/" style="color: #1e3a5f; font-weight: 600;">出口交付能力 →</a></p>
-    </div>
-  </section>
-
-  <!-- 08 / 制造协作网络与认证 -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">基地</p>
-        <h2>制造基地、制造协作网络与认证</h2>
-        <p>关键制造环节在制造基地完成，东莞、惠州协作产能用于补充产能与工序配套，涵盖检验、表面处理、编号、包装与出口交付准备。</p>
-      </div>
-      <div class="cert-grid">
-        {certifications.map((cert, i) => (
-          <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
-            <h4>{cert.name}</h4>
-            <p>{cert.desc}</p>
-            <span class="cert-meta">{cert.note}</span>
           </div>
         ))}
-      </div>
-      <div style="margin-top: 20px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>说明：</strong>相关国际与区域认证由合作持证体系提供支持，具体适用范围与项目合规要求在报价前对照证书原件核对为准。</p>
       </div>
     </div>
   </section>

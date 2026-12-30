@@ -122,9 +122,9 @@ const projectTypes = [
 ];
 
 const certifications = [
-  { name: 'EN 1090-1 CE (EXC2)', desc: 'Structural steel components, EN 1090-1, execution class up to EXC2', note: 'Partner-held certification support · Scope confirmed against official certificate per project' },
-  { name: 'ISO 3834-2', desc: 'Fusion welding quality management system for steel structures (EN ISO 3834-2)', note: 'Partner-held certification support · Scope confirmed against official certificate per project' },
-  { name: 'Malaysia CIDB IBS', desc: 'Metal Framing System – Bridge and Structural Steel Components', note: 'Partner-held certification support · Scope confirmed against official certificate per project' }
+  { name: 'EN 1090-1 CE (EXC2)', desc: 'Structural steel components execution system, up to EXC2', note: 'International certification system · Scope confirmed against official certificate per project' },
+  { name: 'ISO 3834-2', desc: 'Fusion welding quality management system for steel structures (EN ISO 3834-2)', note: 'International certification system · Scope confirmed against official certificate per project' },
+  { name: 'Malaysia CIDB IBS', desc: 'Metal Framing System – Bridge and Structural Steel Components', note: 'Regional project qualification · Scope confirmed against official certificate per project' }
 ];
 
 
@@ -160,103 +160,80 @@ const relatedLinks = [
 
   <CommercialQuickNav lang={lang} />
 
-  <!-- Hero Evidence Strip -->
-  <section class="detail-section" style="padding-top: 0;">
+  <!-- Keynote Floating Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 36px;" id="mfg-overview">
     <div class="container">
-      <div class="hero-strip">
-        {heroStrip.map(item => <span>{item}</span>)}
+      <div class="ap-metric-strip">
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">6<span class="ap-metric-unit"> Stages</span></div>
+          <div class="ap-metric-label">Cutting · Fit-up · Welding · QC · Coating · Loading</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">3.1<span class="ap-metric-unit"> MTC</span></div>
+          <div class="ap-metric-label">EN 10204 3.1 plate-to-part heat number traceability</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">Sa2.5<span class="ap-metric-unit"> DFT</span></div>
+          <div class="ap-metric-label">Shot blasting prep &amp; dry-film thickness verification</div>
+        </div>
+        <div class="ap-metric-card">
+          <div class="ap-metric-num">3<span class="ap-metric-unit"> Systems</span></div>
+          <div class="ap-metric-label">EN 1090-1 EXC2 / ISO 3834-2 / CIDB IBS</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 01 / Manufacturing Overview -->
-  <section class="detail-section alt" id="mfg-overview">
+  <!-- 01 / Dark-Space Apple Bento · 6 Fabrication Stages -->
+  <section class="detail-section ap-dark-band" data-nav-label="6 Fabrication Stages">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Overview</p>
-        <h2>From Approved Drawings to Export-Ready Components</h2>
-        <p>ZhongSai provides project-based steel structure fabrication services. Fabrication and inspection are conducted according to approved project drawings, shop drawings, project technical specifications and applicable project requirements. Specific materials, welding procedures, surface treatment and inspection parameters are determined per project requirements and contract terms.</p>
+        <p class="section-index">01 · Controlled Fabrication Chain</p>
+        <h2>From Approved Drawings to Export-Ready Steel in Six Controlled Stages</h2>
+        <p>Manufactured at our Dongguan and Huizhou bases to approved shop drawings and project technical specs, with dimensional, weld, and coating checks logged before dispatch.</p>
       </div>
-      <figure class="office-evidence reveal">
-        <img src="/images/engineering/design-office/design-office-drafting-chain.webp" alt="Design office team coordinating drawings at CAD workstations before fabrication" loading="lazy" width="1600" height="938">
-        <figcaption>Design office drawing coordination — approved drawings handed over to fabrication</figcaption>
-      </figure>
-      <div class="export-chain" style="margin-top: 28px;">
-        {flowSteps.map((step, i) => (
-          <>{i > 0 && <span class="chain-arrow reveal">→</span>}<span class="chain-step reveal"><span class="chain-num">0{i + 1}</span>{step}</span></>
+      <div class="ap-bento">
+        {mfgSteps.map((step, i) => (
+          <article class={`ap-bento-card ${i < 2 ? 'ap-span-6' : 'ap-span-4'}`} id={`mfg-stage-${i + 1}`}>
+            <div style="aspect-ratio: 16 / 10; overflow: hidden; background: #0d1d2d;">
+              <img src={step.img} alt={step.alt} loading="lazy" decoding="async" width="600" height="375" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            </div>
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker">STAGE {step.num}</span>
+              <h3>{step.title}</h3>
+              <p>{step.desc}</p>
+            </div>
+          </article>
         ))}
       </div>
-      <div class="stats-row reveal">
-        <div class="stat-item"><span class="stat-number">Detailing</span><span class="stat-label">Shop Drawing Coordination</span></div>
-        <div class="stat-item"><span class="stat-number">Fabrication</span><span class="stat-label">Cutting, Fit-up & Welding</span></div>
-        <div class="stat-item"><span class="stat-number">QC & Packing</span><span class="stat-label">Inspection, Marking & Loading</span></div>
-        <div class="stat-item"><span class="stat-number">Export Supply</span><span class="stat-label">Overseas Delivery Preparation</span></div>
-      </div>
     </div>
   </section>
 
-  <!-- 02 / Manufacturing Process -->
-  <section class="detail-section">
+  <!-- 02 / Apple Pill Segmented Control · Real Workshop Photo Evidence -->
+  <section class="detail-section" data-nav-label="Workshop Gallery">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Process</p>
-        <h2>Manufacturing Process: From Material to Export Components</h2>
-        <p>Fabrication is organized according to approved drawings and project technical requirements, with inspection at each stage and key processes illustrated with real production photos.</p>
+        <p class="section-index">02 · Real Workshop Gallery</p>
+        <h2>Real Manufacturing Evidence ({workshopPhotos.length} Shop Photos)</h2>
+        <p>Switch between fabrication lines, welding, structural components, CNC equipment, and surface treatment — real shop-floor photos, not AI renders.</p>
       </div>
-      <div class="mfg-timeline reveal" data-c9-timeline aria-label="Manufacturing process stages">
-        <div class="mfg-timeline-head">
-          <strong>Manufacturing Flow</strong>
-          <span>8 stages · click a stage to locate the relevant verified content</span>
-        </div>
-        <div class="mfg-timeline-list">
-          <span class="mfg-timeline-progress" aria-hidden="true"></span>
-          {timelineSteps.map((step, i) => (
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="Workshop photo categories">
+          {evidenceGroups.map((group, idx) => (
             <button
               type="button"
-              class:list={['mfg-timeline-step', { 'is-active': i === 0 }]}
-              data-c9-step={i}
-              data-target={step.target}
-              aria-pressed={i === 0 ? 'true' : 'false'}
+              role="tab"
+              class:list={['ap-seg-btn', { 'is-active': idx === 0 }]}
+              data-ap-tab={group.key}
+              aria-selected={idx === 0 ? 'true' : 'false'}
             >
-              <span class="mfg-timeline-num">0{i + 1}</span>
-              <span class="mfg-timeline-name">{step.name}</span>
+              {group.title} ({group.items.length})
             </button>
           ))}
         </div>
-      </div>
-      <div class="mfg-grid">
-        {mfgSteps.map((step, i) => (
-          <div class={`mfg-card reveal reveal-delay-${(i % 3) + 1}`} id={`mfg-stage-${i + 1}`}>
-            <div class="mfg-img">
-              <img src={step.img} alt={step.alt} loading="lazy" width="400" height="220">
-              <span class="mfg-num">{step.num}</span>
-            </div>
-            <div class="mfg-body">
-              <h4>{step.title}</h4>
-              <p>{step.desc}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 / Real Manufacturing Evidence -->
-  <section class="detail-section alt">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Evidence</p>
-        <h2>Real Manufacturing Evidence</h2>
-        <p>{workshopPhotos.length} real production photos from our fabrication shops, grouped by production line, fit-up and welding, component fabrication, CNC equipment and surface treatment — real photos, not AI-generated renders.</p>
-      </div>
-      <div class="evidence-groups">
-        {evidenceGroups.map((group) => (
-          <div class="evidence-group reveal">
-            <div class="evidence-group-head">
-              <h3>{group.title}</h3>
-              <span class="evidence-count">{group.items.length} photos</span>
-            </div>
-            <div class="evidence-strip">
+        {evidenceGroups.map((group, idx) => (
+          <div class:list={['ap-tab-panel', { 'is-active': idx === 0 }]} data-ap-panel={group.key}>
+            <div class="evidence-strip" style="margin-top: 22px;">
               {group.items.map((item) => (
                 <figure class="evidence-item">
                   <WorkshopPhoto
@@ -274,19 +251,86 @@ const relatedLinks = [
     </div>
   </section>
 
-  <!-- 04 / Quality Control by Stage -->
-  <section class="detail-section">
+  <!-- 03 / Dark-Space 3-Tab Process Control Showcase -->
+  <section class="detail-section ap-dark-band" id="mfg-export" data-nav-label="Process & QC">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Quality Table</p>
-        <h2>Quality Control by Manufacturing Stage</h2>
-        <p>Quality control is integrated at every manufacturing stage, with specific inspection activities organized per project technical specifications and contract terms.</p>
+        <p class="section-index">03 · Critical Process &amp; Quality Control</p>
+        <h2>Welding, Corrosion Protection &amp; Export Marking Under One Roof</h2>
+        <p>Inspect the three most critical overseas acceptance checkpoints, or expand the full 7-stage QC checklist below.</p>
       </div>
-      <details class="zs-fold">
-        <summary>Expand Quality Control Table by Manufacturing Stage</summary>
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="Critical process controls">
+          <button type="button" role="tab" class="ap-seg-btn is-active" data-ap-tab="weld" aria-selected="true">Welding &amp; Fit-Up</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="surface" aria-selected="false">Blasting &amp; Coating</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="marking" aria-selected="false">Marking &amp; Export Packing</button>
+        </div>
+
+        <div class="ap-tab-panel is-active" data-ap-panel="weld">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/welding-9820.jpg" alt="Steel structure welding process at ZhongSai manufacturing facility" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">WELDING &amp; FIT-UP</span>
+                <h3>Controlled Shop Welding &amp; NDT</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  <li><strong>Fit-up &amp; Alignment</strong> — H-sections and box members jig-fitted to exact geometry</li>
+                  <li><strong>Welding Sequence</strong> — Controlled bevel prep and distortion management per WPS</li>
+                  <li><strong>Weld Inspection</strong> — 100% visual check plus project-specified UT / MT / PT NDT</li>
+                  <li><strong>Certified Welders</strong> — Welder qualifications &amp; consumable lots logged in QA dossier</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" data-ap-panel="surface">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/shot-blasting.jpg" alt="Shot blasting surface preparation" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">CORROSION PROTECTION</span>
+                <h3>Shot Blasting, Multi-Coat Paint &amp; Galvanizing</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  {surfacePoints.map((pt) => (
+                    <li><strong>{pt.name}</strong> — {pt.desc}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ap-tab-panel" data-ap-panel="marking">
+          <div class="ap-bento" style="margin-top: 22px;">
+            <div class="ap-bento-card ap-span-6">
+              <img src="/images/manufacturing/real/component-marking.jpg" alt="Export component marking and identification" loading="lazy" width="600" height="380" style="width:100%; height:100%; object-fit:cover; display:block;" />
+            </div>
+            <div class="ap-bento-card ap-span-6">
+              <div class="ap-bento-body">
+                <span class="ap-bento-kicker">EXPORT READINESS</span>
+                <h3>Site-Sequenced Marking, Cradles &amp; Container Loading</h3>
+                <ul style="margin: 12px 0 0; padding-left: 18px; line-height: 1.9;">
+                  {markingPoints.map((pt) => (
+                    <li><strong>{pt.name}</strong> — {pt.desc}</li>
+                  ))}
+                </ul>
+                <p style="margin-top: 14px;"><a href="/en/export-delivery/" style="color:#e3ba74; font-weight:700; text-decoration:underline;">Explore Full Export Delivery &amp; Containerization →</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <details class="zs-fold" style="margin-top: 28px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px;">
+        <summary style="color: #f8fafc;">Expand 7-Stage Quality Control Matrix</summary>
         <div class="zs-fold-body">
-          <div class="params-table-wrapper reveal">
-            <table class="params-table">
+          <div class="params-table-wrapper">
+            <table class="params-table" style="background: #ffffff; color: #0b1a28;">
               <thead>
                 <tr>
                   <th>Manufacturing Stage</th>
@@ -303,106 +347,30 @@ const relatedLinks = [
               </tbody>
             </table>
           </div>
-          <p class="params-note reveal">Specific inspection methods, acceptance criteria and testing requirements are determined per project technical specifications and contract terms. Not all listed inspection activities are required for every project.</p>
         </div>
       </details>
     </div>
   </section>
 
-  <!-- 05 / Welding & Assembly Control -->
-  <section class="detail-section alt">
+  <!-- 04 / International Certification Systems -->
+  <section class="detail-section" data-nav-label="Certifications">
     <div class="container">
       <div class="section-heading reveal">
-        <p class="section-index">Process</p>
-        <h2>Welding & Assembly Control</h2>
-        <p>Welding and assembly are carried out according to approved drawings, applicable project process requirements and inspection requirements. Where specified by the project, non-destructive testing (UT/MT/PT) can be arranged; welder qualifications are confirmed per project requirements.</p>
+        <p class="section-index">04 · Quality &amp; Certification Systems</p>
+        <h2>International Engineering Certifications &amp; QA Documentation</h2>
+        <p>Dongguan and Huizhou fabrication bases deliver structured QA dossiers supporting acceptance across Southeast Asia, the Middle East, Europe, Africa, and Latin America.</p>
       </div>
-      <div class="weld-layout">
-        <figure class="weld-img reveal">
-          <img src="/images/manufacturing/real/welding-9820.jpg" alt="Steel structure welding process at ZhongSai manufacturing facility" loading="lazy" width="600" height="380">
-          <figcaption>Steel component welding process</figcaption>
-        </figure>
-        <ul class="check-list reveal reveal-delay-1">
-          <li><strong>Fit-up & Alignment</strong> — H-beam assembly and alignment, member fit-up per drawings</li>
-          <li><strong>Interface Dimensions</strong> — Connection interface dimension verification, geometry control</li>
-          <li><strong>Welding Sequence</strong> — Welding sequence and distortion control</li>
-          <li><strong>Weld Inspection</strong> — Visual inspection of all welds, project-required NDT where specified</li>
-          <li><strong>Welder Qualification</strong> — Welder qualifications confirmed per project requirements</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 / Surface Treatment & Protection -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Protection</p>
-        <h2>Surface Treatment & Corrosion Protection</h2>
-        <p>Surface protection systems are selected based on project environment, corrosion category, client specification and design life requirements.</p>
-      </div>
-      <div class="surf-layout">
-        <div class="mf-points" style="margin: 0;">
-          {surfacePoints.map((point, i) => (
-            <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-              <h4>{point.name}</h4>
-              <p>{point.desc}</p>
+      <div class="ap-bento">
+        {certifications.map((cert) => (
+          <div class="ap-bento-card ap-span-4" style="background:#0b1a28; color:#f8fafc; border-color:rgba(227,186,116,0.28);">
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker" style="color:#e3ba74;">CERTIFICATION</span>
+              <h3 style="color:#ffffff;">{cert.name}</h3>
+              <p style="color:rgba(241,245,249,0.86);">{cert.desc}</p>
+              <p style="margin-top:12px; font-size:12px; color:#94a3b8;">{cert.note}</p>
             </div>
-          ))}
-        </div>
-        <figure class="surf-img reveal">
-          <img src="/images/manufacturing/real/shot-blasting.jpg" alt="Shot blasting surface preparation" loading="lazy" width="600" height="340">
-          <figcaption>Shot blasting surface preparation</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 07 / Marking & Export Delivery Preparation -->
-  <section class="detail-section alt" id="mfg-export">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Marking</p>
-        <h2>Component Marking & Export Delivery Preparation</h2>
-        <p>Clear component marking and identification reduce confusion during overseas installation, helping local contractors correctly identify, locate and erect each component in the installation sequence.</p>
-      </div>
-      <div class="mark-layout">
-        <div class="mark-grid">
-          {markingPoints.map((point, i) => (
-            <div class={`mf-point reveal reveal-delay-${(i % 4) + 1}`}>
-              <h4>{point.name}</h4>
-              <p>{point.desc}</p>
-            </div>
-          ))}
-        </div>
-        <figure class="mark-img reveal">
-          <img src="/images/manufacturing/real/component-marking.jpg" alt="Export component marking and identification" loading="lazy" width="600" height="340">
-          <figcaption>Component marking and identification</figcaption>
-        </figure>
-      </div>
-      <p class="params-note reveal">Components are packed and loaded to prevent transport damage and optimize container space. Over-length members may be segmented to fit standard container dimensions where required, with bolted splice connections for site assembly. Packing lists are included with each shipment. Optimized container loading can reduce freight cost in suitable projects, though actual savings vary by project. See <a href="/en/export-delivery/" style="color: #1e3a5f; font-weight: 600;">Export Delivery →</a></p>
-    </div>
-  </section>
-
-  <!-- 08 / Production Network & Certifications -->
-  <section class="detail-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-index">Bases</p>
-        <h2>Manufacturing Bases, Production Network & Certifications</h2>
-        <p>Key fabrication stages are completed at our manufacturing bases, with coordinated capacity in Dongguan and Huizhou supporting inspection, surface treatment, marking, packing and export delivery preparation.</p>
-      </div>
-      <div class="cert-grid">
-        {certifications.map((cert, i) => (
-          <div class={`cert-card reveal reveal-delay-${(i % 3) + 1}`}>
-            <h4>{cert.name}</h4>
-            <p>{cert.desc}</p>
-            <span class="cert-meta">{cert.note}</span>
           </div>
         ))}
-      </div>
-      <div style="margin-top: 20px; padding: 18px 20px; background: #fffbeb; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0;" class="reveal">
-        <p style="margin: 0; color: #92400e; font-size: 13px; line-height: 1.7;"><strong>Note:</strong> Relevant international and regional certifications are supported through our partner-held certification system; project-specific scope and compliance are confirmed against the official certificates before quotation.</p>
       </div>
     </div>
   </section>

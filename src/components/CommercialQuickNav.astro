@@ -124,10 +124,11 @@ const quoteLabel = zh ? '获取报价' : 'Get a Quote';
         if (sec.id && skipIds[sec.id]) continue;
         var h2 = sec.querySelector('h2');
         if (!h2) continue;
+        var custom = sec.getAttribute('data-nav-label');
         var raw = (h2.textContent || '').trim();
-        if (!raw) continue;
+        if (!raw && !custom) continue;
         if (!sec.id) sec.id = 'sec-nav-' + (targets.length + 1);
-        targets.push({ id: sec.id, label: shortenLabel(raw), el: sec });
+        targets.push({ id: sec.id, label: custom || shortenLabel(raw), el: sec });
         if (targets.length >= 4) break;
       }
 
