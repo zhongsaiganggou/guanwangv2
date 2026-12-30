@@ -5,8 +5,8 @@ import QuoteFormLight from '../../../components/QuoteFormLight.astro';
 import '../../../styles/hub.css';
 
 const lang = 'zh';
-const title = '钢结构项目报价 | 24小时内工厂直供报价';
-const description = '从中国工厂直供获取详细的钢结构项目报价。发送您的图纸或尺寸——我们24小时内回复透明报价，含参考单价、用钢量和交货条款。';
+const title = '钢结构项目报价 | 24小时工程师响应，工厂直供分项核价';
+const description = '获取中赛钢构工厂直供分项报价。发送图纸或建筑尺寸，工程师 24 小时内首次响应，资料完整后通常 1–3 个工作日出具透明分项报价。';
 
 const priceFactors = [
   {
@@ -61,14 +61,14 @@ const quoteIncludes = [
 const processSteps = [
   { step: '01', title: '发送您的需求', desc: '上传图纸或告知尺寸、所在地和用途。没有图纸？告诉我们您需要什么。', img: '/images/quote-process/step1-send.jpg' },
   { step: '02', title: '工程审核', desc: '我们的内部工程师在4-8小时内审核您的项目，确认设计可行性。', img: '/images/engineering/tekla-model.webp' },
-  { step: '03', title: '收到详细报价', desc: '24小时内您将收到透明的分项报价，包含用钢量、单价和交货条款。', img: '/images/quote-process/step3-quote.jpg' },
+  { step: '03', title: '收到详细报价', desc: '工程师 24 小时内首次响应确认范围，资料完整后通常 1–3 个工作日出具含用钢量与交货条款的透明分项报价。', img: '/images/quote-process/step3-quote.jpg' },
   { step: '04', title: '确认并开始生产', desc: '确认后我们开始加工。生产周期25-45天，视项目大小而定。', img: '/images/quote-process/step4-production.jpg' }
 ];
 
 const faqs = [
   {
     q: '多久能拿到报价？',
-    a: '大多数项目24小时内收到详细报价。如果您有完整的图纸和技术要求，我们通常当天就能回复。'
+    a: '我们的工程师会在 24 小时内首次回复并核对项目范围；在图纸、荷载与围护配置等资料完整后，通常 1–3 个工作日出具分项报价。'
   },
   {
     q: '没有图纸能报价吗？',
@@ -111,7 +111,7 @@ const stats: Array<{ num: string; label: string; note?: string }> = [
   { num: '20 年', label: '钢结构制造经验' },
   { num: '40+', label: '服务国家' },
   { num: '4', label: '核心出口区域' },
-  { num: '3', label: '合作方持证体系', note: 'EN 1090-1 EXC2 / ISO 3834-2 / CIDB IBS' }
+  { num: '3', label: '国际工程认证体系', note: 'EN 1090-1 EXC2 / ISO 3834-2 / CIDB IBS' }
 ];
 ---
 

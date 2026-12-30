@@ -149,7 +149,7 @@ const T = c ? {
   asmTitle: '组装阶段',
   compDefaultT: '点选构件查看说明', compDefaultD: '在左侧模型中点击柱、梁、檩条、支撑或围护，这里会显示该构件的作用。',
   buildCtaA: '在线 3D 预览', buildCtaB: '定制设计 / 传图深化报价',
-  assetNote: '当前为参数化结构演示模型，非项目实模。正式建筑 GLB / glTF 与组装动画待智能设计系统交付后替换。',
+  assetNote: '本模型为钢结构建筑示意，实际结构及工程方案以项目设计和工程师复核为准。',
   fallbackNote: '交互模型加载失败，已保留静态示意。您仍可在线配置或提交图纸。',
   solLabel: '建筑用途', solH2: '从建筑类型开始，<br>不从产品清单开始。',
   solLead: '七类建筑用途对应完整的在线方案列表，每类说明结构范围与交付文件。',
@@ -200,7 +200,7 @@ const T = c ? {
   asmTitle: 'Assembly stages',
   compDefaultT: 'Click a member to inspect', compDefaultD: 'Click a column, rafter, purlin, brace or cladding panel in the model to see what it does.',
   buildCtaA: 'Launch 3D Preview', buildCtaB: 'Custom design / detail & quote',
-  assetNote: 'This is a parametric demo model, not a project-specific model. Formal building GLB / glTF and assembly animation will replace it once delivered by the design system.',
+  assetNote: 'Illustrative structural steel model only. Final framing and engineering specifications are subject to project design and engineer review.',
   fallbackNote: 'The interactive model failed to load; the static view is kept. You can still configure online or submit drawings.',
   solLabel: 'Building applications', solH2: 'Start from the building type,<br>not a product list.',
   solLead: 'Seven building applications map to the full online solutions list, each stating structural scope and deliverables.',
@@ -323,7 +323,7 @@ const buildI18n = c ? {
           </span>
           <span class="zx-path-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="zx-path" href={quoteHref} data-quote-link data-hero-path="quote">
+        <a class="zx-path" href={u('contact/')} data-quote-link data-hero-path="quote">
           <span class="zx-path-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 7 3.5Z"></path><path d="M14 3.5v4h4M9 12h6M9 15.5h6M9 8.8h2.5"></path></svg></span>
           <span class="zx-path-copy">
             <span class="zx-path-kicker"><span>{T.pathBKicker}</span><span class="zx-path-tag">{T.pathBTag}</span></span>
@@ -542,7 +542,7 @@ const buildI18n = c ? {
         <p>{T.ctaLead}</p>
         <div class="zx-cta-paths">
           <a class:list={['zx-btn zx-btn-brass', { 'is-disabled': !cfgHref }]} href={cfgHref || undefined} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="cta" aria-disabled={cfgHref ? undefined : 'true'}><span>{T.ctaA}</span><span class="zx-arr" aria-hidden="true">↗</span></a>
-          <a class="zx-btn zx-btn-line" href={quoteHref} data-quote-link><span>{T.ctaB}</span><span class="zx-arr" aria-hidden="true">→</span></a>
+          <a class="zx-btn zx-btn-line" href={u('contact/')} data-quote-link><span>{T.ctaB}</span><span class="zx-arr" aria-hidden="true">→</span></a>
         </div>
         <div class="zx-cta-channels">
           <a href="mailto:zb@zhongsai-steelstructure.com">{T.ctaMail} · zb@zhongsai-steelstructure.com</a>

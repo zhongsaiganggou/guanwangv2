@@ -36,7 +36,7 @@ const stageOptions = lang === 'zh'
 
 const texts = lang === 'zh' ? {
   title: '获取项目报价',
-  subtitle: '请留下 WhatsApp/电话、邮箱或微信号，我们24小时内联系您出报价。其他信息可选填。',
+  subtitle: '请留下 WhatsApp/电话、邮箱或微信号，工程师 24 小时内首次联系您确认需求；资料完整后通常 1–3 个工作日出具分项报价。',
   wechat: '微信号（可选）',
   wechatPlaceholder: '请输入您的微信号',
   wechatHint: '有微信号可更快沟通；WhatsApp 或邮箱同样可以。',
@@ -67,7 +67,7 @@ const texts = lang === 'zh' ? {
   privacyNote: '提交即表示您同意我们的隐私政策，我们不会分享您的信息。',
 } : {
   title: 'Get Your Project Quote',
-  subtitle: 'Leave your WhatsApp/phone, email or WeChat ID — we will contact you within 24 hours with a quote. Other fields are optional.',
+  subtitle: 'Leave your WhatsApp/phone, email or WeChat ID — an engineer will reply within 24 hours; itemized quotes typically take 1–3 business days once specs are complete.',
   wechat: 'WeChat ID (optional)',
   wechatPlaceholder: 'Enter your WeChat ID (if you have one)',
   wechatHint: 'Optional — WhatsApp, phone or email works just as well.',
@@ -268,6 +268,15 @@ const COUNTRIES_ZH = [
       placeholder={texts.messagePlaceholder}
     ></textarea>
   </div>
+
+  {!simplified && (
+    <div style="margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; background: rgba(15, 34, 51, 0.05); border: 1px dashed rgba(15, 34, 51, 0.22); font-size: 0.875rem; color: #1e293b; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+      <span>{lang === 'zh' ? '手里已有 PDF / DWG / DXF / Excel 图纸需要直接上传？' : 'Have PDF / DWG / DXF / Excel drawings ready to upload?'}</span>
+      <a href={lang === 'zh' ? '/zh/contact/' : '/en/contact/'} style="color: #0f3a60; font-weight: 700; text-decoration: underline; white-space: nowrap;">
+        {lang === 'zh' ? '前往完整图纸上传表单 →' : 'Use Full Drawing Upload Form →'}
+      </a>
+    </div>
+  )}
 
   <!-- UTM + Google Ads click ID (populated by script from URL/cookie) -->
   <input type="hidden" name="utm_source" />
