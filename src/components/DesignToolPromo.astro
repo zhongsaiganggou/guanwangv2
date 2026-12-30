@@ -58,6 +58,7 @@ const headingId = `design-tool-promo-${context}-title`;
               data-configurator-source={source}
               aria-disabled={enabled ? undefined : 'true'}
             >
+              <svg class="dt-cube-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
               <span>{promoLabel}</span>
               {enabled && <span class="dt-arrow" aria-hidden="true">↗</span>}
             </a>
@@ -132,7 +133,9 @@ const headingId = `design-tool-promo-${context}-title`;
     align-items: center;
     padding: clamp(22px, 3.2vw, 38px);
     background: #0b1a28;
+    border-radius: 20px;
     border: 1px solid rgba(245, 242, 234, 0.14);
+    box-shadow: 0 20px 54px rgba(4, 12, 22, 0.18);
   }
   .dt-promo-panel::before {
     content: '';
@@ -243,24 +246,31 @@ const headingId = `design-tool-promo-${context}-title`;
   .dt-promo-cta {
     display: inline-flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 10px;
-    min-height: 46px;
-    padding: 10px 20px;
-    background: #b8863b;
-    border: 1px solid #b8863b;
+    min-height: 48px;
+    padding: 11px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #c99746 0%, #b8863b 100%);
+    border: 1px solid rgba(255, 242, 214, 0.35);
+    box-shadow: 0 8px 24px rgba(184, 134, 59, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.32);
     color: #0b1a28;
-    font-size: 13.5px;
+    font-size: 14px;
     font-weight: 700;
     line-height: 1.3;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.015em;
     text-align: left;
     text-decoration: none;
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.25s ease;
+  }
+  .dt-cube-icon {
+    flex: none;
+    opacity: 0.9;
   }
   .dt-promo-cta:hover {
-    background: #d2a55f;
-    border-color: #d2a55f;
+    background: linear-gradient(135deg, #deb168 0%, #c99746 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(210, 165, 95, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.4);
     color: #0b1a28;
   }
   .dt-promo-cta:focus-visible {
@@ -290,8 +300,10 @@ const headingId = `design-tool-promo-${context}-title`;
     gap: 20px 32px;
     padding: 22px 26px;
     background: #ffffff;
+    border-radius: 18px;
     border: 1px solid #d8d4c9;
-    border-left: 3px solid #b8863b;
+    border-left: 4px solid #b8863b;
+    box-shadow: 0 8px 24px rgba(11, 26, 40, 0.05);
   }
   .dt-promo-compact-copy {
     min-width: 0;
