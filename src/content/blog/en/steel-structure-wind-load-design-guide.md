@@ -6,171 +6,182 @@ status: "published"
 seoTitle: "Steel Structure Wind Load: Factors, Codes and Design Check"
 metaDescription: "Wind load design for steel projects: basic wind speed, gust effects, construction-stage wind, coastal and typhoon considerations, and alignment with local codes."
 h1: "Steel Structure Wind Load Design Guide"
-excerpt: "Wind load on a steel building depends on location, height, shape, terrain, use, structural form and the applicable local code. This guide covers the design inputs, how wind acts on common building forms, code practice overseas, the scope split between ZhongSai and the local team, and a preparation checklist."
+excerpt: "Wind load on a steel building depends on location, height, shape, terrain, use, structural form and the applicable local code. This guide explains the design inputs, the wind load path through the structure, construction-stage conditions, code coordination, and what buyers should prepare."
 coverImage: "/images/blog/steel-structure-installation-guide/cover.jpg"
 coverImageAlt: "Steel industrial building under construction, wide-angle view of the frame (illustrative concept image)"
 publishedAt: "2026-09-14"
-updatedAt: "2026-12-04"
+updatedAt: "2026-12-30"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "steel-structure-wind-load-design-guide"
----Wind load on a steel building cannot be set as one fixed global value. It depends on the project location and basic wind speed, building height and shape, dimensions, terrain roughness and site exposure, occupancy category, structural form, and the local code the project must follow. Wind pressure is calculated from these inputs by the design engineer; ZhongSai coordinates the steel detailing and recalculates member and connection sizes against the wind data provided, while the local registered engineer confirms code compliance and approval. Wind loads govern roof suction, wall pressure, member sizing, foundations and cladding anchorage, so the project location and applicable code are needed before a reliable steel quote can be prepared.
+---
 
-This guide covers the design inputs, how wind acts on common steel building forms, overseas code practice, construction-stage conditions, the scope split between ZhongSai and the local team, and a preparation checklist.
+> **Direct answer:** Wind load on a steel building is not one fixed global value. It depends on project location and basic wind speed, building height, dimensions, terrain and exposure, openings, structural form and the applicable local code. The local registered engineer calculates or approves the design; steel detailing and member sizing follow that agreed design.
 
-## What Is Wind Load?
+Wind load governs roof suction, wall pressure, member sizing, cladding anchorage and foundation reactions. Because these decisions affect steel tonnage and cost, the project location and applicable code need to be clear before a reliable steel quotation can be prepared. This guide explains the inputs, the load path, overseas code coordination, construction-stage conditions and the checks buyers should prepare.
 
-Wind load is the pressure and suction the building receives from moving air. It is not a fixed number; it changes with:
+## Who this guide is for — buyer type and project stage
 
-- **Geographic location**: basic wind speeds differ significantly by country and region.
-- **Building height and shape**: low-rise buildings and tall structures behave very differently.
-- **Site conditions**: open terrain, urban environment, hillside or coastal area.
-- **Structural form**: portal frame, truss, space frame or tall structure.
-- **Construction stage**: wind during construction can sometimes be more critical than in service.
+| Buyer type | Typical project stage | What to settle first |
+|---|---|---|
+| A — Owner / investor | Concept or land-planning stage; no structural drawings yet | Project city, building use, dimensions and the local code that will govern |
+| B — EPC / main contractor | Tender or detailed design stage; comparing steel suppliers | Design wind data, structural form, cladding and opening assumptions |
+| C — Trading company / agent | Supplier selection or pre-fabrication coordination | Who provides wind data, who approves the calculation, and what is included in detailing |
 
-## Design Inputs
+If the wind data is not fixed yet, treat earlier sizes and tonnage as preliminary. A buyer without drawings should not ask a fabricator to guess the wind load; a buyer with drawings should confirm which wind data and code edition the design uses.
 
-For a steel structure project, the engineering team typically collects the following inputs before wind load can be assessed. Different regions follow different code systems, for example GB 50009 in China, ASCE 7 in the United States, Eurocode EN 1991-1-4 in Europe, and AS/NZS 1170.2 in Australia and New Zealand; other regions follow local codes or owner-specified standards.
+## What wind load on a steel building depends on
+
+Wind load is the pressure and suction the building receives from moving air. It changes with:
+
+- **Geographic location** — basic wind speeds differ by country, region and even coast versus inland.
+- **Building height and shape** — low-rise and tall buildings respond differently to gusts.
+- **Site conditions** — open terrain, urban surroundings, hillside or coastal exposure.
+- **Structural form** — portal frame, truss, space frame or tall structure.
+- **Openings and details** — doors, windows, skylights, parapets and overhangs change local pressure.
+- **Construction stage** — wind during erection can govern before the structure is fully braced and clad.
+
+Different regions follow different code systems, for example GB 50009 in China, ASCE 7 in the United States, Eurocode EN 1991-1-4 in Europe, and AS/NZS 1170.2 in Australia and New Zealand; other regions follow local codes or owner-specified standards.
 
 | Input | Why it matters | Who provides |
 |---|---|---|
-| Project country and city | Sets the basic wind speed and the applicable code system | Client; ZhongSai reviews against the local code |
-| Basic wind speed / pressure | Starting point for the wind calculation | Local code or client data; ZhongSai verifies the value |
+| Project country and city | Sets basic wind speed and the applicable code system | Client; supplier reviews against the local code |
+| Basic wind speed or pressure | Starting point for the wind calculation | Local code or client data; design engineer verifies |
 | Building height and shape | Drives gust effects and pressure coefficients | Client / design side |
 | Dimensions (length, width, eave, ridge, slope) | Sets windward area and roof suction | Client |
 | Site conditions (terrain, roughness) | Affects exposure category and pressure correction | Client / site survey |
-| Building use | Sets occupancy category and design return period | Client |
-| Structural form (portal frame, truss, space frame) | Determines pressure distribution and overall vibration | Both confirm |
+| Building use and occupancy | Sets importance category and design return period | Client |
+| Structural form | Determines pressure distribution and vibration response | Design team confirms |
 | Openings, skylights, parapets | Affect local pressure and roof suction | Design side / client |
-| Local building code | Determines calculation method and values | Client-specified or local engineer; ZhongSai cooperates |
+| Local building code | Determines calculation method and values | Client-specified or local engineer |
 
-**What does wind load for a steel building depend on?** Wind load depends on the project location and basic wind speed, building height and shape, dimensions, terrain roughness and site exposure, occupancy category, structural form and the applicable local code. It is not a single fixed value; the design engineer calculates pressure from these inputs.
+**What does wind load for a steel building depend on?** Wind load depends on project location and basic wind speed, building height and shape, dimensions, terrain roughness and exposure, openings, occupancy category, structural form and the applicable local code. It is not a single fixed value; the design engineer calculates pressure from these inputs.
 
-## Wind Load by Structure Type
+## How wind load travels through the steel structure
 
-### Portal Frame Buildings
+Wind load is not resisted by the cladding alone. Pressure on the wall or roof surface is transferred through purlins and girts into the main frame, then through bracing and connections to the foundations. If any link in that path is undersized or poorly connected, the whole system is affected.
 
-Portal frames are the most common industrial building form. Wind load produces:
+![Wind load path through a steel building from cladding and openings to purlins and girts, main frame, bracing and foundations](/images/diagrams/wind-load-path-en.svg)
 
-- Positive pressure on windward walls.
-- Suction on leeward walls.
-- Uplift suction on roofs (critical for cladding and frame design).
-- Local high pressure at corners and edges.
+*Concept schematic — not for construction; wind pressure and suction depend on location, shape, terrain, openings and the applicable local code.*
 
-For low-rise portal frame buildings, roof suction is often the governing load, especially on shallower roof slopes. Eave and ridge height are planned together with the frame proportions, as outlined in the [eave height and clear height planning guide](/en/blog/steel-structure-eave-height-clear-height-planning/).
+| Stage in the path | What carries the load | Typical check |
+|---|---|---|
+| Cladding and openings | Wall and roof sheeting, doors, windows, skylights, parapets | Fixing spacing, pull-out resistance and local pressure at corners and edges |
+| Purlins and girts | Roof purlins, wall girts, sag rods and cladding supports | Section size, span, sag and anchor connection to the frame |
+| Main frame | Rafters, columns, bracing and moment connections | Member capacity, drift and connection resistance under pressure and suction |
+| Stability system | Roof bracing, wall bracing or diaphragm action | Load path continuity, bracing connection and temporary stability |
+| Foundations and anchors | Base plates, anchor bolts, concrete foundations | Uplift and shear reactions, anchor embedment and base plate detailing |
 
-### Warehouses and Logistics Centers
+**How does wind load travel through a steel building?** Wind pressure and suction act on the cladding and openings, transfer to purlins and girts, pass into the main frame, and reach the foundations through bracing, base plates and anchor bolts. Roof uplift suction is often a key check for low-rise steel buildings because light roofs are sensitive to suction rather than downward load.
 
-Warehouses typically feature large spans and column spacings, a light roof self-weight, and large wall and roof cladding areas. They are sensitive to wind, particularly to:
+## Wind load by structural form
 
-- Diaphragm action of the light steel structure.
-- Wind suction on purlins and girts.
-- Wind column design.
+Structural form changes how wind pressure is distributed and how the building responds.
 
-### Long-Span Structures
+![Portal frame and steel truss structural systems compared for wind behaviour](/images/diagrams/portal-frame-vs-truss-en.svg)
 
-Long-span structures require attention to:
+*Concept schematic — not for construction; the final structural system depends on span, crane loads, wind and snow loads, and the local code.*
 
-- Overall wind-induced vibration.
-- Pressure combinations on upper and lower surfaces.
-- Construction-stage wind loads before full stiffness is achieved.
+### Portal frame buildings
 
-## Practical Issues in Overseas Projects
+Portal frames are a common industrial building form. Wind load produces pressure on windward walls, suction on leeward walls, roof uplift suction and local high pressure at corners and edges. For low-rise portal frames, roof suction often governs cladding and frame design, especially on shallow roof slopes. Eave and ridge height should be planned together with the frame proportions, as explained in the [eave height and clear height planning guide](/en/blog/steel-structure-eave-height-clear-height-planning/).
 
-### Local Codes vs. Chinese Codes
+### Warehouses and logistics centres
 
-In ZhongSai's overseas projects, common situations include a client who already holds a preliminary design from a local design institute, local code wind methods that differ from Chinese code, and typhoon- or cyclone-prone regions that need additional consideration. The main code systems and their scope are compared in the [design codes comparison guide](/en/blog/steel-structure-design-codes-comparison/).
+Warehouses typically have large spans, wide column spacing, light roof self-weight and large cladding areas. They are sensitive to roof and wall suction, purlin and girt design, diaphragm action and the design of wind columns. These factors should be agreed during framing and cladding coordination rather than after fabrication.
 
-**Practice**: ZhongSai's engineering team reviews and recalculates wind loads according to the project's applicable local code. Where the client provides wind load data, that data is used directly.
+### Long-span structures
 
-### Typhoon Regions
+Long-span roofs require attention to overall wind-induced vibration, pressure combinations on upper and lower surfaces, and construction-stage wind before full stiffness is available. The local engineer decides whether a wind tunnel test or specialist dynamic analysis is needed, based on span, height, shape, surroundings and the local code.
 
-Southeast Asia, the Caribbean and the U.S. Gulf Coast require special attention:
+**Does wind load govern roof design or wall design?** For low-rise portal frames, roof uplift suction often governs roof cladding and purlin design, especially on shallow slopes. Windward wall pressure, leeward suction and corner or edge local pressure can govern wall cladding, girts, cladding fixings and anchor connections. Which surface controls depends on building shape, slope, openings and terrain.
 
-- Significantly higher basic wind pressure.
-- Cladding connection design.
-- Roof uplift resistance.
-- Member anchoring and bolted connections.
+## Overseas code coordination — local codes vs Chinese codes
 
-### Coastal Projects
+On overseas projects, common situations include a client with a preliminary design from a local design institute, local code wind methods that differ from Chinese practice, and typhoon or cyclone regions requiring additional checks. The main code systems are compared in the [steel structure design codes comparison guide](/en/blog/steel-structure-design-codes-comparison/).
 
-Coastal projects require consideration beyond wind itself:
+Where the client provides wind load data, that data is used directly for steel detailing and member checks. Where the data is missing, the project location, dimensions, use and exposure should first be confirmed with the local registered engineer; a supplier can help coordinate the information but does not replace the engineer's approval.
 
-- Salt spray corrosion, which is addressed through the [corrosion protection and coating guide](/en/blog/steel-structure-corrosion-protection-coating-guide/).
-- Wave splash zones.
-- Long-term effects of wind-driven moisture.
+### Typhoon and cyclone regions
 
-**Is wind load the same across an entire country?** No. Wind load is location-specific; values can differ between coast and inland, between islands, or by terrain. The project city and site exposure are needed, not only the country.
+Projects in Southeast Asia, the Caribbean and the U.S. Gulf Coast may require attention to higher basic wind pressure, cladding connection design, roof uplift resistance, and anchoring of members and bolted connections. Requirements depend on the local code, site exposure and building geometry — confirm them with the local engineer before fixing cladding and connection details.
 
-**Does wind load govern roof design or wall design?** For low-rise portal frame buildings, roof uplift suction is often the governing load, especially on shallow slopes; windward wall pressure, leeward suction and corner-edge local pressure also govern cladding, purlins, girts and anchor connections. Which surface controls depends on the building shape, slope and terrain.
+### Coastal projects
 
-## Construction Stage Wind Load
+Coastal projects combine wind with salt spray corrosion, wind-driven moisture and splash exposure. Corrosion protection and coating specification should be coordinated with the wind design and the local environment; the local team confirms the durability requirements for the site.
 
-Many designs consider only the service stage, but **construction-stage** wind loads can be more critical:
+## Construction-stage wind load
 
-- Before frames form full spatial rigidity.
-- Before base plate connections are completed.
-- Before roof and wall panels are installed.
-- With insufficient temporary bracing.
+Many designs consider only the finished building, but construction-stage wind can be more critical when frames do not yet have full spatial rigidity, base plate connections are incomplete, roof and wall panels are not installed, or temporary bracing is insufficient. Installation documents should state the erection sequence, temporary bracing principles, wind conditions unsuitable for erection, and temporary securing measures. The logic behind temporary stability is covered in the [temporary bracing guide](/en/blog/steel-structure-temporary-bracing-guide/).
 
-In overseas delivery projects, ZhongSai's installation documentation specifies the installation sequence, temporary bracing recommendations, wind speed conditions unsuitable for installation, and temporary securing measures. Temporary bracing logic is detailed in the [temporary bracing guide](/en/blog/steel-structure-temporary-bracing-guide/).
+Construction-stage limits depend on the actual frame layout, bracing plan, crane equipment and site wind conditions; there is no universal wind speed limit that fits every project.
 
-## Wind Load and Cost
+## Wind load, steel tonnage and cost
 
-Wind load directly affects:
+Wind load affects steel member sizes, connection design, purlin and girt sizes, cladding fixing methods and foundation reactions. Wind-driven column and tie reactions feed the foundation design, covered in the [steel foundation design guide](/en/blog/steel-structure-foundation-design-guide/). Over-conservative wind assumptions can increase steel tonnage and foundation cost, while understating wind loads creates safety and rework risk. The right balance comes from confirmed location, code and design inputs, not from a single assumed number.
 
-- Steel tonnage.
-- Foundation design.
-- Purlin and girt sizes.
-- Cladding connection methods.
+**How does wind load affect steel tonnage and cost?** Higher wind pressure or more demanding exposure typically requires heavier members, connections and anchorage, which affects steel tonnage, foundation design and shipping volume. The actual cost difference depends on the project's wind data, structural form, span, height and local code; it cannot be quoted from one global wind value.
 
-Wind-driven column and tie reactions feed the foundation design, covered in the [steel foundation design guide](/en/blog/steel-structure-foundation-design-guide/). Over-conservative wind loads lead to increased steel tonnage, higher foundation costs, and additional shipping and erection costs. Accurate wind load analysis optimizes cost while maintaining safety.
-
-## Responsibility Boundary
+## Responsibility boundary — supplier vs local team
 
 On overseas projects, the steel scope and the local scope are split as follows, unless the contract states otherwise.
 
-| Stage / scope | ZhongSai input | Local party input |
+| Stage / scope | ZhongSai provides | Local party is responsible for |
 |---|---|---|
-| Code and wind data | Engineering coordination and detailing; recalculates members and connections against the wind data provided | Registered engineer confirms wind load values, code compliance and approval |
-| Foundations / civil | Provides column reactions relevant to the steel scope | Designs and builds foundations and civil works; holds the soil report |
-| Fabrication and packing | Fabrication, QC, marking, packing and container loading | — |
-| Site erection | Installation sequence and technical guidance; temporary bracing recommendations | Local labour, physical erection, permits and authority submissions |
+| Engineering coordination and detailing | Coordinates detailing and checks member and connection sizes against the agreed wind design | Local registered engineer confirms wind load values, code compliance and approval |
+| Design approvals | Provides design-coordination inputs within the agreed scope | Permits, authority submissions and registered-engineer sign-off |
+| Fabrication and QC | Fabrication, inspection, marking, packing and container loading | Site acceptance inspection on arrival |
+| Foundations and civil works | Provides column reactions relevant to the steel scope | Foundation design and construction; holds the soil report |
+| Site erection | Erection drawings, installation sequence and technical guidance, including temporary bracing recommendations | Local labour, cranes, physical erection, site safety and temporary works |
 
-**Who checks wind load compliance on an overseas project?** The local registered engineer confirms the wind load values, code compliance and approval submissions. ZhongSai coordinates the steel detailing and recalculates member and connection sizes against the wind data provided; local teams carry out foundations, civil works and site erection.
+**Who checks wind load compliance on an overseas project?** The local registered engineer confirms the wind load values, code compliance and approval submissions. ZhongSai coordinates detailing and recalculates member and connection sizes against the agreed wind design; local teams carry out foundations, civil works and site erection. The split is confirmed in the contract and drawing set unless agreed otherwise.
 
-## What Buyers Should Prepare
+## What buyers should prepare — checklist
 
 Before a wind load review, collect:
 
-- [ ] Project country and city.
-- [ ] Building dimensions: length × width, eave height, ridge height, roof slope.
-- [ ] Building use and occupancy category.
-- [ ] Site conditions: terrain, coastal or inland, open or urban.
-- [ ] Local code or standard to follow, or any wind data already obtained.
-- [ ] Openings, skylights, parapets or overhangs.
-- [ ] Whether an existing design or wind calculation is available.
+- [ ] Project country and city
+- [ ] Building dimensions: length, width, eave height, ridge height and roof slope
+- [ ] Building use and occupancy category
+- [ ] Site conditions: terrain, coastal or inland, open or urban
+- [ ] Local code or standard to follow, or any wind data already obtained
+- [ ] Openings, skylights, parapets or overhangs
+- [ ] Whether an existing structural design or wind calculation is available
 
-## Common Questions
+## Common questions
 
-### Q: What if the client has no wind load data?
-A: We can estimate based on the project location, then adjust once the client confirms or the local design institute provides data. ZhongSai's engineering team can recommend values based on project location, pending the local engineer's review.
+### What if the client has no wind load data?
 
-### Q: Is wind load the same across a country?
-A: No. Wind load is location-specific. For example, values differ significantly between the east and west coasts of Malaysia, or between different islands in Indonesia. The specific city is needed.
+Provide the project city, site exposure, building dimensions and use. The local registered engineer derives or confirms the design wind data from the applicable local code; a supplier can coordinate structural detailing and member checks once the data is agreed. Preliminary sizing before that confirmation is not final.
 
-### Q: Does wind load affect the steel structure quotation?
-A: Yes. Different wind load values lead to different member sizes and tonnage, which affects overall cost. This is why ZhongSai needs to know the project location before quoting.
+### Can steel structures withstand typhoons?
 
-### Q: Can steel structures withstand typhoons?
-A: Yes, as long as design and construction follow the applicable codes. The key factors are accurate wind load values, rational member design, reliable connections, and proper construction and installation.
+Yes, when the building is designed, detailed and erected according to the applicable local code. Key factors are confirmed wind data, appropriate member and connection design, cladding anchorage, bracing and construction-stage stability. The required level of protection depends on the project's code, exposure and building use.
 
-### Q: How does building height affect wind load?
-A: Taller buildings generally face higher basic wind speeds and more significant vibration effects. For low-rise portal frame buildings, wind load mainly appears as roof suction and wall pressure; taller structures or long-span space structures need separate analysis of overall vibration, torsion and local pressure distribution.
+### How does building height affect wind load?
 
-## Next Step
+Taller buildings generally face higher wind speeds and stronger gust effects, and may need vibration or torsional checks. For low-rise portal frames, wind load mainly appears as roof suction and wall pressure; tall or long-span structures need separate checks for overall vibration, torsion and local pressure.
 
-If you have an overseas steel structure project, share your project information. ZhongSai's engineering team can review wind loads against your project's local code requirements through the [engineering design service](/en/engineering-design/). For the fabrication scope, see [steel workshop building solutions](/en/steel-workshop/).
+### What is construction-stage wind load?
 
-**Next step**: [Send your project drawings or basic project information](/en/contact/#quote-form) (country, application, dimensions) for engineering review.
+It is the wind condition the partly erected structure must resist before the roof, wall cladding and permanent bracing are complete. The erection sequence, temporary bracing and site wind limits should be planned before shipment; the local erection team executes them on site.
+
+### Does wind load affect the steel structure quotation?
+
+Yes. Different wind data leads to different member sizes, connection details, cladding fixings and foundation reactions, which affects steel tonnage and cost. This is why the project location, dimensions and applicable code are needed before a reliable quotation is prepared.
+
+### Do we need a wind tunnel test?
+
+Not every project needs one. Whether a wind tunnel test or specialist analysis is required depends on building height, slenderness, shape, surroundings and the local code; the project's registered engineer decides. Many low-rise industrial buildings are designed with the local code's standard method.
+
+### Which code should an export project follow?
+
+Follow the code specified by the client or the project's local authority; the registered engineer confirms the design standard and edition. China GB, U.S. ASCE 7, Eurocode and AS/NZS are common reference systems, but the applicable code for approval is project-specific.
+
+## Next step — send project information
+
+Share the project location, building use and basic dimensions so our [engineering design](/en/engineering-design/) team can coordinate the steel design review against your local code. You can also review our [steel workshop building solutions](/en/steel-workshop/) and [manufacturing and quality control](/en/manufacturing-quality/) scope.
+
+**Have drawings or a wind report?** Send them through [Send Project Drawings](/en/contact/#quote-form). **No drawings yet?** Try preliminary layouts in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en) or send basic project information through [Contact](/en/contact/).
