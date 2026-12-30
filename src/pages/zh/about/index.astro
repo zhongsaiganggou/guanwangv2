@@ -57,21 +57,21 @@ const certifications = [
     scope: '钢结构构件，EN 1090-1，执行等级最高 EXC2',
     desc: '钢结构构件工厂生产控制体系认证，执行等级覆盖至 EXC2。',
     image: '/images/certifications/en-1090-ce.jpg',
-    note: '合作持证支持 · 具体适用范围以原件及项目确认为准'
+    note: '国际工程认证体系 · 具体适用范围以证书原件核对为准'
   },
   {
     title: 'ISO 3834-2 焊接质量',
     scope: '钢结构件熔焊，EN ISO 3834-2',
     desc: '钢结构件熔焊质量管理体系认证。',
     image: '/images/certifications/iso-3834-welding.jpg',
-    note: '合作持证支持 · 具体适用范围以原件及项目确认为准'
+    note: '国际工程认证体系 · 具体适用范围以证书原件核对为准'
   },
   {
     title: '马来西亚 CIDB IBS',
     scope: '金属框架体系——桥梁与钢结构构件',
     desc: '面向马来西亚市场的工业化建筑体系认证供货支持，覆盖金属框架与钢结构构件。',
     image: '/images/certifications/malaysia-cidb-ibs.jpg',
-    note: '合作持证支持 · 具体适用范围以原件及项目确认为准'
+    note: '区域工程准入体系 · 具体适用范围以证书原件核对为准'
   }
 ];
 ---
@@ -91,37 +91,27 @@ const certifications = [
     </div>
   </section>
 
-  <!-- 01: Who We Are -->
-  <section class="detail-section">
+  <!-- Keynote Floating Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 32px;">
     <div class="container">
-      <div class="section-heading">
-        <div class="section-index">01 · 中赛定位</div>
-        <h2>专注海外项目的钢结构制造与出口</h2>
-      </div>
-      <div class="about-intro">
-        <p>中赛钢构为海外项目业主、工程公司、承包商和采购团队提供钢结构制造与出口交付服务。</p>
-        <p>网站所示的签约与出口主体为深圳市中赛钢结构进出口有限公司，具备进出口资质；核心钢结构构件由我们在广东的制造基地制造，工厂使用独立企业名称。</p>
-        <p>我们的工作重点是将确认的项目需求和图纸转化为可出口交付的加工钢构件。</p>
-        <p>根据项目范围，中赛可提供设计深化、生产加工、构件供应、包装装柜、出口单证协调及海外安装技术指导。</p>
-        <p><strong>当地安装及施工由客户或当地施工团队负责。</strong></p>
-      </div>
-      <div class="about-facts">
+      <div class="ap-metric-strip">
         {coreFacts.map(fact => (
-          <div class="about-fact-card">
-            <div class="about-fact-num"><span data-count={fact.count} style="font-variant-numeric: tabular-nums">{fact.count}</span>{fact.suffix}</div>
-            <div class="about-fact-label">{fact.label}</div>
+          <div class="ap-metric-card">
+            <div class="ap-metric-num"><span data-count={fact.count}>{fact.count}</span><span class="ap-metric-unit">{fact.suffix}</span></div>
+            <div class="ap-metric-label">{fact.label}</div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- 02: Company Facts -->
-  <section class="detail-section alt">
+  <!-- 01: Who We Are & Company Facts -->
+  <section class="detail-section">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">02 · 公司概况</div>
-        <h2>公司基本信息</h2>
+        <div class="section-index">01 · 中赛定位与概况</div>
+        <h2>专注海外项目的钢结构制造与出口交付</h2>
+        <p>中赛钢构由深圳市中赛钢结构进出口有限公司负责海外项目签约与出口交付，依托广东东莞、惠州制造基地完成结构深化、车间加工、质检与装柜发运，将确认的项目图纸转化为可出口安装的加工钢构件。</p>
       </div>
       <div class="company-facts-grid">
         <div class="company-fact-item">
@@ -134,128 +124,136 @@ const certifications = [
         </div>
         <div class="company-fact-item">
           <span class="cf-label">制造基地</span>
-          <span class="cf-value">广东制造基地（东莞 / 惠州协作产能）</span>
+          <span class="cf-value">广东制造基地（东莞 / 惠州协同产能）</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">设计团队</span>
-          <span class="cf-value">结构设计与深化团队</span>
+          <span class="cf-value">结构设计与 Tekla 深化团队（支持定制出图与深化）</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">交付团队</span>
-          <span class="cf-value">项目交付与出口协调团队</span>
+          <span class="cf-value">项目质检、科学装柜与出口单证协调团队</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">出口市场</span>
-          <span class="cf-value">面向全球市场提供钢结构制造与出口交付服务，覆盖东南亚、中东、非洲、南美等国际项目市场</span>
+          <span class="cf-value">重点覆盖东南亚、中东、非洲、拉美 40+ 国家与地区</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 03: Real Manufacturing -->
-  <section class="detail-section dark">
+  <!-- 02: Real Manufacturing Dark Bento Showcase -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">03 · 制造基地</div>
+        <div class="section-index">02 · 制造基地实拍</div>
         <h2>真实制造 · 过程可核验</h2>
-        <p>以下为制造基地真实加工过程照片，覆盖从钢材下料到表面处理的主要工序。</p>
+        <p>以下为广东制造基地真实加工现场实拍，覆盖数控下料、组立焊接、抛丸除锈与成品检验全流程。</p>
       </div>
-      <div class="factory-main">
-        <WorkshopPhoto
-          slug="factory-hall-banner"
-          profile="wide"
-          sizes="(max-width: 640px) 100vw, 1320px"
-          alt="制造车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长"
-        />
-      </div>
-      <div class="factory-grid">
-        <figure class="factory-tile">
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-12">
+          <WorkshopPhoto
+            slug="factory-hall-banner"
+            profile="wide"
+            sizes="(max-width: 640px) 100vw, 1320px"
+            alt="制造车间纵深方向全景，构件沿通道纵向排列，行车轨道贯通全长"
+          />
+        </figure>
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="workshop-production-line"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="车间纵向全景，绿色通道两侧成排摆放构件，多台行车覆盖作业区"
           />
-          <figcaption>车间产线</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">PRODUCTION LINE</span><h3>标准化重钢产线</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="tubular-truss-welding"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="工人在胎架上焊接圆管桁架节点，构件架于临时支架上"
           />
-          <figcaption>组立与焊接</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">WELDING &amp; FIT-UP</span><h3>组立与受控焊接</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="cnc-flame-cutting"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="龙门式数控切割机正在切割钢板，切割区可见火花与割缝"
           />
-          <figcaption>数控切割</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">CNC CUTTING</span><h3>数控精准下料</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="shot-blasting-machine"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="车间内的抛丸清理设备，构件经辊道进入抛丸室进行表面处理"
           />
-          <figcaption>抛丸与表面处理</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">SURFACE TREATMENT</span><h3>抛丸除锈与防腐</h3></div>
         </figure>
       </div>
-      <p class="factory-caption">生产由广东东莞、惠州制造基地协同完成，并按项目峰值调配协作产能。覆盖切割、组立、焊接、表面处理、质量检验、构件编号与包装装柜等出口交付关键环节。</p>
     </div>
   </section>
 
-  <!-- 04: What We Support -->
+  <!-- 03: Services & Responsibility Tabs -->
   <section class="detail-section">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">04 · 服务范围</div>
-        <h2>中赛提供哪些支持</h2>
+        <div class="section-index">03 · 服务范围与边界</div>
+        <h2>中赛全链路支持与清晰责任划分</h2>
       </div>
-      <div class="requirement-grid">
-        {services.map(svc => (
-          <div class="requirement-card">
-            <div class="req-icon">{svc.num}</div>
-            <h3>{svc.title}</h3>
-            <p>{svc.desc}</p>
-          </div>
-        ))}
-      </div>
-
-      <div class="geo-boundary">
-        <div class="geo-box include">
-          <h4>中赛负责</h4>
-          <ul>
-            <li>项目需求协调</li>
-            <li>设计深化支持</li>
-            <li>制造加工</li>
-            <li>钢构件及材料供应</li>
-            <li>包装装柜</li>
-            <li>出口单证支持与物流协调</li>
-            <li>海外安装技术指导</li>
-          </ul>
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="服务与责任边界">
+          <button type="button" role="tab" class="ap-seg-btn is-active" data-ap-tab="svc" aria-selected="true">六项核心服务</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="bound" aria-selected="false">国内外责任边界</button>
         </div>
-        <div class="geo-box exclude">
-          <h4>客户 / 当地施工团队负责</h4>
-          <ul>
-            <li>当地土建与基础施工</li>
-            <li>现场安装与人工组织</li>
-            <li>当地审批及许可（如适用）</li>
-            <li>现场内陆运输与吊装</li>
-          </ul>
+        <div class="ap-tab-panel is-active" data-ap-panel="svc">
+          <div class="requirement-grid" style="margin-top: 22px;">
+            {services.map(svc => (
+              <div class="requirement-card">
+                <div class="req-icon">{svc.num}</div>
+                <h3>{svc.title}</h3>
+                <p>{svc.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="ap-tab-panel" data-ap-panel="bound">
+          <div class="geo-boundary" style="margin-top: 22px;">
+            <div class="geo-box include">
+              <h4>中赛负责</h4>
+              <ul>
+                <li>项目需求协调与按需定制设计</li>
+                <li>Tekla 加工图深化支持</li>
+                <li>工厂制造加工与分阶段质检</li>
+                <li>钢构件、围护及连接配件成套供应</li>
+                <li>钢托架包装与 40HQ/40OT 科学装柜</li>
+                <li>出口单证支持与海运物流协调</li>
+                <li>海外安装图纸与远程技术指导</li>
+              </ul>
+            </div>
+            <div class="geo-box exclude">
+              <h4>客户 / 当地施工团队负责</h4>
+              <ul>
+                <li>当地土建与基础施工</li>
+                <li>现场吊装与人工安装组织</li>
+                <li>当地政府报建审批与许可</li>
+                <li>目的港清关及内陆转运</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 05: Quality & Certifications -->
+  <!-- 04: Quality & Certifications -->
   <section class="detail-section alt">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">05 · 质量认证</div>
-        <h2>质量体系与认证</h2>
-        <p>中赛通过合作持证体系支持国际与区域项目认证需求，具体适用范围与资质文件在报价前对照证书原件确认。</p>
+        <div class="section-index">04 · 质量认证</div>
+        <h2>国际质量与工程认证体系</h2>
+        <p>面向欧洲、东南亚、中东、拉美及非洲项目，具体适用范围与资质文件在报价前对照证书原件核对确认。</p>
       </div>
       <div class="cert-grid">
         {certifications.map(cert => (

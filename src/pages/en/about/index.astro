@@ -57,21 +57,21 @@ const certifications = [
     scope: 'Structural steel components, EN 1090-1, execution class up to EXC2',
     desc: 'Factory production control certification for structural steel components up to execution class EXC2.',
     image: '/images/certifications/en-1090-ce.jpg',
-    note: 'Partner-held certification support · Scope confirmed against official certificate per project'
+    note: 'International certification system · Scope confirmed against official certificate per project'
   },
   {
     title: 'ISO 3834-2 Welding Quality',
     scope: 'Fusion welding of steel structures, EN ISO 3834-2',
     desc: 'Welding quality management system certification for fusion welding of structural steelwork.',
     image: '/images/certifications/iso-3834-welding.jpg',
-    note: 'Partner-held certification support · Scope confirmed against official certificate per project'
+    note: 'International certification system · Scope confirmed against official certificate per project'
   },
   {
     title: 'Malaysia CIDB IBS',
     scope: 'Metal Framing System – Bridge and Structural Steel Components',
-    desc: 'Industrialised Building System certification support for metal framing and structural steel supply to Malaysia.',
+    desc: 'Industrialised Building System certification for metal framing and structural steel supply to Malaysia.',
     image: '/images/certifications/malaysia-cidb-ibs.jpg',
-    note: 'Partner-held certification support · Scope confirmed against official certificate per project'
+    note: 'Regional qualification system · Scope confirmed against official certificate per project'
   }
 ];
 ---
@@ -91,37 +91,27 @@ const certifications = [
     </div>
   </section>
 
-  <!-- 01: Who We Are -->
-  <section class="detail-section">
+  <!-- Keynote Floating Metric Strip -->
+  <section class="detail-section" style="padding-top: 0; padding-bottom: 32px;">
     <div class="container">
-      <div class="section-heading">
-        <div class="section-index">01 · WHO WE ARE</div>
-        <h2>A Steel Structure Manufacturer Built for Export Projects</h2>
-      </div>
-      <div class="about-intro">
-        <p>ZhongSai Steel Structure supports overseas project owners, engineering companies, contractors and procurement teams with structural steel manufacturing and export delivery.</p>
-        <p>The contracting and export entity shown on this website is Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd., which holds import/export qualification. Core steel components are fabricated at our manufacturing bases in Guangdong, which operates under its own company name.</p>
-        <p>Our work focuses on translating confirmed project requirements and drawings into fabricated steel components prepared for export delivery.</p>
-        <p>Depending on project scope, ZhongSai may support detailing, fabrication, component supply, packing, container loading, export documentation coordination and overseas installation technical guidance.</p>
-        <p><strong>Local erection and construction are handled by the customer or local construction team.</strong></p>
-      </div>
-      <div class="about-facts">
+      <div class="ap-metric-strip">
         {coreFacts.map(fact => (
-          <div class="about-fact-card">
-            <div class="about-fact-num"><span data-count={fact.count} style="font-variant-numeric: tabular-nums">{fact.count}</span>{fact.suffix}</div>
-            <div class="about-fact-label">{fact.label}</div>
+          <div class="ap-metric-card">
+            <div class="ap-metric-num"><span data-count={fact.count}>{fact.count}</span><span class="ap-metric-unit">{fact.suffix}</span></div>
+            <div class="ap-metric-label">{fact.label}</div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- 02: Company Facts -->
-  <section class="detail-section alt">
+  <!-- 01: Who We Are & Company Facts -->
+  <section class="detail-section">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">02 · COMPANY FACTS</div>
-        <h2>Company Information</h2>
+        <div class="section-index">01 · WHO WE ARE</div>
+        <h2>A Steel Structure Manufacturer Built for Export Projects</h2>
+        <p>Shenzhen ZhongSai Steel Structure Import &amp; Export Co., Ltd. manages overseas contracting and export delivery, supported by our Dongguan and Huizhou manufacturing bases for detailing, fabrication, QC, and containerized shipping.</p>
       </div>
       <div class="company-facts-grid">
         <div class="company-fact-item">
@@ -130,132 +120,140 @@ const certifications = [
         </div>
         <div class="company-fact-item">
           <span class="cf-label">Core Business</span>
-          <span class="cf-value">Steel Structure Detailing, Fabrication & Export Supply</span>
+          <span class="cf-value">Steel Structure Detailing, Fabrication &amp; Export Supply</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">Manufacturing Bases</span>
-          <span class="cf-value">Our manufacturing bases in Guangdong, with coordinated capacity in Dongguan and Huizhou</span>
+          <span class="cf-value">Guangdong Manufacturing Bases (Dongguan &amp; Huizhou)</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">Design Team</span>
-          <span class="cf-value">Structural Design & Detailing Team</span>
+          <span class="cf-value">Structural Design &amp; Tekla 3D Detailing Team</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">Delivery Team</span>
-          <span class="cf-value">Project Delivery & Export Coordination Team</span>
+          <span class="cf-value">Project QC, Container Loading &amp; Export Documentation</span>
         </div>
         <div class="company-fact-item">
           <span class="cf-label">Export Markets</span>
-          <span class="cf-value">Serving International Steel Structure Projects — Southeast Asia, the Middle East, Africa and South America</span>
+          <span class="cf-value">40+ Countries across Southeast Asia, Middle East, Africa &amp; Latin America</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 03: Real Manufacturing -->
-  <section class="detail-section dark">
+  <!-- 02: Real Manufacturing Dark Bento Showcase -->
+  <section class="detail-section ap-dark-band">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">03 · MANUFACTURING BASES</div>
+        <div class="section-index">02 · MANUFACTURING BASES</div>
         <h2>Real Manufacturing. Documented Process.</h2>
-        <p>Real photos from our manufacturing bases and production network, covering the main processes from steel preparation to surface treatment.</p>
+        <p>Real shop-floor photos from our Guangdong manufacturing bases, covering CNC cutting, fit-up, welding, shot blasting, and final inspection.</p>
       </div>
-      <div class="factory-main">
-        <WorkshopPhoto
-          slug="factory-hall-banner"
-          profile="wide"
-          sizes="(max-width: 640px) 100vw, 1320px"
-          alt="Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length"
-        />
-      </div>
-      <div class="factory-grid">
-        <figure class="factory-tile">
+      <div class="ap-bento">
+        <figure class="ap-bento-card ap-span-12">
+          <WorkshopPhoto
+            slug="factory-hall-banner"
+            profile="wide"
+            sizes="(max-width: 640px) 100vw, 1320px"
+            alt="Deep view along the fabrication shop with components lined along the aisle and crane rails running the full length"
+          />
+        </figure>
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="workshop-production-line"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="Lengthwise view of the production floor with components staged along a green aisle and overhead cranes"
           />
-          <figcaption>Production floor</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">PRODUCTION LINE</span><h3>Heavy Steel Fabrication Floor</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="tubular-truss-welding"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="Workers welding tubular truss joints on temporary supports"
           />
-          <figcaption>Fit-up &amp; welding</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">WELDING &amp; FIT-UP</span><h3>Controlled Shop Welding</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="cnc-flame-cutting"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="Gantry-type CNC cutting machine cutting steel plate with visible sparks and kerf lines"
           />
-          <figcaption>CNC cutting</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">CNC CUTTING</span><h3>Precision CNC Plate Cutting</h3></div>
         </figure>
-        <figure class="factory-tile">
+        <figure class="ap-bento-card ap-span-6">
           <WorkshopPhoto
             slug="shot-blasting-machine"
-            sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            sizes="(max-width: 600px) 100vw, 50vw"
             alt="Shot-blasting equipment in the shop where components pass through the blast chamber on rollers"
           />
-          <figcaption>Shot blasting &amp; surface treatment</figcaption>
+          <div class="ap-bento-body"><span class="ap-bento-kicker">SURFACE TREATMENT</span><h3>Shot Blasting &amp; Coating</h3></div>
         </figure>
       </div>
-      <p class="factory-caption">Production is organized across our manufacturing bases in Dongguan and Huizhou, Guangdong, including coordinated capacity for project peaks. The scope covers cutting, assembly, welding, surface treatment, quality inspection, component marking and packing for export delivery.</p>
     </div>
   </section>
 
-  <!-- 04: What We Support -->
+  <!-- 03: Services & Responsibility Tabs -->
   <section class="detail-section">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">04 · WHAT WE SUPPORT</div>
-        <h2>What ZhongSai Supports</h2>
+        <div class="section-index">03 · SCOPE &amp; BOUNDARY</div>
+        <h2>What ZhongSai Supports &amp; Clear Scope Boundaries</h2>
       </div>
-      <div class="requirement-grid">
-        {services.map(svc => (
-          <div class="requirement-card">
-            <div class="req-icon">{svc.num}</div>
-            <h3>{svc.title}</h3>
-            <p>{svc.desc}</p>
-          </div>
-        ))}
-      </div>
-
-      <div class="geo-boundary">
-        <div class="geo-box include">
-          <h4>ZhongSai Provides</h4>
-          <ul>
-            <li>Project requirement coordination</li>
-            <li>Design / detailing support</li>
-            <li>Fabrication</li>
-            <li>Component and material supply</li>
-            <li>Packing and container loading</li>
-            <li>Export documentation and logistics coordination</li>
-            <li>Overseas installation technical guidance</li>
-          </ul>
+      <div data-ap-tabs>
+        <div class="ap-segmented" role="tablist" aria-label="Services and responsibility boundary">
+          <button type="button" role="tab" class="ap-seg-btn is-active" data-ap-tab="svc" aria-selected="true">6 Core Services</button>
+          <button type="button" role="tab" class="ap-seg-btn" data-ap-tab="bound" aria-selected="false">Responsibility Boundary</button>
         </div>
-        <div class="geo-box exclude">
-          <h4>Customer / Local Team Handles</h4>
-          <ul>
-            <li>Local civil and foundation works</li>
-            <li>On-site erection and labor</li>
-            <li>Local permits and statutory approvals</li>
-            <li>Inland transport and lifting on site</li>
-          </ul>
+        <div class="ap-tab-panel is-active" data-ap-panel="svc">
+          <div class="requirement-grid" style="margin-top: 22px;">
+            {services.map(svc => (
+              <div class="requirement-card">
+                <div class="req-icon">{svc.num}</div>
+                <h3>{svc.title}</h3>
+                <p>{svc.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="ap-tab-panel" data-ap-panel="bound">
+          <div class="geo-boundary" style="margin-top: 22px;">
+            <div class="geo-box include">
+              <h4>ZhongSai Provides</h4>
+              <ul>
+                <li>Project requirement coordination &amp; custom design</li>
+                <li>Tekla shop drawing detailing</li>
+                <li>Steel fabrication &amp; stage-by-stage QC</li>
+                <li>Primary, secondary &amp; cladding supply</li>
+                <li>Steel cradle packing &amp; 40HQ/40OT loading</li>
+                <li>Export documentation &amp; shipping coordination</li>
+                <li>Erection drawings &amp; remote technical guidance</li>
+              </ul>
+            </div>
+            <div class="geo-box exclude">
+              <h4>Customer / Local Team Handles</h4>
+              <ul>
+                <li>Local civil and foundation works</li>
+                <li>On-site erection and labor crews</li>
+                <li>Local permits and statutory approvals</li>
+                <li>Destination customs clearance &amp; inland haulage</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 05: Quality & Certifications -->
+  <!-- 04: Quality & Certifications -->
   <section class="detail-section alt">
     <div class="container">
       <div class="section-heading">
-        <div class="section-index">05 · QUALITY & CERTIFICATIONS</div>
-        <h2>Quality & Certifications</h2>
-        <p>ZhongSai supports international and regional certification requirements through our partner-held certification system; project-specific scope and documentation are confirmed against the official certificates before quotation.</p>
+        <div class="section-index">04 · QUALITY &amp; CERTIFICATIONS</div>
+        <h2>International Quality &amp; Certification Systems</h2>
+        <p>Supporting project acceptance across Europe, Southeast Asia, the Middle East, Africa, and Latin America; scope is confirmed against official certificates before quotation.</p>
       </div>
       <div class="cert-grid">
         {certifications.map(cert => (
