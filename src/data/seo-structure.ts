@@ -658,6 +658,16 @@ const STATIC_BREADCRUMBS: Record<string, { en: Crumb[]; zh: Crumb[] }> = {
       { name: '秘鲁' },
     ],
   },
+  '3d-steel-building-configurator': {
+    en: [
+      { name: 'Home', href: '/en/' },
+      { name: '3D Steel Building Configurator' },
+    ],
+    zh: [
+      { name: '首页', href: '/zh/' },
+      { name: '3D 钢结构建筑配置器' },
+    ],
+  },
   'projects/singapore': {
     en: [
       { name: 'Home', href: '/en/' },
@@ -845,6 +855,7 @@ const SITEMAP_MARKETS_BILINGUAL = [
   'markets/nigeria',
   'markets/kenya',
   'markets/peru',
+  '3d-steel-building-configurator',
 ];
 
 export function buildSitemapPaths(): string[] {

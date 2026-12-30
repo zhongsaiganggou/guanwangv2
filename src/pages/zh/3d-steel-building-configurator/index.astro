@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { configuratorHref, CONFIGURATOR_LINK_ATTRS } from '../../../data/configurator-link';
+
+const lang = 'zh';
+const title = '免费 3D 钢结构建筑配置器｜厂房与仓库在线尺寸预览｜中赛钢构';
+const description = '免注册免费在线 3D 预览钢结构厂房与仓库的跨度、长度、檐高与空间布局。预览后可直连中赛工程师为您按需定制设计图纸，或对已有图纸做 Tekla 深化与工厂直供报价。';
+const cfgHref = configuratorHref('zh');
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: '中赛钢构 3D 钢结构建筑配置器',
+  url: 'https://zhongsai-steelstructure.com/zh/3d-steel-building-configurator/',
+  applicationCategory: 'DesignApplication',
+  operatingSystem: 'Web Browser',
+  browserRequirements: '支持 WebGL 的现代浏览器',
+  isAccessibleForFree: true,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'CNY',
+  },
+  featureList: [
+    '在线交互式 3D 门式刚架钢结构预览',
+    '直观查看建筑长度、跨度、檐口高度与屋面坡度',
+    '支持完整外立面、钢架骨架与透视模式切换',
+    '无缝衔接工程师按需定制设计出图、Tekla 深化与出口报价',
+  ],
+  provider: {
+    '@type': 'Organization',
+    name: '深圳市中赛钢结构进出口有限公司',
+    url: 'https://zhongsai-steelstructure.com/zh/',
+  },
+};
+
+const faqs = [
+  {
+    q: '中赛 3D 钢结构建筑配置器需要收费或注册吗？',
+    a: '完全免费且无需注册、无需安装软件。直接在电脑或手机浏览器中打开，即可直观预览钢结构厂房和仓库的大致体量与空间布局。',
+  },
+  {
+    q: '在线 3D 配置完成后生成的是正式施工图吗？',
+    a: '不是。3D 配置器用于前期快速沟通建筑尺寸与空间概念；正式的结构设计图纸、风雪抗震与行车荷载验算，以及 Tekla 深化加工图，均由中赛工程团队根据您的项目地和需求专门定制。',
+  },
+  {
+    q: '如果我手里已经有设计图或 BOQ，还需要用 3D 工具吗？',
+    a: '不需要重复建模。您可直接前往「联系我们与图纸上传页」上传 PDF / DWG / DXF / Excel 文件，由工程师直接为您做深化核对与分项报价。',
+  },
+  {
+    q: '只有一块地和用途、还没有任何图纸，中赛可以帮忙设计吗？',
+    a: '可以。您可以先用 3D 预览明确大致长宽高，再将地块城市、用途及行车/夹层需求发给我们；工程师会在 24 小时内首次响应，并可专门按您的需求定制设计图纸与核算预算。',
+  },
+  {
+    q: '哪些建筑类型最适合用 3D 在线预览？',
+    a: '单跨或多跨工业生产厂房、大跨度物流仓库、冷链仓储建筑、农业加工与设备棚舍等常见门式刚架钢结构建筑。',
+  },
+];
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const presets = [
+  {
+    tag: '工业生产厂房',
+    title: '20m × 50m × 8m 标准车间',
+    desc: '1,000 ㎡ 无柱生产车间，适配 5–10 吨桥式行车与全螺栓门式刚架体系。',
+    solutionHref: '/zh/steel-workshop/',
+    solutionLabel: '查看钢结构厂房方案',
+  },
+  {
+    tag: '物流仓储中心',
+    title: '30m × 80m × 10m 高净空仓库',
+    desc: '2,400 ㎡ 大跨度物流分拨仓，适配高位货架排布、装卸月台雨棚与保温围护。',
+    solutionHref: '/zh/steel-warehouse/',
+    solutionLabel: '查看钢结构仓库方案',
+  },
+  {
+    tag: '重型行车厂房',
+    title: '24m × 60m × 9m 重工车间',
+    desc: '1,440 ㎡ 重型加工车间，兼顾行车牛腿柱、屋面通风气楼与 40HQ 出口装柜分段。',
+    solutionHref: '/zh/steel-workshop/',
+    solutionLabel: '查看行车厂房要点',
+  },
+  {
+    tag: '农业与设备仓储',
+    title: '15m × 30m × 6m 实用钢构棚舍',
+    desc: '450 ㎡ 经济型单跨门式刚架，适合农产品加工、物资仓储与区域中转库。',
+    solutionHref: '/zh/agricultural-steel-buildings/',
+    solutionLabel: '查看农业钢结构方案',
+  },
+];
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+  <section class="about-hero">
+    <div class="container">
+      <p class="eyebrow">免费在线交互工具 · 免注册打开即用</p>
+      <h1>3D 钢结构建筑配置器</h1>
+      <p class="about-hero-desc">出图前先在线 3D 直观预览厂房或仓库的跨度、檐高与空间布局。预览完成后，我们的工程师可专门根据您的需求从零定制设计图纸，也可对您已有的设计图直接做深化与精准报价。</p>
+      <div class="hero-cta-group">
+        <a href={cfgHref || '/zh/contact/'} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="tool-hub-hero" class="btn btn-primary">在线 3D 预览 ↗</a>
+        <a href="/zh/contact/#quote-form" class="btn btn-outline">定制设计 / 传图深化报价 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-index">01 · 工具定位</p>
+        <h2>中赛 3D 钢结构建筑配置器能为您做什么</h2>
+        <p>中赛 3D 钢结构建筑配置器是一款免费的浏览器端可视化规划工具，帮助厂房业主、物流仓储投资商及 EPC 总包团队在正式结构设计之前，快速对齐建筑长宽高、无柱跨度与钢架结构形态，并无缝衔接工程师定制出图、Tekla 深化与出口制造报价。</p>
+      </div>
+      <div style="border-radius: 18px; overflow: hidden; border: 1px solid rgba(11,26,40,0.12); box-shadow: 0 18px 44px rgba(11,26,40,0.12); margin-bottom: 24px;">
+        <img src="/images/design-tool/v2/exterior-1000.webp" alt="中赛钢构 3D 钢结构建筑配置器门式刚架立体预览界面" width="1000" height="563" loading="eager" decoding="async" style="width: 100%; height: auto; display: block;" />
+      </div>
+      <div style="text-align: center;">
+        <a href={cfgHref || '/zh/contact/'} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="tool-hub-preview" class="btn btn-primary">立即免费打开 3D 工作台 ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section ap-dark-band">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-index">02 · 高频参考体量</p>
+        <h2>常见钢结构厂房与仓库尺寸预览</h2>
+        <p>不确定从多大尺寸开始？可参考以下高频工业体量先在 3D 里直观体验，再结合项目地荷载交给工程师细化。</p>
+      </div>
+      <div class="ap-bento">
+        {presets.map((p) => (
+          <div class="ap-bento-card ap-span-6">
+            <div class="ap-bento-body">
+              <span class="ap-bento-kicker">{p.tag}</span>
+              <h3>{p.title}</h3>
+              <p>{p.desc}</p>
+              <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:14px;">
+                <a href={cfgHref || '/zh/contact/'} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="tool-hub-preset" style="color:#e3ba74; font-weight:700; text-decoration:none;">在线 3D 预览 ↗</a>
+                <a href={p.solutionHref} style="color:#cbd5e1; text-decoration:underline;">{p.solutionLabel} →</a>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-index">03 · 清晰服务边界</p>
+        <h2>在线 3D 预览 vs. 工程师定制设计与深化报价</h2>
+        <p>前期用 3D 对齐空间预期，正式工程交给专业团队核算，既省沟通成本又避免返工。</p>
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 6px 24px rgba(11,26,40,0.06);">
+          <thead>
+            <tr style="background:#0b1a28; color:#f8fafc; text-align:left;">
+              <th style="padding:14px 16px;">对比维度</th>
+              <th style="padding:14px 16px;">在线 3D 预览（免费工具）</th>
+              <th style="padding:14px 16px;">中赛工程团队（定制设计 / 深化）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:14px 16px; font-weight:700;">核心作用</td>
+              <td style="padding:14px 16px;">快速直观体验长宽高、跨度与空间布局</td>
+              <td style="padding:14px 16px;">按您需求从零定制设计图纸，或对已有图纸做 Tekla 深化</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:14px 16px; font-weight:700;">荷载与当地规范</td>
+              <td style="padding:14px 16px;">概念空间示意（不作为正式施工图）</td>
+              <td style="padding:14px 16px;">按项目地风载、雪载、抗震与桥式行车轮压精准核算截面</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e2e8f0;">
+              <td style="padding:14px 16px; font-weight:700;">交付成果</td>
+              <td style="padding:14px 16px;">实时 3D 交互视图（完整 / 骨架 / X 光）</td>
+              <td style="padding:14px 16px;">总图 GA、Tekla 详图、地脚锚栓图、构件清单与分项报价</td>
+            </tr>
+            <tr>
+              <td style="padding:14px 16px; font-weight:700;">响应时效</td>
+              <td style="padding:14px 16px;">浏览器即时打开</td>
+              <td style="padding:14px 16px;">工程师 24 小时内首次响应，资料完整后 1–3 个工作日出分项报价</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-index">04 · 常见问题</p>
+        <h2>关于 3D 配置器与定制设计的常见问题</h2>
+      </div>
+      <div class="faq-list">
+        {faqs.map((f) => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-index">下一步对接</p>
+        <h2>把您的尺寸想法转化为正式图纸与透明报价</h2>
+        <p>无论刚在 3D 里试算完尺寸，还是手里已有现成图纸与 BOQ，均可直接对接中赛工程团队。</p>
+        <div class="hero-cta-group">
+          <a href={cfgHref || '/zh/contact/'} {...CONFIGURATOR_LINK_ATTRS} data-configurator-link="true" data-configurator-source="tool-hub-footer" class="btn btn-primary">在线 3D 预览 ↗</a>
+          <a href="/zh/contact/#quote-form" class="btn btn-outline">提交需求定制出图 / 传图报价 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
