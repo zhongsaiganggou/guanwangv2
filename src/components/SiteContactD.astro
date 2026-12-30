@@ -19,7 +19,7 @@ const emailAddress = emailAddresses[0];
 const waTextEncoded = encodeURIComponent(waText);
 const emailSubjectEncoded = encodeURIComponent('Steel Structure Inquiry');
 const whatsappWebUrl = `https://wa.me/${waNumber}?text=${waTextEncoded}`;
-const wecomUrl = 'https://work.weixin.qq.com/ca/cawcde5ee25906225b';
+const wecomUrl = 'https://work.weixin.qq.com/ca/cawcdecda02ad29b5c';
 const emailUrl = `mailto:${emailAddress}?subject=${emailSubjectEncoded}`;
 const { lang = 'zh' } = Astro.props;
 const contactHref = lang === 'zh' ? '/zh/contact/' : '/en/contact/';
