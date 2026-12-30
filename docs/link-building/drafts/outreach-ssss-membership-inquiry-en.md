@@ -56,7 +56,7 @@ Best regards,
 [Title]
 ZhongSai Steel Structure — 深圳市中赛钢结构进出口有限公司
 Email: zb@zhongsai-steelstructure.com
-WhatsApp: +86 131 9200 7378
+WhatsApp: +86 131 1327 0408
 Website: https://zhongsai-steelstructure.com/en/about/
 
 ---

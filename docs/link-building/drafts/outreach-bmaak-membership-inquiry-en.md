@@ -47,7 +47,7 @@ ZhongSai Steel Structure
 Shenzhen ZhongSai Steel Structure Import & Export Co., Ltd.
 Email: zb@zhongsai-steelstructure.com
 Website: https://zhongsai-steelstructure.com/en/about/
-WhatsApp: +86 131 9200 7378
+WhatsApp: +86 131 1327 0408
 
 ---
 

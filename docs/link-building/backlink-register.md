@@ -59,6 +59,7 @@
 | 46 | 2026-12-25 | LinkedIn（拟，库存队列下一稿） | B | EN + ZH | 马来西亚 CIDB 承包商注册与钢构安装（cidb-contractor-registration-steel-building-malaysia） | EN: https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/ | 裸 URL（普通帖自动成 lnkd.in 短链）+ WhatsApp 1 条 | 草稿 `drafts/linkedin-cidb-contractor-registration-bilingual.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周五机动单位转素材适配，0 新链接） | 自动（发布时无需人工点发布；当前 blocked: login，待本人恢复登录） | 未发布，无观测 | 2,780 字符、3 条链接（EN/ZH/WhatsApp）、14 个双语标签；EN/ZH 落地页 2026-12-25 内置浏览器复核均 200；排期候选 2027-01-11（在报价单、出口单据、验厂三稿之后）；无新增事实数字 |
 | 47 | 2026-12-26 | LinkedIn（拟）/ 简书（拟）/ 通用 PDF 排版源（备用，非 Scribd 投递稿） | B | EN + ZH | 钢结构无损检测 NDT 采购指南（steel-structure-ndt-testing） | EN: https://zhongsai-steelstructure.com/en/blog/steel-structure-ndt-testing/ ；ZH: https://zhongsai-steelstructure.com/zh/blog/steel-structure-ndt-testing/ | LinkedIn 裸 URL；简书文末参考资料锚文本与裸 URL（共 2 条）；PDF 仅 About 区放官网链接 | 草稿 `drafts/linkedin-ndt-testing-bilingual.md`、`drafts/jianshu-ndt-testing-zh.txt`、`drafts/pdf-layout-ndt-testing-en.html` 及同名 `.pdf`；条目 ID 无 | 未发布，无形态 | 未发布，无 rel | 📝 库存草稿（周六素材适配，0 新链接） | LinkedIn 自动（当前 blocked: login）/ 简书人工 / PDF 备用（Scribd 暂停不上传） | 未发布，无观测 | LinkedIn 2,680 字符（含换行）/ 3 链接 / 14 标签，排期候选 2027-01-18（接 #46 后顺延）；简书纯段落 3,377 字符 / 50 段 / 2 官网链接（文章+/zh/）；PDF 5 页 A4、2 张配图；EN/ZH 落地页 2026-12-26 GET 复核均 200；GSC 缓存该主题 NDT 两查询 28 天展示合计 282、位置约 56–59、0 点击 |
 | 48 | 2026-12-28 | HomeSquareCraft（跟进） | A | EN | 原 pitch 跟进（远程项目业主钢结构质量管控/ITP 指南，为对方原创，无官网补发 slug） | https://zhongsai-steelstructure.com/en/ | 作者简介 1 链接（品牌 + Learn more） | 草稿 `drafts/followup-homesquarecraft-en.md`；原 pitch 2026-12-02 11:14 发送至 homesquarecraft@gmail.com（已投递成功） | 未发布，无形态 | 未发布，无 rel | 📝 跟进邮件草稿未发送（待本人确认） | 人工（本人确认后在原线程回复） | 未发布，无观测 | 周一 Tier B 门禁无可用会话后转 Tier A；2026-12-28 回读 `https://www.homesquarecraft.com/write-to-us/` 200（189,334 字节，标题 `Write to Us – Real Estate \| Home Decor \| Construction`），规则仍为免费 guest post；原 pitch 已 26 天无回复，礼貌跟进、不施压；发送前复核落地页 `/en/` 200 |
+| 49 | 2026-12-30 | Construction Review Online（拟） | A | EN | 进场前场地准备清单（原创 guest post；作者简介链接至官网 `steel-structure-site-acceptance-punch-list-guide`，无官网补发 slug） | https://zhongsai-steelstructure.com/en/blog/steel-structure-site-acceptance-punch-list-guide/ | `site acceptance and handover checklist`（作者简介 1 条，含品牌名 ZhongSai Steel Structure 一次） | 草稿 `drafts/submission-constructionreviewonline-site-readiness-en.md`；无条目 ID | 未发布，无形态 | 未发布，无 rel | 📝 完整投稿包草稿未发送（待本人确认） | 人工（本人确认后发送邮件） | 未发布，无观测 | 周三 Tier A 外联准备；2026-12-30 回读 `https://constructionreviewonline.com/guest-post/` 200（112,923 字节，标题 `Guest Post`，`Updated on Dec 2, 2025`）：公开免费 guest post 投稿邀请，要求 AI/plagiarism free、>500 词、至少 1 图，completed articles 发至 `editor@constructionreviewonline.com`（页面 Cloudflare 保护邮箱已解码）；文章约 1,200 词，全文仅 1 个上下文链接；未发送、未提交表单；落地页 2026-12-30 复核 200 |
 
 ## 二、卡点暂停渠道（不重复尝试，材料/条件满足后再激活）
 
@@ -551,4 +552,33 @@
 - 连续无可投递：自 12-15 至 12-29 已连续 **15 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39 LinkedIn 帖）。按任务书 §8 与 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**，是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
 - 待本人接管：① 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；② 本机 Chrome 登录简书（手机号/验证码，本人操作）并复核发布 #36 草稿；③ 确认是否发送 HomeSquareCraft 跟进草稿及 MSI / SSSS / MSSA / BMAAK 外联邮件；④ TheConstructor 投稿包是否提交；⑤ Scribd 账号后台确认 #1 文档 410 删除原因 + Gmail 核验；⑥ BuildMost / Exporters.SG / IndustryStock 是否投入人工复核或付费会员。
 - 证据：`observations/2026-12-29/directory-recheck.md`、`observations/2026-12-29/http-check.json`。
+- Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。
+
+## 二十三、2026-12-30 周三 Tier A 外联准备（Construction Review Online 完整投稿包）
+
+- 单位类型：周三 **Tier A 外联准备**（guest post 媒体 / 商会名单维护、pitch 或待投稿草稿；不自动提交表单或邮件）。本轮新增外链 **0 条**；未发送任何邮件、未提交任何表单、未注册账号、未付款、未触碰密码/OTP/验证码。
+- 日期：2026-12-30 周三。
+- 选定渠道：**Construction Review Online**（非洲/肯尼亚建筑工程媒体，V2 评分 82）。理由：面向建筑师、工程师、开发商、项目经理、承包商与建材供应商；本轮实测发现公开免费的 `/guest-post/` 投稿页（页面标注 `Updated on Dec 2, 2025`），可直接邮件投 completed articles，属 V2 候选库中尚未使用的非洲编辑型媒体渠道，与 BMAAK 协会路径互补。
+- 页面核实（2026-12-30 本轮实测，桌面 Chrome UA，经本机代理）：
+  - `https://constructionreviewonline.com/guest-post/` → **200**（112,923 字节），标题 `Guest Post`。
+  - 页面规则：欢迎建筑行业相关 guest posts；读者为 architects / engineers / designers / real estate developers / project managers / material, machinery and installation suppliers / contractors and installers；要求 "AI and plagiarism free"、文章 "over 500 words"、"Post at least 1 picture"；"send your completed articles to" `editor@constructionreviewonline.com`（页面 HTML 中经 Cloudflare email-protection 保护，本地解码核验）。
+  - 页面未注明外链上限或 rel；本稿按全文仅作者简介 1 个上下文链接执行，未来发布后以实际 DOM 回读 rel。
+  - 口径更新：V2 报告（2026-12-06）曾把该站记为「无公开免费投稿入口」，本轮实测已有公开免费投稿页，候选由「编辑询价」更新为「可邮件投稿（编辑审核）」。
+- 本轮产出：`drafts/submission-constructionreviewonline-site-readiness-en.md` —— 完整投稿包草稿（EN，未发送，待本人确认）：
+  - 投稿邮件草稿（To `editor@constructionreviewonline.com`，Subject `Guest article submission: site-readiness checklist for imported steel buildings in Africa`）；
+  - 完整原创文章 **Before the Steel Arrives: A Site-Readiness Checklist for Imported Steel Building Projects in Africa**，约 **1,226 词**（超过 500 词下限），聚焦进场前场地与接口准备：责任边界、基础/锚栓/放线、进场道路与卸货吊装、堆场与存放、安装顺序与临时稳定、围护前接口检查、收货检验与文件控制、pre-arrival checklist；
+  - 作者简介含全文唯一 1 个上下文链接：锚文本 `site acceptance and handover checklist` → `https://zhongsai-steelstructure.com/en/blog/steel-structure-site-acceptance-punch-list-guide/`；品牌名 `ZhongSai Steel Structure` 出现一次；
+  - 发送前附件与本人确认清单（配图需本人从官网真实项目/工厂自有照片中选 1 张横图，不用图库图/AI 图；署名 `[Name]` / `[Title]` 待补）。
+- 合规自检（针对投稿包正文/作者简介；检查清单中列举的禁用词不参与正文判定）：无虚构客户/项目/面积/吨位/跨度/交期/价格/节省比例/当地办公室/施工队；无固定工程参数或验收数值；品牌事实仅用钢结构 20 年、出口 15 年、CE EN 1090 / CSA CWB / CIDB、40+ 国家、广东制造基地（manufacturing bases）与法定名；无 `own factory / 自有工厂 / factory-direct / no trading middlemen / world-class / leading / No.1 / best / cheap`、年销 1.3 亿、每㎡单价、微信、个人 Gmail；新稿使用当前 WhatsApp `+86 131 1327 0408`。
+- 落地页复核（2026-12-30 本轮实测，Production，非 Preview，桌面 Chrome UA HTTP GET）：
+  - `https://zhongsai-steelstructure.com/en/blog/steel-structure-site-acceptance-punch-list-guide/` → **200**（67,227 字节），标题 `Site Acceptance & Punch List for Steel Structures`，`robots=index, follow`，canonical 指向自身。
+  - `https://zhongsai-steelstructure.com/en/` → **200**（97,165 字节），标题 `ZhongSai Steel Structure | Design, Fabrication & Export`，`robots=index, follow`，canonical 指向自身。
+  - `https://zhongsai-steelstructure.com/zh/` → **200**（96,340 字节），标题 `中赛钢构｜钢结构设计、深化、制造与出口交付`，`robots=index, follow`，canonical 指向自身。
+- 发布结果：**无新发布条目、无草稿入平台、无卡点解除**；当前为本地完整投稿包草稿，待本人确认后由企业邮箱发送。
+- 链接形态 / rel：未发布，无形态与 rel；预期投稿文章以作者简介 1 条上下文链接呈现，发布后回读页面 DOM 确认是否 nofollow、是否可点、是否被删改。
+- 渠道分级：**调整 1 项**——Construction Review Online 从 V2 的「编辑/商业合作，需询价」调整为「**公开免费 guest post 投稿入口（编辑审核，可邮件投 completed articles）**」；未改变其 Tier A 评分 82。其余渠道不调整（LinkedIn blocked: login；简书 blocked: login；Scribd 暂停；CSDN 卡点未解；知乎暂停第二篇；Telegraph 仅保留）。
+- 口径同步：同步将 4 份未发送的 Tier A 协会问询草稿（BMAAK、MSSA、SSSS、MSI）签名区旧 WhatsApp `+86 131 9200 7378` 更新为当前号 `+86 131 1327 0408`；历史提交记录未回改。
+- 连续无可投递：自 12-15 至 12-30 已连续 **16 轮 0 新增外链**（最后一次实际新增为 2026-12-14 #39 LinkedIn 帖）。按任务书 §8 与 SOP 再次建议：**暂停外链铺量，先集中恢复登录态 / 解除卡点**，是否暂停或调整频率由本人决定，不自行降频、不换低质平台。
+- 待本人接管：① 确认并发送 Construction Review Online 投稿包（补署名、选 1 张实拍图，发送至 `editor@constructionreviewonline.com`）；② 本机 Chrome 登录 LinkedIn（账号密码 + OTP，本人操作）；③ 本机 Chrome 登录简书（手机号/验证码，本人操作）并复核发布 #36 草稿；④ 确认是否发送 HomeSquareCraft 跟进草稿及 BMAAK / MSSA / SSSS / MSI 外联邮件；⑤ TheConstructor 投稿包是否提交；⑥ Scribd 账号后台确认 #1 文档 410 删除原因 + Gmail 核验；⑦ BuildMost / Exporters.SG / IndustryStock 是否投入人工复核或付费会员。
+- 证据：`observations/2026-12-30/http-check.json`。
 - Git：仅改 `docs/link-building/**`；commit 带 `[CF-Pages-Skip]` 前缀，不触发 Pages 构建。

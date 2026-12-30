@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "unit_type": "Tier A outreach preparation (guest post submission package)",
+  "network": "local Windows, curl.exe via proxy http://127.0.0.1:10808, desktop Chrome UA",
+  "actions": {
+    "emails_sent": 0,
+    "forms_submitted": 0,
+    "accounts_registered": 0,
+    "new_backlinks": 0
+  },
+  "candidate": {
+    "name": "Construction Review Online",
+    "region": "Africa / Kenya",
+    "v2_score": 82,
+    "submission_page": "https://constructionreviewonline.com/guest-post/",
+    "submission_http": 200,
+    "submission_bytes": 112923,
+    "submission_title": "Guest Post",
+    "page_updated_label": "Updated on Dec 2, 2025",
+    "submission_email": "editor@constructionreviewonline.com",
+    "email_source": "Cloudflare email-protection data-cfemail on the public submission page, decoded locally",
+    "rules": [
+      "AI and plagiarism free",
+      "articles must be over 500 words",
+      "Post at least 1 picture",
+      "send completed articles by email"
+    ],
+    "link_policy_public": "not stated on page; draft uses one contextual link in author bio only"
+  },
+  "landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/blog/steel-structure-site-acceptance-punch-list-guide/",
+      "http": 200,
+      "bytes": 67227,
+      "title": "Site Acceptance & Punch List for Steel Structures",
+      "robots": "index, follow",
+      "canonical": "self"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "http": 200,
+      "bytes": 97165,
+      "title": "ZhongSai Steel Structure | Design, Fabrication &amp; Export",
+      "robots": "index, follow",
+      "canonical": "self"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "http": 200,
+      "bytes": 96340,
+      "title": "中赛钢构｜钢结构设计、深化、制造与出口交付",
+      "robots": "index, follow",
+      "canonical": "self"
+    }
+  ],
+  "draft": {
+    "path": "docs/link-building/drafts/submission-constructionreviewonline-site-readiness-en.md",
+    "title": "Before the Steel Arrives: A Site-Readiness Checklist for Imported Steel Building Projects in Africa",
+    "approx_words": 1226,
+    "status": "prepared, not sent",
+    "contextual_links_in_article": 1,
+    "anchor": "site acceptance and handover checklist",
+    "target_url": "https://zhongsai-steelstructure.com/en/blog/steel-structure-site-acceptance-punch-list-guide/"
+  }
+}
