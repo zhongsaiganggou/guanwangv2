@@ -652,6 +652,19 @@ const buildI18n = c ? {
 </div>
 
 <script is:inline set:html={`window.__ZX_BUILD_I18N = ${JSON.stringify(buildI18n)};`} />
+<script is:inline>
+  (function(){
+    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll('.zx-path, .zx-case-spec').forEach(function(el){
+      el.addEventListener('pointermove', function(e){
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
+        el.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
+      }, { passive: true });
+    });
+  })();
+</script>
 <script src="../scripts/home-experience.js"></script>
 <script>
   import '../scripts/configurator-track.js';

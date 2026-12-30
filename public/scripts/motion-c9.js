@@ -676,7 +676,8 @@
     try { fine = window.matchMedia('(pointer: fine)').matches; } catch (e) { fine = false; }
     if (!fine) return;
 
-    document.querySelectorAll('.ap-dark-band .ap-bento-card').forEach(function (card) {
+    var spotSel = '.ap-bento-card, .cap-card, .project-card, .ap-news-card, .ap-metric-card, .article-related-card, .bsc-card, .ap-cidb-card';
+    document.querySelectorAll(spotSel).forEach(function (card) {
       card.addEventListener('pointermove', function (ev) {
         var r = card.getBoundingClientRect();
         card.style.setProperty('--mx', (ev.clientX - r.left).toFixed(0) + 'px');

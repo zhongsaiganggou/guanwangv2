@@ -515,3 +515,49 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
   .zx-mfg-step,
   .zx-mfg-step:first-child { padding: 132px 18px 20px; }
 }
+
+/* Desktop-only restrained cursor spotlight & button sheen on Home */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .zx-path,
+  .zx-case-spec {
+    position: relative;
+    overflow: hidden;
+  }
+  .zx-path::before,
+  .zx-case-spec::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 280ms ease;
+    background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(227, 186, 116, 0.18), transparent 72%);
+  }
+  .zx-path:hover::before,
+  .zx-case-spec:hover::before {
+    opacity: 1;
+  }
+  .zx-case-spec {
+    transition: transform 280ms var(--zx-ease), border-color 280ms ease, background 280ms ease;
+  }
+  .zx-case-spec:hover {
+    transform: translateY(-2px);
+    border-color: rgba(227, 186, 116, 0.35);
+    background: rgba(255, 255, 255, 0.07);
+  }
+  .zx-btn-brass {
+    overflow: hidden;
+  }
+  .zx-btn-brass::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.3) 50%, transparent 70%);
+    transform: translateX(-130%);
+    transition: transform 620ms var(--zx-ease);
+  }
+  .zx-btn-brass:hover::after {
+    transform: translateX(130%);
+  }
+}
