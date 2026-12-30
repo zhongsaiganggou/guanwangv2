@@ -126,12 +126,18 @@ const articleJsonLd = {
   articlePublishedTime={post.data.publishedAt}
   articleModifiedTime={post.data.updatedAt || post.data.publishedAt}
 >
+  <div class="ap-read-progress" id="apReadProgress" aria-hidden="true"></div>
   <div class="article-page" role="main">
     <div class="container">
       <div class="article-layout">
         <aside class="article-toc" aria-label="On this page">
           <p class="article-toc-title">On this page</p>
           <ol class="article-toc-list" data-article-toc></ol>
+          <div class="ap-toc-cta">
+            <p class="ap-toc-cta-kicker">Engineering Desk</p>
+            <a class="ap-toc-cta-primary" href="/en/contact/#quote-form">Upload Drawings / Quote →</a>
+            <a class="ap-toc-cta-secondary" href="/en/3d-steel-building-configurator/">Free 3D Configurator ↗</a>
+          </div>
         </aside>
 
         <details class="article-toc-mobile">

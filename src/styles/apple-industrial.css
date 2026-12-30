@@ -894,3 +894,178 @@ body.site-d.c9-motion-ready .c9-reveal.is-inview {
     animation: none;
   }
 }
+
+/* --------------------------------------------------------------------------
+   08 — BLOG READING POLISH (Progress Bar, Sidebar CTA, Callouts, Captions)
+   -------------------------------------------------------------------------- */
+.site-d .ap-read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--ap-read-pct, 0%);
+  height: 2.5px;
+  z-index: 1200;
+  background: linear-gradient(90deg, #b8842d 0%, #e3ba74 100%);
+  pointer-events: none;
+  transition: width 80ms linear;
+}
+
+.site-d .article-toc {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(11, 26, 40, 0.08);
+  border-radius: 14px;
+  padding: 18px 16px;
+  backdrop-filter: blur(10px);
+}
+
+.site-d .article-toc-title {
+  color: #8a6526 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
+}
+
+.site-d .article-toc-list a {
+  color: #334155 !important;
+  font-size: 13px;
+  line-height: 1.45;
+  transition: color 0.18s ease, padding-left 0.18s ease;
+}
+
+.site-d .article-toc-list a:hover {
+  color: #0b1a28 !important;
+  padding-left: 3px;
+}
+
+.site-d .article-toc-list a.is-active {
+  color: #9a6c22 !important;
+  font-weight: 700;
+}
+
+.site-d .ap-toc-cta {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(11, 26, 40, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-d .ap-toc-cta-kicker {
+  margin: 0 !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a6526;
+}
+
+.site-d .ap-toc-cta-primary {
+  display: block;
+  text-align: center;
+  padding: 9px 12px;
+  border-radius: 999px;
+  background: #0b1a28;
+  color: #f8fafc !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.site-d .ap-toc-cta-primary:hover {
+  background: #1a3b5c;
+  transform: translateY(-1px);
+}
+
+.site-d .ap-toc-cta-secondary {
+  display: block;
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(184, 134, 59, 0.12);
+  border: 1px solid rgba(184, 134, 59, 0.35);
+  color: #7c581c !important;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s ease;
+}
+
+.site-d .ap-toc-cta-secondary:hover {
+  background: rgba(184, 134, 59, 0.22);
+}
+
+/* Editorial Callout Box (replaces plain italic blockquote) */
+.site-d .article-body blockquote {
+  background: #fbf8f1 !important;
+  border: 1px solid rgba(184, 134, 59, 0.26) !important;
+  border-left: 4px solid #c5933e !important;
+  border-radius: 12px !important;
+  padding: 16px 20px !important;
+  margin: 24px 0 !important;
+  color: #1e293b !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  box-shadow: 0 4px 16px rgba(11, 26, 40, 0.04);
+}
+
+.site-d .article-body blockquote p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.site-d .article-body blockquote a {
+  color: #0f3a60 !important;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+/* Crisp Rounded Article Images & Subtle Captions */
+.site-d .article-body img {
+  border-radius: 14px !important;
+  box-shadow: 0 10px 28px rgba(11, 26, 40, 0.09);
+  margin: 20px 0 10px !important;
+}
+
+.site-d .article-body p:has(> img) + p > em:only-child {
+  display: block;
+  text-align: center;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #64748b;
+  margin: -4px 0 22px;
+}
+
+/* Refined Article Tables */
+.site-d .article-body table {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(11, 26, 40, 0.12);
+  box-shadow: 0 4px 18px rgba(11, 26, 40, 0.05);
+}
+
+.site-d .article-body th {
+  background: #0b1a28 !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  font-weight: 700;
+}
+
+.site-d .article-body tr:nth-child(even) td {
+  background: rgba(11, 26, 40, 0.025);
+}
+
+/* Compact Semi-Transparent Back-to-Top on Mobile */
+@media (max-width: 768px) {
+  .site-d .back-to-top,
+  .site-d #backToTop,
+  .site-d [data-back-to-top] {
+    width: 40px !important;
+    height: 40px !important;
+    right: 12px !important;
+    bottom: 76px !important;
+    background: rgba(11, 26, 40, 0.76) !important;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px rgba(11, 26, 40, 0.2) !important;
+  }
+}

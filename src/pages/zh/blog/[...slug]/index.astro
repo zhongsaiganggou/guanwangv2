@@ -126,12 +126,18 @@ const articleJsonLd = {
   articlePublishedTime={post.data.publishedAt}
   articleModifiedTime={post.data.updatedAt || post.data.publishedAt}
 >
+  <div class="ap-read-progress" id="apReadProgress" aria-hidden="true"></div>
   <div class="article-page" role="main">
     <div class="container">
       <div class="article-layout">
         <aside class="article-toc" aria-label="本页目录">
           <p class="article-toc-title">本页目录</p>
           <ol class="article-toc-list" data-article-toc></ol>
+          <div class="ap-toc-cta">
+            <p class="ap-toc-cta-kicker">工程团队直连</p>
+            <a class="ap-toc-cta-primary" href="/zh/contact/#quote-form">传图深化 / 获取报价 →</a>
+            <a class="ap-toc-cta-secondary" href="/zh/3d-steel-building-configurator/">免费 3D 建筑配置器 ↗</a>
+          </div>
         </aside>
 
         <details class="article-toc-mobile">

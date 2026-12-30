@@ -100,6 +100,12 @@
         if (heading.getBoundingClientRect().top <= line) current = heading.id;
       });
       setActive(current);
+      var bar = document.getElementById('apReadProgress');
+      if (bar) {
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+        bar.style.setProperty('--ap-read-pct', pct.toFixed(1) + '%');
+      }
     }
 
     window.addEventListener('scroll', function () {
