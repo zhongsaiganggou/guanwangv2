@@ -602,6 +602,10 @@ const buildI18n = c ? {
       <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-iris.png" width="180" height="180" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption></figure>
       <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-export.png" width="180" height="180" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption></figure>
       <p class="zx-rail-qr-hint">{T.wxHint}</p>
+      <a class="zx-rail-wecom-btn" href="https://work.weixin.qq.com/ca/cawcde5ee25906225b" target="_blank" rel="noopener noreferrer">
+        <span>{c ? '一键添加企业微信' : 'Add on WeCom (1-Tap)'}</span>
+        <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </div>
   <a class="zx-rail-btn" href="mailto:zb@zhongsai-steelstructure.com" aria-label={T.mail}>
