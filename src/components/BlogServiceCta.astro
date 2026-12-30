@@ -32,6 +32,12 @@ const cta = getBlogServiceCta(lang, slug, category);
       <a class="bsc-btn-primary" href={cta.primaryHref}>{cta.primaryLabel}</a>
       <a class="bsc-btn-secondary" href={cta.secondaryHref}>{cta.secondaryLabel}</a>
     </div>
+    <p class="bsc-card-3d">
+      <span>{lang === 'zh' ? '尚未出图？先在线直观预览尺寸布局：' : 'No drawings yet? Preview dimensions & layout online:'}</span>
+      <a href={lang === 'zh' ? '/zh/3d-steel-building-configurator/' : '/en/3d-steel-building-configurator/'}>
+        {lang === 'zh' ? '免费 3D 钢结构建筑配置器 →' : 'Free 3D Steel Building Configurator →'}
+      </a>
+    </p>
   </aside>
 )}
 
@@ -156,6 +162,27 @@ const cta = getBlogServiceCta(lang, slug, category);
   .bsc-btn-secondary:hover {
     border-color: #d2a55f;
     color: #e6c087 !important;
+  }
+  .bsc-card-3d {
+    margin: 16px 0 0 !important;
+    padding-top: 14px;
+    border-top: 1px solid rgba(245, 242, 234, 0.14);
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+    color: #cbd5e1 !important;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+  }
+  .bsc-card-3d a {
+    color: #e3ba74 !important;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .bsc-card-3d a:hover {
+    color: #f3d293 !important;
   }
 
   @media (max-width: 640px) {
