@@ -567,8 +567,12 @@ npx wrangler pages deploy dist --project-name=zhongsai-website-v2 --branch=main
 
 ## 9. 发布节奏
 
+- **2026-12-31 用户最新指令（优先级最高）**：
+  - **周一、周三、周五、周六、周日 = 新建轮**：优先发布 1 组全新中英双语高商业意图长尾文章（新增 EN + ZH 两个 URL，算 1 个交付单位）。
+  - **仅周二、周四 = 存量优化轮（IMPROVE EXISTING）**：只更新 1 个现有页面，EN/ZH 同构，不新增 URL。
+  - 新建轮若候选与旧文意图重合约 70–80%，**直接换下一个高商业意图空白选题**，不得改为存量优化；禁止连续多天只改老文。
+  - 周日新建文章的同时仍执行 §7A 索引回检与 §4A Facebook 周汇总。
 - **禁止** 5–10 个新 URL / 天
-- 建议：0–2 个高价值新 URL / 天，或 3–7 个高质量页面 / 周
 - 其他工作时间用于：update / merge / internal links / project evidence / GEO blocks / FAQ / content decay refresh
 
 ---
