@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "unit_type": "Tier B content repost",
+  "channel": "LinkedIn personal profile",
+  "account": "阎喜政 / 深圳市中赛钢结构进出口有限公司总经理",
+  "session_environment": "Built-in browser (bib) — LinkedIn session valid; local desktop Chrome enumeration unavailable (switchDesktop timeout), not used for final publish",
+  "authorization": "automatic (register #33/#35/#39 precedent)",
+  "published": true,
+  "visibility": "public (公开发布; comments: 任何人)",
+  "recorded_at_local": "2026-12-31T10:43:39+08:00",
+  "post_url": "https://www.linkedin.com/posts/%E5%96%9C%E6%94%BF-%E9%98%8E-a55a19438_steelstructure-cidb-malaysia-share-7544231130334687232-GKvg/",
+  "share_link": "https://lnkd.in/p/gKU8G8Qx",
+  "share_urn": "urn:li:share:7544231130334687232",
+  "source_slug": "cidb-contractor-registration-steel-building-malaysia",
+  "draft_file": "docs/link-building/drafts/linkedin-cidb-contractor-registration-bilingual.md",
+  "landing_pages": [
+    {
+      "url": "https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/",
+      "pre_publish_status": 200,
+      "bytes": 75143,
+      "browser_title": "CIDB Contractor Registration in Malaysia | Who Erects"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/",
+      "pre_publish_status": 200,
+      "bytes": 72032,
+      "browser_title": "马来西亚 CIDB 承包商注册与钢构安装 | 谁有资格装"
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/en/",
+      "pre_publish_status": 200,
+      "bytes": 100920
+    },
+    {
+      "url": "https://zhongsai-steelstructure.com/zh/",
+      "pre_publish_status": 200,
+      "bytes": 100101
+    }
+  ],
+  "short_links": [
+    {
+      "short_url": "https://lnkd.in/gebPM8Sk",
+      "target": "https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-building-malaysia/",
+      "role": "EN article in post body"
+    },
+    {
+      "short_url": "https://lnkd.in/ges84jzw",
+      "target": "https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/",
+      "role": "ZH article in post body"
+    },
+    {
+      "short_url": "https://lnkd.in/ghE-TRG5",
+      "target": "https://wa.me/8613113270408",
+      "role": "WhatsApp contact in post body"
+    }
+  ],
+  "link_form": "LinkedIn /safety/go wrapper -> lnkd.in short link -> destination; all anchors target=_blank",
+  "rel": "Rendered outbound <a> has no rel attribute; outbound path is wrapped by linkedin.com/safety/go/?url= and a lnkd.in short link. Record as nofollow / exposure only, not as a dofollow asset, pending 24h HTML recheck.",
+  "raw_html_snippet": "<a class=\"g1zfv9 g1zkk2\" aria-label=\"打开 https://lnkd.in/gebPM8Sk\" href=\"https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgebPM8Sk&amp;urlhash=mDh0&amp;mt=t4o9zNCSuaEHAN_830y4oQk3Eo7De8nxoh9kmz51tpGSjYntDTuktd8CYb-XPNSNdjZ9hZqNI_G4W-vKwQmlhkI1RGwqJN0ubzWvWzEEm8d_5dZpldCPGwSFedPcH2QsmZ8mI57lTAx3eBBgTMs9PeSxF4i8Iv7dv6c7vNI_PlMYBTFIKPqtJ8fzvjOMD-XDn4o&amp;isSdui=true\" target=\"_blank\"><strong class=\"g1zs9\">https://lnkd.in/gebPM8Sk</strong></a>",
+  "link_preview": {
+    "title": "CIDB Contractor Registration in Malaysia | Who Erects",
+    "domain": "zhongsai-steelstructure.com"
+  },
+  "body_chars_source": 2780,
+  "urls_in_body": 3,
+  "hashtags": 14,
+  "language": "EN + ZH bilingual",
+  "publish_confirmation": "LinkedIn displayed “成功发布动态” with a “查看动态” link; post detail page loaded with the full bilingual text, all three outbound links and 14 hashtags; no pending review, self-only visibility or violation notice observed.",
+  "frequency_check": "Previous LinkedIn post was 2026-12-14 (#39). 2026-12-31 is 17 days later, within the ≤1 post/week limit. This stock draft had a candidate slot of 2027-01-11 and was pulled forward to this Thursday Tier B slot because the LinkedIn session was valid and the topic is the CIDB-priority angle.",
+  "fact_check": "Body was adapted from the published EN/ZH CIDB contractor registration article. It keeps the three parallel checks, the Act 520 Section 25 / Section 40(1) qualification, the five pre-award checks, the fabricator evidence role and the responsibility split. No customer, project, area, tonnage, span, lead time, price, savings percentage, local office or erection crew was invented. Uses manufacturing bases / 广东制造基地, not own factory / 自有工厂. WhatsApp updated to current wa.me/8613113270408.",
+  "remaining_check": "24h recheck (2027-01-01): post survival, public visibility, short-link reachability and HTML rel. 7-14d check (2027-01-07 to 2027-01-14): indexing and GA4 referrals if available."
+}

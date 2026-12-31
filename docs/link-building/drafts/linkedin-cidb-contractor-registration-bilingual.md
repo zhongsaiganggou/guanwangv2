@@ -5,8 +5,12 @@
 - ZH 落地页：https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/（2026-12-25 内置浏览器复核 200，标题 `马来西亚 CIDB 承包商注册与钢构安装 | 谁有资格装`）
 - 平台格式：LinkedIn 普通帖正文 URL 自动成短链，无法给词加超链接；中英双语分段；整帖保留 2 个官网链接（EN/ZH 各一）+ 1 个 WhatsApp 链接
 - 口径：`manufacturing bases`，不使用“自有工厂”表述；不写未核实客户、项目、面积、吨位、人数、价格、节省比例或认证范围；不写微信；事实与清单全部取自该篇已上线文章
-- 计划发布：队列库存稿，拟排 2027-01-11（周一；报价单、出口单据、工厂验厂三帖按原顺序待 LinkedIn 登录恢复后补发，本稿排在其后；LinkedIn ≤1 帖/周）
-- 状态：**草稿，未发布**（2026-12-25 周五机动单位转素材适配；不登录、不发布）
+- 计划发布：队列库存稿，原排 2027-01-11（周一）；实际于 2026-12-31 周四 Tier B 提前发布（内置浏览器 LinkedIn 会话有效），后续报价单、出口单据、工厂验厂三帖按原顺序顺延
+- 状态：**✅ 已发布（2026-12-31 周四 Tier B）**
+  - 永久链接：https://www.linkedin.com/posts/%E5%96%9C%E6%94%BF-%E9%98%8E-a55a19438_steelstructure-cidb-malaysia-share-7544231130334687232-GKvg/
+  - 分享短链：https://lnkd.in/p/gKU8G8Qx
+  - 帖子内链接短链：EN https://lnkd.in/gebPM8Sk ｜ ZH https://lnkd.in/ges84jzw ｜ WhatsApp https://lnkd.in/ghE-TRG5
+  - 观测：⚠️ 已上线、公开发布；链接经 `/safety/go/` + `lnkd.in` 包装，渲染 `<a>` 无 rel，按 nofollow / 仅曝光计；24h 回读存活与 7–14d 收录/GA4 引荐待办
 
 ---
 
@@ -51,24 +55,27 @@ https://zhongsai-steelstructure.com/en/blog/cidb-contractor-registration-steel-b
 https://zhongsai-steelstructure.com/zh/blog/cidb-contractor-registration-steel-building-malaysia/
 
 WhatsApp:
-https://wa.me/8613192007378
+https://wa.me/8613113270408
 
 #steelstructure #CIDB #Malaysia #contractorregistration #steelbuildings #construction #procurement #export #钢结构 #马来西亚 #承包商注册 #钢结构厂房 #工程采购 #外贸
 
 ---
 
-## 发布前门禁（拟 2027-01-11 当天复核；如队列顺延则顺延）
+## 发布前门禁（2026-12-31 实际执行，全部通过）
 
-- [ ] EN/ZH 落地页再次 HEAD/GET 返回 200（本稿 2026-12-25 内置浏览器复核均 200）
-- [ ] 事实与文章一致：三项并行核查、Section 25 / Section 40(1) 口径、注册限制、授标前五项、供应商职责、责任边界
-- [ ] 未新增客户、项目、面积、吨位、交期、价格、认证范围、当地办公室或施工队
-- [ ] 无禁用词（own factory / 自有工厂 / world-class / leading / No.1 / best / cheap / 单价 / 微信 / 个人 Gmail）
-- [ ] 链接 3 条：EN 文章、ZH 文章、WhatsApp；锚文本为裸 URL（LinkedIn 普通帖限制）
-- [ ] 发布时 LinkedIn 登录态已由本人恢复；本周未满额（≤1 帖/周），且前序库存稿按队列消化
+- [x] EN/ZH 落地页复核均 200（2026-12-31 Production GET；EN 75,143 字节，ZH 72,032 字节；`/en/` 与 `/zh/` 亦 200）
+- [x] 事实与文章一致：三项并行核查、Section 25 / Section 40(1) 口径、注册限制、授标前五项、供应商职责、责任边界
+- [x] 未新增客户、项目、面积、吨位、交期、价格、认证范围、当地办公室或施工队
+- [x] 无禁用词（own factory / 自有工厂 / world-class / leading / No.1 / best / cheap / 单价 / 微信 / 个人 Gmail）
+- [x] 链接 3 条：EN 文章、ZH 文章、WhatsApp；锚文本为裸 URL（LinkedIn 普通帖限制），自动生成 `lnkd.in` 短链
+- [x] LinkedIn 内置浏览器会话有效，公开发布；“评论: 任何人”；上一帖 2026-12-14 #39，本轮符合 ≤1 帖/周
+- 排期说明：原排 2027-01-11，提前至 2026-12-31 周四 Tier B；报价单、出口单据、工厂验厂三份库存稿继续排在后面
 
-## 发布后回读清单
+## 发布后回读（2026-12-31 当天）
 
-- 记录永久链接、官网短链与 WhatsApp 短链
-- 回读渲染后的 `<a>` rel（LinkedIn 统一 `/safety/go` + `lnkd.in` 包装，按 nofollow / 仅曝光计）
-- 检查预览卡片标题是否抓取正确（预期 `CIDB Contractor Registration in Malaysia | Who Erects`）
-- 更新 `backlink-register.md` 对应行
+- [x] 发布 Toast “成功发布动态”；个人近期动态页与帖子详情页均显示完整正文、3 条链接与 14 个话题标签
+- [x] 永久链接 `https://www.linkedin.com/posts/%E5%96%9C%E6%94%BF-%E9%98%8E-a55a19438_steelstructure-cidb-malaysia-share-7544231130334687232-GKvg/`；分享短链 `https://lnkd.in/p/gKU8G8Qx` 301 到该帖并返回 200
+- [x] 官网短链：`https://lnkd.in/gebPM8Sk`（EN）、`https://lnkd.in/ges84jzw`（ZH）；WhatsApp 短链：`https://lnkd.in/ghE-TRG5`
+- [x] 渲染后的 `<a>`：无 `rel`，`target="_blank"`；href 为 `linkedin.com/safety/go/?url=https%3A%2F%2Flnkd.in%2F...` 包装，按 ⚠️ 仅曝光（nofollow / 包装）记录
+- [x] 预览卡片抓取正确：`CIDB Contractor Registration in Malaysia | Who Erects` — `zhongsai-steelstructure.com`
+- [x] 已更新 `backlink-register.md` 主表 #50 与第二十四节；证据 `observations/2026-12-31/linkedin-post-evidence.json`
