@@ -3,14 +3,14 @@ title: "钢结构屋面排水：天沟、落水管、溢流与尺寸怎么定"
 language: "zh"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "钢结构屋面排水：天沟类型、落水管与尺寸设计 | 中赛钢构"
-metaDescription: "钢结构屋面排水怎么做：天沟类型（檐沟、谷天沟、女儿墙天沟、箱形天沟）、落水管与出水口布置、天沟尺寸怎么算、溢流、材质防腐、安装验收与责任边界。"
+seoTitle: "钢结构屋面排水设计：天沟尺寸、落水管与溢流口计算"
+metaDescription: "避免钢结构厂房暴雨倒灌漏水：详解不锈钢/彩钢天沟截面、落水管间距、端头溢流口设置及热带强降雨地区排水节点要点。"
 h1: "钢结构屋面排水：天沟、落水管、溢流与尺寸怎么定"
 excerpt: "钢结构屋面排水靠天沟收集屋面板上的雨水，经出水口和落水管送到远离墙面和基础的位置。天沟类型、天沟尺寸、出水口数量和落水管间距，由汇水面积、当地设计降雨强度、屋面坡度和适用规范决定。本文讲清系统组成、尺寸怎么算、溢流、材质、安装验收与责任边界。"
 coverImage: "/images/blog/steel-structure-roof-drainage-guide/cover.jpg"
 coverImageAlt: "钢结构建筑屋檐天沟与落水管沿墙面排雨水（示意图）"
 publishedAt: "2026-10-08"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -190,3 +190,12 @@ translationKey: "steel-structure-roof-drainage-guide"
 把屋面平面图、屋面面积和当地降雨资料发给我们。我们的团队将与你的设计团队确认屋面包里的天沟、落水管、溢流与包边，并在加工前提出需要澄清的问题。
 
 [提交项目图纸](/zh/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## 下一步：获取您的项目工程评估与资料
+
+- **暂无完整图纸？** 可先使用我们的 [免费在线 3D 钢结构配置器](/zh/3d-steel-building-configurator/) 实时预览厂房/仓库体量，再由工程师定制正式设计方案。
+- **已有图纸或工程量清单（BOQ）？** 直接前往 [项目联系与图纸上传页](/zh/contact/)，工程师 24 小时内响应，资料完整后 1–3 个工作日出具分项报价。
+- **内部评审资料**：[下载《中赛钢构制造与出口能力画册》（8 页中文 PDF）](/downloads/%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84-%E5%88%B6%E9%80%A0%E4%B8%8E%E5%87%BA%E5%8F%A3%E8%83%BD%E5%8A%9B%E7%94%BB%E5%86%8C-ZH.pdf)
+- [屋面与墙面围护系统](/zh/components/roof-wall-cladding-systems/)
+- [钢结构仓库方案](/zh/steel-warehouse/)

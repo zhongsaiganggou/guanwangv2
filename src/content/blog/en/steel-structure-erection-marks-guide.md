@@ -3,14 +3,14 @@ title: "Steel Structure Marking: Piece Marks, POP Marks, Numbering"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Structure Marking: Piece Marks, POP Marks, Numbering"
-metaDescription: "How steel structure marking works: numbering logic, what each member mark must carry, POP marking on steel beams, methods, drawing checks and packing."
+seoTitle: "Steel Erection Marks, Piece Marks & POP Marks Guide"
+metaDescription: "How steel piece marks, erection marks and CNC POP marks prevent site fit-up errors. Includes numbering logic, paint survival tips & export packing checklist."
 h1: "Steel Structure Marking: How Members Are Numbered, Marked and Pop-Marked"
 excerpt: "Steel structure marking identifies every member so the site team can find it on the erection drawings, the yard can load it in the right container and the crew can lift it into the right position. A workable system numbers members to one project logic, carries the same mark on the shop drawing, erection drawing, member and packing list, and adds locating marks — including POP marks on CNC-fabricated beams — so fittings land where they were modelled."
 coverImage: "/images/blog/steel-structure-erection-marks-guide/cover.jpg"
 coverImageAlt: "Worker brushing a white paint mark onto the web of a steel beam in a fabrication shop (illustrative concept image)"
 publishedAt: "2026-10-06"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -191,3 +191,12 @@ Photograph it and identify it from the packing list, cross-section, dimensions a
 Send your drawings, grid lines and erection sequence with your enquiry. ZhongSai will confirm the numbering logic, marking method, POP marking requirement and packing plan that match your site team.
 
 [Send Project Drawings](/en/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Export Packing & Delivery](/en/export-delivery/)
+- [Manufacturing & Quality Control](/en/manufacturing-quality/)

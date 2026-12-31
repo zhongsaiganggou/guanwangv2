@@ -3,14 +3,14 @@ title: "Petrol Station Steel Canopy: What Drives the Design"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Petrol Station Steel Canopy: Layout & Clearance | ZhongSai"
-metaDescription: "A fuel station canopy is set by the dispenser island, tanker envelope and hazardous area, not just a roof over pumps: layout, drainage and clearance."
+seoTitle: "Petrol Station Steel Canopy Design: Space Frame & Loads"
+metaDescription: "Key design inputs for fuel station steel canopies: column layout, cantilever span, wind uplift, fascia cladding, corrosion protection & export fabrication."
 h1: "Petrol Station Steel Canopy: The Decisions That Come Before the Roof"
 excerpt: "A fuel canopy is a safety structure with a roof on it. Dispenser layout, tanker envelope, hazardous area, drainage and impact protection fix the steel long before appearance does."
 coverImage: "/images/blog/petrol-station-steel-canopy-design-guide/cover.jpg"
 coverImageAlt: "A steel canopy over fuel dispenser islands at a petrol station in the evening (illustrative concept image)"
 publishedAt: "2026-11-16"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -210,3 +210,12 @@ Answer: Usually as shop-welded frames or modules sized to containers, flat racks
 Send the site layout, dispenser arrangement, tanker path, required clearance and the hazardous area drawing. The canopy geometry, drainage and protection can then be fixed before any steel is cut.
 
 [Send Project Drawings](/en/contact/#quote-form) — Adjacent reading: [EV charging canopy design](/en/blog/ev-charging-station-steel-canopy-guide/), [roof drainage](/en/blog/steel-structure-roof-drainage-guide/), [corrosion protection](/en/blog/steel-structure-corrosion-protection-coating-guide/). Solution: [commercial and public steel buildings](/en/commercial-public-steel-buildings/); capability: [installation guidance](/en/installation-guidance/).
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Commercial & Public Steel Buildings](/en/commercial-public-steel-buildings/)
+- [Export Delivery & Container Loading](/en/export-delivery/)

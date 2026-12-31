@@ -3,14 +3,14 @@ title: "钢檩条类型、尺寸与用途：Z 型檩条和 C 型檩条的区别"
 language: "zh"
 category: "Materials & Components"
 status: "published"
-seoTitle: "钢檩条类型与尺寸：Z型檩条和C型檩条的区别与用途 | 中赛钢构"
-metaDescription: "钢檩条是什么：Z型与C型檩条的区别、截面代号（如 Z150×65×20×2.5）怎么读、尺寸、间距与跨度由什么决定、每米重量怎么算、镀锌与连接要点，以及询价要附的资料。"
+seoTitle: "C型与Z型钢檩条规格尺寸、重量与选型对比｜中赛钢构"
+metaDescription: "一文看懂镀锌 C 型檩条与 Z 型檩条的常用规格尺寸、截面特点、搭接方式及屋面墙面适用场景，附钢结构采购核对要点。"
 h1: "钢檩条类型、尺寸与用途：Z 型檩条与 C 型檩条的区别"
 excerpt: "钢檩条是冷弯成型的次结构构件，横跨在主框架（门式刚架斜梁、屋架或屋面梁）之间，支承屋面板或墙面板，把风荷载、雪荷载与围护板自重传回框架。Z 型檩条因可在支座处搭接成连续多跨，通常是屋面的选择；C 型檩条多用于较短跨、墙梁和洞口收边。截面、间距与钢号由跨度、荷载、围护板与当地规范决定，不能照表套用。"
 coverImage: "/images/blog/steel-purlin-types-sizes-uses-guide/cover.jpg"
 coverImageAlt: "镀锌屋面檩条沿钢屋架排列，工人在屋面上作业（示意图）"
 publishedAt: "2026-10-31"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -186,3 +186,12 @@ Z 型檩条用于小坡度和中等坡度屋面。在平屋面或坡度很低的
 把刚架布置、檩条间距与围护板资料发来。中赛团队会对照图纸核对檩条清单，并在加工前提出需要澄清的问题。
 
 [获取项目报价](/zh/steel-structure-quote/)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## 下一步：获取您的项目工程评估与资料
+
+- **暂无完整图纸？** 可先使用我们的 [免费在线 3D 钢结构配置器](/zh/3d-steel-building-configurator/) 实时预览厂房/仓库体量，再由工程师定制正式设计方案。
+- **已有图纸或工程量清单（BOQ）？** 直接前往 [项目联系与图纸上传页](/zh/contact/)，工程师 24 小时内响应，资料完整后 1–3 个工作日出具分项报价。
+- **内部评审资料**：[下载《中赛钢构制造与出口能力画册》（8 页中文 PDF）](/downloads/%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84-%E5%88%B6%E9%80%A0%E4%B8%8E%E5%87%BA%E5%8F%A3%E8%83%BD%E5%8A%9B%E7%94%BB%E5%86%8C-ZH.pdf)
+- [镀锌 C/Z 型钢檩条供货](/zh/components/steel-purlins/)
+- [工业钢结构厂房方案](/zh/steel-workshop/)

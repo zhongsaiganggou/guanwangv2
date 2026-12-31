@@ -3,14 +3,14 @@ title: "Steel Assembly Marking & Match Marks: How Members Find Their Pair"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Match Marks & Shop Trial Assembly Guide | ZhongSai"
-metaDescription: "Assembly marking links each member to its drawing position; match marks link members erected together. Do not put the only mark where it will be hidden."
+seoTitle: "Steel Assembly Marking & Match Marks Guide (With Checklist)"
+metaDescription: "How steel assembly marks, match marks & trial assembly work in fabrication and export packing. Includes mark types table, coating survival & QC checklist."
 h1: "Steel Assembly Marking and Match Marks: How Members Find Their Pair"
 excerpt: "A practical guide to steel assembly marking and match marks: what the codes mean, how paired members are marked, when trial assembly is needed, how marks survive coating and packing, and what to check before shipment."
 coverImage: "/images/blog/steel-assembly-marking-match-marks/cover.jpg"
 coverImageAlt: "Worker stencilling an assembly mark onto a fabricated steel beam in a workshop (illustrative concept image)"
 publishedAt: "2026-11-10"
-updatedAt: "2026-11-10"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -197,3 +197,12 @@ Send the building use, grid, levels, member types and any project marking specif
 - [Steel structure fabrication process](/en/blog/steel-structure-fabrication-process-guide/) — how marking sits between welding, coating and packing.
 - [Packing list and container loading plan](/en/blog/steel-structure-packing-list-container-loading-plan-guide/) — how marks drive the loading sequence.
 - [How to read steel structure drawings](/en/blog/how-to-read-steel-structure-drawings/) — grid lines, levels and member schedules.
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Manufacturing & Quality Control](/en/manufacturing-quality/)
+- [Export Packing & 40HQ Loading](/en/export-delivery/)

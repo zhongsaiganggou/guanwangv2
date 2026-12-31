@@ -3,14 +3,14 @@ title: "Steel Structure Wind Load Design Guide"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Structure Wind Load: Factors, Codes and Design Check"
-metaDescription: "Wind load design for steel projects: basic wind speed, gust effects, construction-stage wind, coastal and typhoon considerations, and alignment with local codes."
+seoTitle: "Steel Building Wind Load Design: Uplift, Bracing & Codes"
+metaDescription: "How wind speed, exposure category, roof uplift and openings drive steel building frame weight & purlin spacing across ASCE 7, Eurocode 1 and GB codes."
 h1: "Steel Structure Wind Load Design Guide"
 excerpt: "Wind load on a steel building depends on location, height, shape, terrain, use, structural form and the applicable local code. This guide explains the design inputs, the wind load path through the structure, construction-stage conditions, code coordination, and what buyers should prepare."
 coverImage: "/images/blog/steel-structure-installation-guide/cover.jpg"
 coverImageAlt: "Steel industrial building under construction, wide-angle view of the frame (illustrative concept image)"
 publishedAt: "2026-09-14"
-updatedAt: "2026-12-30"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -185,3 +185,12 @@ Follow the code specified by the client or the project's local authority; the re
 Share the project location, building use and basic dimensions so our [engineering design](/en/engineering-design/) team can coordinate the steel design review against your local code. You can also review our [steel workshop building solutions](/en/steel-workshop/) and [manufacturing and quality control](/en/manufacturing-quality/) scope.
 
 **Have drawings or a wind report?** Send them through [Send Project Drawings](/en/contact/#quote-form). **No drawings yet?** Try preliminary layouts in the [3D Steel Building Configurator](https://design.zhongsai-steelstructure.com/workbench?lang=en) or send basic project information through [Contact](/en/contact/).
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Steel Workshop Engineering](/en/steel-workshop/)
+- [Engineering & Detailing Support](/en/engineering-design/)

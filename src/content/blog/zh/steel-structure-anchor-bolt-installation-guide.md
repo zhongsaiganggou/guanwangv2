@@ -3,14 +3,14 @@ title: "钢柱柱脚锚栓安装：定位放线、灌浆与公差控制指南"
 language: "zh"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "钢柱柱脚锚栓安装：定位放线、灌浆与公差控制指南"
-metaDescription: "钢柱柱脚锚栓安装指南：从定位放线、锚栓笼与模板固定、浇筑前后检查，到柱底板灌浆、公差处理与出口编号包装，附采购方浇筑前检查清单。"
+seoTitle: "钢结构地脚螺栓预埋安装：定位、公差与灌浆指南"
+metaDescription: "详解钢柱地脚螺栓预埋全流程：定位套板与钢筋笼固定、浇筑前复测、露出丝扣保护、柱脚二次灌浆公差控制及出口打包要点。"
 h1: "钢结构柱脚锚栓安装：定位、浇筑检查、灌浆与公差控制"
 excerpt: "柱脚锚栓安装有三个检查点：浇筑前装好锚栓笼与定位模板，混凝土还可操作时核对位置、标高与丝扣外露，柱子校正垂直后再调平并灌浆柱底板。判定钢架能否对上的公差来自批准图纸与项目规范，不存在全球通用数值。"
 coverImage: "/images/blog/steel-structure-anchor-bolt-installation-guide/cover.jpg"
 coverImageAlt: "浇筑混凝土前的锚栓笼与定位模板（概念示意图）"
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -171,3 +171,12 @@ translationKey: "steel-structure-anchor-bolt-installation-guide"
 [提交项目图纸](/zh/contact/#quote-form)
 
 [End of file.]
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## 下一步：获取您的项目工程评估与资料
+
+- **暂无完整图纸？** 可先使用我们的 [免费在线 3D 钢结构配置器](/zh/3d-steel-building-configurator/) 实时预览厂房/仓库体量，再由工程师定制正式设计方案。
+- **已有图纸或工程量清单（BOQ）？** 直接前往 [项目联系与图纸上传页](/zh/contact/)，工程师 24 小时内响应，资料完整后 1–3 个工作日出具分项报价。
+- **内部评审资料**：[下载《中赛钢构制造与出口能力画册》（8 页中文 PDF）](/downloads/%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84-%E5%88%B6%E9%80%A0%E4%B8%8E%E5%87%BA%E5%8F%A3%E8%83%BD%E5%8A%9B%E7%94%BB%E5%86%8C-ZH.pdf)
+- [工业钢结构厂房方案](/zh/steel-workshop/)
+- [制造与质量控制体系](/zh/manufacturing-quality/)

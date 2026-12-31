@@ -3,14 +3,14 @@ title: "Portal Frame vs Truss Steel Buildings: Which to Choose?"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Portal Frame vs Truss Steel Buildings: Which Suits You"
-metaDescription: "Choosing between a portal frame and a truss steel building? The right system depends on span, eaves height, crane loads, roof loads, local code and budget."
+seoTitle: "Portal Frame vs Steel Truss Building: Span & Cost Guide"
+metaDescription: "Compare portal frames and steel roof trusses across clear span, overhead crane loads, steel tonnage, 40HQ container packing efficiency and erection speed."
 h1: "Portal Frame vs Truss: Which Suits Your Project?"
 excerpt: "Choosing between a portal frame and a truss steel building? The right system depends on span, eaves height, crane loads, roof loads, local code and budget. This guide compares the two systems, their strengths and limits, and the information needed for a proper scheme comparison."
 coverImage: "/images/blog/portal-frame-vs-truss-steel-building/cover.jpg"
 coverImageAlt: "Steel building frame under construction showing rigid frame columns and rafters (illustrative concept image)"
 publishedAt: "2026-09-20"
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -183,3 +183,12 @@ The governing code, load combinations and scheme approval remain with the local 
 Send your project drawings or concept, together with the footprint, height, span and crane requirement. ZhongSai coordinates the detailing, member weights and fabrication scope with your design team, and provides erection drawings and technical guidance for the local erection crew.
 
 [Send Project Drawings](/en/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Steel Structure Workshops](/en/steel-workshop/)
+- [Steel Structure Warehouses](/en/steel-warehouse/)

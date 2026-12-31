@@ -3,14 +3,14 @@ title: "如何看懂钢结构图纸：从图签、修订号到构件编号"
 language: "zh"
 category: "Manufacturing & Quality"
 status: "published"
-seoTitle: "如何看懂钢结构图纸：买家审图指南 | 中赛钢构"
-metaDescription: "钢结构图纸怎么读：先看图签与修订号，再核轴网标高、构件表与平面是否对得上，最后看连接、涂层与编号；缺哪一层、哪张修订不统一，询价前一次看清，别靠假设报价。"
+seoTitle: "钢结构图纸怎么看？图签、构件编号与节点识图指南"
+metaDescription: "零基础快速看懂钢结构施工图与深化加工图：从总说明、轴网平面、柱脚详图、螺栓节点到材料表（BOM）核对，附采购审图清单。"
 h1: "如何看懂钢结构图纸：从图签、修订号到构件编号"
 excerpt: "钢结构图纸不是一页页翻，而是按固定顺序读：先图签与修订号，再轴网与标高，然后构件表对平面，最后连接、涂层与编号。建筑图定外观与用途，结构图定荷载与截面，总图定位置，深化图定加工，安装图定顺序。哪一层缺失或修订号不统一，这套图就还不能报价、下料和吊装。"
 coverImage: "/images/blog/how-to-read-steel-structure-drawings/cover.jpg"
 coverImageAlt: "穿反光背心的工程师站在已立起的钢结构前，手持图纸查看"
 publishedAt: "2026-10-12"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -176,3 +176,12 @@ translationKey: "how-to-read-steel-structure-drawings"
 有结构设计图、有总图，或者只有一套建筑图，先把现有的发过来。我们会告诉你缺哪一层、哪几张修订不统一、哪些事必须先定下来，价格和下料清单才有意义。[提交你的图纸](/zh/steel-structure-quote/)，你会拿到一份书面的待定项清单，而不是一个建立在假设上的数字。
 
 想看同一套图的加工侧，见[深化图与车间图](/zh/blog/steel-structure-detailing-shop-drawings-guide/)；看商务侧，见[如何读钢结构报价单](/zh/blog/steel-structure-quotation-reading-guide/)和[询价清单](/zh/blog/steel-structure-rfq-quotation-checklist/)。[工程设计与深化能力](/zh/engineering-design/)说明了这几层图是怎么产出和批准的。
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## 下一步：获取您的项目工程评估与资料
+
+- **暂无完整图纸？** 可先使用我们的 [免费在线 3D 钢结构配置器](/zh/3d-steel-building-configurator/) 实时预览厂房/仓库体量，再由工程师定制正式设计方案。
+- **已有图纸或工程量清单（BOQ）？** 直接前往 [项目联系与图纸上传页](/zh/contact/)，工程师 24 小时内响应，资料完整后 1–3 个工作日出具分项报价。
+- **内部评审资料**：[下载《中赛钢构制造与出口能力画册》（8 页中文 PDF）](/downloads/%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84-%E5%88%B6%E9%80%A0%E4%B8%8E%E5%87%BA%E5%8F%A3%E8%83%BD%E5%8A%9B%E7%94%BB%E5%86%8C-ZH.pdf)
+- [工程设计与深化支持](/zh/engineering-design/)
+- [上传图纸获取分项报价](/zh/contact/)

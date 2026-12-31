@@ -3,14 +3,14 @@ title: "门式刚架与桁架厂房怎么选？对比与选型指南"
 language: "zh"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "门式刚架与桁架厂房怎么选？对比与选型指南 | 中赛钢构"
-metaDescription: "门式刚架和桁架钢结构厂房怎么选？对比跨度、净空、吊车荷载、构件截面、制造难度与典型应用，并列出供应商做方案对比前需要准备的平面、高度、跨度和吊车等工程输入。门式刚架由焊接或轧制 H 型钢柱与斜梁在檐口、屋脊通过刚接节点相连，形成一排刚性排架，通过整体抗弯抵抗竖向、风荷载和地震作用，再由屋面和墙面支撑把荷载传到基础。"
+seoTitle: "门式刚架 vs 钢桁架厂房怎么选？跨度与造价对比"
+metaDescription: "对比门式刚架与管桁架/格构桁架在跨度能力、桥式行车荷载、用钢量、40HQ 集装箱装柜效率与安装速度上的核心差异，快速定型。"
 h1: "门式刚架与桁架钢结构厂房怎么选？选型对比指南"
 excerpt: "门式刚架和桁架钢结构有什么区别？正确选择取决于跨度、檐高、吊车荷载、屋面荷载、当地规范和预算。本文对比两种体系的优劣与适用场景，并说明供应商做方案对比需要哪些输入。"
 coverImage: "/images/blog/portal-frame-vs-truss-steel-building/cover.jpg"
 coverImageAlt: "施工中的钢结构厂房刚架柱与斜梁（示意图）"
 publishedAt: "2026-09-20"
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "中赛钢构工程团队"
@@ -183,3 +183,12 @@ translationKey: "portal-frame-vs-truss-steel-building"
 把项目图纸或初步方案、平面、高度、跨度和吊车需求发来。中赛配合你的设计团队完成深化、构件重量和制造范围，并为当地安装队伍提供安装图和技术指导。
 
 [提交项目图纸](/zh/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## 下一步：获取您的项目工程评估与资料
+
+- **暂无完整图纸？** 可先使用我们的 [免费在线 3D 钢结构配置器](/zh/3d-steel-building-configurator/) 实时预览厂房/仓库体量，再由工程师定制正式设计方案。
+- **已有图纸或工程量清单（BOQ）？** 直接前往 [项目联系与图纸上传页](/zh/contact/)，工程师 24 小时内响应，资料完整后 1–3 个工作日出具分项报价。
+- **内部评审资料**：[下载《中赛钢构制造与出口能力画册》（8 页中文 PDF）](/downloads/%E4%B8%AD%E8%B5%9B%E9%92%A2%E6%9E%84-%E5%88%B6%E9%80%A0%E4%B8%8E%E5%87%BA%E5%8F%A3%E8%83%BD%E5%8A%9B%E7%94%BB%E5%86%8C-ZH.pdf)
+- [带行车钢结构厂房方案](/zh/steel-workshop/)
+- [大跨度钢结构仓库方案](/zh/steel-warehouse/)

@@ -3,14 +3,14 @@ title: "Anchor Bolt Installation: Setting Out, Grouting & Tolerances"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Anchor Bolt Installation: Setting Out, Grouting & Tolerances"
-metaDescription: "How to set out and install anchor bolts for steel columns: bolt cages and templates, pre-pour checks, base plate grouting, tolerances and export packing."
+seoTitle: "Steel Column Anchor Bolt Installation: Tolerance & Grouting"
+metaDescription: "Step-by-step anchor bolt installation for steel columns: rigid bolt cages, templates, pre-pour checks, base plate grouting tolerances & export packing list."
 h1: "Anchor Bolt Installation for Steel Columns: Setting, Grouting and Tolerances"
 excerpt: "Anchor bolt installation for a steel building runs through three checkpoints: the bolt cage and setting template before the pour, position, level and protrusion checks while the concrete is still workable, and levelling and grouting of the base plate after the column is plumb. The tolerances that decide whether the frame lines up come from the approved drawings and the project specification, not from a universal number."
 coverImage: "/images/blog/steel-structure-anchor-bolt-installation-guide/cover.jpg"
 coverImageAlt: "Anchor bolt cage with setting template before concrete pour (illustrative concept image)"
 publishedAt: "2026-10-10"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -173,3 +173,12 @@ Send your foundation drawings and column grid, and ZhongSai will coordinate the 
 [Send Project Drawings](/en/contact/#quote-form)
 
 [End of file.]
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Steel Workshop Solutions](/en/steel-workshop/)
+- [Manufacturing & QC Standards](/en/manufacturing-quality/)

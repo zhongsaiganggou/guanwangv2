@@ -3,14 +3,14 @@ title: "Steel Building Bracing: Types, Layout and Erection Order"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Building Bracing: Types, Layout & Erection Order"
-metaDescription: "How steel buildings are braced: roof, wall and column bracing, braced bays vs portal frames, and the erection sequence that stabilises the frame."
+seoTitle: "Steel Building Bracing Systems: Roof, Wall & Erection Order"
+metaDescription: "How roof bracing, vertical wall bracing, flange stays and portal frames stabilize steel workshops and warehouses — plus the right site erection sequence."
 h1: "Steel Building Bracing: Types, Layout and Erection Order"
 excerpt: "A steel building is braced in two directions: the portal frames carry transverse loads by frame action, and bracing in the roof and wall planes carries longitudinal wind, seismic and crane loads to the foundations. This guide covers the bracing types, how the braced bays are fixed, what the members look like and the order to install them."
 coverImage: "/images/blog/steel-building-bracing-systems/cover.jpg"
 coverImageAlt: "Wall cross bracing rods between steel columns of a building (illustrative concept image)"
 publishedAt: "2026-10-13"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -196,3 +196,12 @@ Yes. When the approved design includes bracing, the members, gusset plates, clea
 Send the structural drawings and the braced bay layout. Our engineering team will check the bracing members and connections against the approved design and raise any query before fabrication.
 
 [Send Project Drawings](/en/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Industrial Steel Workshops](/en/steel-workshop/)
+- [Clear-Span Steel Warehouses](/en/steel-warehouse/)

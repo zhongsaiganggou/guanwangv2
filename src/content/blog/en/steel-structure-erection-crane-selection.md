@@ -3,14 +3,14 @@ title: "Steel Erection Crane Selection: What the Lift Plan Needs"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Steel Erection Crane Selection: What the Lift Plan Needs"
-metaDescription: "The nominal tonnage on the crane’s side is not the answer. A plan that fixes the crane first and the position second usually ends up re-planning the crane."
+seoTitle: "Steel Erection Crane Selection: Lift Plan & Capacity Guide"
+metaDescription: "How to choose mobile or crawler cranes for steel building erection: heaviest column/rafter weight, boom radius, ground bearing & rigging checklist."
 h1: "Steel Structure Erection: How the Crane Is Chosen"
 excerpt: "A crane for steel erection is chosen from the heaviest single pick at the radius and hook height where that pick happens, checked against the crane's load chart and the ground it stands on. The lift plan belongs to the local erection contractor; the steel supplier supplies member marks and weights, erection drawings and lifting-point guidance."
 coverImage: "/images/blog/steel-structure-erection-crane-selection/cover.jpg"
 coverImageAlt: "Crawler crane lifting a steel beam into position on a frame (illustrative concept image)"
 publishedAt: "2026-10-14"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
@@ -173,3 +173,12 @@ It can. Sub-assembly and modular methods change marking, bolting and packing, an
 Send your drawings and the site conditions you know — access, ground, crane availability, and how you intend to erect. ZhongSai's [installation guidance](/en/installation-guidance/) team will coordinate the erection drawings, per-mark weights, marking and lifting-point notes with your erection team, and tell you early if the structure needs a different lifting approach.
 
 [Send Project Drawings](/en/contact/#quote-form)
+
+<!-- zs-ctr-boost-2026-12-31 -->
+## Next Step: Engineering Review & Project Resources
+
+- **No drawings yet?** Preview dimensions and steel framing first in our [Free 3D Steel Building Configurator](/en/3d-steel-building-configurator/), then let our engineers prepare custom formal drawings.
+- **Have drawings or a BOQ?** Upload PDF, DWG, DXF or Excel files on our [Project Inquiry & Drawing Upload Page](/en/contact/) — engineer reply within 24 hours and itemized quote in 1–3 business days.
+- **Share with your team:** [Download ZhongSai Manufacturing & Export Capability Brochure (8-Page EN PDF)](/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf)
+- [Export Delivery & Erection Guidance](/en/export-delivery/)
+- [Steel Structure Workshops](/en/steel-workshop/)

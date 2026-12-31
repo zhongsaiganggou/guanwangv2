@@ -1159,6 +1159,78 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
           submitBtn.classList.remove('submitting');
         }
       });
+      // 3D Configurator -> Quote Form automatic parameter handoff (?from=3d&length=60&width=24&height=8&crane=10t...)
+      try {
+        const sp = new URLSearchParams(window.location.search);
+        const from3d = sp.get('from') === '3d' || sp.get('cta_source') === '3d_configurator' || sp.get('utm_source') === '3d_configurator';
+        const pLen = sp.get('length') || sp.get('L') || '';
+        const pWid = sp.get('width') || sp.get('W') || '';
+        const pHgt = sp.get('height') || sp.get('eaveHeight') || sp.get('H') || '';
+        const pType = sp.get('buildingType') || sp.get('type') || '';
+        const pCrane = sp.get('crane') || '';
+        const pMezz = sp.get('mezzanine') || '';
+        const pCanopy = sp.get('canopy') || '';
+        const pSpans = sp.get('spans') || '';
+        const pSummary = sp.get('summary') || '';
+        if (from3d || pLen || pWid || pHgt) {
+          const isZhForm = (form.dataset.lang || '').toLowerCase() === 'zh';
+          const noDrawBtn = form.querySelector('.form-path-btn[data-path="nodrawings"]');
+          if (noDrawBtn && typeof noDrawBtn.click === 'function') noDrawBtn.click();
+          const setVal = (name, v) => {
+            const el = form.querySelector(`[name="${name}"]`);
+            if (el && v) el.value = v;
+          };
+          setVal('length', pLen);
+          setVal('width', pWid);
+          setVal('height', pHgt);
+          if (pCrane && pCrane.toLowerCase() !== 'none' && pCrane !== '0' && pCrane !== 'false') {
+            setVal('hasCrane', isZhForm ? '需要' : 'Yes');
+            setVal('craneCapacity', pCrane);
+          }
+          if (pType) {
+            const sel = form.querySelector('select[name="projectType"]');
+            if (sel) {
+              const lower = pType.toLowerCase();
+              const matchOpt = Array.from(sel.options).find(o =>
+                o.value.toLowerCase().includes(lower) ||
+                o.textContent.toLowerCase().includes(lower) ||
+                (lower.includes('warehouse') && (o.value.toLowerCase().includes('warehouse') || o.textContent.includes('仓库'))) ||
+                ((lower.includes('workshop') || lower.includes('factory')) && (o.value.toLowerCase().includes('workshop') || o.textContent.includes('厂房')))
+              );
+              if (matchOpt) sel.value = matchOpt.value;
+            }
+          }
+          const parts = [];
+          if (pLen || pWid || pHgt) parts.push(`${pLen || '?'}m × ${pWid || '?'}m × ${pHgt || '?'}m`);
+          if (pSpans) parts.push(isZhForm ? `跨数: ${pSpans}` : `Spans: ${pSpans}`);
+          if (pCrane && pCrane.toLowerCase() !== 'none' && pCrane !== '0') parts.push(isZhForm ? `行车: ${pCrane}` : `Crane: ${pCrane}`);
+          if (pMezz && pMezz !== '0' && pMezz !== 'false') parts.push(isZhForm ? `夹层: ${pMezz}` : `Mezzanine: ${pMezz}`);
+          if (pCanopy && pCanopy !== '0' && pCanopy !== 'false') parts.push(isZhForm ? `雨棚: ${pCanopy}` : `Canopy: ${pCanopy}`);
+          if (pSummary) parts.push(pSummary);
+          const msgEl = form.querySelector('textarea[name="message"]');
+          if (msgEl && !msgEl.value.trim() && parts.length) {
+            msgEl.value = (isZhForm ? '[3D 在线配置器方案参数] ' : '[3D Configurator Specs] ') + parts.join(' | ');
+          }
+          const ctaEl = form.querySelector('input[name="cta_source"]');
+          if (ctaEl && !ctaEl.value) ctaEl.value = '3d_configurator';
+
+          if (!form.querySelector('.prefill-3d-banner')) {
+            const banner = document.createElement('div');
+            banner.className = 'prefill-3d-banner';
+            banner.innerHTML = isZhForm
+              ? `<strong>已自动带入您的 3D 方案参数</strong>${parts.length ? '：' + parts.join(' · ') : ''}。只需留下 WhatsApp、微信或邮箱，工程师 24 小时内为您核算分项报价。`
+              : `<strong>Your 3D Configurator Specs Are Pre-Filled</strong>${parts.length ? ': ' + parts.join(' · ') : ''}. Just add your WhatsApp or email — engineers reply within 24 hours.`;
+            form.insertBefore(banner, form.firstChild);
+          }
+          if (typeof window.trackEvent === 'function') {
+            window.trackEvent('configurator_quote_prefill', {
+              language: isZhForm ? 'zh' : 'en',
+              has_dimensions: Boolean(pLen || pWid || pHgt),
+              page_path: window.location.pathname,
+            });
+          }
+        }
+      } catch { /* ignore prefill errors */ }
     });
   });
 </script>
@@ -1374,5 +1446,18 @@ const COUNTRIES = COUNTRY_CODES.filter(([iso]) => {
 .country-select-option:hover, .country-select-option.active { background: #f3f6fb; }
 .country-select-option .cs-code { color: #6b7280; font-variant-numeric: tabular-nums; margin-left: 12px; }
 .form-field.error .country-select-trigger { border-color: #dc2626; }
+.prefill-3d-banner {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0b1a28 0%, #152b40 100%);
+  border: 1px solid rgba(210, 165, 95, 0.5);
+  color: #f6f3ec;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin-bottom: 4px;
+}
+.prefill-3d-banner strong {
+  color: #e3c48c;
+}
 
 </style>
