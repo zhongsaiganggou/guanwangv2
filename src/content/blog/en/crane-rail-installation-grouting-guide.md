@@ -1,177 +1,161 @@
 ---
-title: "Crane Rail Installation: Base Plate Grouting, Alignment and Tolerances"
+title: "Crane Rail Grouting: Alignment, Tolerances and Checklist"
 language: "en"
 category: "Installation & Technical"
 status: "published"
-seoTitle: "Crane Rail Installation: Grouting & Alignment | ZhongSai"
-metaDescription: "A crane rail is not a bar bolted onto a beam. The rail geometry comes from the crane supplier, the base plate elevation comes from the surveyed runway beam."
-h1: "Crane Rail Installation: Base Plate Grouting, Alignment and Tolerances"
-excerpt: "A crane rail is not a bar bolted onto a beam. The rail geometry comes from the crane supplier, the base plate elevation comes from the surveyed runway beam, and the grout under that plate is what turns two separate steel surfaces into one continuous support."
+seoTitle: "Crane Rail Grouting & Alignment Guide | ZhongSai"
+metaDescription: "Crane rail grouting is set by the crane supplier's rail data, surveyed beam level, shim gap and grout class. See the sequence, tolerances and handover checks."
+h1: "Crane Rail Grouting and Alignment: What Controls the Rail Line"
+excerpt: "Crane rail grouting transfers wheel loads from the rail base plate into the surveyed runway beam. The method, shim gap, grout class and alignment records depend on the crane supplier's data, local code and site survey."
 coverImage: "/images/blog/crane-rail-installation-grouting-guide/cover.jpg"
 coverImageAlt: "Overhead crane runway inside a steel workshop with rail fixed on the runway beam and base plates visible along the top flange (illustrative concept image)"
 publishedAt: "2026-11-07"
-updatedAt: "2026-11-07"
+updatedAt: "2026-12-31"
 ctaType: "send-project-requirements"
 noindex: false
 author: "ZhongSai Steel Structure Editorial Team"
 translationKey: "crane-rail-installation-grouting-guide"
 ---
 
-Crane rail installation is decided in three places, not one. The crane supplier fixes the rail section, the gauge and the installation tolerances. The steel fabricator fixes the runway beam elevation, the bracket position and the base plate detail. The site team fixes the surveyed level of the beam top flange, the grout under the base plate and the final alignment record. If any of those three is treated as "someone else's scope", the crane will bump, the rail welds will crack, or the rail simply will not sit flat on the plate. This guide sets out the sequence, the grouting method and the checks that have to be signed before the crane is commissioned.
+Crane rail grouting is controlled by five inputs: the crane supplier's rail section, gauge and tolerance table; the surveyed runway beam top-flange elevation; the base plate and shim detail; the grout class and application thickness; and the final alignment record. Grout is not required on every runway: welded base plates set elevation in fabrication, while shimmed and grouted plates must be surveyed, poured and cured before loading. Acceptance follows the stricter of the crane supplier's manual and local code.
 
-## What the rail package actually contains
+## What controls the crane rail grouting system
 
-A crane rail is a system, and buyers who price it as "rail per metre" usually discover the missing items during erection.
+Rail installation is a three-party interface: the crane supplier fixes rail geometry, the fabricator fixes the runway beam and base plate, and the site team measures the erected beam and controls the grout bed. For the wider crane parameters that change the frame, see the [overhead crane workshop guide](/en/blog/overhead-crane-workshop-design-guide/).
 
-| Item | Function | Normally supplied by |
+**What information must be fixed before a crane rail can be detailed?**
+Rail section, gauge, rail top elevation, wheel loads, duty class, fastening detail, expansion joint position and tolerance table must come from the crane supplier and local engineer before the runway beam and base plate are detailed. Without them, the steel package cannot reserve the correct bracket level, anchor studs or shim allowance.
+
+| Input | Why it controls the rail line | Who confirms it |
 |---|---|---|
-| Rail section | Carries the crane wheel loads and guides the wheel flange | Crane manufacturer, or specified by them |
-| Rail base plate / sole plate | Spreads wheel load into the runway beam top flange and gives a flat, adjustable seat | Steel fabricator, to the crane supplier's detail |
-| Rail clips or fastenings | Hold the rail laterally and resist creep along the runway | Crane manufacturer or rail supplier |
-| Shim packs | Set the base plate to the surveyed elevation before grouting | Site team |
-| Grout | Fills the gap between base plate and beam flange so load is transferred over the whole plate, not at shim points | Site team, to a specified product |
-| Anchor bolts or welded studs | Connect the base plate to the runway beam | Steel fabricator, to the [anchor bolt installation](/en/blog/steel-structure-anchor-bolt-installation-guide/) standard used on the project |
-| End stops | Stop crane travel at the runway ends | Crane manufacturer |
+| Rail section, gauge and fastening detail | Sets wheel clearance, rail top level and lateral restraint | Crane supplier |
+| Wheel loads, duty class and load diagram | Governs beam section, deflection, bracket stiffening and plate thickness | Crane supplier and structural designer |
+| Base plate method | Decides whether elevation is fixed in fabrication or adjusted on site | Local engineer and crane supplier |
+| Grout class, thickness range and cure requirement | Must match the real gap and assumed load transfer | Local engineer or specification |
+| Local wind, seismic and crane loads | Set bracing, anchorage and foundations | Local registered engineer |
 
-Two practices exist and they are not interchangeable. In one, the base plate is welded to the runway beam top flange and the rail is clipped on top; there is no grout, and the plate elevation is controlled by fabrication. In the other, the base plate is set on shims, levelled against the crane supplier's tolerance, and then grouted to give continuous bearing. Which practice applies is a specification decision made with the crane supplier and the local engineer, not a preference of the fabricator. Mixing the two on one runway — welding some plates and grouting others — produces a step in the rail line.
+## Grouted base plate or welded base plate?
+
+The two methods are not interchangeable. A welded base plate sets elevation in the workshop; a shimmed and grouted plate creates continuous bearing and allows site adjustment. Mixing them on one runway produces a step in the rail line.
+
+| Method | When it suits | Fixed before fabrication |
+|---|---|---|
+| Welded plate with clipped rail | Rail line can be set accurately in the workshop and the crane supplier accepts the detail | Flange flatness, plate elevation, weld and clip detail, rail top level |
+| Shimmed and grouted plate | Beam tolerance accumulates, or continuous bearing and an adjustable seat are required | Shim allowance, anchor studs, grout gap range, formwork and vent access |
+
+**Why does a grouted base plate still need shims?**
+Shims set the plate to the required elevation and level before grouting; grout then fills the remaining gap so load spreads across the plate rather than only at shim points. The shim pack must leave a gap inside the grout's stated application thickness range.
+
+The base plate-to-beam connection relies on correctly placed anchor bolts or welded studs; setting out and grouting for that connection are covered in the [anchor bolt installation guide](/en/blog/steel-structure-anchor-bolt-installation-guide/).
 
 ![Rail seated on base pads with forged clips and bolts on a crane runway beam (illustrative concept image)](/images/blog/crane-rail-installation-grouting-guide/rail-fastening.jpg)
 
-## Why a rail base plate is grouted at all
+## Step-by-step sequence from crane data to alignment record
 
-A base plate that touches the beam only at shims behaves like a plate on stilts. Wheel loads arrive at discrete points, the plate bends between them, and the connection sees repeated local stress with every crane pass. Grout changes that: it fills the void so the plate bears on the beam over its full area, which lowers local plate bending, reduces vibration and gives the rail a continuous seat.
+Each step produces a record the next step depends on.
 
-Grouting also buys adjustment. The runway beam is fabricated to its own tolerance and erected to another; the top flange elevation along a long runway will vary. Shims plus grout let the base plate be brought to a common line before the rail goes down, instead of forcing the rail to follow the beam.
+1. **Collect the crane supplier's rail data:** rail section, gauge, rail top elevation, wheel loads, duty class, fastening and tolerance table.
+2. **Lock bracket and beam elevation on the drawings**, including rail, base plate and shim thickness.
+3. **Fabricate the runway beam and base plates**, including anchor studs or clip welding, and record actual workshop dimensions.
+4. **Erect the beams and survey the top flange** at every base plate position.
+5. **Set each plate on shims to the required elevation and level**, with the remaining gap inside the grout's allowed thickness.
+6. **Install formwork and vents**; vents belong at the highest point of the plate.
+7. **Mix and place the grout** to the product water ratio, in one continuous pour per plate where possible, from one edge.
+8. **Cure to the stated strength before loading.** No rail, clip torque or crane travel before that.
+9. **Install rail, clips and end stops, then survey the rail line**: gauge, straightness, elevation, level, joint gaps and expansion detail.
+10. **Hand the alignment record to the crane supplier** for commissioning.
 
-Three conditions make grouting non-negotiable rather than optional:
+**When should the runway beam be surveyed?**
+After erection and before shims, formwork or grout are placed. Measure the top flange at every base plate position and at regular spacing along the full runway; this survey is the input to shim selection, not a check after grouting.
 
-- The crane supplier's installation manual requires a grouted base plate, or specifies a maximum gap between plate and beam.
-- The runway is long enough that accumulated beam tolerance would exceed the rail straightness tolerance.
-- The crane is heavy or high-duty, where local plate bending and fatigue at the fastening matter.
+## How to specify and place the grout bed
 
-## Setting sequence: from crane data to signed alignment
+Grout under a rail base plate is a specified non-shrink, flowable product with a stated compressive strength and application thickness range, named by the crane supplier or local engineer.
 
-The order below is the one that avoids rework. Each step produces a record the next step depends on.
+| Check | Why it matters | What to record |
+|---|---|---|
+| Surface preparation | Grout bonds only to clean, dry steel free of oil, loose scale and rust | Cleanliness check and date |
+| Gap thickness | Outside the product range the bed loses strength; fix with shims, not water | Measured gap at shim positions |
+| Water ratio and consistency | Extra water lowers strength | Product, batch and measured mix |
+| Formwork and vents | Tight forms hold grout; vents release air at the high point | Formwork and vent check before pour |
+| Temperature and curing | Rapid drying, cold or direct sun affects strength gain | Ambient and surface temperature, cure method |
 
-1. **Collect the crane supplier's rail data.** Rail section, gauge (centre-to-centre of rails), wheel loads, rail fastening detail, the installation tolerance table and the required base plate detail. Without this, the runway beam cannot be finalised; the wider set of crane parameters and how they change the frame is set out in the [overhead crane workshop guide](/en/blog/overhead-crane-workshop-design-guide/).
-2. **Fix the bracket and beam elevation on the drawing.** The bracket elevation sets the rail top level; it has to match the crane supplier's requirement together with the rail and base plate thickness.
-3. **Fabricate the runway beam and base plates to that elevation**, including the anchor bolts or studs and any clip welding. Record actual dimensions at the workshop, not only nominal ones.
-4. **Erect the runway beams and survey the top flange.** Measure elevation at a regular spacing along the runway and at every base plate position. This survey is the input to shimming, so it must be taken after erection, not assumed from the drawing.
-5. **Set the base plate on shims to the required elevation and level**, then check that the gap between plate and flange is within what the grout product allows. Shim packs are placed near the anchor points, not only at the plate corners.
-6. **Install formwork and vents.** Grout needs to be contained and air needs somewhere to escape. Missing vent holes are the most common reason a grout bed ends up with voids under the middle of the plate.
-7. **Mix and place the grout** to the product's stated consistency, in one continuous pour per plate where possible, working from one edge so the grout front pushes air out of the vents.
-8. **Cure to the product's requirement before loading.** No rail installation, no clip torque, no crane travel on the plate until the grout has reached its stated strength.
-9. **Install the rail, clips and end stops**, then survey the rail line: gauge, straightness, level, joint gaps and the expansion detail at the building joint.
-10. **Hand the alignment record to the crane supplier** for commissioning. The crane manufacturer normally checks the rail before the crane is run; the record shortens that check and settles disputes about who moved what.
-
-## Choosing and placing the grout
-
-Grout under a rail base plate is not a generic mortar. It is specified as a non-shrink, flowable grout with a stated compressive strength and a stated application thickness range, and the crane supplier or the local engineer normally names the class. What the site team controls is everything that decides whether the product performs:
-
-- **Surface preparation.** The beam flange and the underside of the plate must be clean, dry and free of oil, loose mill scale and rust. Grout bonds to what it is placed against.
-- **Gap control.** Every grout product has a minimum and maximum application thickness. A gap outside that range either cannot be filled or loses strength; the fix is to change the shim pack, not to add water.
-- **Consistency.** Flowable grout is mixed to the manufacturer's water ratio and measured, not judged by eye. Extra water for "easier pouring" is the single most common cause of a weak bed.
-- **Containment and venting.** Formwork must be tight enough to hold the grout head, and vents must be at the highest point of the plate so air can leave.
-- **Temperature and curing.** Ambient and surface temperature at the time of placement, and the curing method, follow the product data sheet. Direct sun on a thin plate and rapid drying both reduce the strength reached at the surface.
-- **Records.** Product name, batch, mix ratio, placement date, ambient temperature and curing method belong in the same file as the alignment survey.
+**What makes a grout bed under a crane rail fail?**
+Grouting over an unsurveyed beam, using ordinary mortar, adding too much water, omitting vents and loading the plate early. Each can leave a void or weak layer that cannot be repaired from underneath the plate.
 
 ![Non-shrink grout placed under a rail base plate with shims and formwork still in position (illustrative concept image)](/images/blog/crane-rail-installation-grouting-guide/base-plate-grouting.jpg)
 
-## Alignment: what is measured, with what, and who signs
+## Alignment checks and handover records
 
-Rail alignment is not one number. It is a set of checks, and each one has a source that defines the acceptance value.
+Alignment is a set of checks, each with a defined source for its acceptance value. Record results point by point along the runway, with instrument and date.
 
-| Check | What it controls | Typical instrument | Acceptance value comes from |
-|---|---|---|---|
-| Rail gauge (span between rail centres) | Wheel flange clearance and crane travel | Steel tape or calibrated gauge | Crane supplier's installation manual |
-| Rail straightness in plan | Crane skew, wheel flange contact, rail side wear | Piano wire or laser line | Crane supplier / local code |
-| Rail elevation and level along the runway | Crane bridge level, drive load sharing | Optical level or digital level | Crane supplier / local code |
-| Rail joint gap and step | Wheel impact at joints, weld quality | Feeler gauge and straightedge | Rail supplier / crane supplier |
-| Expansion detail at building joints | Thermal movement without buckling | Visual and dimensional check against detail | Design drawings and local code |
-| Clip seating and fastening torque | Rail creep and lateral restraint | Torque wrench, visual | Fastening supplier's data |
-| Base plate contact after grouting | Load transfer over the full plate | Tap test and visual around plate edges | Specification / engineer's instruction |
+| Check | What it controls | Acceptance comes from |
+|---|---|---|
+| Rail gauge | Wheel clearance and smooth travel | Crane supplier installation manual |
+| Straightness in plan | Crane skew, flange contact and rail side wear | Crane supplier or local code |
+| Rail elevation and level | Bridge level and drive load sharing | Crane supplier or local code |
+| Joint gap and step | Wheel impact and weld quality | Rail or crane supplier |
+| Expansion detail at building joint | Thermal movement without buckling or pull-out | Design drawings and local code |
+| Clip seating and torque | Rail creep and lateral restraint | Fastening supplier data |
 
-Two points about this table matter more than the numbers. First, the acceptance values are not universal: a crane supplier's manual and a local code can set different limits for the same check, and the stricter one governs. Second, the survey has to be recorded along the runway, position by position, with the instrument and the date. A single "alignment OK" line in the handover file is worth very little when the crane later bumps at one bay.
+The stricter of the crane supplier's manual and local code governs. A single "alignment OK" line in the handover file has little value when the crane later bumps at one bay.
 
-## Where rail decisions hit the steel package
+## Common mistakes and pre-order checklist
 
-Rail installation problems usually start on the fabrication drawing, months before anyone pours grout.
+1. **Grouting before survey.** Grout locks in an unmeasured beam error; the plate cannot be adjusted afterwards.
+2. **Using mortar instead of specified grout.** Ordinary mortar shrinks, cracks and cannot fill a thin gap.
+3. **No vents or too much water.** Trapped air leaves a hollow centre; extra water leaves a weak bed.
+4. **Welding the rail before alignment.** This removes the adjustment that clips and shims were meant to provide.
+5. **Loading early.** Rail installation or crane travel before the grout reaches strength damages an unreachable bed.
 
-| Rail decision | What it changes in the steel package |
-|---|---|
-| Rail gauge wider or narrower than assumed | Bracket and beam positions, column spacing on the crane bay |
-| Higher rail top level | Bracket elevation, column length, sometimes eave height |
-| Grouted base plate instead of welded plate | Base plate detail, anchor studs, shim allowance, beam top flange flatness |
-| Expansion joint in the rail line | Runway beam joint detail, building expansion joint alignment, end stop positions |
-| Higher duty crane class | Beam section, deflection limit, bracket stiffening, local plate thickness |
-| End stop and buffer loads | Local stiffening at runway ends and at the column bracket |
+- [ ] Rail section, gauge and rail top elevation received in writing from the crane supplier
+- [ ] Wheel loads, duty class and load diagram received
+- [ ] Base plate method agreed: welded plate or shimmed and grouted plate
+- [ ] Base plate, anchor studs, shim allowance and fastening detail shown on drawings
+- [ ] Expansion joint detail aligned between rail line and building joint
+- [ ] End stop and buffer loads passed to the steel designer
+- [ ] Grout class, thickness range and curing requirement named
+- [ ] Acceptance values and hold points taken from crane manual and local code, stricter governs
 
-The single most expensive version of this is a rail gauge or rail level change after the runway beams are fabricated. It is not a rail problem at that point; it is a beam, bracket and column problem, and the crane delivery date is usually already fixed.
+## Responsibility boundary on an export crane building
 
-## Common mistakes
-
-1. **Grouting before the beam survey.** Grout placed over a beam that was never measured locks in the error; the plate cannot be adjusted afterwards.
-2. **Treating grout as mortar.** Ordinary mortar shrinks, cracks and cannot be poured into a thin gap. It fails quietly, and the symptom appears as rail noise months later.
-3. **No vents.** Grout flows around a plate and traps air in the middle; the plate sounds hollow when tapped and the bearing area is a fraction of what was designed.
-4. **Too much water.** A flowable grout mixed wetter than specified pours easily and reaches a fraction of its stated strength.
-5. **Welding the rail before alignment.** Welding the rail line before the survey removes the adjustment the clips and shims were meant to provide.
-6. **Forgetting the expansion detail.** A continuous rail welded across a building expansion joint buckles in heat or pulls the fastenings in cold.
-7. **Loading the plate early.** Rail installation and crane travel before the grout reaches strength damage a bed that cannot be repaired from underneath.
-
-## Responsibility boundary on an export project
-
-Rail installation sits exactly on the line between the steel supplier, the crane manufacturer and the local team. On a typical export package the split is:
+The steel package can make rail installation straightforward or impossible, but it does not install or commission the crane.
 
 | Stage | ZhongSai input | Local party / crane supplier input |
 |---|---|---|
-| Rail and fastening data | Coordinates the interface, checks that beam detail matches the supplied rail data | Crane supplier provides rail section, gauge, fastening detail and tolerance table |
-| Runway beam and base plate fabrication | Fabrication, dimensional check, marking, packing, container loading | — |
-| Erection of runway beams | Installation technical guidance, bolt and alignment instructions | Local erection team performs the work |
-| Base plate shimming and grouting | Method statement and inspection points in the technical guidance | Local team selects and places grout to the specified class; local engineer accepts |
-| Rail installation and alignment survey | Review of the survey record against the crane supplier's tolerance table | Crane supplier or its appointed installer installs and aligns the rail |
+| Rail and fastening data | Coordinates the interface and checks beam detail against supplied rail data | Crane supplier provides rail section, gauge, fastening detail and tolerance table |
+| Runway beam and base plate fabrication | Engineering coordination and detailing, fabrication, dimensional QC, marking, packing and container loading | Local registered engineer confirms design assumptions and permits |
+| Erection, shims and grouting | Installation technical guidance, method statement and inspection points | Local labour erects beams; local team places specified grout; local engineer accepts |
+| Rail installation and survey | Reviews the survey record against the tolerance table | Crane supplier or appointed installer aligns the rail |
 | Crane commissioning | — | Crane supplier commissions; local authority inspection as required |
 
-What this means in practice: the steel package can make rail installation straightforward or impossible, but it does not install the rail. A buyer who expects the fabricator to deliver a commissioned crane has misunderstood the package, and a buyer who lets the crane supplier's tolerance table arrive after fabrication has removed the fabricator's ability to comply.
-
-![Steel components inspected and measured in the workshop before packing](/images/manufacturing/real/qc-inspection.jpg)
-
-## Checklist before the runway is ordered
-
-- [ ] Rail section, gauge and rail top elevation received from the crane supplier in writing
-- [ ] Crane duty class, wheel loads and load diagram received
-- [ ] Base plate practice agreed: welded plate or shimmed and grouted plate
-- [ ] Base plate detail, anchor studs and shim allowance shown on the fabrication drawing
-- [ ] Rail fastening detail (clips, welded clips, or direct fixation) confirmed
-- [ ] Expansion joint detail agreed between rail line and building joint
-- [ ] End stop and buffer loads passed to the steel designer
-- [ ] Grout class, application thickness range and curing requirement named in the specification
-- [ ] Survey method and recording format agreed, including spacing along the runway
-- [ ] Acceptance values taken from the crane supplier's manual and the local code, whichever is stricter
-- [ ] Inspection and hold points written into the site method statement
-- [ ] Handover file defined: survey record, grout records, torque records, as-built rail line
+The local party normally also holds permits and registered-engineer approval, foundations and civil works, local labour and physical erection, and authority submissions, unless the contract states otherwise. ZhongSai's scope covers engineering coordination and detailing, fabrication and QC, marking, packing and container loading, export coordination, and installation technical guidance.
 
 ## FAQ
 
-**Does every crane rail need grouting under the base plate?**
-No. If the base plate is welded to the runway beam and the rail is clipped on top, there is no grout and the elevation is controlled by fabrication. Grouting applies where the plate is set on shims and needs continuous bearing, which is usually the case on longer runways, heavier cranes, or where the crane supplier's manual requires it.
+### Does every crane rail need grouted base plates?
 
-**What kind of grout is used under a rail base plate?**
-A non-shrink, flowable grout with a stated compressive strength and a stated application thickness range, named by the crane supplier or the local engineer. Cementitious and epoxy grouts are both used; the choice depends on the gap, the cure time available and the service environment, not on what is available locally.
+No. Welded base plates with clipped rails set elevation in fabrication and need no grout. Grouting applies where a shimmed plate needs continuous bearing, such as longer runways, heavier cranes or where the crane supplier requires it.
 
-**How is rail alignment checked?**
-Gauge is measured between rail centres, straightness in plan against a wire or laser line, elevation against an optical or digital level, and joint gap and step with a feeler gauge and straightedge. The acceptance values come from the crane supplier's installation manual and the local code, and the survey is recorded position by position along the runway.
+### What type of grout is used under a crane rail base plate?
 
-**Who installs the crane rail — the steel supplier or the crane maker?**
-Normally the crane manufacturer or its appointed installer, because the rail, fastenings and tolerance table belong to the crane package. The steel supplier delivers the runway beam, brackets and base plate detail that make the rail installable, and provides installation technical guidance for the structure.
+A non-shrink, flowable grout with a stated compressive strength and application thickness range, named by the crane supplier or local engineer. Cementitious or epoxy grout is selected for the gap, cure time and service environment.
 
-**Can the rail be installed before the grout has cured?**
-No. Grout has to reach its stated strength before the rail, clips or crane loads are applied. Loading a green grout bed crushes the part that carries the load, and it cannot be repaired from underneath the plate.
+### How is crane rail alignment checked?
 
-**What happens if the rail gauge changes after the beams are fabricated?**
-It becomes a structural change: bracket positions, beam spacing and sometimes column spacing on the crane bay all move. That is why the crane supplier's rail data has to be fixed before the runway beam is detailed, not after the crane arrives on site.
+Gauge is measured between rail centres, straightness against a wire or laser, elevation with an optical or digital level, and joint gap and step with a feeler gauge and straightedge. Acceptance values come from the crane manual and local code.
 
-## What to send with an enquiry
+### Who installs the crane rail — the steel supplier or the crane maker?
 
-A crane building cannot be quoted from a lifting capacity alone. Send the crane supplier's data sheet with rail section, gauge, wheel loads and duty class, the building width and length, the required rail top elevation if it is already fixed, and the local code the project will be checked against. If the crane is not yet selected, send the intended capacity and duty, and the runway can be sized with a stated allowance instead of a guess.
+Normally the crane manufacturer or its appointed installer. The steel supplier delivers the runway beam, brackets and base plate detail and provides installation technical guidance.
 
-[Send project requirements](/en/contact/#quote-form) — or review the [workshop solution](/en/steel-workshop/) for the wider building scope, and the [crane runway beam guide](/en/blog/crane-runway-beam-guide/) for the beam design that sits under the rail.
+### Can the crane operate before the grout has cured?
+
+No. Grout must reach its stated strength before rail, clips or crane loads are applied. Loading a green bed crushes the bearing layer, which cannot be repaired from underneath.
+
+
+## What to send with a crane building enquiry
+
+Send the crane supplier's data sheet with rail section, gauge, wheel loads and duty class, building width and length, required rail top elevation if fixed, and the local code. If the crane is not yet selected, send intended capacity and duty so the runway can be sized with a stated allowance, or start a preliminary layout in the [online design workbench](https://design.zhongsai-steelstructure.com/workbench?lang=en).
+
+Have drawings or crane data? [Send project drawings](/en/contact/#quote-form). For the wider building scope, review the [steel workshop solution](/en/steel-workshop/), [manufacturing quality](/en/manufacturing-quality/) and the [crane runway beam guide](/en/blog/crane-runway-beam-guide/).
