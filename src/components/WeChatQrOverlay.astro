@@ -18,7 +18,8 @@ const t = {
   exportName: zh ? '钢结构出口工厂' : 'Export Sales Team',
   irisAlt: zh ? '微信二维码：中赛钢构小财神 倩怡Iris' : 'WeChat QR code: Iris',
   exportAlt: zh ? '微信二维码：钢结构出口工厂' : 'WeChat QR code: Export Sales Team',
-  hint: zh ? '长按二维码，识别图中二维码添加微信好友' : 'Press and hold to scan the QR code to add me on WeChat',
+  copyLabel: zh ? '点击复制' : 'Tap to copy',
+  hint: zh ? '手机浏览器请直接点上方企微一键添加，或点击微信号复制后去微信搜索添加' : 'Tap WeCom above for 1-tap add, or copy a WeChat ID below to add us in WeChat',
 };
 ---
 <div class="wx-overlay" id="wx-overlay" data-wx-overlay hidden>
@@ -37,10 +38,18 @@ const t = {
       <figure class="wx-overlay-item">
         <img src="/images/contact/wechat-qr-iris.png" width="560" height="560" loading="lazy" decoding="async" alt={t.irisAlt}>
         <figcaption>{t.iris}</figcaption>
+        <button type="button" class="wx-copy-btn" data-wx-copy="A13112809306" aria-label={zh ? '复制微信号 A13112809306' : 'Copy WeChat ID A13112809306'}>
+          <span class="wx-copy-id">A13112809306</span>
+          <span class="wx-copy-tag">{t.copyLabel}</span>
+        </button>
       </figure>
       <figure class="wx-overlay-item">
         <img src="/images/contact/wechat-qr-export.png" width="560" height="560" loading="lazy" decoding="async" alt={t.exportAlt}>
         <figcaption>{t.exportName}</figcaption>
+        <button type="button" class="wx-copy-btn" data-wx-copy="zhongsai166" aria-label={zh ? '复制微信号 zhongsai166' : 'Copy WeChat ID zhongsai166'}>
+          <span class="wx-copy-id">zhongsai166</span>
+          <span class="wx-copy-tag">{t.copyLabel}</span>
+        </button>
       </figure>
     </div>
     <p class="wx-overlay-hint">{t.hint}</p>
@@ -177,6 +186,66 @@ const t = {
   font-weight: 600;
   text-align: center;
 }
+.wx-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(7, 193, 96, 0.35);
+  background: #f0fdf4;
+  color: #0b1a28;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.wx-copy-btn:hover {
+  background: #dcfce7;
+  border-color: #07c160;
+}
+.wx-copy-btn:active {
+  transform: scale(0.97);
+}
+.wx-copy-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.02em;
+}
+.wx-copy-tag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #07c160;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+:global(.wx-copy-toast) {
+  position: fixed;
+  left: 50%;
+  bottom: 84px;
+  z-index: 260;
+  transform: translate(-50%, 14px);
+  opacity: 0;
+  pointer-events: none;
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: #0b1a28;
+  border: 1px solid rgba(7, 193, 96, 0.55);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 14px 36px rgba(4, 12, 22, 0.34);
+  white-space: nowrap;
+  max-width: calc(100vw - 32px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+:global(.wx-copy-toast.show) {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
 .wx-overlay-hint {
   margin: 14px 0 0;
   font-size: 12.5px;
@@ -250,5 +319,78 @@ const t = {
         if (window.matchMedia && window.matchMedia('(hover: none)').matches) open(btn);
       });
     });
+
+    // 全站微信号一键复制（弹窗 + 首页悬浮轨 + 内页悬浮轨共用）+ Toast 提醒 + GA4 事件上报
+    if (!window.__zsWxCopyBound) {
+      window.__zsWxCopyBound = true;
+      var toastEl = null;
+      var showWxToast = function (msg) {
+        if (!toastEl) {
+          toastEl = document.createElement('div');
+          toastEl.className = 'wx-copy-toast';
+          toastEl.setAttribute('role', 'status');
+          toastEl.setAttribute('aria-live', 'polite');
+          document.body.appendChild(toastEl);
+        }
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastEl._timer);
+        toastEl._timer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+      };
+      var fallbackCopy = function (text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      };
+      document.addEventListener('click', function (event) {
+        var el = event.target;
+        if (!(el instanceof Element)) return;
+        var copyBtn = el.closest('[data-wx-copy]');
+        if (!copyBtn) return;
+        event.preventDefault();
+        var wxId = copyBtn.getAttribute('data-wx-copy') || '';
+        if (!wxId) return;
+        var isZh = (document.documentElement.lang || '').toLowerCase().indexOf('zh') === 0;
+        var loc = copyBtn.closest('[data-wx-overlay]') ? 'mobile_overlay' : 'floating';
+        var onCopied = function (ok) {
+          if (ok) {
+            showWxToast(isZh
+              ? ('微信号 ' + wxId + ' 已复制 ✓，请打开微信搜索添加')
+              : ('WeChat ID ' + wxId + ' copied ✓ — paste in WeChat'));
+            var payload = {
+              wechat_id: wxId,
+              cta_location: loc,
+              page_language: document.documentElement.lang || 'en',
+              page_location: location.href,
+              destination: 'wechat_id_copy',
+              transport_type: 'beacon',
+            };
+            if (typeof window.trackEvent === 'function') {
+              window.trackEvent('contact_wechat_copy', payload);
+              window.trackEvent('contact_wechat_click', payload);
+            } else if (Array.isArray(window.dataLayer)) {
+              window.dataLayer.push(Object.assign({ event: 'contact_wechat_copy' }, payload));
+            }
+          } else {
+            showWxToast(isZh ? ('请手动复制微信号：' + wxId) : ('Please copy WeChat ID: ' + wxId));
+          }
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(wxId).then(function () { onCopied(true); }, function () { onCopied(fallbackCopy(wxId)); });
+        } else {
+          onCopied(fallbackCopy(wxId));
+        }
+      });
+    }
   })();
 </script>

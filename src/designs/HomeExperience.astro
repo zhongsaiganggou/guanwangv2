@@ -599,8 +599,8 @@ const buildI18n = c ? {
     </button>
     <div class="zx-rail-panel" id="zxWxPanel" role="dialog" aria-label={T.wxPanelAria} hidden>
       <button class="zx-rail-panel-close" type="button" id="zxWxClose" aria-label={T.wxClose}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg></button>
-      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-iris.png" width="180" height="180" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption></figure>
-      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-export.png" width="180" height="180" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption></figure>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-iris.png" width="180" height="180" decoding="async" alt={T.wxIris} /><figcaption>{T.wxIris}</figcaption><button type="button" class="zx-rail-wx-copy" data-wx-copy="A13112809306"><span>A13112809306</span><em>{c ? '复制' : 'Copy'}</em></button></figure>
+      <figure class="zx-rail-qr"><img data-src="/images/contact/wechat-qr-export.png" width="180" height="180" decoding="async" alt={T.wxExport} /><figcaption>{T.wxExport}</figcaption><button type="button" class="zx-rail-wx-copy" data-wx-copy="zhongsai166"><span>zhongsai166</span><em>{c ? '复制' : 'Copy'}</em></button></figure>
       <p class="zx-rail-qr-hint">{T.wxHint}</p>
       <a class="zx-rail-wecom-btn" href="https://work.weixin.qq.com/ca/cawcdecda02ad29b5c" target="_blank" rel="noopener noreferrer">
         <span>{c ? '一键添加企业微信' : 'Add on WeCom (1-Tap)'}</span>

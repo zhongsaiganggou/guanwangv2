@@ -418,6 +418,9 @@ html[data-rm="1"] .zx-hero-media img { animation:none; }
 .zx-rail-qr img { display:block; width:180px; height:180px; aspect-ratio:1/1; object-fit:contain; flex-shrink:0; background:#ffffff; margin:0 auto; border:0; box-shadow:0 0 0 1px #edf0f3; }
 .zx-rail-qr figcaption { font-size:12px; color:#0f2233; margin-top:8px; font-weight:600; line-height:1.35; }
 .zx-rail-qr-hint { grid-column:1 / -1; margin:0; font-size:12px; color:#52606d; text-align:center; }
+.zx-rail-wx-copy { margin-top:6px; display:inline-flex; align-items:center; justify-content:center; gap:5px; padding:4px 10px; border-radius:999px; border:1px solid rgba(7,193,96,.38); background:#f0fdf4; color:#0b1a28; font-size:11.5px; font-weight:700; cursor:pointer; transition:background-color .2s ease, border-color .2s ease; }
+.zx-rail-wx-copy:hover { background:#dcfce7; border-color:#07c160; }
+.zx-rail-wx-copy em { font-style:normal; padding:1px 6px; border-radius:999px; background:#07c160; color:#ffffff; font-size:10px; }
 .zx-rail-wecom-btn { grid-column:1 / -1; display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:10px 16px; border-radius:999px; background:linear-gradient(135deg,#07c160 0%,#06ad56 100%); color:#ffffff !important; font-size:13px; font-weight:700; line-height:1.25; text-decoration:none; box-shadow:0 6px 16px rgba(7,193,96,.26); transition:transform .2s ease, box-shadow .2s ease, filter .2s ease; }
 .zx-rail-wecom-btn:hover { filter:brightness(1.05); transform:translateY(-1px); box-shadow:0 8px 20px rgba(7,193,96,.34); }
 @media (max-width: 1180px) {

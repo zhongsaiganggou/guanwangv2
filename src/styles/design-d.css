@@ -869,6 +869,34 @@
   line-height: 1.4;
   color: var(--d-steel, #5a6a78);
 }
+.dD .float-wx-copy {
+  margin-top: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(7, 193, 96, 0.35);
+  background: #f0fdf4;
+  color: #0b1a28;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.dD .float-wx-copy:hover {
+  background: #dcfce7;
+  border-color: #07c160;
+}
+.dD .float-wx-copy em {
+  font-style: normal;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #07c160;
+  color: #ffffff;
+  font-size: 10px;
+}
 .dD .float-wecom-btn {
   flex: 0 0 100%;
   display: inline-flex;
