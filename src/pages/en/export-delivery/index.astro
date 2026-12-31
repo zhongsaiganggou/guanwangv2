@@ -3,6 +3,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import BrochureDownloadBand from '../../../components/BrochureDownloadBand.astro';
 import '../../../styles/detail.css';
 
 const lang = 'en';
@@ -460,6 +461,8 @@ const relatedLinks = [
       </div>
     </div>
   </section>
+
+  <BrochureDownloadBand lang={lang} />
 
   <!-- Quote -->
   <section class="detail-section" id="quote">

@@ -1,0 +1,238 @@
+---
+interface Props {
+  lang?: 'zh' | 'en';
+}
+const { lang = 'en' } = Astro.props;
+const zh = lang === 'zh';
+
+const enPdf = '/downloads/ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf';
+const zhPdf = '/downloads/中赛钢构-制造与出口能力画册-ZH.pdf';
+const primaryHref = zh ? zhPdf : enPdf;
+const secondaryHref = zh ? enPdf : zhPdf;
+const primaryName = zh ? '中赛钢构-制造与出口能力画册-ZH.pdf' : 'ZhongSai-Steel-Structure-Capability-Brochure-EN.pdf';
+
+const t = zh
+  ? {
+      kicker: '企业制造与出口画册 · 免费下载',
+      title: '下载《中赛钢构制造与出口能力画册》（8 页高清 PDF）',
+      desc: '完整涵盖东莞/惠州制造工序、GB/AISC/EN 质量控制、40HQ 科学装柜流程、新加坡樟宜机场 T2 等代表项目参数及 RFQ 询价核对清单，适合转发给业主、总包或采购团队内部评审。',
+      primary: '免费下载中文版画册 (PDF)',
+      secondary: '同时下载英文版 (EN PDF) ↗',
+      meta: '8 页 A4 精装排版 · 可直接通过微信 / WhatsApp / 邮件转发',
+      badge: '2026 PDF 画册',
+      coverTitle: '中赛钢构\n制造与出口能力画册',
+      coverSub: '设计深化 · 工厂制造 · 40HQ 出口交付',
+    }
+  : {
+      kicker: 'CORPORATE CAPABILITY BROCHURE · FREE PDF',
+      title: 'Download ZhongSai Manufacturing & Export Capability Brochure (8-Page PDF)',
+      desc: 'Includes Dongguan & Huizhou fabrication capabilities, GB/AISC/EN quality control, 40HQ container loading workflow, Singapore Changi T2 & LTA J102 project specs, and an RFQ checklist — ready to share with your project team.',
+      primary: 'Download English Brochure (PDF)',
+      secondary: 'Chinese Version (中文版 PDF) ↗',
+      meta: '8-page A4 print-ready PDF · Easy to forward via Email or WhatsApp',
+      badge: '2026 PDF BROCHURE',
+      coverTitle: 'ZhongSai Steel\nCapability Brochure',
+      coverSub: 'Design · Fabrication · Containerized Export',
+    };
+---
+
+<section class="detail-section zs-brochure-band" aria-label={t.kicker}>
+  <div class="container">
+    <div class="zs-brochure-card">
+      <div class="zs-brochure-visual" aria-hidden="true">
+        <div class="zs-brochure-cover">
+          <span class="zs-bc-badge">{t.badge}</span>
+          <div class="zs-bc-title">{t.coverTitle}</div>
+          <div class="zs-bc-sub">{t.coverSub}</div>
+          <div class="zs-bc-bar"><span>15+ Yrs</span><span>60+ Countries</span><span>GB / AISC / EN</span></div>
+        </div>
+      </div>
+      <div class="zs-brochure-body">
+        <p class="zs-brochure-kicker">{t.kicker}</p>
+        <h2 class="zs-brochure-title">{t.title}</h2>
+        <p class="zs-brochure-desc">{t.desc}</p>
+        <div class="zs-brochure-actions">
+          <a
+            href={primaryHref}
+            download={primaryName}
+            target="_blank"
+            rel="noopener"
+            class="zs-brochure-btn"
+            data-brochure-download={lang}
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>{t.primary}</span>
+          </a>
+          <a
+            href={secondaryHref}
+            target="_blank"
+            rel="noopener"
+            class="zs-brochure-alt"
+            data-brochure-download={zh ? 'en' : 'zh'}
+          >
+            {t.secondary}
+          </a>
+        </div>
+        <p class="zs-brochure-meta">{t.meta}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .zs-brochure-band {
+    padding: 40px 0 !important;
+  }
+  .zs-brochure-card {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    padding: 32px 36px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #0b1a28 0%, #11263a 100%);
+    border: 1px solid rgba(210, 165, 95, 0.28);
+    box-shadow: 0 20px 54px rgba(4, 12, 22, 0.16);
+    color: #f6f3ec;
+  }
+  .zs-brochure-cover {
+    position: relative;
+    aspect-ratio: 210 / 280;
+    padding: 18px 16px;
+    border-radius: 12px;
+    background: linear-gradient(160deg, #162f47 0%, #091420 100%);
+    border: 1px solid rgba(210, 165, 95, 0.45);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.42), -4px 0 0 rgba(210, 165, 95, 0.55);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .zs-bc-badge {
+    align-self: flex-start;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: #e3c48c;
+    border: 1px solid rgba(210, 165, 95, 0.45);
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+  .zs-bc-title {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.3;
+    white-space: pre-line;
+    color: #ffffff;
+  }
+  .zs-bc-sub {
+    font-size: 10.5px;
+    line-height: 1.45;
+    color: rgba(246, 243, 236, 0.72);
+  }
+  .zs-bc-bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(210, 165, 95, 0.28);
+    font-size: 9px;
+    font-weight: 700;
+    color: #d2a55f;
+  }
+  .zs-brochure-kicker {
+    margin: 0 0 8px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: #d2a55f;
+    text-transform: uppercase;
+  }
+  .zs-brochure-title {
+    margin: 0 0 10px;
+    font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    line-height: 1.28;
+    color: #ffffff;
+  }
+  .zs-brochure-desc {
+    margin: 0 0 20px;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: rgba(246, 243, 236, 0.82);
+    max-width: 66ch;
+  }
+  .zs-brochure-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+  }
+  .zs-brochure-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #d2a55f 0%, #b8863b 100%);
+    color: #0b1a28 !important;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(184, 134, 59, 0.34);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+  }
+  .zs-brochure-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(210, 165, 95, 0.45);
+  }
+  .zs-brochure-alt {
+    font-size: 13px;
+    font-weight: 600;
+    color: #e3c48c !important;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(227, 196, 140, 0.45);
+    padding-bottom: 2px;
+  }
+  .zs-brochure-alt:hover {
+    color: #ffffff !important;
+    border-bottom-color: #ffffff;
+  }
+  .zs-brochure-meta {
+    margin: 12px 0 0;
+    font-size: 12px;
+    color: rgba(246, 243, 236, 0.6);
+  }
+  @media (max-width: 768px) {
+    .zs-brochure-card {
+      grid-template-columns: 1fr;
+      padding: 24px 20px;
+      gap: 20px;
+    }
+    .zs-brochure-visual {
+      max-width: 170px;
+      margin: 0 auto;
+    }
+    .zs-brochure-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    if (window.__zsBrochureTrackBound) return;
+    window.__zsBrochureTrackBound = true;
+    document.addEventListener('click', function (e) {
+      var el = e.target && e.target.closest ? e.target.closest('[data-brochure-download]') : null;
+      if (!el) return;
+      if (typeof window.trackEvent === 'function') {
+        window.trackEvent('brochure_download', {
+          brochure_lang: el.getAttribute('data-brochure-download') || 'en',
+          page_location: location.href,
+          transport_type: 'beacon',
+        });
+      }
+    });
+  })();
+</script>

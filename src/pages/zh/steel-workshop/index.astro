@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import BrochureDownloadBand from '../../../components/BrochureDownloadBand.astro';
 import DesignToolPromo from '../../../components/DesignToolPromo.astro';
 import '../../../styles/detail.css';
 import BuyerGuide from '../../../components/BuyerGuide.astro';
@@ -643,6 +644,8 @@ const canonical = 'https://zhongsai-steelstructure.com/zh/steel-workshop/';
   <DeliveryProofBand lang={lang} pageKey="workshop" />
 
   <BuyerGuide lang="zh" guide="steel-workshop" />
+  <BrochureDownloadBand lang={lang} />
+
   <!-- 11 报价CTA + QuoteForm -->
   <section class="detail-section dark" id="quote">
     <div class="container">

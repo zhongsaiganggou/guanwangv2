@@ -3,6 +3,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import BrochureDownloadBand from '../../../components/BrochureDownloadBand.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import '../../../styles/hub.css';
 import '../../../styles/detail.css';
@@ -15,7 +16,7 @@ const coreFacts = [
   { num: '20 年', count: 20, suffix: ' 年', label: '钢结构经验' },
   { num: '15 年', count: 15, suffix: ' 年', label: '出口经验' },
   { num: '2', count: 2, suffix: '', label: '广东制造基地' },
-  { num: '40+', count: 40, suffix: '+', label: '服务国家' }
+  { num: '60+', count: 60, suffix: '+', label: '服务国家' }
 ];
 
 const services = [
@@ -136,7 +137,7 @@ const certifications = [
         </div>
         <div class="company-fact-item">
           <span class="cf-label">出口市场</span>
-          <span class="cf-value">重点覆盖东南亚、中东、非洲、拉美 40+ 国家与地区</span>
+          <span class="cf-value">重点覆盖东南亚、中东、非洲、拉美 60+ 国家与地区</span>
         </div>
       </div>
     </div>
@@ -375,6 +376,8 @@ const certifications = [
       </div>
     </div>
   </section>
+
+  <BrochureDownloadBand lang={lang} />
 
   <!-- 08: Quote -->
   <section class="detail-section dark" id="quote">

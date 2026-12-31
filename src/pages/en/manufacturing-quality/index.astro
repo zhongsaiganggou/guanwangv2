@@ -3,6 +3,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HeroBg from '../../../components/HeroBg.astro';
 import QuoteForm from '../../../components/QuoteForm.astro';
+import BrochureDownloadBand from '../../../components/BrochureDownloadBand.astro';
 import WorkshopPhoto from '../../../components/WorkshopPhoto.astro';
 import { workshopGroups, workshopPhotos, workshopPhotosInGroup } from '../../../data/workshopPhotos';
 import '../../../styles/detail.css';
@@ -579,6 +580,8 @@ const relatedLinks = [
   <DeliveryProofBand lang={lang} pageKey="default" />
 
   <BuyerGuide lang="en" guide="manufacturing-quality" />
+  <BrochureDownloadBand lang={lang} />
+
   <!-- 13 / Quote Form -->
   <section id="quote" class="detail-section alt">
     <div class="container">
