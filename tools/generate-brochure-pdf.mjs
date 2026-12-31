@@ -556,24 +556,19 @@ function renderHtml(c) {
   }
   .page.dark .lead { color: rgba(246, 243, 236, 0.8); }
 
-  /* PAGE 1 COVER */
+  /* PAGE 1 COVER (100% opaque hex colors — zero PDF alpha/SMask viewer bugs) */
   .cover {
     padding: 0;
     background: #0b1a28;
     color: #ffffff;
   }
-  .cover-bg {
+  .cover-accent-top {
     position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0.34;
-  }
-  .cover-grad {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, rgba(11,26,40,0.92) 0%, rgba(11,26,40,0.68) 42%, rgba(11,26,40,0.96) 100%);
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3mm;
+    background: #b8863b;
   }
   .cover-inner {
     position: relative;
@@ -588,7 +583,7 @@ function renderHtml(c) {
     justify-content: space-between;
     align-items: center;
     padding-bottom: 6mm;
-    border-bottom: 0.4mm solid rgba(210, 165, 95, 0.35);
+    border-bottom: 0.4mm solid #3a4652;
   }
   .cover-logo { height: 11mm; width: auto; }
   .cover-badge {
@@ -596,35 +591,44 @@ function renderHtml(c) {
     font-weight: 700;
     letter-spacing: 0.14em;
     color: #e3c48c;
-    border: 0.35mm solid rgba(210, 165, 95, 0.5);
+    background: #132638;
+    border: 0.35mm solid #8f6b32;
     padding: 2mm 4.5mm;
     border-radius: 999px;
   }
-  .cover-hero { margin-top: 22mm; }
+  .cover-hero { margin-top: 14mm; }
   .cover-kicker {
     font-size: 9.5pt;
     font-weight: 800;
     letter-spacing: 0.18em;
     color: #d2a55f;
-    margin-bottom: 5mm;
+    margin-bottom: 4.5mm;
   }
   .cover-h1 {
-    font-size: 38pt;
+    font-size: 36pt;
     font-weight: 800;
     line-height: 1.08;
     letter-spacing: -0.025em;
     color: #ffffff;
-    margin-bottom: 6mm;
+    margin-bottom: 5mm;
   }
   .cover-h1 span { color: #d2a55f; }
   .cover-lead {
-    font-size: 11.5pt;
-    line-height: 1.65;
-    color: rgba(246, 243, 236, 0.86);
-    max-width: 145mm;
+    font-size: 11pt;
+    line-height: 1.62;
+    color: #cbd5e1;
+    max-width: 148mm;
   }
+  .cover-main-photo {
+    margin-top: 10mm;
+    height: 54mm;
+    border-radius: 4mm;
+    overflow: hidden;
+    border: 0.4mm solid #2a3f54;
+  }
+  .cover-main-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .cover-strip {
-    margin-top: 16mm;
+    margin-top: 4mm;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 4mm;
@@ -632,8 +636,8 @@ function renderHtml(c) {
   .cover-thumb {
     border-radius: 3mm;
     overflow: hidden;
-    border: 0.35mm solid rgba(255, 255, 255, 0.18);
-    height: 36mm;
+    border: 0.35mm solid #2a3f54;
+    height: 31mm;
   }
   .cover-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .cover-metrics {
@@ -643,19 +647,19 @@ function renderHtml(c) {
     gap: 3.5mm;
     padding: 5.5mm;
     border-radius: 4mm;
-    background: rgba(255, 255, 255, 0.06);
-    border: 0.35mm solid rgba(210, 165, 95, 0.32);
+    background: #132638;
+    border: 0.35mm solid #6e552c;
   }
   .cm-num { font-size: 14pt; font-weight: 800; color: #e3c48c; line-height: 1.2; white-space: nowrap; }
-  .cm-lbl { font-size: 8pt; color: rgba(246, 243, 236, 0.78); margin-top: 1mm; }
+  .cm-lbl { font-size: 8pt; color: #cbd5e1; margin-top: 1mm; }
   .cover-foot {
-    margin-top: 6mm;
+    margin-top: 5mm;
     padding-top: 4mm;
-    border-top: 0.3mm solid rgba(255, 255, 255, 0.15);
+    border-top: 0.3mm solid #24374a;
     display: flex;
     justify-content: space-between;
     font-size: 8.5pt;
-    color: rgba(246, 243, 236, 0.72);
+    color: #94a3b8;
   }
 
   /* CARDS & GRIDS */
@@ -749,15 +753,15 @@ function renderHtml(c) {
 
   /* Dark Bento (P4) */
   .view-card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 0.3mm solid rgba(255, 255, 255, 0.14);
+    background: #132638;
+    border: 0.3mm solid #2a3f54;
     border-radius: 3.5mm;
     overflow: hidden;
   }
   .view-card img { width: 100%; height: 34mm; object-fit: cover; display: block; }
   .view-body { padding: 3.5mm 4mm; }
   .view-body h4 { font-size: 9.5pt; font-weight: 800; color: #e3c48c; margin-bottom: 1.2mm; }
-  .view-body p { font-size: 8.2pt; color: rgba(246, 243, 236, 0.78); line-height: 1.45; }
+  .view-body p { font-size: 8.2pt; color: #cbd5e1; line-height: 1.45; }
 
   .cta-bar {
     margin-top: 5mm;
@@ -765,7 +769,7 @@ function renderHtml(c) {
     text-align: center;
     padding: 4mm 6mm;
     border-radius: 999px;
-    background: linear-gradient(135deg, #d2a55f 0%, #b8863b 100%);
+    background: #c99746;
     color: #0b1a28;
     font-size: 10.5pt;
     font-weight: 800;
@@ -816,8 +820,8 @@ function renderHtml(c) {
   /* Back Cover (P8) */
   .contact-panel {
     margin-top: 6mm;
-    background: rgba(255, 255, 255, 0.06);
-    border: 0.35mm solid rgba(210, 165, 95, 0.35);
+    background: #132638;
+    border: 0.35mm solid #6e552c;
     border-radius: 4.5mm;
     padding: 6mm;
     display: grid;
@@ -846,8 +850,7 @@ function renderHtml(c) {
 
 <!-- PAGE 1: COVER -->
 <section class="page cover">
-  <img class="cover-bg" src="${img('images/manufacturing/real/factory-aerial-panorama.jpg')}" alt="" />
-  <div class="cover-grad"></div>
+  <div class="cover-accent-top"></div>
   <div class="cover-inner">
     <div class="cover-top">
       <img class="cover-logo" src="${img('images/logo-zs-dark-bg.svg')}" alt="${c.brand}" />
@@ -857,6 +860,9 @@ function renderHtml(c) {
       <p class="cover-kicker">${c.p1.kicker}</p>
       <h1 class="cover-h1">${c.p1.h1a}<br/>${c.p1.h1b}<br/><span>${c.p1.h1c}</span></h1>
       <p class="cover-lead">${c.p1.lead}</p>
+    </div>
+    <div class="cover-main-photo">
+      <img src="${img('images/manufacturing/real/factory-aerial-panorama.jpg')}" alt="" />
     </div>
     <div class="cover-strip">
       <div class="cover-thumb"><img src="${img('images/company/factory-interior-production.webp')}" alt="" /></div>
@@ -933,12 +939,12 @@ function renderHtml(c) {
       </div>`).join('')}
   </div>
   <div class="grid-2">
-    <div class="box-card dark-card" style="background: rgba(255,255,255,0.05);">
+    <div class="box-card dark-card" style="background: #132638;">
       <div class="ph-tag">${c.p4.pathA.tag}</div>
       <h3>${c.p4.pathA.title}</h3>
       <ul class="bullet-list">${c.p4.pathA.items.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
-    <div class="box-card dark-card" style="background: rgba(255,255,255,0.05);">
+    <div class="box-card dark-card" style="background: #132638;">
       <div class="ph-tag">${c.p4.pathB.tag}</div>
       <h3>${c.p4.pathB.title}</h3>
       <ul class="bullet-list">${c.p4.pathB.items.map((x) => `<li>${x}</li>`).join('')}</ul>
@@ -1017,11 +1023,11 @@ function renderHtml(c) {
   <h2 class="h2">${c.p8.title}</h2>
   <p class="lead">${c.p8.lead}</p>
   <div class="grid-2">
-    <div class="box-card dark-card" style="background: rgba(255,255,255,0.05);">
+    <div class="box-card dark-card" style="background: #132638;">
       <h3>${c.p8.check1Title}</h3>
       <ul class="bullet-list">${c.p8.check1.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
-    <div class="box-card dark-card" style="background: rgba(255,255,255,0.05);">
+    <div class="box-card dark-card" style="background: #132638;">
       <h3>${c.p8.check2Title}</h3>
       <ul class="bullet-list">${c.p8.check2.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
