@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="物流配送中心钢结构规划顺序">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="718" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">配送中心规划 · 工程示意</text>
+  <text x="40" y="80" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">先定物流动线，再定钢结构柱网</text>
+  <line x1="40" y1="99" x2="920" y2="99" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <rect x="40" y="120" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="163" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="169" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">1</text>
+  <text x="110" y="153" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">吞吐量与车辆特征</text>
+  <text x="110" y="179" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">高峰每小时车次、收发货比例、挂车车型。</text>
+
+  <path d="M480 208 L486 216 L480 224 L474 216 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="228" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="271" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="277" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">2</text>
+  <text x="110" y="261" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">月台、堆场与货车周转场</text>
+  <text x="110" y="287" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">月台数量与位置、调节板、装卸场地、排队与转弯空间。</text>
+
+  <path d="M480 316 L486 324 L480 332 L474 324 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="336" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="379" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="385" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">3</text>
+  <text x="110" y="369" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">货架布局与地坪</text>
+  <text x="110" y="395" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">货架通道、净高、货架立柱荷载、地坪平整度与分缝。</text>
+
+  <path d="M480 424 L486 432 L480 440 L474 432 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="444" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="487" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="493" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">4</text>
+  <text x="110" y="477" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">钢结构柱网与消防策略</text>
+  <text x="110" y="503" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">柱网、框架形式、夹层、喷淋/排烟与防火分区限制。</text>
+
+  <path d="M480 532 L486 540 L480 548 L474 540 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="552" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.5)"/>
+  <circle cx="76" cy="595" r="18" fill="rgba(227,186,116,0.16)" stroke="rgba(227,186,116,0.6)"/>
+  <text x="76" y="601" text-anchor="middle" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">5</text>
+  <text x="110" y="585" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">深化、制造与安装</text>
+  <text x="110" y="611" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">确认接口、加工详图、包装、运输与现场安装顺序。</text>
+
+  <text x="40" y="682" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">概念示意——规划顺序，不可用于施工；最终参数取决于图纸、荷载、当地规范与消防策略。</text>
+</svg>

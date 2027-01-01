@@ -125,3 +125,4 @@
 | 2026-11-25 | textile-mill-steel-structure-guide | Textile Mill Steel Structure: Humidity, Dust and Bays | textile mill steel structure / 纺织厂钢结构 |
 | 2026-11-26 | labour-camp-steel-structure-guide | Labour Camp Steel Structure: Blocks, Heat and Phasing | labour camp steel structure / 劳务营地钢结构 |
 | 2026-11-27 | school-building-steel-structure-guide | School Building Steel Structure: Blocks, Spans and Phasing | school building steel structure / 学校钢结构 |
+| 2027-01-01 | logistics-distribution-center-steel-building-guide | Logistics Distribution Center Steel Structure: Docks, Racking Column Grid and Floor Planning | logistics distribution center steel structure / 物流配送中心钢结构 |

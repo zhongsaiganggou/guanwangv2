@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Planning sequence for a logistics distribution center steel structure">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1e2e"/>
+      <stop offset="100%" stop-color="#091521"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="718" rx="17" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="40" y="46" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">DISTRIBUTION CENTER PLANNING · ENGINEERING SCHEMATIC</text>
+  <text x="40" y="80" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Fix the Material Flow First, Then the Steel Grid</text>
+  <line x1="40" y1="99" x2="920" y2="99" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <rect x="40" y="120" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="163" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="169" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">1</text>
+  <text x="110" y="153" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Throughput &amp; vehicle profile</text>
+  <text x="110" y="179" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Peak trucks per hour, receiving / dispatch mix and trailer types.</text>
+
+  <path d="M480 208 L486 216 L480 224 L474 216 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="228" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="271" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="277" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">2</text>
+  <text x="110" y="261" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Docks, yard &amp; truck court</text>
+  <text x="110" y="287" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Dock count and position, levelers, apron, queuing and turning space.</text>
+
+  <path d="M480 316 L486 324 L480 332 L474 324 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="336" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="379" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="385" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">3</text>
+  <text x="110" y="369" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Racking layout &amp; floor</text>
+  <text x="110" y="395" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Rack aisles, clear height, post loads, flatness and floor joints.</text>
+
+  <path d="M480 424 L486 432 L480 440 L474 432 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="444" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(96,165,250,0.4)"/>
+  <circle cx="76" cy="487" r="18" fill="rgba(96,165,250,0.18)" stroke="rgba(125,211,252,0.6)"/>
+  <text x="76" y="493" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">4</text>
+  <text x="110" y="477" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Steel grid &amp; fire strategy</text>
+  <text x="110" y="503" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Column grid, frame type, mezzanines, sprinkler / smoke and compartment limits.</text>
+
+  <path d="M480 532 L486 540 L480 548 L474 540 Z" fill="#60a5fa"/>
+
+  <rect x="40" y="552" width="880" height="86" rx="14" fill="rgba(255,255,255,0.045)" stroke="rgba(227,186,116,0.5)"/>
+  <circle cx="76" cy="595" r="18" fill="rgba(227,186,116,0.16)" stroke="rgba(227,186,116,0.6)"/>
+  <text x="76" y="601" text-anchor="middle" fill="#e3ba74" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">5</text>
+  <text x="110" y="585" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Detailing, fabrication &amp; erection</text>
+  <text x="110" y="611" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13">Agreed interfaces, shop drawings, packing, shipping and site sequence.</text>
+
+  <text x="40" y="682" fill="rgba(203,213,225,0.72)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12">Concept schematic — planning sequence, not for construction. Final values depend on drawings, loads, local code and the fire strategy.</text>
+</svg>
