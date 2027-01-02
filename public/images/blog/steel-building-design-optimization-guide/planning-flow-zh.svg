@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<rect width="960" height="720" fill="#0B2545"/>
+<rect x="36" y="32" width="888" height="656" rx="18" fill="none" stroke="#2C4A6E" stroke-width="1.5"/>
+<text x="68" y="96" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">用钢量在哪些环节被决定</text>
+<text x="68" y="134" fill="#C9A45C" font-family="Arial, Helvetica, sans-serif" font-size="19">设计优化流程——不是节省比例承诺</text>
+<rect x="68" y="174" width="824" height="78" rx="12" fill="#13315C" stroke="#2C4A6E"/>
+<rect x="68" y="174" width="78" height="78" rx="12" fill="#3E7CB1"/>
+<text x="107" y="223" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">01</text>
+<text x="170" y="207" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">锁定项目输入</text>
+<text x="170" y="233" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="17">用途、荷载、吊车、净高、消防与围护</text>
+<path d="M480 254 L480 266" stroke="#C9A45C" stroke-width="3"/>
+<path d="M473 260 L480 267 L487 260" fill="none" stroke="#C9A45C" stroke-width="3"/>
+<rect x="68" y="268" width="824" height="78" rx="12" fill="#13315C" stroke="#2C4A6E"/>
+<rect x="68" y="268" width="78" height="78" rx="12" fill="#3E7CB1"/>
+<text x="107" y="317" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">02</text>
+<text x="170" y="301" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">统一设计口径</text>
+<text x="170" y="327" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="17">当地规范、荷载、公差与供货边界</text>
+<path d="M480 348 L480 360" stroke="#C9A45C" stroke-width="3"/>
+<path d="M473 354 L480 361 L487 354" fill="none" stroke="#C9A45C" stroke-width="3"/>
+<rect x="68" y="362" width="824" height="78" rx="12" fill="#13315C" stroke="#2C4A6E"/>
+<rect x="68" y="362" width="78" height="78" rx="12" fill="#3E7CB1"/>
+<text x="107" y="411" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">03</text>
+<text x="170" y="395" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">比较结构方案</text>
+<text x="170" y="421" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="17">柱网、柱距、截面与支撑体系</text>
+<path d="M480 442 L480 454" stroke="#C9A45C" stroke-width="3"/>
+<path d="M473 448 L480 455 L487 448" fill="none" stroke="#C9A45C" stroke-width="3"/>
+<rect x="68" y="456" width="824" height="78" rx="12" fill="#13315C" stroke="#2C4A6E"/>
+<rect x="68" y="456" width="78" height="78" rx="12" fill="#3E7CB1"/>
+<text x="107" y="505" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">04</text>
+<text x="170" y="489" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">校核节点与交付</text>
+<text x="170" y="515" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="17">连接、次构件、运输与安装条件</text>
+<path d="M480 536 L480 548" stroke="#C9A45C" stroke-width="3"/>
+<path d="M473 542 L480 549 L487 542" fill="none" stroke="#C9A45C" stroke-width="3"/>
+<rect x="68" y="550" width="824" height="78" rx="12" fill="#13315C" stroke="#2C4A6E"/>
+<rect x="68" y="550" width="78" height="78" rx="12" fill="#3E7CB1"/>
+<text x="107" y="599" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">05</text>
+<text x="170" y="583" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">冻结施工图并重算</text>
+<text x="170" y="609" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="17">一个获批模型，不搞静默替换</text>
+<text x="68" y="660" fill="#B8C7D9" font-family="Arial, Helvetica, sans-serif" font-size="15">仅示意流程，不用于施工。结果取决于图纸、荷载、当地规范与范围。</text>
+</svg>
